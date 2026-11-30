@@ -2685,18 +2685,18 @@
       "artistId": 1889726396,
       "artistName": "ZEC Inc.",
       "artistViewUrl": "https://apps.apple.com/us/developer/zec-inc/id1889726396?uo=4",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/27/db/a427db70-a030-0155-9d31-52d59a7fd0b3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/27/db/a427db70-a030-0155-9d31-52d59a7fd0b3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/27/db/a427db70-a030-0155-9d31-52d59a7fd0b3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/04/41/9c044156-8e86-1082-3409-82ed0ca0b0fb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/04/41/9c044156-8e86-1082-3409-82ed0ca0b0fb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/04/41/9c044156-8e86-1082-3409-82ed0ca0b0fb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
       "averageUserRating": 0,
       "averageUserRatingForCurrentVersion": 0,
       "bundleId": "com.zec.cuteprivacystamp",
       "contentAdvisoryRating": "4+",
       "currency": "USD",
-      "currentVersionReleaseDate": "2026-11-30T16:56:47Z",
+      "currentVersionReleaseDate": "2026-11-27T21:11:10Z",
       "description": "Animal Face Hide covers faces in your photos with cute animal stamps.\n\nOpen a photo and the app finds the faces and places a cat, bear, bunny and more on each one. Tap a face you want to show to remove its stamp. Before you post kids' photos to social media, a family album or a school group, it keeps the photo cheerful instead of blurry.\n\nWhat you can do:\n- Faces turn into animals automatically: all 15 existing animals, including cat, bear and bunny, are free. \"Mix\" gives each face a different animal\n- Headwear: cat ears, bunny ears, bear ears and a knit hat, placed on each head. Faces stay frosted underneath\n- Subtle covers: blend into the background, frosted glass, soft circle, and a patch for name tags and addresses\n- Move, resize and turn stamps with your fingers\n- No faces found? Place stamps by hand\n- Undo one step or clear everything\n\nPrivate by design:\n- Everything happens on your device. Nothing is uploaded\n- Your original photo stays as it is. The covered photo is saved as a new image\n- Saved images contain no location data from the original\n- No account, no ads\n\nAnimal Face Hide Pro (optional subscription):\n- 8 new favorites, including capybara, long-tailed tit, red panda, hedgehog, seal, otter, Shiba Inu and calico cat\n- A puffy sticker finish with a white rim and glossy highlights for photos and videos\n- No small app mark on saved photos (the free version adds one)\n- Mix picks from all 23 animals\n- Monthly or yearly. Eligible customers can try the yearly plan free for 1 week\n- Headwear, subtle covers and long-press stay free for everyone\n- Using the app since before version 1.6? Your photos stay free of the app mark, even without Pro\n\nPayment is charged to your Apple Account. The subscription renews automatically unless canceled at least 24 hours before the end of the current period. Manage or cancel it anytime in your App Store account settings.\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://zec-inc.jp/privacy\n\nFace detection can miss faces in profile or very small faces. Check the whole photo before you save or share.\n\nCan I hide faces in videos?\nYes. Videos are processed on your device. For a video over 3 minutes, choose the 3 minutes to use; shorter videos can be trimmed too. The gear next to Make Video sets the quality (720p/1080p), format (MOV/MP4) and whether to keep the sound. Location and capture metadata are always removed. Check the tracking before sharing. There is no export count limit; the free version adds a small watermark in a corner, and Pro removes it.",
       "features": [],
-      "fileSizeBytes": "9049088",
+      "fileSizeBytes": "8598528",
       "formattedPrice": "Free",
       "genreIds": [
         "6008"
@@ -2738,7 +2738,7 @@
       "primaryGenreId": 6008,
       "primaryGenreName": "Photo & Video",
       "releaseDate": "2026-07-13T07:00:00Z",
-      "releaseNotes": "Winter animals are here: cats, bears, dogs, pandas, chicks and shibas in Santa hats, plus a cat and a bear in earmuffs and scarves — 8 in all. The Santa hat cat is free.\nYour finished photos and videos now live in the new Created tab, ready to view, share or save anytime.\nThank you for using the app. If anything isn’t working or you have a question, tell us anytime from Settings in the app.",
+      "releaseNotes": "Long videos open now, too. Trim to the part you want, up to 3 minutes, and let the animals cover every face.\nTap the gear next to “Make Video” to choose 720p or 1080p, MOV or MP4, and sound on or off. Your choice is remembered, and location and capture date are still removed every time.\nThank you for using the app. If anything isn’t working or you have a question, tell us anytime from Settings in the app.",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/d3/f4/a8d3f4d8-e068-9dee-9988-28d64ce7ff0f/01-faces.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/1a/89/f71a89dc-e08a-d781-eb36-4e996f00264a/02-batch.png/320x480bb.jpg",
@@ -2890,7 +2890,7 @@
       "trackViewUrl": "https://apps.apple.com/us/app/animal-face-hide-photo-mask/id6789844199?uo=4",
       "userRatingCount": 0,
       "userRatingCountForCurrentVersion": 0,
-      "version": "1.19.0",
+      "version": "1.18.0",
       "wrapperType": "software"
     },
     {

@@ -1,0 +1,134 @@
+"""Regression tests for snapshot CI, localized SEO, and store-name drift."""
+import html
+import json
+import sys
+import tempfile
+import unittest
+import urllib.error
+from contextlib import ExitStack
+from pathlib import Path
+from unittest.mock import patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import update_apps_page as gen
+import check_overrides_drift as drift
+from validate_apps_pages import PageParser
+
+
+class SeoGenerationTests(unittest.TestCase):
+    def test_online_failure_never_uses_old_cache(self):
+        with tempfile.TemporaryDirectory() as directory:
+            cache = Path(directory) / 'cache.json'
+            cache.write_text('{"results": []}')
+            with patch.object(gen.urllib.request, 'urlopen', side_effect=urllib.error.URLError('offline')):
+                with self.assertRaisesRegex(RuntimeError, 'Failed to fetch live'):
+                    gen.fetch_lookup_payload(cache=cache)
+            self.assertEqual(cache.read_text(), '{"results": []}')
+
+    def test_offline_never_fetches_and_requires_valid_cache(self):
+        with tempfile.TemporaryDirectory() as directory, patch.object(gen.urllib.request, 'urlopen') as network:
+            cache = Path(directory) / 'cache.json'
+            with self.assertRaises(RuntimeError):
+                gen.fetch_lookup_payload(cache=cache, offline=True)
+            cache.write_text('invalid JSON')
+            with self.assertRaises(RuntimeError):
+                gen.fetch_lookup_payload(cache=cache, offline=True)
+            cache.write_text('{"results": []}')
+            self.assertEqual(gen.fetch_lookup_payload(cache=cache, offline=True), {'results': []})
+            network.assert_not_called()
+
+    def test_all_localized_snapshots_are_loaded_or_generation_stops(self):
+        app = {'trackId': '1', 'trackName': 'Test', 'languages': ['ZH', 'KO']}
+        with tempfile.TemporaryDirectory() as directory, patch.object(gen, 'ROOT_DIR', Path(directory)), patch.object(gen.urllib.request, 'urlopen') as network:
+            (Path(directory) / 'data').mkdir()
+            for code, spec in gen.LIGHT_LOCALES.items():
+                text = '한국어로 작성한 설명입니다.' * 10 if code == 'ko' else '這是應用程式的說明文字。' * 10
+                p = Path(directory) / f'data/app-store-lookup-cache-{code}.json'
+                p.write_text(json.dumps({'results': [{'trackId': 1, 'trackName': code, 'description': text}]}))
+            gen.attach_localized_listings([app], offline=True)
+            self.assertEqual(set(app['l10n']), set(gen.LIGHT_LOCALES))
+            p.unlink()
+            with self.assertRaises(RuntimeError):
+                gen.attach_localized_listings([app], offline=True)
+            network.assert_not_called()
+        with patch.object(gen, 'fetch_apps', side_effect=RuntimeError('missing snapshot')), patch.object(gen, 'update_apps_index') as write:
+            with self.assertRaises(RuntimeError):
+                gen.run_build(offline=True)
+            write.assert_not_called()
+
+    def test_home_count_and_independent_detail_store_links(self):
+        with tempfile.TemporaryDirectory() as directory, ExitStack() as stack:
+            root = Path(directory)
+            for name, filename in [('HOME_PAGE','ja.html'), ('HOME_PAGE_EN','en.html'), ('HOME_FEATURED_JSON','featured.json')]:
+                stack.enter_context(patch.object(gen,name,root/filename))
+            entries = [{'bundleId':'test','name':'テスト','q':'質問','d':'説明','en':{'name':'Test','q':'Question','d':'Description'}}]
+            gen.HOME_FEATURED_JSON.write_text(json.dumps(entries))
+            template = '<meta name="description" content="39 apps" data-home-count-template="{count} apps &amp; tools">\n<meta property="og:description" content="39 apps" data-home-count-template="{count} apps &amp; tools">\n<!-- HOME_COUNT_START -->39<!-- HOME_COUNT_END -->\n<!-- HOME_FEATURED_START --><!-- HOME_FEATURED_END -->'
+            for page in (gen.HOME_PAGE,gen.HOME_PAGE_EN):page.write_text(template)
+            apps=[{'bundleId':'test','slug':'test','trackViewUrl':'https://apps.apple.com/us/app/test/id1'}]
+            ctx=gen.BuildContext()
+            gen.update_home_featured(apps,ctx)
+            for page,locale,detail in [(gen.HOME_PAGE,'jp','/apps/test/ja/'),(gen.HOME_PAGE_EN,'us','/apps/test/')]:
+                text=page.read_text()
+                self.assertEqual(text.count('content="1 apps &amp; tools"'),2)
+                self.assertIn('<!-- HOME_COUNT_START -->1<!-- HOME_COUNT_END -->',text)
+                self.assertIn('<article class="work">',text)
+                self.assertIn(f'href="{detail}"',text)
+                self.assertIn(f'href="https://apps.apple.com/{locale}/app/test/id1"',text)
+                self.assertNotIn('<a class="work"',text)
+                parser=PageParser();parser.feed(text)
+                self.assertIn(detail,parser.links)
+            before=[p.read_bytes() for p in (gen.HOME_PAGE,gen.HOME_PAGE_EN)]
+            gen.update_home_featured(apps,ctx)
+            self.assertEqual(before,[p.read_bytes() for p in (gen.HOME_PAGE,gen.HOME_PAGE_EN)])
+
+    def test_jp_price_and_title_use_local_metadata(self):
+        app={'trackId':'1','slug':'test','trackName':'Test','price':1.99,'priceJa':300,'currency':'USD','formattedPrice':'$1.99','trackViewUrl':'https://apps.apple.com/us/app/test/id1'}
+        overrides={'1':{'locales':{'ja':{'name':'足はかる','page_title':'足はかる - 足サイズ自動計測と成長記録'}}}}
+        content={'name':'足はかる','meta_description':'Description','faq':[]}
+        graph=json.loads(gen.json_ld(app,content,'ja'))['@graph']
+        offer=next(n for n in graph if n['@type']=='SoftwareApplication')['offers']
+        self.assertEqual(offer['priceCurrency'],'JPY')
+        self.assertEqual(offer['price'],'300')
+        self.assertIn('/jp/',offer['url'])
+        page=gen.render_detail_page(app,overrides,gen.BuildContext(),'ja')
+        self.assertIn('<title>足はかる - 足サイズ自動計測と成長記録 | ZEC Apps</title>',page)
+        self.assertIn('<h1>足はかる</h1>',page)
+
+    def test_list_icons_have_small_sources_and_dimensions(self):
+        app={'trackId':'1','slug':'test','trackName':'Test','artworkUrl512':'https://example.invalid/icon/512x512bb.jpg'}
+        for page in [gen.render_cards([app],{}),gen.render_app_mini_card(app,{})]:
+            self.assertIn('/128x128bb.jpg',page)
+            self.assertNotIn('/512x512bb.jpg',page)
+            self.assertRegex(page,r'<img[^>]+width="\d+" height="\d+"')
+
+    def test_names_compare_against_correct_storefront_and_home(self):
+        en={'trackName':'Big Text Note'};ja={'trackName':'大きい文字メモ - 筆談ボード'}
+        override={'name':'Big Text Note','locales':{'ja':{'name':'大きな文字メモ','page_title':'Any descriptive title'}}}
+        home={'name':ja['trackName'],'en':{'name':'Old English name'}}
+        reasons=drift.name_drift(en,ja,override,home)
+        self.assertEqual(len(reasons),2)
+        self.assertTrue(any('overrides/ja' in r for r in reasons))
+        self.assertTrue(any('home-featured/en' in r for r in reasons))
+        override['locales']['ja']['name']=ja['trackName'];home['en']['name']=en['trackName']
+        self.assertEqual(drift.name_drift(en,ja,override,home),[])
+
+    def test_sitemap_preserves_dates_and_content_difference_is_not_hidden(self):
+        with tempfile.TemporaryDirectory() as directory, patch.object(gen,'ROOT_DIR',Path(directory)), patch.object(gen,'SITEMAP_XML',Path(directory)/'sitemap.xml'):
+            root=Path(directory);page=root/'apps/test/index.html';page.parent.mkdir(parents=True)
+            url=gen.SITE_ORIGIN+'/apps/test/'
+            gen.SITEMAP_XML.write_text(f'<urlset><url><loc>{url}</loc><lastmod>2020-01-01</lastmod></url></urlset>')
+            gen.CHANGED_PAGES.clear();gen.write_sitemap([url])
+            self.assertIn('<lastmod>2020-01-01</lastmod>',gen.SITEMAP_XML.read_text())
+            gen.write_page(page,'correct content');gen.write_sitemap([url])
+            baseline=gen.SITEMAP_XML.read_bytes()
+            gen.CHANGED_PAGES.clear();gen.write_page(page,'correct content');gen.write_sitemap([url])
+            self.assertEqual(baseline,gen.SITEMAP_XML.read_bytes())
+            self.assertFalse(gen.CHANGED_PAGES)
+            page.write_text('accidental edit')
+            gen.write_page(page,'correct content')
+            self.assertIn(page,gen.CHANGED_PAGES)
+            self.assertNotEqual(page.read_text(),'accidental edit')
+
+
+if __name__=='__main__':unittest.main()

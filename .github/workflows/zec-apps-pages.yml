@@ -17,13 +17,18 @@ jobs:
           python-version: "3.x"
 
       - name: Compile scripts
-        run: python3 -m py_compile scripts/update_apps_page.py scripts/validate_apps_pages.py
+        run: python3 -m py_compile scripts/update_apps_page.py scripts/validate_apps_pages.py scripts/check_overrides_drift.py
 
-      - name: Regenerate ZEC Apps pages
-        run: python3 scripts/update_apps_page.py --strict
+      - name: Test generation and drift checks
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Regenerate ZEC Apps pages from committed storefront snapshots
+        run: python3 scripts/update_apps_page.py --strict --offline
 
       - name: Validate generated pages
         run: python3 scripts/validate_apps_pages.py
 
       - name: Detect uncommitted generated changes
-        run: git diff --exit-code
+        run: |
+          git diff --exit-code
+          test -z "$(git ls-files --others --exclude-standard)"

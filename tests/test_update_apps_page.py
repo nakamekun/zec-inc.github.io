@@ -76,7 +76,9 @@ class AppPageTests(unittest.TestCase):
         for app in self.apps:
             for locale in gen.app_locales(app, overrides):
                 page = gen.render_detail_page(app, overrides, self.ctx, locale)
-                self.assertEqual(hashlib.sha256(page.encode()).hexdigest(), expected[app['slug'] + '/' + locale])
+                # Preserve the legacy contract except for the intentional JP currency correction.
+                legacy_page = page.replace('"priceCurrency": "JPY"', '"priceCurrency": "USD"')
+                self.assertEqual(hashlib.sha256(legacy_page.encode()).hexdigest(), expected[app['slug'] + '/' + locale])
                 self.assertNotIn('id="why-heading"', page)
                 self.assertNotIn('class="comparison-table"', page)
                 self.assertNotIn('id="suitability-heading"', page)

@@ -17,7 +17,7 @@ Canonical app index: https://zec-inc.jp/apps/
 - DailyAlbum: One Photo a Day: Keep one photo a day as a simple photo diary and memory calendar, then hang it in a frame: a spare... https://zec-inc.jp/apps/photo-day/
 - Resize Photo & Video to KB/MB: Prepare JPG photos for forms and uploads by setting a file-size limit, pixel dimensions, and crop, then... https://zec-inc.jp/apps/resize-photo-to-kb-jpg/
 - Barometer: Air Pressure Log: Check current air pressure and its trend on your iPhone, then log how you feel — all stored on device. https://zec-inc.jp/apps/baronote/
-- Animal Face Hide: Photo Mask: Cover faces in your photos with cute animal stamps - cat, bear, bunny and more - before you post. Detects... https://zec-inc.jp/apps/cute-privacy-stamp/
+- Animal Face Hide: Photo Mask: Cover faces in your photos with cute animal stamps - cat, bear, bunny and more - before you post. Detects... Before posting kids' photos to social media, a school group or a family album, you usually have to hide faces. https://zec-inc.jp/apps/cute-privacy-stamp/
 - Food Photo Diary: Meal Tracker: A meal photo diary that turns your food photos into a calendar of everyday memories. Just take a photo... https://zec-inc.jp/apps/foodsnapquest/
 - Mute Video Before Share: Remove sound from a video in one tap, mute up to 20 videos at once, or beep out or lower just the parts... https://zec-inc.jp/apps/mute-video-before-share/
 - Photo Stamp Cutout - Stickers: Cut a subject from a photo and turn it into a transparent PNG sticker, postage stamp, rubber stamp... https://zec-inc.jp/apps/photo-stamp-cutout-stickers/

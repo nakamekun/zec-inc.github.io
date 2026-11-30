@@ -161,3 +161,11 @@ summary{cursor:pointer;font-weight:700}
   .prose .lead-para{font-size:17px}
   .cta{padding:24px 18px}
 }
+/* showcase (アプリの見せ場) */
+.show-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:760px){.show-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.show-grid{grid-template-columns:1fr}}
+.show-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.show-card img{width:100%;max-width:120px;height:auto;aspect-ratio:1;object-fit:contain;align-self:center;margin-bottom:4px}
+.show-card h3{font-family:var(--body);font-weight:700;font-size:16px;line-height:1.4;margin:0}
+.show-card p{color:var(--muted);font-size:14px;line-height:1.7;margin:0}

@@ -967,11 +967,11 @@
     ],
     "locales": {
       "ja": {
-        "name": "大きな文字メモ",
+        "name": "大きい文字メモ - 筆談ボード",
         "short_description": "ひとつのメモを大きな文字で目の前の相手に見せるアプリ。読み上げや音声入力にも対応し、筆談の補助や窓口でのやりとりに使えます。",
         "meta_description": "筆談ボード。ひとつのメモを大きな文字で見せ、読み上げや音声入力にも対応。聞こえにくい方との会話や、声が出しにくいときに。広告なし・アカウント不要。",
         "overview": [
-          "大きな文字メモは、ひとつのメモを大きく読みやすい文字で表示して、目の前の相手に見せるためのアプリです。聞こえにくい方との筆談、声が出しにくいとき、駅や会場のような騒がしい場所、窓口や受付での短いやりとりに使えます。",
+          "大きい文字メモは、ひとつのメモを大きく読みやすい文字で表示して、目の前の相手に見せるためのアプリです。聞こえにくい方との筆談、声が出しにくいとき、駅や会場のような騒がしい場所、窓口や受付での短いやりとりに使えます。",
           "書いて、見せて、必要なら端末に話してもらえます。読み上げはiPhoneやiPadに内蔵された音声でメモを読み上げ、音声入力は相手が話した言葉を端末内で文字にします。音声は保存されず、メモに残した文字だけが保存されます。",
           "表示モードではメモが伝言板のように大きく表示され、サイズや色を調整できます。向かいの相手のための上下反転や、iPhoneを横向きにして1行を長く見せることも可能です。定型文には4件の例文と自分の文を20件まで登録でき、1タップで表示できます。広告なし・アカウント不要・通信なしで使え、多くの言語に対応しています。"
         ],
@@ -999,7 +999,7 @@
           "端末に話してもらいたいときは読み上げを、決まった言葉は定型文をタップします。",
           "自分の定型文を20件まで登録し、よく使うものが上にくるよう並べ替えます。"
         ],
-        "pricing": "大きな文字メモは無料で、広告もありません。最新の価格・提供状況はApp Storeでご確認ください。",
+        "pricing": "大きい文字メモは無料で、広告もありません。最新の価格・提供状況はApp Storeでご確認ください。",
         "privacy": "アカウント不要で、広告・トラッキング・サーバー同期はなく、通信も必要ありません。メモは端末の中だけにあります。読み上げは端末内蔵の音声を使い、外部には送りません。音声入力は端末内で文字にし、音声は保存されず、メモに残した文字だけが保存されます。",
         "faq": [
           {
@@ -2066,8 +2066,68 @@
             "question": "ゲームですか？",
             "answer": "いいえ。まず実用的な勉強タイマーとして設計されていて、バディは続けるためのささやかな動機づけです。育成ゲームではなく、ランキングもありません。"
           }
-        ]
+        ],
+        "showcase": {
+          "title": "タイマーで終わらない、覚えるまでの勉強アプリ",
+          "lead": "Study Buddy は勉強タイマーから始まりますが、目指しているのは「覚えられること」です。覚えたいことを問題にして、ちょうどいい日にバディと思い出す練習ができます。",
+          "items": [
+            {
+              "title": "ページを撮って、言葉をタップ",
+              "text": "教科書やノートを撮って、覚えたい言葉をタップ。ひとつの穴が1問になります。"
+            },
+            {
+              "title": "手で打つ・貼り付けるでも",
+              "text": "自分で打つほか、一覧を貼り付けると問題集になります。AIに作ってもらった問題もそのまま入れられます。"
+            },
+            {
+              "title": "ちょうどいい日に復習",
+              "text": "右へスワイプで「覚えた」、左で「まだ」。次の復習日はアプリが決めるので、今日やる分だけが並びます。"
+            },
+            {
+              "title": "読み返すより、思い出す",
+              "text": "何も見ずに思い出すほうが、読み返すより残りやすいことが研究で分かっています。アプリの「勉強のコツ」で、やさしく説明しています。"
+            },
+            {
+              "title": "一緒に育つバディ",
+              "text": "勉強した時間がバディの成長になります。応援はしても、休んだことを責めたりはしません。"
+            },
+            {
+              "title": "タイマーはワンタップのまま",
+              "text": "ウィジェット・コントロールセンター・アクションボタンから開始・停止。ポモドーロ、予定、環境音も使いたいときだけ。"
+            }
+          ]
+        }
       }
+    },
+    "showcase": {
+      "title": "Not just a timer: study until it sticks",
+      "lead": "Study Buddy starts as a study timer, but the goal is remembering. Turn what you need to learn into questions, and your buddy helps you recall them on the right day.",
+      "items": [
+        {
+          "title": "Snap a page, tap the words",
+          "text": "Photograph a textbook or your notes and tap the words you want to remember. Each blank becomes a question."
+        },
+        {
+          "title": "Or type and paste",
+          "text": "Type questions yourself, or paste a list (for example one your AI assistant made) and it becomes a question set."
+        },
+        {
+          "title": "Review on the right day",
+          "text": "Swipe right for \"got it\", left for \"not yet\". The app spaces the next review for you, so today's list shows only what is due."
+        },
+        {
+          "title": "Recall, not reread",
+          "text": "Research shows that testing yourself sticks better than rereading. The built-in study tips explain how, in plain words."
+        },
+        {
+          "title": "A buddy that grows with you",
+          "text": "Time you study becomes your buddy's growth. It cheers you on, and never scolds you for taking a break."
+        },
+        {
+          "title": "The timer is still one tap",
+          "text": "Start and stop from widgets, Control Center or the Action button, with Pomodoro, plans and ambient sound when you want them."
+        }
+      ]
     }
   },
   "6765796575": {
@@ -3684,7 +3744,37 @@
           "翻訳が中心ならGoogle Lens、読み上げが中心ならCopy Text On Screenなどが合います。",
           "署名やクラウドへの自動保存が中心なら、QuickScanやAdobe Scanを検討してください。",
           "縦書きや複雑な紙面は正しく読めないことがあるため、縦書きに対応した専用OCRと読み取り結果の確認が向いています。"
-        ]
+        ],
+        "showcase": {
+          "title": "読んで、残して、あとで見つかる",
+          "lead": "OCRコピーは、文字を読むだけのスキャナーではありません。読んだものが全部たまって整理され、あとで「どこに何が書いてあったか」がすぐ分かる状態を目指しています。",
+          "items": [
+            {
+              "title": "何枚でもまとめて読む",
+              "text": "写真やスクショを複数選ぶと順に読み取り、1つの文章にまとめるか、1枚ずつ分けるかを選べます。"
+            },
+            {
+              "title": "なぞらず全部コピー",
+              "text": "指で範囲を選ぶ必要はありません。途中で切れた改行は段落につなげ、表は行と列のままCSVで取り出せます。"
+            },
+            {
+              "title": "読んだものは全部残る",
+              "text": "読み取った文字は端末内の保管庫に残り、タイトルやグループで整理できます。"
+            },
+            {
+              "title": "あとで検索して見返せる",
+              "text": "「前に撮ったあれ」も、表記揺れに強い全文検索ですぐ見つかります。iPhoneの検索から探すこともできます。"
+            },
+            {
+              "title": "書類は検索できるPDFに",
+              "text": "書類カメラで自動撮影・傾き補正し、検索できるPDFとして保存。文字入りのPDFはそのまま読み取ります。"
+            },
+            {
+              "title": "iPhoneの外に出さない",
+              "text": "画像と文字の処理・保存は端末内で。アカウント・広告・トラッキングはありません。"
+            }
+          ]
+        }
       },
       "de": {
         "name": "OCR Copy: Image to Text",
@@ -3981,7 +4071,37 @@
       "If translation or reading aloud is the goal, use Google Lens for translation or Copy Text On Screen for read-aloud tools.",
       "If signatures and automatic cloud export matter most, consider QuickScan or Adobe Scan.",
       "For vertical text or complex layouts that OCR Copy may misread, use a specialist OCR tool and check the result."
-    ]
+    ],
+    "showcase": {
+      "title": "Read it once, find it any time",
+      "lead": "OCR Copy is not just a scanner. Everything you read is kept, organised and searchable, so you can always tell what was written where.",
+      "items": [
+        {
+          "title": "Read many images at once",
+          "text": "Pick several photos or screenshots and read them in order, as one combined text or one text per image."
+        },
+        {
+          "title": "Copy everything, no tracing",
+          "text": "No dragging selection handles. Broken line breaks are joined into paragraphs, and tables come out as CSV with rows and columns intact."
+        },
+        {
+          "title": "Everything is kept",
+          "text": "Each result is saved to an on-device library, where titles and groups keep things in order."
+        },
+        {
+          "title": "Search it later",
+          "text": "Full-text search finds that thing you photographed weeks ago, even with spelling variations. You can also let iPhone search find it."
+        },
+        {
+          "title": "Documents become PDFs",
+          "text": "The document camera captures and straightens pages and saves them as searchable PDFs. Text PDFs are read directly."
+        },
+        {
+          "title": "Never leaves your iPhone",
+          "text": "Images and text are processed and stored on your device. No account, no ads, no tracking."
+        }
+      ]
+    }
   },
   "6789844137": {
     "slug": "blur-before-share",
@@ -4675,8 +4795,170 @@
             "question": "アカウント登録は必要ですか？",
             "answer": "いいえ。アカウントや登録は不要です。"
           }
-        ]
+        ],
+        "showcase": {
+          "title": "ワンタップで、こうなります",
+          "lead": "ぼかしでも黒塗りでもなく、顔がどうぶつに。撮った日の楽しい空気のまま、共有できます。",
+          "items": [
+            {
+              "title": "顔を見つけて、自動でペタッ",
+              "text": "写真を開くと顔を探して、1人ずつどうぶつをのせます。なぞったり大きさを合わせたりする手間はありません。"
+            },
+            {
+              "title": "見せたい顔はタップで外す",
+              "text": "自分の顔は出したい、という時はタップするだけ。見つからなかった顔には、手でペタッと貼れます。"
+            },
+            {
+              "title": "みんな違うどうぶつに",
+              "text": "「おまかせ」なら顔ごとに違うどうぶつ。集合写真が、ぼかしの列ではなく小さな動物園になります。"
+            },
+            {
+              "title": "ねこ耳や帽子も",
+              "text": "ねこ耳・うさ耳・くま耳・ニット帽をのせて、顔はすりガラスでやわらかく隠せます。"
+            },
+            {
+              "title": "3分までの動画も",
+              "text": "動画でもどうぶつが顔についていきます。音声・長さ・向きはそのままです。"
+            },
+            {
+              "title": "iPhoneの中だけで",
+              "text": "アップロードはしません。保存した写真から位置情報や撮影情報を消し、元の写真はそのまま残ります。"
+            }
+          ]
+        },
+        "why": [
+          "子どもの写真をSNSや学校・園のグループ、家族のアルバムに出す前には、顔を隠したいことがよくあります。ぼかしや黒塗りでも隠せますが、楽しい写真が事件の報道のような見た目になってしまいます。",
+          "どうぶつかくしは、顔を自動で見つけて、かわいいどうぶつでかくします。思い出の写真らしさを残したまま、共有の直前に「開く・タップ・保存」で終わるように作りました。",
+          "処理はすべてiPhoneの中で、アカウントも広告もありません。保存した写真には位置情報が残りません。"
+        ],
+        "best_for": [
+          "子どもの写真を共有するとき、雰囲気をこわさずに顔を隠したい人。",
+          "全員が顔出しOKではない集合写真を投稿したい人。",
+          "ぼかしやモザイクより、かわいく隠したい人。"
+        ],
+        "not_for": [
+          "ふつうのぼかしやモザイク、名前や住所など文字を細かく隠したい場合は、同じ会社の Blur Before Share が合います。",
+          "3分を超える動画には、その長さに対応した動画アプリを使ってください。"
+        ],
+        "comparison": {
+          "intro": "何で隠したいか(どうぶつ・絵文字・ぼかし)、顔を自動で見つけるか、動画も扱うかで選べます。",
+          "checked_on": "2026-11-30",
+          "rows": [
+            {
+              "option": "iPhoneの写真アプリのマークアップ",
+              "kind": "built-in",
+              "good_at": "写真に描き込んで、不透明な色で顔を塗れます。追加アプリは不要です。",
+              "trade_off": "顔の自動検出はなく、1人ずつ手で塗ります。仕上がりは塗りつぶしになります。"
+            },
+            {
+              "option": "絵文字ボックス",
+              "kind": "app",
+              "good_at": "顔を自動で見つけて、1400種以上の絵文字スタンプやぼかし・モザイク・渦巻きで隠します。集合写真や複数枚にも対応します。",
+              "trade_off": "スタンプは各社の絵文字が中心です。"
+            },
+            {
+              "option": "Blurin",
+              "kind": "app",
+              "good_at": "横顔や後ろ姿の頭まで顔を自動で見つけ、スタンプ・絵文字・ペイント・ぼかしで隠せます。隠さない人も選べます。広告・透かし・登録なし。",
+              "trade_off": "一括処理の保存や一部の効果は Blurin Pro(定期購入または買い切り)です。"
+            },
+            {
+              "option": "モザイクスタジオ",
+              "kind": "app",
+              "good_at": "AIで顔・人・犬猫を見つけて一瞬でモザイクにでき、なぞる・四角・目隠し線でも指定できます。",
+              "trade_off": "仕上がりはモザイクやぼかしなどのフィルタが中心です。"
+            },
+            {
+              "option": "モザイク ぼかし & モザイク加工アプリ",
+              "kind": "app",
+              "good_at": "指でなぞってぼかし・モザイク。スタンプでの顔隠し、ふわふわ加工、人物の削除など機能がそろっています。",
+              "trade_off": "隠す場所は主に指でなぞって指定します。"
+            }
+          ],
+          "summary": "1枚をさっと塗るならマークアップ、絵文字で隠すなら絵文字ボックス、ぼかし・モザイクならモザイク系のアプリが合います。かわいいどうぶつで写真の楽しい雰囲気を残し、3分までの動画も同じアプリで隠したい人にはどうぶつかくしが向いています。"
+        }
       }
+    },
+    "showcase": {
+      "title": "What it does, in one tap",
+      "lead": "No blur, no black boxes. Faces turn into animals, so the photo stays as cheerful as the day you took it.",
+      "items": [
+        {
+          "image": "assets/img/showcase/cute-privacy-stamp/cat.png",
+          "title": "Finds faces and stamps them",
+          "text": "Open a photo and the app finds each face and places an animal on it. No tracing or sizing by hand."
+        },
+        {
+          "image": "assets/img/showcase/cute-privacy-stamp/bear.png",
+          "title": "Tap to keep a face visible",
+          "text": "Want your own face to show? Tap it and the stamp comes off. Missed a face? Drop a stamp on it yourself."
+        },
+        {
+          "image": "assets/img/showcase/cute-privacy-stamp/rabbit.png",
+          "title": "Every face a different animal",
+          "text": "\"Mix\" gives each person their own animal, so a group photo becomes a little zoo instead of a row of blurs."
+        },
+        {
+          "image": "assets/img/showcase/cute-privacy-stamp/panda.png",
+          "title": "Ears and hats, too",
+          "text": "Cat ears, bunny ears, bear ears or a knit hat sit on top while the face stays softly frosted."
+        },
+        {
+          "image": "assets/img/showcase/cute-privacy-stamp/shiba.png",
+          "title": "Videos up to 3 minutes",
+          "text": "The animal follows the face through short clips, keeping the sound, length and orientation."
+        },
+        {
+          "image": "assets/img/showcase/cute-privacy-stamp/capybara.png",
+          "title": "Stays on your iPhone",
+          "text": "Nothing is uploaded. Location and camera details are removed from the saved copy, and your original stays untouched."
+        }
+      ]
+    },
+    "why": [
+      "Before posting kids' photos to social media, a school group or a family album, you usually have to hide faces. Blur and black boxes do the job, but they make a happy photo look like a news report.",
+      "Animal Face Hide finds the faces for you and covers them with friendly animal stamps, so the photo still feels like a memory. It is built for the moment right before you share: open, tap, save.",
+      "Everything runs on your iPhone with no account and no ads, and the saved copy drops location data."
+    ],
+    "best_for": [
+      "Parents who share kids' photos and want faces hidden without ruining the mood.",
+      "Anyone posting group photos where not everyone wants to be seen.",
+      "People who prefer something cute over blur or mosaic."
+    ],
+    "not_for": [
+      "If you need plain blur or mosaic, or want to cover text such as names and addresses in detail, our Blur Before Share is a better fit.",
+      "Clips longer than three minutes need a video editor that supports that length."
+    ],
+    "comparison": {
+      "intro": "Choose by how you want faces covered (animals, emoji or blur), whether faces are found for you, and whether you also need video.",
+      "checked_on": "2026-11-30",
+      "rows": [
+        {
+          "option": "iPhone Photos Markup",
+          "kind": "built-in",
+          "good_at": "Draw on a photo and paint over faces with an opaque colour, without an extra app.",
+          "trade_off": "No face detection: you cover each face by hand, and the result is a solid block of colour."
+        },
+        {
+          "option": "EmojiBox",
+          "kind": "app",
+          "good_at": "Finds faces automatically and hides them with 1,400+ emoji stickers, blur, pixelation or swirl; works on group photos and several photos.",
+          "trade_off": "The stickers are mainly emoji from popular platforms."
+        },
+        {
+          "option": "Blurin",
+          "kind": "app",
+          "good_at": "Finds faces automatically, even in profile or turned away, and hides them with stickers, emoji, paint or blur. No ads, watermark or sign-up.",
+          "trade_off": "Batch saving and some effects are part of Blurin Pro (subscription or one-time purchase)."
+        },
+        {
+          "option": "Blur Faces And License Plates (Watermarkly)",
+          "kind": "app",
+          "good_at": "Blurs faces and licence plates across many photos at once, and lets you keep chosen faces sharp.",
+          "trade_off": "The result is blur rather than a sticker, and it is offered as a paid plan."
+        }
+      ],
+      "summary": "Markup is enough for an occasional cover, EmojiBox suits people who want emoji, and Watermarkly suits batch blurring. Choose Animal Face Hide when you want friendly animal stamps that keep the photo cheerful, with short videos handled in the same app."
     }
   },
   "6789844259": {
@@ -4828,7 +5110,7 @@
     "overview": [
       "Foot Size Check measures feet with nothing but a sheet of Letter or A4 paper and a photo. Kids' feet grow fast: place a foot on the paper, trace around it with a pen, and photograph the sheet. The app reads the outline and measures foot length, width, and a suggested shoe size automatically - no points to line up by hand (you can still fine-tune them). The outline is kept at true size.",
       "Unlike mail-order measuring mats, there is nothing to buy or wait for. Beyond the measurement you get a growth history with left and right feet tracked separately, foot outline and growth cards to share with family, EU, US, and UK size conversion and a shoe size chart, insole measuring to see your current toe room, and tips on how to fit shoes. Reminders for the next measurement and one-time birthday messages are free.",
-      "No account and no banner ads. Photos and records stay on your device, with optional iCloud sync to your own iCloud; the developer cannot read your data. \"Find shoes\" (Japan) links include advertising (affiliate links). Foot Size Check Pro is an optional one-time purchase, not a subscription. Results are estimates only; shoe fit varies by brand, model, and foot shape, so we recommend measuring in person before buying shoes."
+      "No account and no banner ads. Photos and records stay on your device, with optional iCloud sync to your own iCloud; the developer cannot read your data. \"Find shoes\" (Japan) links include advertising (affiliate links). Foot Size Check Pro is optional, with monthly and annual plans (the annual plan starts with a one-week free trial). Results are estimates only; shoe fit varies by brand, model, and foot shape, so we recommend measuring in person before buying shoes."
     ],
     "target_users": [
       "Parents checking a child's shoe size before buying new shoes",
@@ -4846,7 +5128,7 @@
       "Insole measuring to see the current toe room, and how-to-fit-shoes checks based on podiatry society guidance",
       "Find shoes by age and sex or by use, My size book, seasonal shoe reminders, and age-based measurement reminders (Japan; links include advertising)",
       "Optional iCloud sync to your own iCloud; no account, no banner ads",
-      "Foot Size Check Pro (optional one-time purchase): same-age reference band on the growth chart, shoe replacement estimate, more than one child and shoe note, full \"All\" growth span, show-in-store large text, and more"
+      "Foot Size Check Pro (optional monthly or annual plan): same-age reference band on the growth chart, shoe replacement estimate, more than one child and shoe note, full \"All\" growth span, show-in-store large text, and more"
     ],
     "how_to_use": [
       "Choose Letter or A4 paper, place a sheet on a flat floor, and stand the foot on it.",
@@ -4855,7 +5137,7 @@
       "Read the measured foot length, width, and suggested shoe size, and save the record to build a growth history (left and right feet separately).",
       "Share the foot outline card or growth card with family, or turn on measurement reminders for the next time."
     ],
-    "pricing": "Foot Size Check is free to download on the App Store, with no banner ads and no subscription. Foot Size Check Pro is an optional one-time purchase that adds extras such as a same-age reference band on the growth chart, a shoe replacement estimate, and more than one child. Measuring, records, the growth chart, foot outlines, reminders, and birthday messages are free. App Store pricing can change, so check the store listing for current details.",
+    "pricing": "Foot Size Check is free to download on the App Store, with no banner ads. Foot Size Check Pro is optional, with monthly and annual plans (the annual plan starts with a one-week free trial), and adds extras such as a same-age reference band on the growth chart, a shoe replacement estimate, and more than one child. Measuring, records, the growth graph, outlines and reminders are free. App Store pricing and availability may vary by country and can change over time.",
     "privacy": "No account and no banner ads. Photos and records stay on your device. iCloud sync is optional: records and outlines are saved to your own iCloud, and annotated measurement photos stay on the device. The developer cannot read your data. Links in \"Find shoes\" include advertising (affiliate links). For the authoritative summary, see the privacy label on the app's App Store page.",
     "faq": [
       {
@@ -4883,8 +5165,8 @@
         "answer": "Save measurements for the left and right foot separately. The growth graph and saved outlines let you compare records over time, and a growth card can be shared with family."
       },
       {
-        "question": "Is Foot Size Check free, or does it need a subscription?",
-        "answer": "Measurement, records, growth graphs, outlines and reminders are free. Pro is an optional one-time purchase, not a subscription, for extras such as additional children and same-age reference bands. Current terms appear in the App Store."
+        "question": "Is Foot Size Check free?",
+        "answer": "Measurement, records, growth graphs, outlines and reminders are free. Pro is optional, with monthly and annual plans (the annual plan starts with a one-week free trial), for extras such as additional children and same-age reference bands. Current terms appear in the App Store."
       },
       {
         "question": "Does a foot-measuring app upload my photos or need an account?",
@@ -4896,12 +5178,13 @@
         "guide_url": "/guides/child-foot-size/ja/",
         "guide_title": "子どもの足のサイズの測り方",
         "name": "足はかる",
+        "page_title": "足はかる - 足サイズ自動計測と成長記録",
         "short_description": "A4用紙と写真だけで、子どもの足のサイズを測るアプリ。足長・足幅と靴サイズの目安、実寸の足型、成長記録まで。専用の道具は要りません。",
         "meta_description": "足はかるは、A4用紙と写真だけで子どもの足のサイズを測るアプリ。足長・足幅と靴サイズの目安を自動で出し、実寸の足型と成長記録も残せます。結果はあくまで目安です。",
         "overview": [
           "足はかるは、A4用紙と写真だけで足のサイズを測るアプリです。子どもの足は数ヶ月で驚くほど育ちます。A4用紙（またはレターサイズ）の上に足を置いてペンでなぞり、紙を撮るだけ。輪郭を読み取って、足長・足幅と靴サイズの目安を自動で出します。点を合わせる手間はなく、手で直すこともできます。足型も実寸で残ります。",
           "通販の計測マットと違い、買って届くのを待つ必要はありません。測るだけでなく、左右の足を区別した成長の記録、家族に送れる足型カードと成長カード、EU・US・UKのサイズ換算とサイズ換算表、中敷きの計測で今のつま先のゆとりの確認、靴の合わせ方のヒントまで使えます。次の測定のリマインダーとたんじょうびのメッセージも無料です。",
-          "アカウント不要で、バナー広告はありません。写真も記録も端末内に保存され、iCloud同期（任意）を使うとあなたのiCloudに保存されます。開発者はデータを読めません。「靴を探す」（日本）のリンクには広告（アフィリエイト）を含みます。足はかる Pro は買い切りの任意課金で、サブスクリプションではありません。結果はあくまで目安です。靴の合い方はブランドやモデル、足の形によって変わるため、購入時は店頭での試着をおすすめします。"
+          "アカウント不要で、バナー広告はありません。写真も記録も端末内に保存され、iCloud同期（任意）を使うとあなたのiCloudに保存されます。開発者はデータを読めません。「靴を探す」（日本）のリンクには広告（アフィリエイト）を含みます。足はかる Pro は任意の月額・年額プランです（年額は1週間の無料体験つき）。結果はあくまで目安です。靴の合い方はブランドやモデル、足の形によって変わるため、購入時は店頭での試着をおすすめします。"
         ],
         "target_users": [
           "新しい靴を買う前に子どもの足サイズを確かめたい保護者の方",
@@ -4919,7 +5202,7 @@
           "中敷きの計測で今のつま先のゆとりを確認。学会の案内をもとにした靴の合わせ方も",
           "年齢と性別や用途に合わせた「靴を探す」、マイサイズ帳、季節の靴のお知らせ、年齢に合った測定リマインダー（日本。リンクは広告を含みます）",
           "iCloud同期（任意）。アカウント不要、バナー広告なし",
-          "足はかる Pro（買い切り・任意）：成長グラフの同年齢「めやす帯」、買い替えのめやす、2人目以降・2足目以降の登録、「ぜんぶ」期間の成長グラフ、お店で見せる大きな字の表示など"
+          "足はかる Pro（任意の月額・年額プラン）：成長グラフの同年齢「めやす帯」、買い替えのめやす、2人目以降・2足目以降の登録、「ぜんぶ」期間の成長グラフ、お店で見せる大きな字の表示など"
         ],
         "how_to_use": [
           "A4用紙かレターサイズを選び、平らな床に紙を置いて、その上に足を乗せます。",
@@ -4928,7 +5211,7 @@
           "足長・足幅と靴サイズの目安を確認し、記録を保存して成長の履歴を作ります（左右の足を区別して記録）。",
           "足型カードや成長カードを家族に共有したり、次の測定のリマインダーをオンにしたりできます。"
         ],
-        "pricing": "足はかるは無料でダウンロードでき、バナー広告もサブスクリプションもありません。成長グラフの同年齢「めやす帯」、買い替えのめやす、複数のお子さんの登録などは、買い切りの任意課金「足はかる Pro」で使えます。計測・記録・成長グラフ・足型・リマインダー・たんじょうびのメッセージは無料です。最新の価格・提供状況はApp Storeでご確認ください。",
+        "pricing": "足はかるは無料でダウンロードでき、バナー広告はありません。成長グラフの同年齢「めやす帯」、買い替えのめやす、複数のお子さんの登録などは、任意の月額・年額プラン「足はかる Pro」（年額は1週間の無料体験つき）で使えます。計測・記録・成長グラフ・足型・リマインダー・たんじょうびのメッセージは無料です。最新の価格・提供状況はApp Storeでご確認ください。",
         "privacy": "アカウント不要、バナー広告なし。写真も記録も端末内に保存されます。iCloud同期は任意で、記録と足型があなたのiCloudに保存されます（線を入れた計測写真は端末内のみ）。開発者はデータを読めません。「靴を探す」のリンクには広告（アフィリエイト）を含みます。正式な内容は、App Storeページのプライバシーラベルをご確認ください。",
         "faq": [
           {
@@ -4956,8 +5239,8 @@
             "answer": "左右別に測定を保存すると、成長グラフと足型で過去の記録を比べられます。成長カードを家族に共有することもできます。"
           },
           {
-            "question": "足はかるは無料ですか？月額料金はかかりますか？",
-            "answer": "計測・記録・成長グラフ・足型・リマインダーは無料です。Proはサブスクではない任意の買い切りで、複数のお子さんの登録や同年齢のめやす帯などが追加されます。現在の条件はApp Storeに表示されます。"
+            "question": "足はかるは無料ですか？",
+            "answer": "計測・記録・成長グラフ・足型・リマインダーは無料です。Proは任意の月額・年額プラン（年額は1週間の無料体験つき）で、複数のお子さんの登録や同年齢のめやす帯などが追加されます。現在の条件はApp Storeに表示されます。"
           },
           {
             "question": "足の写真はアップロードされますか？アカウントは必要ですか？",
@@ -5705,7 +5988,10 @@
     "slug": "photo-stamp-cutout-stickers",
     "short_description": "Cut a subject from a photo and turn it into a transparent PNG sticker, postage stamp, rubber stamp, badge, speech bubble, or tag with your own short text.",
     "meta_description": "Photo Stamp Cutout makes transparent PNG stickers from photos in six styles, with custom text, colors, dates, and an on-device Sticker Book.",
-    "categories": ["photo-memory", "tap-tools"],
+    "categories": [
+      "photo-memory",
+      "tap-tools"
+    ],
     "overview": [
       "Photo Stamp Cutout cuts the subject out of one photo and finishes it as a transparent PNG in six styles: sticker, postage, rubber stamp, badge, speech bubble, or tag. Add a short label such as OK, LOVE, or SOLD, enter your own text, and choose a color.",
       "Stickers you save, copy, or share collect in a Sticker Book. Sort them into groups and save or share a whole group at once. You can add the photo's date, choose one subject when several are found, change the size, omit text, select among three fonts and top or bottom placement, and copy the finished sticker for pasting elsewhere.",
@@ -5736,10 +6022,22 @@
     "pricing": "Photo Stamp Cutout is free, with no ads. The public description lists the Sticker Book, templates, text and date options, PNG save, copy, and sharing without describing a paid tier. Check the App Store for current availability.",
     "privacy": "The original photo is not changed. Cutout and finishing happen on the device, with no account, ads, tracking, or media upload.",
     "faq": [
-      {"question": "Does it change my original photo?", "answer": "No. It creates a new transparent PNG and leaves the original unchanged."},
-      {"question": "What styles are available?", "answer": "Sticker, postage, rubber stamp, badge, speech bubble, and tag."},
-      {"question": "Can I reuse stickers?", "answer": "Yes. Saved, copied, and shared stickers collect in the Sticker Book and can be sorted into groups."},
-      {"question": "Are photos uploaded?", "answer": "No. Processing happens on your device, with no account or tracking."}
+      {
+        "question": "Does it change my original photo?",
+        "answer": "No. It creates a new transparent PNG and leaves the original unchanged."
+      },
+      {
+        "question": "What styles are available?",
+        "answer": "Sticker, postage, rubber stamp, badge, speech bubble, and tag."
+      },
+      {
+        "question": "Can I reuse stickers?",
+        "answer": "Yes. Saved, copied, and shared stickers collect in the Sticker Book and can be sorted into groups."
+      },
+      {
+        "question": "Are photos uploaded?",
+        "answer": "No. Processing happens on your device, with no account or tracking."
+      }
     ],
     "locales": {
       "ja": {
@@ -5750,15 +6048,40 @@
           "写真を1枚選ぶと被写体を切り抜き、切手・はんこ・バッジ・吹き出し・タグ・ステッカーの6種類に仕上げます。短い文字、4色、3つのフォント、文字の上下、サイズ、日付を選べ、透過PNGで保存・コピー・共有できます。",
           "保存・コピー・共有したシールはスタンプ帳に残り、グループ分けしてまとめて保存・共有できます。被写体が複数なら使いたいものをタップでき、文字なしも選べます。元の写真は変更せず、処理は端末内です。"
         ],
-        "target_users": ["フリマ写真にSOLDなどを付けたい方", "手帳やメッセージ用のシールを作りたい方", "ペット写真を切手やバッジにしたい方"],
-        "features": ["被写体の自動切り抜きと複数被写体からの選択", "6種類のテンプレート", "文字・4色・3フォント・上下・サイズ・文字なし・撮影日", "グループ対応のスタンプ帳", "透過PNGの保存・コピー・共有", "元写真はそのまま、端末内処理、広告・アカウント・追跡なし", "アプリ表示は25言語に対応"],
-        "how_to_use": ["写真と被写体を選びます。", "テンプレートと文字・色・日付などを整えます。", "透過PNGを保存・コピー・共有します。"],
+        "target_users": [
+          "フリマ写真にSOLDなどを付けたい方",
+          "手帳やメッセージ用のシールを作りたい方",
+          "ペット写真を切手やバッジにしたい方"
+        ],
+        "features": [
+          "被写体の自動切り抜きと複数被写体からの選択",
+          "6種類のテンプレート",
+          "文字・4色・3フォント・上下・サイズ・文字なし・撮影日",
+          "グループ対応のスタンプ帳",
+          "透過PNGの保存・コピー・共有",
+          "元写真はそのまま、端末内処理、広告・アカウント・追跡なし",
+          "アプリ表示は25言語に対応"
+        ],
+        "how_to_use": [
+          "写真と被写体を選びます。",
+          "テンプレートと文字・色・日付などを整えます。",
+          "透過PNGを保存・コピー・共有します。"
+        ],
         "pricing": "無料で、広告はありません。公開説明ではスタンプ帳、テンプレート、文字・日付、PNG保存・コピー・共有に有料区分は記載されていません。最新情報はApp Storeでご確認ください。",
         "privacy": "元の写真は変更せず、切り抜きと加工は端末内で行います。アカウント・広告・トラッキング・写真のアップロードはありません。",
         "faq": [
-          {"question": "元の写真は変わりますか？", "answer": "変わりません。新しい透過PNGを作ります。"},
-          {"question": "作ったシールは残りますか？", "answer": "はい。スタンプ帳に残り、グループ分けできます。"},
-          {"question": "写真はアップロードされますか？", "answer": "いいえ。端末内で処理します。"}
+          {
+            "question": "元の写真は変わりますか？",
+            "answer": "変わりません。新しい透過PNGを作ります。"
+          },
+          {
+            "question": "作ったシールは残りますか？",
+            "answer": "はい。スタンプ帳に残り、グループ分けできます。"
+          },
+          {
+            "question": "写真はアップロードされますか？",
+            "answer": "いいえ。端末内で処理します。"
+          }
         ]
       }
     }
@@ -5767,34 +6090,89 @@
     "slug": "help-screen-sos",
     "short_description": "Show a clear full-screen help message to people nearby when you cannot speak, with optional alarm, vibration, and screen flash started only by you.",
     "meta_description": "Help Screen SOS displays large silent SOS and travel-help messages in five languages, with optional alarm, vibration, flash, widgets, and Shortcuts.",
-    "categories": ["tap-tools", "travel"],
+    "categories": [
+      "tap-tools",
+      "travel"
+    ],
     "overview": [
       "Help Screen SOS is a support app for asking nearby people for help by showing your phone screen when you cannot speak, have difficulty speaking, or do not speak the local language. Choose the situation and show a high-contrast full-screen message.",
       "Messages are available in Japanese, English, Korean, Simplified Chinese, and Traditional Chinese. Optional alarm sound, vibration, and screen flash begin only after you press the in-app start button. Widgets, Control Center, Shortcuts, and Action Button actions open a safe path into the app rather than starting an alarm immediately.",
       "The app records no audio, takes no photos or videos, sends no location, and does not automatically contact emergency services. It is a communication aid, not a replacement for police, emergency services, station staff, security, or direct help."
     ],
-    "target_users": ["People who cannot safely or easily speak in a difficult situation", "Travelers who need to show a help message in a local language", "People preparing a silent SOS message in advance"],
-    "features": ["Full-screen Silent SOS and situation-specific messages", "Manual choice among five display languages", "Optional explanation that you cannot speak or do not speak the local language", "Optional English shown together", "Alarm, vibration, and screen flash controlled from inside the app", "Home and Lock Screen widgets, Control Center, Shortcuts, and Action Button routes", "Fully on-device; ready for iPhone Duo"],
-    "how_to_use": ["Choose the situation and display language.", "Add an optional introductory or English line.", "Show the full-screen message to someone nearby.", "Only if appropriate, press the in-app button to start alarm, vibration, or flash."],
+    "target_users": [
+      "People who cannot safely or easily speak in a difficult situation",
+      "Travelers who need to show a help message in a local language",
+      "People preparing a silent SOS message in advance"
+    ],
+    "features": [
+      "Full-screen Silent SOS and situation-specific messages",
+      "Manual choice among five display languages",
+      "Optional explanation that you cannot speak or do not speak the local language",
+      "Optional English shown together",
+      "Alarm, vibration, and screen flash controlled from inside the app",
+      "Home and Lock Screen widgets, Control Center, Shortcuts, and Action Button routes",
+      "Fully on-device; ready for iPhone Duo"
+    ],
+    "how_to_use": [
+      "Choose the situation and display language.",
+      "Add an optional introductory or English line.",
+      "Show the full-screen message to someone nearby.",
+      "Only if appropriate, press the in-app button to start alarm, vibration, or flash."
+    ],
     "pricing": "Help Screen SOS is free on the App Store. The public description does not list ads, subscriptions, or in-app purchases. Check the App Store for current availability.",
     "privacy": "Everything runs on the device. The app does not record audio, take photos or videos, send location data, or automatically contact emergency services.",
     "faq": [
-      {"question": "Does it contact emergency services?", "answer": "No. It only shows messages and optional effects you start. Contact emergency services or nearby authorities directly when needed."},
-      {"question": "Does a widget start the alarm?", "answer": "No. Widgets and actions open the app; the alarm starts only after you press the in-app button."},
-      {"question": "Which languages are included?", "answer": "Japanese, English, Korean, Simplified Chinese, and Traditional Chinese."}
+      {
+        "question": "Does it contact emergency services?",
+        "answer": "No. It only shows messages and optional effects you start. Contact emergency services or nearby authorities directly when needed."
+      },
+      {
+        "question": "Does a widget start the alarm?",
+        "answer": "No. Widgets and actions open the app; the alarm starts only after you press the in-app button."
+      },
+      {
+        "question": "Which languages are included?",
+        "answer": "Japanese, English, Korean, Simplified Chinese, and Traditional Chinese."
+      }
     ],
     "locales": {
       "ja": {
         "name": "たすけて画面",
         "short_description": "声を出せない状況で、周囲へ大きなSOS文面を見せる補助アプリ。任意のアラーム・バイブ・画面点滅はアプリ内操作でだけ開始します。",
         "meta_description": "たすけて画面は、痴漢・迷惑行為・電車内トラブル・気分不良などで声を出せないとき、大きなSOS文面を5言語で見せる補助アプリです。",
-        "overview": ["声を出せない、うまく話せない、言葉が通じないときに、状況に合う大きなSOS文面を全画面で見せます。日本語・英語・韓国語・中国語簡体字・繁体字に対応します。", "アラーム・バイブ・画面点滅は、アプリ内のボタンを押したときだけ始まります。録音・撮影・位置情報送信・自動通報は行わず、警察・駅員・救急などへの連絡を代替しません。"],
-        "target_users": ["声を出して助けを求めにくい場面に備えたい方", "現地語で助けを求めたい旅行者"],
-        "features": ["状況別の大きなSOS文面", "5言語の手動選択", "声を出せない・現地語を話せない導入文と英語併記", "任意のアラーム・バイブ・画面点滅", "ウィジェット・コントロールセンター・ショートカット・アクションボタン", "端末内で動作し、iPhone Duoにも対応"],
-        "how_to_use": ["状況と表示言語を選びます。", "全画面の文面を周囲の人に見せます。", "必要な場合だけ、アプリ内ボタンでアラーム等を始めます。"],
+        "overview": [
+          "声を出せない、うまく話せない、言葉が通じないときに、状況に合う大きなSOS文面を全画面で見せます。日本語・英語・韓国語・中国語簡体字・繁体字に対応します。",
+          "アラーム・バイブ・画面点滅は、アプリ内のボタンを押したときだけ始まります。録音・撮影・位置情報送信・自動通報は行わず、警察・駅員・救急などへの連絡を代替しません。"
+        ],
+        "target_users": [
+          "声を出して助けを求めにくい場面に備えたい方",
+          "現地語で助けを求めたい旅行者"
+        ],
+        "features": [
+          "状況別の大きなSOS文面",
+          "5言語の手動選択",
+          "声を出せない・現地語を話せない導入文と英語併記",
+          "任意のアラーム・バイブ・画面点滅",
+          "ウィジェット・コントロールセンター・ショートカット・アクションボタン",
+          "端末内で動作し、iPhone Duoにも対応"
+        ],
+        "how_to_use": [
+          "状況と表示言語を選びます。",
+          "全画面の文面を周囲の人に見せます。",
+          "必要な場合だけ、アプリ内ボタンでアラーム等を始めます。"
+        ],
         "pricing": "無料です。公開説明に広告・サブスクリプション・アプリ内課金の記載はありません。最新情報はApp Storeでご確認ください。",
         "privacy": "録音・撮影・位置情報送信・自動通報は行わず、すべて端末内で動作します。",
-        "faq": [{"question": "自動で警察や救急へ連絡しますか？", "answer": "いいえ。画面表示の補助アプリです。必要な連絡は直接行ってください。"}, {"question": "ウィジェットからアラームが鳴りますか？", "answer": "いいえ。アプリ内でボタンを押したときだけ始まります。"}]
+        "faq": [
+          {
+            "question": "自動で警察や救急へ連絡しますか？",
+            "answer": "いいえ。画面表示の補助アプリです。必要な連絡は直接行ってください。"
+          },
+          {
+            "question": "ウィジェットからアラームが鳴りますか？",
+            "answer": "いいえ。アプリ内でボタンを押したときだけ始まります。"
+          }
+        ]
       }
     }
   },
@@ -5802,26 +6180,86 @@
     "slug": "plant-tap-watering-reminder",
     "short_description": "See which houseplants need water today, log watering in one tap, and keep dated growth photos with optional reminders and widgets.",
     "meta_description": "Plant Tap calculates watering dates, keeps local watering history and growth photos, and lets you log from widgets, Siri, or Shortcuts.",
-    "categories": ["productivity", "widgets"],
-    "overview": ["Add each plant with a name, optional photo, watering cycle, and last-watered date. Plant Tap calculates the next date and keeps a simple local history, while dated photos build a growth album.", "Optional reminders and Home or Lock Screen widgets show what is due. You can mark a plant watered from a widget, Siri, or Shortcuts without opening the app. Records and photos stay on your device with no account, ads, analytics, or tracking."],
-    "target_users": ["Houseplant owners who want a simple watering schedule", "People who want dated growth photos without an account", "Widget and Siri users who want one-tap logging"],
-    "features": ["Per-plant watering cycle and calculated next date", "One-tap local watering history", "Dated growth-photo album", "Optional reminders and Home and Lock Screen widgets", "Log from a widget, Siri, or Shortcuts", "No account, ads, analytics, or tracking"],
-    "how_to_use": ["Add a plant with its watering cycle and last-watered date.", "Check what is due today and tap when you water it.", "Optionally add dated growth photos and reminders or widgets."],
+    "categories": [
+      "productivity",
+      "widgets"
+    ],
+    "overview": [
+      "Add each plant with a name, optional photo, watering cycle, and last-watered date. Plant Tap calculates the next date and keeps a simple local history, while dated photos build a growth album.",
+      "Optional reminders and Home or Lock Screen widgets show what is due. You can mark a plant watered from a widget, Siri, or Shortcuts without opening the app. Records and photos stay on your device with no account, ads, analytics, or tracking."
+    ],
+    "target_users": [
+      "Houseplant owners who want a simple watering schedule",
+      "People who want dated growth photos without an account",
+      "Widget and Siri users who want one-tap logging"
+    ],
+    "features": [
+      "Per-plant watering cycle and calculated next date",
+      "One-tap local watering history",
+      "Dated growth-photo album",
+      "Optional reminders and Home and Lock Screen widgets",
+      "Log from a widget, Siri, or Shortcuts",
+      "No account, ads, analytics, or tracking"
+    ],
+    "how_to_use": [
+      "Add a plant with its watering cycle and last-watered date.",
+      "Check what is due today and tap when you water it.",
+      "Optionally add dated growth photos and reminders or widgets."
+    ],
     "pricing": "Up to 3 plants and viewing their current photos are free. Plant Tap Pro is an optional monthly or yearly auto-renewing subscription for unlimited plants and continued additions to each growth album; eligible new subscribers may receive a one-week trial. Saved plants, photos, and records remain viewable if Pro ends. Check the App Store for current terms.",
     "privacy": "Plant records and photos stay on the device. The app requires no account and has no ads, analytics, or tracking.",
-    "faq": [{"question": "What is free?", "answer": "You can track up to 3 plants and view their current photos. Pro adds unlimited plants and continued growth-album additions."}, {"question": "What happens if Pro ends?", "answer": "Saved plants, photos, and records stay on the device and remain viewable."}, {"question": "Where is my data stored?", "answer": "On your device, with no account, ads, analytics, or tracking."}],
+    "faq": [
+      {
+        "question": "What is free?",
+        "answer": "You can track up to 3 plants and view their current photos. Pro adds unlimited plants and continued growth-album additions."
+      },
+      {
+        "question": "What happens if Pro ends?",
+        "answer": "Saved plants, photos, and records stay on the device and remain viewable."
+      },
+      {
+        "question": "Where is my data stored?",
+        "answer": "On your device, with no account, ads, analytics, or tracking."
+      }
+    ],
     "locales": {
       "ja": {
         "name": "水やりメモ - Plant Tap",
         "short_description": "今日水やりする観葉植物がひと目でわかり、1タップで記録。成長写真、通知、ウィジェット、Siri・ショートカットにも対応。",
         "meta_description": "水やりメモは、植物ごとの水やり間隔から次の日を計算し、履歴と日付つき成長写真を端末内に残す観葉植物アプリです。",
-        "overview": ["植物ごとに名前、写真、水やり間隔、前回の日を登録すると、次の日付を自動計算します。日付つき写真は成長アルバムで見返せます。", "通知やホーム・ロック画面のウィジェットは任意です。ウィジェット、Siri、ショートカットからも記録でき、データは端末内に保存されます。"],
-        "target_users": ["観葉植物の水やり予定を簡単に管理したい方", "成長写真を日付つきで残したい方"],
-        "features": ["水やり間隔と次の日付の自動計算", "1タップの水やり履歴", "日付つき成長アルバム", "任意の通知とホーム・ロック画面ウィジェット", "Siri・ショートカットから記録", "アカウント・広告・分析・追跡なし"],
-        "how_to_use": ["植物と水やり間隔、前回の日を登録します。", "今日必要な植物を確認して、水やり後にタップします。", "必要なら成長写真、通知、ウィジェットを追加します。"],
+        "overview": [
+          "植物ごとに名前、写真、水やり間隔、前回の日を登録すると、次の日付を自動計算します。日付つき写真は成長アルバムで見返せます。",
+          "通知やホーム・ロック画面のウィジェットは任意です。ウィジェット、Siri、ショートカットからも記録でき、データは端末内に保存されます。"
+        ],
+        "target_users": [
+          "観葉植物の水やり予定を簡単に管理したい方",
+          "成長写真を日付つきで残したい方"
+        ],
+        "features": [
+          "水やり間隔と次の日付の自動計算",
+          "1タップの水やり履歴",
+          "日付つき成長アルバム",
+          "任意の通知とホーム・ロック画面ウィジェット",
+          "Siri・ショートカットから記録",
+          "アカウント・広告・分析・追跡なし"
+        ],
+        "how_to_use": [
+          "植物と水やり間隔、前回の日を登録します。",
+          "今日必要な植物を確認して、水やり後にタップします。",
+          "必要なら成長写真、通知、ウィジェットを追加します。"
+        ],
         "pricing": "3鉢までと現在の写真の表示は無料です。任意のPlant Tap Proは月額・年額の自動更新サブスクリプションで、植物を無制限に登録し、成長アルバムへ写真を追加できます。対象の新規登録者には1週間の無料体験があります。Pro終了後も保存済みデータは表示できます。最新条件はApp Storeでご確認ください。",
         "privacy": "植物の記録と写真は端末内に保存されます。アカウント・広告・分析・トラッキングはありません。",
-        "faq": [{"question": "無料で何鉢まで使えますか？", "answer": "3鉢まで無料で、現在の写真も表示できます。"}, {"question": "Proが終わるとデータは消えますか？", "answer": "消えません。保存済みの植物・写真・記録は引き続き表示できます。"}]
+        "faq": [
+          {
+            "question": "無料で何鉢まで使えますか？",
+            "answer": "3鉢まで無料で、現在の写真も表示できます。"
+          },
+          {
+            "question": "Proが終わるとデータは消えますか？",
+            "answer": "消えません。保存済みの植物・写真・記録は引き続き表示できます。"
+          }
+        ]
       }
     }
   },
@@ -5829,48 +6267,148 @@
     "slug": "japanese-phrase-cards",
     "short_description": "Show polite, native-written Japanese phrase cards to staff, let them point to a prepared answer, and flip the answer into your language.",
     "meta_description": "Japanese Phrase Cards offers 137 offline travel phrases, staff-answer cards, allergy and health cards, number entry, speech, and a one-time full unlock.",
-    "categories": ["travel"],
+    "categories": [
+      "travel"
+    ],
     "overview": [
       "Japanese Phrase Cards is built for showing, not typing under pressure. Pick a polite Japanese phrase written and checked by a native speaker, show it in large type, and let restaurant, station, hotel, pharmacy, or shop staff point to a prepared Japanese answer. Tap the answer and the card turns around to show it in your language.",
       "A keypad handles prices, minutes, platforms, and exits. Fixed, checked sentences build allergy cards from Japan's food-labeling allergens and dietary needs, health cards with conditions, medicines, drug allergies, and an emergency contact, and hotel cards with a Japanese address. Personal cards stay on your phone.",
       "The app contains 137 phrases across 10 scenes and works offline. Full-screen cards keep the screen awake, landscape makes text larger, Japanese speech can play normally or slowly, and supported devices can translate spoken replies on device after any needed language download."
     ],
-    "target_users": ["Travelers in Japan who want checked phrases instead of live text entry", "People who need to communicate allergies or dietary needs", "Travelers showing taxi, hotel, pharmacy, station, restaurant, or emergency information"],
-    "features": ["137 offline phrases in 10 travel scenes", "Staff-facing prepared answers that flip into the traveler's language", "Number keypad for prices, time, platforms, and exits", "Native-written polite Japanese with short context where needed", "Allergy, health, and hotel personal cards stored on device", "Large landscape cards, Japanese speech and slow speech", "Optional on-device spoken-reply translation on supported devices", "No account or data collection"],
-    "how_to_use": ["Pick a phrase for the situation.", "Show the Japanese card and let staff point to an answer or provide a number.", "Tap the answer or enter the number to see it in your language.", "Create allergy, health, or hotel cards in advance when useful."],
+    "target_users": [
+      "Travelers in Japan who want checked phrases instead of live text entry",
+      "People who need to communicate allergies or dietary needs",
+      "Travelers showing taxi, hotel, pharmacy, station, restaurant, or emergency information"
+    ],
+    "features": [
+      "137 offline phrases in 10 travel scenes",
+      "Staff-facing prepared answers that flip into the traveler's language",
+      "Number keypad for prices, time, platforms, and exits",
+      "Native-written polite Japanese with short context where needed",
+      "Allergy, health, and hotel personal cards stored on device",
+      "Large landscape cards, Japanese speech and slow speech",
+      "Optional on-device spoken-reply translation on supported devices",
+      "No account or data collection"
+    ],
+    "how_to_use": [
+      "Pick a phrase for the situation.",
+      "Show the Japanese card and let staff point to an answer or provide a number.",
+      "Tap the answer or enter the number to see it in your language.",
+      "Create allergy, health, or hotel cards in advance when useful."
+    ],
     "pricing": "Allergy, health, and emergency phrases, the first phrases in every scene, and one card of each kind are free. An optional one-time purchase, not a subscription, unlocks every phrase and unlimited cards. Check the App Store for current terms.",
     "privacy": "Phrase cards work offline. Personal allergy, health, and hotel cards stay on the phone. The app requires no account and states that it collects no data. Spoken-reply translation is on-device on supported devices, after any language download required by iOS.",
     "faq": [
-      {"question": "Does it work offline?", "answer": "Yes. The 137 fixed phrase cards work offline. Optional spoken-reply translation may require downloading a language first."},
-      {"question": "Is the full app a subscription?", "answer": "No. The full unlock is an optional one-time purchase."},
-      {"question": "Does an allergy card guarantee a food is safe?", "answer": "No. It helps you ask clearly but cannot guarantee ingredients or preparation. For severe allergies, follow professional medical advice."},
-      {"question": "Where are my personal cards stored?", "answer": "On your phone. The app requires no account and states that it collects no data."}
+      {
+        "question": "Does it work offline?",
+        "answer": "Yes. The 137 fixed phrase cards work offline. Optional spoken-reply translation may require downloading a language first."
+      },
+      {
+        "question": "Is the full app a subscription?",
+        "answer": "No. The full unlock is an optional one-time purchase."
+      },
+      {
+        "question": "Does an allergy card guarantee a food is safe?",
+        "answer": "No. It helps you ask clearly but cannot guarantee ingredients or preparation. For severe allergies, follow professional medical advice."
+      },
+      {
+        "question": "Where are my personal cards stored?",
+        "answer": "On your phone. The app requires no account and states that it collects no data."
+      }
     ]
   },
   "6829073082": {
     "slug": "resize-photo-to-kb-jpg",
     "short_description": "Prepare JPG photos for forms and uploads by setting a file-size limit, pixel dimensions, and crop, then verify the actual finished size before saving.",
     "meta_description": "Photo Resize converts HEIC, PNG, or JPG to a new JPG with a chosen KB/MB limit, dimensions, crop, presets, batch Pro, and on-device processing.",
-    "categories": ["photo-memory", "tap-tools"],
-    "overview": ["Photo Resize prepares a photo for forms and uploads by adjusting its file-size limit, pixel dimensions, and crop. Choose HEIC, PNG, or JPG, then verify the finished JPG's actual file size and dimensions before saving; the original remains unchanged.", "Choose a preset or custom size limit, keep dimensions, set the long edge, or enter width and height. Crop freely or use common ratios, then save to Photos or Files, share, or drag the JPG into another app. Location is removed and capture date is kept unless you turn that off.", "One photo at a time and one named preset are free. Photo Resize Pro adds batch processing with the same settings and more than one preset. The interface is available in 25 languages and photos can open from the share sheet or an action."],
-    "target_users": ["People uploading photos to forms with file-size limits", "Users converting HEIC or PNG to JPG", "Anyone who needs exact pixel dimensions or a crop ratio", "People processing several photos with the same settings (Pro)"],
-    "features": ["Preset or custom file-size limit with actual result size shown", "Keep dimensions, set long edge, or specify width and height", "Free crop and 1:1, 3:4, 4:3, 16:9, or specified-dimension ratio", "JPG export to Photos, Files, sharing, or drag and drop", "Original unchanged; location removed and optional capture-date removal", "One photo and one preset free", "Pro subscription for batch processing and multiple presets", "On-device processing, no ads; interface available in 25 languages"],
-    "how_to_use": ["Choose a HEIC, PNG, or JPG photo.", "Set the size limit, pixel dimensions, and crop.", "Check the actual finished file size and dimensions.", "Save or share the new JPG."],
+    "categories": [
+      "photo-memory",
+      "tap-tools"
+    ],
+    "overview": [
+      "Photo Resize prepares a photo for forms and uploads by adjusting its file-size limit, pixel dimensions, and crop. Choose HEIC, PNG, or JPG, then verify the finished JPG's actual file size and dimensions before saving; the original remains unchanged.",
+      "Choose a preset or custom size limit, keep dimensions, set the long edge, or enter width and height. Crop freely or use common ratios, then save to Photos or Files, share, or drag the JPG into another app. Location is removed and capture date is kept unless you turn that off.",
+      "One photo at a time and one named preset are free. Photo Resize Pro adds batch processing with the same settings and more than one preset. The interface is available in 25 languages and photos can open from the share sheet or an action."
+    ],
+    "target_users": [
+      "People uploading photos to forms with file-size limits",
+      "Users converting HEIC or PNG to JPG",
+      "Anyone who needs exact pixel dimensions or a crop ratio",
+      "People processing several photos with the same settings (Pro)"
+    ],
+    "features": [
+      "Preset or custom file-size limit with actual result size shown",
+      "Keep dimensions, set long edge, or specify width and height",
+      "Free crop and 1:1, 3:4, 4:3, 16:9, or specified-dimension ratio",
+      "JPG export to Photos, Files, sharing, or drag and drop",
+      "Original unchanged; location removed and optional capture-date removal",
+      "One photo and one preset free",
+      "Pro subscription for batch processing and multiple presets",
+      "On-device processing, no ads; interface available in 25 languages"
+    ],
+    "how_to_use": [
+      "Choose a HEIC, PNG, or JPG photo.",
+      "Set the size limit, pixel dimensions, and crop.",
+      "Check the actual finished file size and dimensions.",
+      "Save or share the new JPG."
+    ],
     "pricing": "All size, dimension, crop, JPG export, save, and share tools are free for one photo at a time, with one named preset and no ads. Photo Resize Pro is an optional monthly or yearly auto-renewing subscription for batch processing and multiple presets. Any trial terms appear on the purchase screen. Check the App Store for current terms.",
     "privacy": "Photos are processed on the device and are not sent to a server. Originals remain unchanged. Export removes location information and keeps capture date unless you choose to remove it in Settings.",
-    "faq": [{"question": "Can it guarantee an upload will be accepted?", "answer": "No. It shows the finished size and pixels, but you must compare them with the receiving service's requirements."}, {"question": "Does it check passport-photo rules?", "answer": "No. It does not assess requirements such as face size."}, {"question": "What is free?", "answer": "All tools for one photo at a time and one named preset are free. Pro adds batch processing and multiple presets."}],
+    "faq": [
+      {
+        "question": "Can it guarantee an upload will be accepted?",
+        "answer": "No. It shows the finished size and pixels, but you must compare them with the receiving service's requirements."
+      },
+      {
+        "question": "Does it check passport-photo rules?",
+        "answer": "No. It does not assess requirements such as face size."
+      },
+      {
+        "question": "What is free?",
+        "answer": "All tools for one photo at a time and one named preset are free. Pro adds batch processing and multiple presets."
+      }
+    ],
     "locales": {
       "ja": {
         "name": "写真サイズ変換 - 容量を小さくJPGに",
         "short_description": "写真の容量上限、ピクセル、切り抜きを整え、実際の仕上がりを確認して提出用JPGを保存。HEIC・PNGにも対応。",
         "meta_description": "写真サイズ変換は、KB/MBの上限、長辺や幅×高さ、縦横比を指定し、HEIC・PNG・JPGから新しいJPGを端末内で作るアプリです。",
-        "overview": ["提出用の写真を、容量上限・ピクセル・切り抜きで整えます。仕上がりの実容量とピクセルを保存前に確認でき、元写真は変更しません。", "1枚ずつとプリセット1件は無料です。Proでは複数枚を同じ設定で処理し、プリセットを複数保存できます。位置情報は削除し、撮影日は設定で削除できます。"],
-        "target_users": ["フォームの容量・ピクセル条件に写真を合わせたい方", "HEIC・PNGをJPGにしたい方", "同じ設定で複数枚を処理したい方（Pro）"],
-        "features": ["容量上限と仕上がり実容量の確認", "長辺または幅×高さの指定", "自由切り抜きと複数の縦横比", "JPGで写真・ファイルへ保存、共有、ドラッグ", "位置情報を削除し、撮影日は任意で削除", "1枚とプリセット1件は無料", "Proで複数枚処理・複数プリセット", "端末内処理・広告なし・25言語対応"],
-        "how_to_use": ["写真を選びます。", "容量上限・ピクセル・切り抜きを設定します。", "実容量とピクセルを確認し、新しいJPGを保存・共有します。"],
+        "overview": [
+          "提出用の写真を、容量上限・ピクセル・切り抜きで整えます。仕上がりの実容量とピクセルを保存前に確認でき、元写真は変更しません。",
+          "1枚ずつとプリセット1件は無料です。Proでは複数枚を同じ設定で処理し、プリセットを複数保存できます。位置情報は削除し、撮影日は設定で削除できます。"
+        ],
+        "target_users": [
+          "フォームの容量・ピクセル条件に写真を合わせたい方",
+          "HEIC・PNGをJPGにしたい方",
+          "同じ設定で複数枚を処理したい方（Pro）"
+        ],
+        "features": [
+          "容量上限と仕上がり実容量の確認",
+          "長辺または幅×高さの指定",
+          "自由切り抜きと複数の縦横比",
+          "JPGで写真・ファイルへ保存、共有、ドラッグ",
+          "位置情報を削除し、撮影日は任意で削除",
+          "1枚とプリセット1件は無料",
+          "Proで複数枚処理・複数プリセット",
+          "端末内処理・広告なし・25言語対応"
+        ],
+        "how_to_use": [
+          "写真を選びます。",
+          "容量上限・ピクセル・切り抜きを設定します。",
+          "実容量とピクセルを確認し、新しいJPGを保存・共有します。"
+        ],
         "pricing": "1枚ずつの全機能とプリセット1件は無料で、広告はありません。任意のPhoto Resize Proは月額・年額の自動更新サブスクリプションで、複数枚処理と複数プリセットを追加します。無料体験がある場合の条件は購入画面に表示されます。最新条件はApp Storeでご確認ください。",
         "privacy": "写真は端末内で処理し、サーバーへ送りません。元写真は変更せず、書き出しでは位置情報を削除し、撮影日は設定に応じて保持または削除します。",
-        "faq": [{"question": "提出条件を自動判定しますか？", "answer": "いいえ。仕上がりの容量とピクセルを確認し、提出先の条件と比べてください。"}, {"question": "無料の範囲は？", "answer": "1枚ずつの全機能とプリセット1件です。Proで複数枚と複数プリセットを使えます。"}]
+        "faq": [
+          {
+            "question": "提出条件を自動判定しますか？",
+            "answer": "いいえ。仕上がりの容量とピクセルを確認し、提出先の条件と比べてください。"
+          },
+          {
+            "question": "無料の範囲は？",
+            "answer": "1枚ずつの全機能とプリセット1件です。Proで複数枚と複数プリセットを使えます。"
+          }
+        ]
       }
     }
   },
@@ -5878,23 +6416,82 @@
     "slug": "slow-motion-speed-up-video",
     "short_description": "Slow down or speed up an existing video, keep or change its audio pitch, and export constant speeds free without a watermark or build section-by-section speed curves.",
     "meta_description": "Slow Motion & Speed Up Video changes video speed from 0.25× to 4× free, adds speed curves, preserves supported HDR, and processes everything on device.",
-    "categories": ["photo-memory", "tap-tools"],
-    "overview": ["Change an existing video's speed, preview the timing, and save to Photos or share it. Constant-speed exports from 0.25× to 4× are free and carry no watermark, with no app-imposed duration limit.", "Keep audio pitch, mute audio, or let pitch follow the speed. Source dimensions, frame rate, orientation, and supported HDR are kept. Speed Curves set different speeds for individual sections with smooth transitions; free curve exports carry a small watermark.", "Pro removes the curve watermark and expands the range to 0.1× through 16×. Slow motion repeats frames rather than creating interpolated frames, and export re-encodes the video. Everything is processed on device with no account, ads, tracking, or upload. The app opens videos from the share sheet and actions and is available in 25 languages."],
-    "target_users": ["People making a whole clip slower or faster", "Creators changing speed in different sections", "Users who want pitch-preserving audio or mute", "Privacy-conscious users who want on-device video processing"],
-    "features": ["Free constant speeds from 0.25× to 4× with no watermark", "Keep pitch, mute audio, or let pitch follow speed", "No app-imposed duration limit", "Preserve dimensions, frame rate, orientation, and supported HDR", "Section-by-section speed curves with smooth transitions", "Pro subscription removes the curve watermark and unlocks 0.1× to 16×", "Open from share sheet and actions", "On-device processing, no account, ads, tracking, or upload; interface available in 25 languages"],
-    "how_to_use": ["Choose or share a video into the app.", "Pick a constant speed, or create a speed curve by section.", "Choose how audio pitch should behave and preview the result.", "Export to Photos or share the new video."],
+    "categories": [
+      "photo-memory",
+      "tap-tools"
+    ],
+    "overview": [
+      "Change an existing video's speed, preview the timing, and save to Photos or share it. Constant-speed exports from 0.25× to 4× are free and carry no watermark, with no app-imposed duration limit.",
+      "Keep audio pitch, mute audio, or let pitch follow the speed. Source dimensions, frame rate, orientation, and supported HDR are kept. Speed Curves set different speeds for individual sections with smooth transitions; free curve exports carry a small watermark.",
+      "Pro removes the curve watermark and expands the range to 0.1× through 16×. Slow motion repeats frames rather than creating interpolated frames, and export re-encodes the video. Everything is processed on device with no account, ads, tracking, or upload. The app opens videos from the share sheet and actions and is available in 25 languages."
+    ],
+    "target_users": [
+      "People making a whole clip slower or faster",
+      "Creators changing speed in different sections",
+      "Users who want pitch-preserving audio or mute",
+      "Privacy-conscious users who want on-device video processing"
+    ],
+    "features": [
+      "Free constant speeds from 0.25× to 4× with no watermark",
+      "Keep pitch, mute audio, or let pitch follow speed",
+      "No app-imposed duration limit",
+      "Preserve dimensions, frame rate, orientation, and supported HDR",
+      "Section-by-section speed curves with smooth transitions",
+      "Pro subscription removes the curve watermark and unlocks 0.1× to 16×",
+      "Open from share sheet and actions",
+      "On-device processing, no account, ads, tracking, or upload; interface available in 25 languages"
+    ],
+    "how_to_use": [
+      "Choose or share a video into the app.",
+      "Pick a constant speed, or create a speed curve by section.",
+      "Choose how audio pitch should behave and preview the result.",
+      "Export to Photos or share the new video."
+    ],
     "pricing": "Constant speeds from 0.25× to 4×, audio options, and watermark-free constant-speed exports are free. Free Speed Curve exports include a small watermark. Pro is an optional monthly or yearly auto-renewing subscription that removes the curve watermark and unlocks 0.1× to 16×. Check the App Store for current terms.",
     "privacy": "Video processing stays on the device. The app requires no account and has no ads, tracking, or media upload. Export re-encodes the new video while leaving the source unchanged.",
-    "faq": [{"question": "Does the free version add a watermark?", "answer": "Not to constant-speed exports. Free Speed Curve exports include a small watermark, which Pro removes."}, {"question": "Does slow motion create new interpolated frames?", "answer": "No. It repeats frames when needed."}, {"question": "Are videos uploaded?", "answer": "No. Processing stays on your device."}],
+    "faq": [
+      {
+        "question": "Does the free version add a watermark?",
+        "answer": "Not to constant-speed exports. Free Speed Curve exports include a small watermark, which Pro removes."
+      },
+      {
+        "question": "Does slow motion create new interpolated frames?",
+        "answer": "No. It repeats frames when needed."
+      },
+      {
+        "question": "Are videos uploaded?",
+        "answer": "No. Processing stays on your device."
+      }
+    ],
     "locales": {
       "ja": {
         "name": "動画のスロー・倍速",
         "short_description": "動画を0.25〜4倍の一律速度に無料で変更。音程の維持・ミュート、区間ごとの速度カーブ、端末内処理に対応。",
         "meta_description": "動画のスロー・倍速は、0.25〜4倍の無料一律速度、音程設定、速度カーブ、HDR維持に対応し、動画をアップロードせず端末内で処理します。",
-        "overview": ["既存動画の速度を変え、プレビューして写真へ保存・共有できます。0.25〜4倍の一律速度は無料で透かしがなく、アプリ独自の長さ制限もありません。", "区間ごとの速度カーブは無料書き出しに小さな透かしが入り、Proで透かしを外して0.1〜16倍を使えます。スローは補間フレームを作らず必要に応じてフレームを複製し、書き出し時は再エンコードします。"],
-        "target_users": ["動画全体をスロー・倍速にしたい方", "区間ごとに速度を変えたい方", "動画をアップロードせず処理したい方"],
-        "features": ["無料の一律速度0.25〜4倍、透かしなし", "音程を保つ・ミュート・速度に合わせる", "アプリ独自の長さ制限なし", "解像度・フレームレート・向き・対応HDRを維持", "区間ごとの速度カーブ", "Proでカーブの透かしなし・0.1〜16倍", "共有シートとアクションから開く", "端末内処理・広告・アカウント・追跡・アップロードなし、25言語対応"],
-        "how_to_use": ["動画を選ぶか共有から開きます。", "一律速度または速度カーブと音声設定を選びます。", "プレビューして保存・共有します。"],
+        "overview": [
+          "既存動画の速度を変え、プレビューして写真へ保存・共有できます。0.25〜4倍の一律速度は無料で透かしがなく、アプリ独自の長さ制限もありません。",
+          "区間ごとの速度カーブは無料書き出しに小さな透かしが入り、Proで透かしを外して0.1〜16倍を使えます。スローは補間フレームを作らず必要に応じてフレームを複製し、書き出し時は再エンコードします。"
+        ],
+        "target_users": [
+          "動画全体をスロー・倍速にしたい方",
+          "区間ごとに速度を変えたい方",
+          "動画をアップロードせず処理したい方"
+        ],
+        "features": [
+          "無料の一律速度0.25〜4倍、透かしなし",
+          "音程を保つ・ミュート・速度に合わせる",
+          "アプリ独自の長さ制限なし",
+          "解像度・フレームレート・向き・対応HDRを維持",
+          "区間ごとの速度カーブ",
+          "Proでカーブの透かしなし・0.1〜16倍",
+          "共有シートとアクションから開く",
+          "端末内処理・広告・アカウント・追跡・アップロードなし、25言語対応"
+        ],
+        "how_to_use": [
+          "動画を選ぶか共有から開きます。",
+          "一律速度または速度カーブと音声設定を選びます。",
+          "プレビューして保存・共有します。"
+        ],
         "pricing": "0.25〜4倍の一律速度、音声設定、透かしなしの一律速度書き出しは無料です。無料の速度カーブ書き出しには小さな透かしが入ります。任意のProは月額・年額の自動更新サブスクリプションで、カーブの透かしを外し、0.1〜16倍を使えます。最新条件はApp Storeでご確認ください。",
         "privacy": "動画は端末内で処理し、アップロードしません。アカウント・広告・追跡はなく、元動画は変更しません。"
       }

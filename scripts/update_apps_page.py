@@ -512,6 +512,7 @@ APP_OVERRIDE_FIELDS = {
     "slug",
     "site_url",  # optional: the app's own site (adds a button next to the App Store link)
     "name",
+    "page_title",  # SEO title without changing the App Store display name
     "tagline",
     "short_description",
     "meta_description",
@@ -533,6 +534,7 @@ APP_OVERRIDE_FIELDS = {
     "not_for",
     "guide_url",
     "guide_title",
+    "showcase",  # 画像つきの見せ場 {"title","lead"?,"items":[{"image"?,"title","text"}]}。画像は英語側の items から番号で引き継ぐ
 }
 LOCALE_OVERRIDE_FIELDS = APP_OVERRIDE_FIELDS - {"slug", "categories", "locales"}
 OPTIONAL_DETAIL_FIELDS = {"why", "comparison", "best_for", "not_for"}
@@ -561,7 +563,12 @@ class BuildContext:
         self.warnings.append(message)
 
 
-def fetch_lookup_payload(url: str = LOOKUP_URL, cache: Path = LOOKUP_CACHE) -> dict[str, Any]:
+def fetch_lookup_payload(url: str = LOOKUP_URL, cache: Path = LOOKUP_CACHE, *, offline: bool = False) -> dict[str, Any]:
+    if offline:
+        try:
+            return json.loads(cache.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            raise RuntimeError(f"Cannot read required offline lookup cache {cache}: {exc}") from exc
     request = urllib.request.Request(
         url,
         headers={
@@ -576,22 +583,12 @@ def fetch_lookup_payload(url: str = LOOKUP_URL, cache: Path = LOOKUP_CACHE) -> d
         cache.write_text(json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
         return payload
     except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
-        if cache.exists():
-            print(f"note: using cached App Store lookup data because live fetch failed: {exc}", file=sys.stderr)
-            try:
-                return json.loads(cache.read_text(encoding="utf-8"))
-            except json.JSONDecodeError as cache_exc:
-                raise RuntimeError(f"Failed to read cached App Store data: {cache_exc}") from cache_exc
-        raise RuntimeError(f"Failed to fetch App Store data and no cache exists: {exc}") from exc
+        raise RuntimeError(f"Failed to fetch live App Store data ({url}): {exc}. No pages were regenerated.") from exc
 
 
-def fetch_apps() -> list[dict[str, Any]]:
-    payload = fetch_lookup_payload()
-    try:
-        jp_payload = fetch_lookup_payload(LOOKUP_URL_JP, LOOKUP_CACHE_JP)
-    except RuntimeError as exc:
-        print(f"note: Japan storefront lookup unavailable: {exc}", file=sys.stderr)
-        jp_payload = {}
+def fetch_apps(*, offline: bool = False) -> list[dict[str, Any]]:
+    payload = fetch_lookup_payload(offline=offline)
+    jp_payload = fetch_lookup_payload(LOOKUP_URL_JP, LOOKUP_CACHE_JP, offline=offline)
     jp_by_id = {str(item.get("trackId", "")): item for item in jp_payload.get("results", [])}
 
     apps: list[dict[str, Any]] = []
@@ -630,6 +627,7 @@ def fetch_apps() -> list[dict[str, Any]]:
                 "formattedPriceJa": str(jp_item.get("formattedPrice", "")).strip(),
                 "supportedDevices": [str(d) for d in item.get("supportedDevices") or []],
                 "price": item.get("price"),
+                "priceJa": jp_item.get("price"),
                 "currency": str(item.get("currency", "")).strip(),
                 "version": str(item.get("version", "")).strip(),
                 "releaseDate": str(item.get("releaseDate", "")).strip(),
@@ -641,7 +639,7 @@ def fetch_apps() -> list[dict[str, Any]]:
 
     if not apps:
         raise RuntimeError("No ZEC Inc. software apps were found in the App Store payload.")
-    attach_localized_listings(apps)
+    attach_localized_listings(apps, offline=offline)
     return apps
 
 
@@ -659,15 +657,11 @@ def localized_listing_ok(description: str, store_lang: str) -> bool:
     return False
 
 
-def attach_localized_listings(apps: list[dict[str, Any]]) -> None:
+def attach_localized_listings(apps: list[dict[str, Any]], *, offline: bool = False) -> None:
     for code, spec in LIGHT_LOCALES.items():
         url = LOOKUP_URL.replace("country=us", f"country={spec['country']}&lang={spec['lang']}")
         cache = ROOT_DIR / "data" / f"app-store-lookup-cache-{code}.json"
-        try:
-            payload = fetch_lookup_payload(url, cache)
-        except RuntimeError as exc:
-            print(f"note: {code} storefront lookup unavailable: {exc}", file=sys.stderr)
-            continue
+        payload = fetch_lookup_payload(url, cache, offline=offline)
         by_id = {str(item.get("trackId", "")): item for item in payload.get("results", [])}
         for app in apps:
             item = by_id.get(app["trackId"])
@@ -746,7 +740,7 @@ def validate_override_object(label: str, value: dict[str, Any], allowed: set[str
         if field_name not in allowed:
             ctx.warn(f"{label} has unknown field '{field_name}'.")
             continue
-        if field_name in {"slug", "name", "tagline", "short_description", "meta_description", "pricing", "privacy"}:
+        if field_name in {"slug", "name", "page_title", "tagline", "short_description", "meta_description", "pricing", "privacy"}:
             if not isinstance(field_value, str):
                 ctx.warn(f"{label}.{field_name} must be a string.")
         elif field_name in {"overview", "audience", "target_users", "features", "usage", "how_to_use", "screenshots", "categories", "why", "best_for", "not_for"}:
@@ -754,6 +748,8 @@ def validate_override_object(label: str, value: dict[str, Any], allowed: set[str
                 ctx.warn(f"{label}.{field_name} must be a list of strings.")
         elif field_name == "comparison":
             validate_comparison(f"{label}.comparison", field_value, ctx)
+        elif field_name == "showcase":
+            validate_showcase(f"{label}.showcase", field_value, ctx)
         elif field_name == "faq":
             if not isinstance(field_value, list):
                 ctx.warn(f"{label}.faq must be a list of question/answer objects.")
@@ -761,6 +757,44 @@ def validate_override_object(label: str, value: dict[str, Any], allowed: set[str
                 for index, item in enumerate(field_value):
                     if not isinstance(item, dict) or not isinstance(item.get("question"), str) or not isinstance(item.get("answer"), str):
                         ctx.warn(f"{label}.faq[{index}] must contain string question and answer fields.")
+
+
+def validate_showcase(label: str, value: Any, ctx: BuildContext) -> bool:
+    before = len(ctx.warnings)
+    if not isinstance(value, dict) or not isinstance(value.get("title"), str):
+        ctx.warn(f"{label} must be an object with a string title.")
+        return False
+    if "lead" in value and not isinstance(value["lead"], str):
+        ctx.warn(f"{label}.lead must be a string.")
+    items = value.get("items")
+    if not isinstance(items, list) or not items:
+        ctx.warn(f"{label}.items must be a non-empty list.")
+        return False
+    for index, item in enumerate(items):
+        if not isinstance(item, dict) or not isinstance(item.get("title"), str) or not isinstance(item.get("text"), str):
+            ctx.warn(f"{label}.items[{index}] must contain string title and text fields.")
+        elif "image" in item and not (isinstance(item["image"], str) and (ROOT_DIR / item["image"].lstrip("/")).is_file()):
+            ctx.warn(f"{label}.items[{index}].image must be an existing file under the site root.")
+    return len(ctx.warnings) == before
+
+
+def resolve_showcase(app: dict[str, Any], overrides: dict[str, Any], locale: str) -> dict[str, Any] | None:
+    # 英語ページは直下、ほかの言語は locales[locale] にあるときだけ出す(英語の文を他言語ページに混ぜない)。
+    base = app_override_for(app, overrides).get("showcase")
+    if locale == "en":
+        chosen = base
+    else:
+        chosen = ((app_override_for(app, overrides).get("locales") or {}).get(locale) or {}).get("showcase")
+    if not chosen or not validate_showcase("showcase", chosen, BuildContext()):
+        return None
+    base_items = base.get("items", []) if isinstance(base, dict) else []
+    items = []
+    for index, item in enumerate(chosen["items"]):
+        merged = dict(item)
+        if "image" not in merged and index < len(base_items) and isinstance(base_items[index], dict) and base_items[index].get("image"):
+            merged["image"] = base_items[index]["image"]
+        items.append(merged)
+    return {"title": chosen["title"], "lead": chosen.get("lead", ""), "items": items}
 
 
 def validate_comparison(label: str, value: Any, ctx: BuildContext) -> bool:
@@ -812,7 +846,7 @@ def localized_override(app: dict[str, Any], overrides: dict[str, Any], locale: s
     app_override = app_override_for(app, overrides)
     locales = app_override.get("locales")
     if isinstance(locales, dict) and isinstance(locales.get(locale), dict):
-        merged = {key: value for key, value in app_override.items() if key != "locales" and key not in OPTIONAL_DETAIL_FIELDS}
+        merged = {key: value for key, value in app_override.items() if key not in {"locales", "showcase"} and key not in OPTIONAL_DETAIL_FIELDS}
         merged.update(locales[locale])
         return merged
     return app_override
@@ -1180,6 +1214,7 @@ def detail_content(app: dict[str, Any], overrides: dict[str, Any], ctx: BuildCon
         "comparison": override.get("comparison") if validate_comparison("comparison", override.get("comparison"), BuildContext()) else None,
         "best_for": override_list(override.get("best_for"), []),
         "not_for": override_list(override.get("not_for"), []),
+        "showcase": resolve_showcase(app, overrides, locale),
     }
 
 
@@ -1224,8 +1259,14 @@ def icon_url(app: dict[str, Any]) -> str:
     return str(app.get("artworkUrl512") or app.get("artworkUrl100") or "").strip()
 
 
+def list_icon_url(app: dict[str, Any]) -> str:
+    return re.sub(r"/\d+x\d+bb\.[a-z]+$", "/128x128bb.jpg", icon_url(app))
+
+
 def json_ld(app: dict[str, Any], content: dict[str, Any], locale: str, crumbs: list[tuple[str, str]] | None = None) -> str:
     offer_price = "0" if price_text(app).lower() == "free" else app.get("price", "")
+    if locale == "ja" and app.get("priceJa") is not None:
+        offer_price = app["priceJa"]
     app_node: dict[str, Any] = {
         "@type": "SoftwareApplication",
         "name": content["name"],
@@ -1235,7 +1276,7 @@ def json_ld(app: dict[str, Any], content: dict[str, Any], locale: str, crumbs: l
         "offers": {
             "@type": "Offer",
             "price": str(offer_price) if offer_price is not None else "",
-            "priceCurrency": app.get("currency") or "USD",
+            "priceCurrency": "JPY" if locale == "ja" else app.get("currency") or "USD",
             "url": app_store_url(app, locale),
         },
         "url": page_url(app, locale),
@@ -1424,7 +1465,7 @@ def render_cards(apps: list[dict[str, Any]], overrides: dict[str, Any]) -> str:
         desc = html.escape(short_description(app, overrides))
         url = html.escape(app_store_url(app), quote=True)
         detail_url = html.escape(f"{app['slug']}/", quote=True)
-        img = icon_url(app)
+        img = list_icon_url(app)
         icon_html = ""
         if img:
             icon_html = f'            <img class="app-icon" src="{html.escape(img, quote=True)}" alt="{alt}" width="64" height="64" loading="lazy">'
@@ -1580,6 +1621,30 @@ def render_related(app: dict[str, Any], overrides: dict[str, Any], locale: str, 
 """
 
 
+def render_showcase(content: dict[str, Any]) -> str:
+    showcase = content.get("showcase")
+    if not showcase:
+        return ""
+    cards = []
+    for item in showcase["items"]:
+        image = ""
+        if item.get("image"):
+            src = "/" + item["image"].lstrip("/")
+            image = f'<img src="{html.escape(src, quote=True)}" alt="" loading="lazy" decoding="async">'
+        cards.append(
+            f'        <li class="show-card">{image}<h3>{html.escape(item["title"])}</h3><p>{html.escape(item["text"])}</p></li>'
+        )
+    lead = f'      <p class="lead">{html.escape(showcase["lead"])}</p>\n' if showcase.get("lead") else ""
+    return f'''
+    <section class="block showcase" aria-labelledby="showcase-heading">
+      <h2 id="showcase-heading">{html.escape(showcase['title'])}</h2>
+{lead}      <ul class="show-grid">
+{chr(10).join(cards)}
+      </ul>
+    </section>
+'''
+
+
 def render_why(content: dict[str, Any], strings: dict[str, Any]) -> str:
     if not content["why"]:
         return ""
@@ -1661,7 +1726,7 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
     locales = app_locales(app, overrides)
     alternates = hreflang_alternates(locales, lambda loc: page_url(app, loc))
     lang_links = language_links(locales, locale, lambda loc: page_href(app, loc))
-    title = f"{content['name']} | ZEC Apps"
+    title = f"{override_string(localized_override(app, overrides, locale).get('page_title'), content['name'])} | ZEC Apps"
     canonical = page_url(app, locale)
     img = icon_url(app)
     screenshot_alt = str(strings["screenshot_alt"]).format(name=content["name"])
@@ -1719,7 +1784,7 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
       </div>
     </section>
 {render_screenshot_strip(content['screenshots'], screenshot_alt, str(strings['screenshots']))}
-{intro_section}
+{render_showcase(content)}{intro_section}
     <section class="block">
       <h2>{html.escape(str(strings['features']))}</h2>
       <ul class="feature-grid">
@@ -1854,8 +1919,8 @@ def render_app_mini_card(app: dict[str, Any], overrides: dict[str, Any], locale:
     strings = ui_strings(locale)
     localized_name = display_name(app, overrides, locale)
     icon_alt = str(strings["icon_alt"]).format(name=localized_name)
-    img = icon_url(app)
-    icon = f'<img class="mini-icon" src="{html.escape(img, quote=True)}" alt="{html.escape(icon_alt, quote=True)}" loading="lazy">' if img else ""
+    img = list_icon_url(app)
+    icon = f'<img class="mini-icon" src="{html.escape(img, quote=True)}" alt="{html.escape(icon_alt, quote=True)}" width="56" height="56" loading="lazy">' if img else ""
     # An app without a page in this language (e.g. a new app before its ja text is written) links to the English page.
     link_locale = locale if locale in app_locales(app, overrides) else DEFAULT_LOCALE
     detail_href = html.escape(page_href(app, link_locale), quote=True)
@@ -1950,7 +2015,7 @@ def render_locale_apps_index(
 {cards}
       </div>
     </section>
-  </main>
+{render_guides_section(locale) + chr(10) if locale == 'ja' else ''}  </main>
 """
     return render_shell(
         f"{title} | ZEC Inc.",
@@ -2120,6 +2185,28 @@ def update_apps_index(apps: list[dict[str, Any]], overrides: dict[str, Any]) -> 
         APPS_PAGE.write_text(updated, encoding="utf-8", newline="\n")
 
 
+def render_guides_section(locale: str) -> str:
+    if locale == "ja":
+        title, description, href, label = ("使い方のガイド", "子どもの足の測り方、勉強のコツ、画像の文字をコピーする方法を紹介します。", "/guides/", "ガイド一覧を見る")
+    else:
+        title, description, href, label = ("Practical guides", "Explore ways to measure children's feet, build study habits, and copy text from images.", "/guides/en/", "Browse all guides")
+    return f'''    <section class="section">
+      <h2>{title}</h2>
+      <p>{description}</p>
+      <a class="button" href="{href}">{label}</a>
+    </section>'''
+
+
+def update_home_descriptions(text: str, count: int) -> str:
+    # Templates live on the meta elements: never insert HTML comments into attributes.
+    def replace(match: re.Match) -> str:
+        tag = match.group(0)
+        template = re.search(r'data-home-count-template="([^"]*)"', tag)
+        description = html.escape(html.unescape(template[1]).replace("{count}", str(count)), quote=True)
+        return re.sub(r'\bcontent="[^"]*"', lambda _: f'content="{description}"', tag)
+    return re.sub(r'<meta\b[^>]*data-home-count-template="[^"]*"[^>]*>', replace, text)
+
+
 def update_home_featured(apps: list[dict[str, Any]], ctx: "BuildContext") -> None:
     """Fill the top pages' featured-app cards and app count from the App Store lookup."""
     if not HOME_FEATURED_JSON.exists():
@@ -2144,14 +2231,17 @@ def update_home_featured(apps: list[dict[str, Any]], ctx: "BuildContext") -> Non
                 ctx.warnings.append(f"home featured app has no {locale} text: {entry['bundleId']}")
                 continue
             items.append({"name": text["name"], "q": text["q"], "d": text["d"],
-                          "icon": icon_url(app), "url": app_store_url(app, locale)})
+                          "icon": list_icon_url(app), "url": app_store_url(app, locale),
+                          "detail_url": page_href(app, locale)})
         cards = []
         for it in items:
             e = {k: html.escape(v, quote=True) for k, v in it.items()}
             cards.append(
-                f'      <a class="work" href="{e["url"]}" target="_blank" rel="noopener">'
+                f'      <article class="work">'
                 f'<img alt="" src="{e["icon"]}" width="64" height="64" loading="lazy">'
-                f'<q>{e["q"]}</q><b>{e["name"]}</b><p>{e["d"]}</p><span class="go">App Store ↗</span></a>'
+                f'<q>{e["q"]}</q><b>{e["name"]}</b><p>{e["d"]}</p>'
+                f'<div class="work-actions"><a href="{e["detail_url"]}">{"詳しく見る" if locale == "ja" else "Learn more"}</a>'
+                f'<a href="{e["url"]}" target="_blank" rel="noopener">App Store ↗</a></div></article>'
             )
         data = json.dumps(items, ensure_ascii=False).replace("</", "<\\/")
         block = "\n".join([HOME_FEATURED_START, '    <div class="works">', *cards, "    </div>",
@@ -2160,6 +2250,7 @@ def update_home_featured(apps: list[dict[str, Any]], ctx: "BuildContext") -> Non
         updated = re.sub(rf"{re.escape(HOME_FEATURED_START)}.*?{re.escape(HOME_FEATURED_END)}", lambda _: block, html_text, count=1, flags=re.DOTALL)
         updated = re.sub(rf"{re.escape(HOME_COUNT_START)}.*?{re.escape(HOME_COUNT_END)}",
                          lambda _: f"{HOME_COUNT_START}{len(apps)}{HOME_COUNT_END}", updated, flags=re.DOTALL)
+        updated = update_home_descriptions(updated, len(apps))
         if updated != html_text:
             CHANGED_PAGES.add(page)
             page.write_text(updated, encoding="utf-8", newline="\n")
@@ -2279,10 +2370,11 @@ def write_manifest(apps: list[dict[str, Any]], category_urls: list[str]) -> None
     )
 
 
-def run_build(strict: bool = False) -> tuple[list[dict[str, Any]], list[str]]:
+def run_build(strict: bool = False, *, offline: bool = False) -> tuple[list[dict[str, Any]], list[str]]:
+    CHANGED_PAGES.clear()
     ctx = BuildContext(strict=strict)
     overrides = load_overrides(ctx)
-    apps = assign_slugs(fetch_apps(), overrides, ctx)
+    apps = assign_slugs(fetch_apps(offline=offline), overrides, ctx)
     locales = [DEFAULT_LOCALE] + site_locales(overrides)
     update_apps_index(apps, overrides)
     update_home_featured(apps, ctx)
@@ -2308,9 +2400,10 @@ def run_build(strict: bool = False) -> tuple[list[dict[str, Any]], list[str]]:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--strict", action="store_true", help="Treat warnings as build failures.")
+    parser.add_argument("--offline", action="store_true", help="CI only: use all committed storefront caches without network access.")
     args = parser.parse_args(argv)
     try:
-        run_build(strict=args.strict)
+        run_build(strict=args.strict, offline=args.offline)
     except RuntimeError as exc:
         print(str(exc), file=sys.stderr)
         return 1

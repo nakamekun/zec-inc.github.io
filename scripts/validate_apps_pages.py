@@ -115,15 +115,14 @@ def validate_links(path: Path, parser: PageParser, errors: list[str]) -> None:
 
 
 def validate_page_head(path: Path, parser: PageParser, errors: list[str]) -> None:
-    if path not in {ROOT_DIR / "index.html", APPS_DIR / "index.html"}:
-        if not parser.title_seen:
-            errors.append(f"{path}: missing title")
-        if not parser.meta_description_seen:
-            errors.append(f"{path}: missing meta description")
-        if not parser.canonical_seen:
-            errors.append(f"{path}: missing canonical")
-        if not parser.og_title_seen:
-            errors.append(f"{path}: missing og:title")
+    if not parser.title_seen:
+        errors.append(f"{path}: missing title")
+    if not parser.meta_description_seen:
+        errors.append(f"{path}: missing meta description")
+    if not parser.canonical_seen:
+        errors.append(f"{path}: missing canonical")
+    if path not in {ROOT_DIR / "privacy.html", ROOT_DIR / "support.html"} and not parser.og_title_seen:
+        errors.append(f"{path}: missing og:title")
 
 
 def validate_sitemap(expected_urls: set[str], errors: list[str]) -> None:
@@ -176,9 +175,10 @@ def main(argv: list[str] | None = None) -> int:
         for slug in sorted(category_slugs - expected_category_slugs):
             errors.append(f"unexpected category page apps/{slug}/index.html (not in apps manifest)")
 
-    pages = [ROOT_DIR / "index.html", ROOT_DIR / "en" / "index.html", APPS_DIR / "index.html"] + detail_pages + category_pages + locale_pages
+    guide_pages = sorted((ROOT_DIR / "guides").glob("**/index.html"))
+    pages = [ROOT_DIR / "index.html", ROOT_DIR / "en" / "index.html", APPS_DIR / "index.html", ROOT_DIR / "privacy.html", ROOT_DIR / "support.html"] + detail_pages + category_pages + locale_pages + guide_pages
     expected_sitemap_urls = {SITE_ORIGIN + "/", SITE_ORIGIN + "/en/", SITE_ORIGIN + "/apps/"}
-    for path in detail_pages + category_pages + locale_pages:
+    for path in detail_pages + category_pages + locale_pages + guide_pages:
         rel = path.parent.relative_to(ROOT_DIR).as_posix()
         expected_sitemap_urls.add(f"{SITE_ORIGIN}/{rel}/")
 
@@ -200,7 +200,7 @@ def main(argv: list[str] | None = None) -> int:
 
     print(
         f"validated {len(detail_pages)} detail pages, {len(category_pages)} category pages, "
-        f"and {len(locale_pages)} locale pages"
+        f"{len(locale_pages)} locale pages, {len(guide_pages)} guide pages, and home/privacy/support pages"
     )
     return 0
 

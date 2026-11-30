@@ -55,6 +55,28 @@ macOS / Linux:
 python3 scripts/update_apps_page.py
 ```
 
+Normal runs fetch all storefronts online. A failed lookup stops before any page
+generation; it never silently substitutes an old cache. After changing the
+generator, run this online command and `python3 scripts/validate_apps_pages.py`.
+Keep all five `data/app-store-lookup-cache*.json` snapshots with the resulting
+pages, including the home pages, so Chinese and Korean pages remain reproducible.
+
+Push/PR CI uses `python3 scripts/update_apps_page.py --strict --offline` to read
+those committed snapshots without contacting Apple. Missing or invalid caches
+fail the build. It checks the complete diff (including sitemap dates) and new
+untracked files; it does not hide generated content differences. Use offline
+mode for CI/reproducibility checks, not to refresh production pages from old data.
+Existing sitemap dates stay unchanged when page content is unchanged.
+
+Home description meta elements use `data-home-count-template` with `{count}`;
+the generator fills both descriptions and the visible `HOME_COUNT` from the same
+app list. `page_title` in an app override or locale can add App Store subtitle
+words to the title without changing its display name.
+
+Guide indexes are `/guides/` (Japanese) and `/guides/en/` (English). Existing
+articles retain `/guides/<topic>/` and `/guides/<topic>/ja/`. Both indexes and
+articles are included in the sitemap by the guide-directory scan.
+
 ## Localization
 
 English is the canonical language. Japanese pages are generated from

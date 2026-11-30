@@ -2,7 +2,8 @@
 """手書き overrides が App Store の現状とずれていないかを検知する。
 
 data/overrides-reviewed.json に「最後に人が内容を確認した時点」の
-version / 言語数 / 価格を持ち、Lookup キャッシュと食い違うアプリを列挙する。
+version / 言語数 / 価格 / 名前を持ち、Lookup キャッシュと食い違うアプリを列挙する。
+overrides とトップ注目カードの名前も en / JP の trackName と直接照合する。
 
   python3 scripts/check_overrides_drift.py            # 一覧(ずれがあれば exit 1)
   python3 scripts/check_overrides_drift.py --markdown # Issue 用の本文
@@ -19,6 +20,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "data" / "app-store-lookup-cache.json"
+CACHE_JP = ROOT / "data" / "app-store-lookup-cache-jp.json"
+HOME_FEATURED = ROOT / "data" / "home-featured.json"
 OVERRIDES = ROOT / "data" / "app-details-overrides.json"
 REVIEWED = ROOT / "data" / "overrides-reviewed.json"
 
@@ -32,6 +35,7 @@ def snapshot(app: dict) -> dict:
         "version": app.get("version", ""),
         "languages": len(app.get("languageCodesISO2A") or []),
         "price": app.get("formattedPrice", ""),
+        "trackName": app.get("trackName", ""),
     }
 
 
@@ -45,7 +49,24 @@ def slug_by_id(apps: dict[str, dict]) -> dict[str, str]:
     return {k: o.get("slug", k) for k, o in overrides.items() if isinstance(o, dict) and k in apps}
 
 
+def name_drift(app: dict, jp_app: dict, override: dict, featured: dict) -> list[str]:
+    reasons = []
+    for locale, listing, copy, home in (
+        ("en", app, override, featured.get("en", {})),
+        ("ja", jp_app, override.get("locales", {}).get("ja", {}), featured),
+    ):
+        current = listing.get("trackName")
+        for source, value in (("overrides", copy.get("name")), ("home-featured", home.get("name"))):
+            # A short brand name inside the store name is fine (cards stay short).
+            if value and current and value not in current:
+                reasons.append(f"名前 {source}/{locale}: {value} → {current}")
+    return reasons
+
+
 def drift(apps: dict[str, dict], reviewed: dict) -> list[dict]:
+    overrides = load(OVERRIDES)
+    jp_apps = {str(a.get("trackId")): a for a in load(CACHE_JP).get("results", [])}
+    featured = {a["bundleId"]: a for a in load(HOME_FEATURED) or []}
     rows = []
     for track_id, app in apps.items():
         now = snapshot(app)
@@ -60,6 +81,10 @@ def drift(apps: dict[str, dict], reviewed: dict) -> list[dict]:
                 reasons.append(f"言語数 {before.get('languages')} → {now['languages']}")
             if now["price"] != before.get("price"):
                 reasons.append(f"価格 {before.get('price')} → {now['price']}")
+            if "trackName" in before and now["trackName"] != before["trackName"]:
+                reasons.append(f"名前 App Store/en: {before['trackName']} → {now['trackName']}")
+        override = overrides.get(track_id) or overrides.get(app.get("bundleId")) or {}
+        reasons.extend(name_drift(app, jp_apps.get(track_id, {}), override, featured.get(app.get("bundleId"), {})))
         if reasons:
             rows.append({"id": track_id, "name": app["trackName"], "reasons": reasons, "notes": app.get("releaseNotes", "")})
     return rows
@@ -97,7 +122,7 @@ def main() -> int:
         return 0
     if args.markdown:
         print("手書きの `data/app-details-overrides.json` が App Store の現状とずれている可能性があります。")
-        print("説明・機能・FAQ・言語・価格の記述を確認し、直したら `python3 scripts/check_overrides_drift.py --mark <slug>` で確認済みにしてください。\n")
+        print("名前・説明・機能・FAQ・言語・価格の記述を確認し、直したら `python3 scripts/check_overrides_drift.py --mark <slug>` で確認済みにしてください。名前の不一致は overrides / home-featured 自体の修正が必要です。\n")
         for r in rows:
             print(f"- **{r['name']}** (`{slugs.get(r['id'], r['id'])}`): " + " / ".join(r["reasons"]))
             first = (r["notes"] or "").strip().splitlines()[:3]
