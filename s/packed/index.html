@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src 'none'; font-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="robots" content="noindex">
+  <title>Packed</title>
+  <style>
+    /* Packed design-language v2 tokens, mirrored for this standalone document. */
+    :root { color-scheme: light dark; --canvas:#f6f4f1; --card:#fff; --ink:#1f1f24;
+      --secondary:#4f525c; --border:#00000014; --accent:#1f54c7; --success:#1c733d;
+      --success-soft:#e3f2e6; --space:20px; --gap:12px; --radius:20px; }
+    @media (prefers-color-scheme:dark) {
+      :root { --canvas:#1c1b1a; --card:#2a2928; --ink:#f2f0eb; --secondary:#b8b5b0;
+        --border:#ffffff1a; --accent:#8aa8f2; --success:#61b880; --success-soft:#263d2e; }
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:var(--space); background:var(--canvas); color:var(--ink);
+      font:1rem/1.5 system-ui,sans-serif; overflow-wrap:anywhere; }
+    main { max-width:740px; margin:auto; }
+    #paper { display:flow-root; }
+    h1 { font-size:2rem; line-height:1.2; margin:0 0 var(--space); white-space:pre-wrap; }
+    p { white-space:pre-wrap; }
+    ul { padding:0; list-style:none; }
+    li { margin-bottom:var(--gap); background:var(--card); border:1px solid var(--border);
+      border-radius:var(--radius); border-left:6px solid var(--border); }
+    li:has(input:checked) { border-left-color:var(--success); background:var(--success-soft); }
+    label { display:flex; gap:var(--gap); align-items:flex-start; min-height:44px; padding:18px; cursor:pointer; }
+    input { width:22px; height:22px; flex-shrink:0; accent-color:var(--success); }
+    .item-text { white-space:pre-wrap; }
+    .item-note { display:block; color:var(--secondary); font-size:.875rem; }
+    .notice { color:var(--secondary); font-size:.875rem; }
+    .notice a { color:inherit; }
+    button, summary { min-height:44px; padding:var(--gap); cursor:pointer; }
+    button { border:1px solid var(--border); border-radius:12px; background:var(--card); color:var(--accent); font:inherit; }
+    :focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+    pre { white-space:pre-wrap; font:inherit; }
+    [hidden] { display:none !important; }
+    @page { size:A4; margin:12mm; }
+    @media print {
+      :root { color-scheme:light; --ink:#000; --secondary:#333; --card:#fff; --border:#aaa; }
+      body { padding:0; background:white; font-size:11pt; }
+      main { max-width:none; }
+      .screen-only { display:none !important; }
+      #sheet { width:186mm; height:271mm; overflow:hidden; }
+      #paper { width:186mm; transform-origin:top left; }
+      h1 { font-size:20pt; }
+      li { break-inside:avoid; border-radius:0; margin-bottom:4px; }
+      label { padding:5px; min-height:0; }
+      input { width:14px; height:14px; }
+      .item-note { font-size:9pt; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p id="error" role="alert" hidden></p>
+    <div id="content" hidden>
+      <div id="sheet"><article id="paper">
+        <h1 id="title"></h1>
+        <p id="date" hidden></p>
+        <p id="note" hidden></p>
+        <ul id="items"></ul>
+      </article></div>
+      <p id="privacy" class="notice screen-only"></p>
+      <p id="storage" class="notice screen-only" role="status"></p>
+      <button id="print" class="screen-only" type="button"></button>
+      <details class="screen-only"><summary id="text-label"></summary><pre id="plain-text"></pre></details>
+      <p class="notice screen-only"><a id="made-with" href="https://apps.apple.com/app/id6762812333"></a></p>
+    </div>
+  </main>
+  <script>
+    'use strict';
+    // Show the trip date the way people write it (12月20日(日) / Sun, Dec 20); fall back to the raw value.
+    function displayDate(raw, language) {
+      try {
+        const [y, m, d] = raw.split('-').map(Number);
+        return new Intl.DateTimeFormat(language === 'ja' ? 'ja-JP' : 'en-US',
+          { month:'short', day:'numeric', weekday:'short', timeZone:'UTC' }).format(new Date(Date.UTC(y, m - 1, d)));
+      } catch { return raw; }
+    }
+    const PackedShareV1 = (() => {
+      const base = 'https://zec-inc.jp/s/packed/';
+      const maximumJSONBytes = 65536;
+      const copy = {
+        en: { list:'Packing list: ', date:'Date: ', note:'Note: ', print:'Print', text:'Text version',
+          madeWith:'Made with Packed — packing list app for iPhone',
+          privacy:'Checks are saved only in this browser. They are not sent back to the sender.',
+          storage:'This browser cannot save checks. They will be lost when you close this page.',
+          error:'This link cannot be opened. Ask the sender to send the list as text, or try a newer browser.' },
+        ja: { list:'持ち物リスト：', date:'日付：', note:'メモ：', print:'印刷', text:'文章で見る',
+          madeWith:'Packed(iPhone の持ち物リストアプリ)で作ったリストです',
+          privacy:'チェックはこのブラウザの中だけに保存され、送り主には戻りません。',
+          storage:'このブラウザではチェックを保存できません。ページを閉じると消えます。',
+          error:'このリンクを開けません。送り主に文章での共有を頼むか、新しいブラウザで開いてください。' }
+      };
+
+      function validate(value) {
+        const object = value && typeof value === 'object' && !Array.isArray(value);
+        if (!object || typeof value.title !== 'string' || typeof value.note !== 'string'
+            || !['en', 'ja'].includes(value.language) || !Array.isArray(value.items)
+            || (value.date !== undefined && (typeof value.date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value.date)))) {
+          throw new Error('Invalid v1 payload');
+        }
+        for (const item of value.items) {
+          if (!item || typeof item.name !== 'string' || typeof item.note !== 'string'
+              || !Number.isInteger(item.quantity) || item.quantity < 1 || item.quantity > 20) {
+            throw new Error('Invalid v1 item');
+          }
+        }
+        return value;
+      }
+
+      async function decode(fragment) {
+        if (base.length + fragment.length > 4096 || !/^#v1\.[A-Za-z0-9_-]+$/.test(fragment)) {
+          throw new Error('Invalid v1 fragment');
+        }
+        const encoded = fragment.slice(4).replace(/-/g, '+').replace(/_/g, '/');
+        const binary = atob(encoded + '='.repeat((4 - encoded.length % 4) % 4));
+        const bytes = Uint8Array.from(binary, character => character.charCodeAt(0));
+        const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate'));
+        const reader = stream.getReader();
+        const chunks = [];
+        let length = 0;
+        try {
+          while (true) {
+            const result = await reader.read();
+            if (result.done) break;
+            length += result.value.length;
+            if (length > maximumJSONBytes) throw new Error('Payload too large');
+            chunks.push(result.value);
+          }
+        } finally {
+          await reader.cancel();
+        }
+        const json = new Uint8Array(length);
+        let offset = 0;
+        for (const chunk of chunks) { json.set(chunk, offset); offset += chunk.length; }
+        return validate(JSON.parse(new TextDecoder('utf-8', { fatal:true }).decode(json)));
+      }
+
+      function text(value) {
+        const strings = copy[value.language];
+        const lines = [strings.list + value.title];
+        if (value.date !== undefined) lines.push(strings.date + value.date);
+        for (const item of value.items) {
+          lines.push('☐ ' + item.name + (item.quantity > 1 ? ' ×' + item.quantity : ''));
+          if (item.note) lines.push('  ' + item.note);
+        }
+        if (value.note) lines.push(strings.note + value.note);
+        return lines.join('\n');
+      }
+      return { decode, text, copy };
+    })();
+
+    if (typeof document !== 'undefined') {
+      const element = id => document.getElementById(id);
+      let generation = 0;
+      async function showList() {
+        const current = ++generation;
+        const fragment = location.hash;
+        const fallbackLanguage = navigator.language.startsWith('ja') ? 'ja' : 'en';
+        element('content').hidden = true;
+        element('error').hidden = true;
+        element('items').replaceChildren();
+        element('storage').textContent = '';
+        try {
+          const value = await PackedShareV1.decode(fragment);
+          let storageKey;
+          let checked = [];
+          let storageAvailable = true;
+          try {
+            const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(fragment));
+            storageKey = 'packed.checks.v1.' + Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2, '0')).join('');
+            const stored = JSON.parse(localStorage.getItem(storageKey) || '[]');
+            if (Array.isArray(stored)) checked = stored.filter(index => Number.isInteger(index) && index >= 0 && index < value.items.length);
+            localStorage.setItem(storageKey, JSON.stringify(checked));
+          } catch { storageAvailable = false; }
+          if (current !== generation) return;
+          const strings = PackedShareV1.copy[value.language];
+          document.documentElement.lang = value.language;
+          element('title').textContent = value.title;
+          element('date').textContent = value.date ? strings.date + displayDate(value.date, value.language) : '';
+          element('date').hidden = !value.date;
+          element('note').textContent = value.note ? strings.note + value.note : '';
+          element('note').hidden = !value.note;
+          element('privacy').textContent = strings.privacy;
+          element('made-with').textContent = strings.madeWith;
+          element('storage').textContent = storageAvailable ? '' : strings.storage;
+          element('print').textContent = strings.print;
+          element('text-label').textContent = strings.text;
+          element('plain-text').textContent = PackedShareV1.text(value);
+          value.items.forEach((item, index) => {
+            const row = document.createElement('li');
+            const label = document.createElement('label');
+            const checkbox = document.createElement('input');
+            checkbox.type = 'checkbox';
+            checkbox.checked = checked.includes(index);
+            const name = document.createElement('span');
+            name.className = 'item-text';
+            name.textContent = item.name + (item.quantity > 1 ? ' ×' + item.quantity : '');
+            if (item.note) {
+              const note = document.createElement('span');
+              note.className = 'item-note';
+              note.textContent = item.note;
+              name.append(note);
+            }
+            checkbox.addEventListener('change', () => {
+              checked = checked.filter(previous => previous !== index);
+              if (checkbox.checked) checked.push(index);
+              try {
+                if (!storageKey) throw new Error('Storage unavailable');
+                localStorage.setItem(storageKey, JSON.stringify(checked));
+              } catch { element('storage').textContent = strings.storage; }
+            });
+            label.append(checkbox, name);
+            row.append(label);
+            element('items').append(row);
+          });
+          element('content').hidden = false;
+        } catch {
+          if (current !== generation) return;
+          document.documentElement.lang = fallbackLanguage;
+          element('error').textContent = PackedShareV1.copy[fallbackLanguage].error;
+          element('error').hidden = false;
+        }
+      }
+      element('print').addEventListener('click', () => window.print());
+      window.addEventListener('beforeprint', () => {
+        const paper = element('paper');
+        paper.style.width = '186mm';
+        paper.style.transform = 'none';
+        const scale = Math.min(1, (271 * 96 / 25.4) / Math.max(1, paper.scrollHeight));
+        paper.style.transform = `scale(${scale})`;
+      });
+      window.addEventListener('afterprint', () => {
+        element('paper').style.width = '';
+        element('paper').style.transform = '';
+      });
+      window.addEventListener('hashchange', showList);
+      showList();
+    }
+  </script>
+</body>
+</html>
