@@ -72,6 +72,14 @@ Home description meta elements use `data-home-count-template` with `{count}`;
 the generator fills both descriptions and the visible `HOME_COUNT` from the same
 app list. `page_title` in an app override or locale can add App Store subtitle
 words to the title without changing its display name.
+Titles are locale-specific; an English `page_title` is not inherited by translated pages.
+App list and category detail links include the app name and its short description.
+App Store genres are mapped to supported `applicationCategory` values; unknown genres
+omit this optional field. App JSON-LD does not include an Organization publisher.
+
+`guide_url` and `guide_title` add a guide link in the detail hero and a card directly
+below the FAQ. Set both fields in the app's English override or the corresponding
+locale block; pages without a guide in their own language do not show the card.
 
 Guide indexes are `/guides/` (Japanese) and `/guides/en/` (English). Existing
 articles retain `/guides/<topic>/` and `/guides/<topic>/ja/`. Both indexes and

@@ -16,6 +16,49 @@ from validate_apps_pages import PageParser
 
 
 class SeoGenerationTests(unittest.TestCase):
+    def test_application_categories_and_no_organization(self):
+        content = {'name': 'Test', 'meta_description': 'Description', 'faq': []}
+        for genre, expected in [('Utilities', 'UtilitiesApplication'), ('Education', 'EducationalApplication'),
+                                ('Photo & Video', 'MultimediaApplication'), ('Health & Fitness', 'HealthApplication'),
+                                ('Productivity', 'UtilitiesApplication'), ('Games', 'GameApplication'),
+                                ('Future Genre', None), ('', None)]:
+            with self.subTest(genre=genre):
+                app = {'slug': 'test', 'primaryGenreName': genre}
+                data = gen.json_ld(app, content, 'en')
+                node = json.loads(data)['@graph'][0]
+                self.assertEqual(node.get('applicationCategory'), expected)
+                self.assertNotIn('Organization', data)
+                self.assertNotIn('publisher', node)
+
+    def test_guide_card_follows_faq_and_never_inherits_english(self):
+        app = {'trackId': '1', 'slug': 'test', 'trackName': 'Test'}
+        overrides = {'1': {'guide_url': '/guides/test/', 'guide_title': 'Guide & tips',
+                           'page_title': 'Test - Measure feet',
+                           'locales': {'ja': {'name': 'テスト'}}}}
+        page = gen.render_detail_page(app, overrides, gen.BuildContext())
+        self.assertRegex(page, r'</details>\s*</section>\s*<section class="block info-card app-guide"')
+        self.assertIn('id="guide-heading"><a href="/guides/test/">Guide &amp; tips</a>', page)
+        ja = gen.render_detail_page(app, overrides, gen.BuildContext(), 'ja')
+        self.assertNotIn('app-guide', ja)
+        self.assertNotIn('/guides/test/', ja)
+        self.assertIn('<title>テスト | ZEC Apps</title>', ja)
+        overrides['1']['locales']['ja'].update(guide_url='/guides/test/ja/', guide_title='使い方')
+        ja = gen.render_detail_page(app, overrides, gen.BuildContext(), 'ja')
+        self.assertIn('id="guide-heading"><a href="/guides/test/ja/">使い方</a>', ja)
+        self.assertNotIn('app-guide', gen.render_detail_page(app, {}, gen.BuildContext()))
+
+    def test_detail_links_include_localized_name_and_purpose(self):
+        app = {'trackId': '1', 'slug': 'test', 'trackName': 'Test & App',
+               'l10n': {'ko': {'trackName': '테스트', 'description': '사진과 스크린샷에서 글자를 복사합니다.'}}}
+        overrides = {'1': {'short_description': 'Copy text from photos.',
+                           'locales': {'ja': {'name': 'テスト', 'short_description': '写真の文字をコピー。'}}}}
+        for page in [gen.render_cards([app], overrides), gen.render_app_mini_card(app, overrides)]:
+            self.assertRegex(page, r'class="app-link primary"[^>]*>Test &amp; App — Copy text from photos\.</a>')
+        ja = gen.render_app_mini_card(app, overrides, 'ja')
+        self.assertRegex(ja, r'class="app-link primary"[^>]*>テスト — 写真の文字をコピー。</a>')
+        ko = gen.render_app_mini_card(app, overrides, 'ko')
+        self.assertRegex(ko, r'class="app-link primary"[^>]*>테스트 — 사진과 스크린샷에서 글자를 복사합니다\.</a>')
+
     def test_online_failure_never_uses_old_cache(self):
         with tempfile.TemporaryDirectory() as directory:
             cache = Path(directory) / 'cache.json'

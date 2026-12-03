@@ -1263,6 +1263,37 @@ def list_icon_url(app: dict[str, Any]) -> str:
     return re.sub(r"/\d+x\d+bb\.[a-z]+$", "/128x128bb.jpg", icon_url(app))
 
 
+# App Store genres mapped to Google's supported SoftwareApplication categories:
+# https://developers.google.com/search/docs/appearance/structured-data/software-app
+# Unknown genres omit this optional property rather than inventing a category.
+APPLICATION_CATEGORIES = {
+    "Books": "ReferenceApplication",
+    "Business": "BusinessApplication",
+    "Developer Tools": "DeveloperApplication",
+    "Education": "EducationalApplication",
+    "Entertainment": "EntertainmentApplication",
+    "Finance": "FinanceApplication",
+    "Food & Drink": "LifestyleApplication",
+    "Games": "GameApplication",
+    "Graphics & Design": "DesignApplication",
+    "Health & Fitness": "HealthApplication",
+    "Lifestyle": "LifestyleApplication",
+    "Medical": "HealthApplication",
+    "Music": "MultimediaApplication",
+    "Navigation": "TravelApplication",
+    "News": "ReferenceApplication",
+    "Photo & Video": "MultimediaApplication",
+    "Productivity": "UtilitiesApplication",
+    "Reference": "ReferenceApplication",
+    "Shopping": "ShoppingApplication",
+    "Social Networking": "SocialNetworkingApplication",
+    "Sports": "SportsApplication",
+    "Travel": "TravelApplication",
+    "Utilities": "UtilitiesApplication",
+    "Weather": "UtilitiesApplication",
+}
+
+
 def json_ld(app: dict[str, Any], content: dict[str, Any], locale: str, crumbs: list[tuple[str, str]] | None = None) -> str:
     offer_price = "0" if price_text(app).lower() == "free" else app.get("price", "")
     if locale == "ja" and app.get("priceJa") is not None:
@@ -1272,7 +1303,6 @@ def json_ld(app: dict[str, Any], content: dict[str, Any], locale: str, crumbs: l
         "name": content["name"],
         "description": content["meta_description"],
         "operatingSystem": "iOS",
-        "applicationCategory": app.get("primaryGenreName") or "MobileApplication",
         "offers": {
             "@type": "Offer",
             "price": str(offer_price) if offer_price is not None else "",
@@ -1282,12 +1312,10 @@ def json_ld(app: dict[str, Any], content: dict[str, Any], locale: str, crumbs: l
         "url": page_url(app, locale),
         "inLanguage": HTML_LANG.get(locale, locale),
         "downloadUrl": app_store_url(app, locale),
-        "publisher": {
-            "@type": "Organization",
-            "name": DEVELOPER_NAME,
-            "url": SITE_ORIGIN,
-        },
     }
+    category = APPLICATION_CATEGORIES.get(app.get("primaryGenreName"))
+    if category:
+        app_node["applicationCategory"] = category
     if icon_url(app):
         app_node["image"] = icon_url(app)
     if app.get("version"):
@@ -1457,6 +1485,12 @@ def render_shell(
 """
 
 
+def detail_link_label(app: dict[str, Any], overrides: dict[str, Any], locale: str = DEFAULT_LOCALE) -> str:
+    name = display_name(app, overrides, locale)
+    purpose = light_short_description(app, locale) if locale in LIGHT_LOCALES else short_description(app, overrides, locale)
+    return f"{name} — {purpose}"
+
+
 def render_cards(apps: list[dict[str, Any]], overrides: dict[str, Any]) -> str:
     lines = [START_MARKER]
     for app in apps:
@@ -1480,7 +1514,7 @@ def render_cards(apps: list[dict[str, Any]], overrides: dict[str, Any]) -> str:
                 "            </div>",
                 "          </div>",
                 '          <div class="app-actions">',
-                f'            <a class="app-link primary" href="{detail_url}">Details</a>',
+                f'            <a class="app-link primary" href="{detail_url}">{html.escape(detail_link_label(app, overrides))}</a>',
                 f'            <a class="app-link" href="{url}">App Store →</a>',
                 "          </div>",
                 "        </article>",
@@ -1718,15 +1752,20 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
     # 英語(基本)は overrides 直下、ほかの言語は locales[locale] にあるときだけ出す(英語のガイドを他言語ページに混ぜない)。
     _base = app_override_for(app, overrides)
     _guide = _base if locale == "en" else ((_base.get("locales") or {}).get(locale) or {})
+    guide_card = ''
     if _guide.get('guide_url') and _guide.get('guide_title'):
         site_button += (
             f'<a class="button" href="{html.escape(str(_guide["guide_url"]), quote=True)}">'
             f'{html.escape(str(_guide["guide_title"]))}</a>\n          '
         )
+        guide_card = f'''    <section class="block info-card app-guide" aria-labelledby="guide-heading">
+      <h2 id="guide-heading"><a href="{html.escape(str(_guide['guide_url']), quote=True)}">{html.escape(str(_guide['guide_title']))}</a></h2>
+    </section>
+'''
     locales = app_locales(app, overrides)
     alternates = hreflang_alternates(locales, lambda loc: page_url(app, loc))
     lang_links = language_links(locales, locale, lambda loc: page_href(app, loc))
-    title = f"{override_string(localized_override(app, overrides, locale).get('page_title'), content['name'])} | ZEC Apps"
+    title = f"{override_string(_guide.get('page_title'), content['name'])} | ZEC Apps"
     canonical = page_url(app, locale)
     img = icon_url(app)
     screenshot_alt = str(strings["screenshot_alt"]).format(name=content["name"])
@@ -1816,7 +1855,7 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
       <h2>{html.escape(str(strings['faq']))}</h2>
 {faq_html}
     </section>
-{render_related(app, overrides, locale, categories)}
+{guide_card}{render_related(app, overrides, locale, categories)}
     <section class="cta">
       <h2>{html.escape(str(strings['app_store']))}</h2>
       <a class="button primary big" href="{store}">{html.escape(open_label)}</a>
@@ -1929,7 +1968,7 @@ def render_app_mini_card(app: dict[str, Any], overrides: dict[str, Any], locale:
           <h2><a href="{detail_href}">{html.escape(localized_name)}</a></h2>
           <p>{html.escape(light_short_description(app, locale) if locale in LIGHT_LOCALES else short_description(app, overrides, locale))}</p>
           <div class="app-actions">
-            <a class="app-link primary" href="{detail_href}">{html.escape(str(strings['details']))}</a>
+            <a class="app-link primary" href="{detail_href}">{html.escape(detail_link_label(app, overrides, link_locale))}</a>
             <a class="app-link" href="{html.escape(app_store_url(app, locale), quote=True)}">{html.escape(str(strings['app_store_link']))}</a>
           </div>
         </article>"""

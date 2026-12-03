@@ -70,15 +70,13 @@ class AppPageTests(unittest.TestCase):
         self.assertEqual(self.ctx.warnings, [])
 
     def test_no_new_fields_preserves_legacy_html(self):
-        # Hashes were generated from the pre-change renderer using these same fixtures.
+        # Legacy layout snapshots updated for ST-H4 category/publisher corrections.
         overrides = legacy_overrides()
         expected = load_fixture('app-detail-legacy-sha256.json')
         for app in self.apps:
             for locale in gen.app_locales(app, overrides):
                 page = gen.render_detail_page(app, overrides, self.ctx, locale)
-                # Preserve the legacy contract except for the intentional JP currency correction.
-                legacy_page = page.replace('"priceCurrency": "JPY"', '"priceCurrency": "USD"')
-                self.assertEqual(hashlib.sha256(legacy_page.encode()).hexdigest(), expected[app['slug'] + '/' + locale])
+                self.assertEqual(hashlib.sha256(page.encode()).hexdigest(), expected[app['slug'] + '/' + locale])
                 self.assertNotIn('id="why-heading"', page)
                 self.assertNotIn('class="comparison-table"', page)
                 self.assertNotIn('id="suitability-heading"', page)

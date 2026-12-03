@@ -5099,6 +5099,7 @@
   },
   "6789844290": {
     "slug": "foot-size-check",
+    "page_title": "Foot Size Check - Measure Feet & Track Growth",
     "guide_url": "/guides/child-foot-size/",
     "guide_title": "How to measure your child's foot size",
     "short_description": "Measure kids' feet with just a sheet of Letter or A4 paper and a photo. Get foot length, width, a suggested shoe size, true-size foot outlines, and a growth record.",
@@ -5447,6 +5448,7 @@
     "locales": {
       "ja": {
         "name": "ごはんスナップ",
+        "page_title": "ごはんスナップ - 写真で続ける食事記録・食事日記",
         "short_description": "写真で残す食事記録アプリ。写真を撮るだけで、カレンダーが自分のごはんで埋まっていきます。メニューやカロリーメモは、入れたいときだけ。",
         "meta_description": "ごはんスナップは、食べたものを写真で残すiPhoneの食事記録アプリ。写真を撮るだけでカレンダーに積み上がり、メニューやカロリーメモは入れたいときだけ。広告・アカウントなし。",
         "overview": [
