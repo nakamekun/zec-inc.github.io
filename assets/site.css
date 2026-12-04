@@ -168,9 +168,18 @@ summary{cursor:pointer;font-weight:700}
 .show-card h3{font-family:var(--body);font-weight:700;font-size:16px;line-height:1.4;margin:0}
 .show-card p{color:var(--muted);font-size:14px;line-height:1.7;margin:0}
 
-/* 会社サイトは明るい背景だけ・PC で読みやすい文字(2026-12-04)。
-   本文は少し太く字間を空け、PC では本文17px/記事18px、小さい文字を1〜2px底上げ。 */
-body{font-weight:500;letter-spacing:.02em}
+/* ============================================================
+   読みやすさ(2026-12-04)
+   根拠: apps/docs/strategy/hp-reading-layout-2026-12.md(zec-dev)
+   - 本文 17px(PC 18px)・行間 1.8・1行 約40字(ガイド記事, JLReq/WCAG 1.4.8/デジタル庁)
+   - 段落間 1.5em・h2 の前 56px/後 18px(上は下の1.5倍以上, USWDS)・h3 の前 36px
+   - リンクは色+下線(下線は少し下げる)、強調はマーカー線
+   - 暗い表示はヘッダーのボタンで選んだときだけ(既定は明るい)
+   ============================================================ */
+body{font-weight:500;letter-spacing:.02em;line-height:1.8}
+p{margin:0 0 1em}
+a{text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
 @media (min-width:900px){
   body{font-size:17px}
   .prose p{font-size:18px}
@@ -181,15 +190,74 @@ body{font-weight:500;letter-spacing:.02em}
   .crumbs ol,.chip,.related-card p,footer.site-foot .site-in,.app-card .app-link,.app-mini-card .app-link{font-size:14px}
   .app-card h2,.app-mini-card h2,.app-mini-card h3,.show-card h3{font-size:18px}
   .eyebrow{font-size:13px}
+  h2,.block>h2,.cta>h2{font-size:24px}
+  .block>h2::before{height:24px}
 }
-/* ガイド記事(出典リストのあるページ)は1行を約45字に絞る(2026-12-04) */
-main.detail:has(ul.sources){max-width:46em}
-/* 暗い表示はヘッダーのボタンで選んだときだけ(2026-12-04) */
+
+/* ---- アプリ詳細(generator が出す apps/*) ---- */
+.prose p{margin:0 0 1.2em}
+.prose p:last-child{margin-bottom:0}
+.block>h2{margin-bottom:18px}
+.info-card p{margin:0 0 1em}
+.info-card p:last-child{margin-bottom:0}
+.chip-link{background:var(--surface);border:1px solid var(--line)}
+.chip-link a:hover{text-decoration:underline}
+.feature-grid li,.audience-grid li{line-height:1.75}
+
+/* ---- ガイド記事(guides/**, <main class="detail guide">) ---- */
+main.guide{max-width:41em}
+main.guide .crumbs ol{margin:0 0 14px;padding:0}
+main.guide .crumbs a{color:var(--muted);text-decoration:none}
+main.guide .crumbs a:hover{color:var(--accent);text-decoration:underline}
+main.guide h1{margin-bottom:18px}
+main.guide section:first-of-type p{font-size:1.06em;line-height:1.85}
+main.guide p{margin:0 0 1.5em}
+main.guide h2{font-size:23px;line-height:1.45;margin:56px 0 18px}
+main.guide section:first-of-type h2{margin-top:36px}
+main.guide h3{font-family:var(--body);font-weight:700;font-size:19px;line-height:1.5;margin:36px 0 12px}
+main.guide h2+h3{margin-top:8px}
+main.guide ul,main.guide ol{margin:0 0 1.5em;padding-left:1.6em}
+main.guide li{margin:.45em 0}
+main.guide li::marker{color:var(--muted)}
+main.guide ol>li::marker{font-weight:700;color:var(--accent)}
+main.guide strong{font-weight:700;background:linear-gradient(transparent 58%,var(--accent-soft) 58%);padding-inline:1px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+main.guide section a:not(.button){color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+main.guide section a:not(.button):hover{text-decoration-thickness:2px}
+main.guide p.note{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:14px 18px;font-size:.95em;line-height:1.8}
+main.guide p.note strong{background:none;color:var(--accent)}
+main.guide p.meta{font-size:.88em;line-height:1.7;margin-top:-.6em}
+main.guide p.note+p.meta{margin-top:-.4em}
+main.guide ul.sources{font-size:.92em;color:var(--muted)}
+main.guide ul.sources li{margin:.6em 0}
+main.guide ul.sources+p.note{font-size:.9em;color:var(--muted);border-left-color:var(--line)}
+main.guide .button.primary{min-height:48px;padding:0 24px;font-size:16px;margin-top:.2em}
+/* アプリ紹介(App Store ボタンのある節)はカードにして本文と分ける */
+main.guide section:has(> p > a.button.primary){background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px 28px 26px;margin:48px 0 8px}
+main.guide section:has(> p > a.button.primary) h2{margin-top:0}
+main.guide section:has(> p > a.button.primary) p:last-child{margin-bottom:0}
+@media (min-width:900px){
+  main.guide{font-size:18px}
+  main.guide h2{font-size:28px}
+  main.guide h3{font-size:20px}
+  main.guide h2+h3{margin-top:10px}
+}
+@media (max-width:640px){
+  main.guide h2{font-size:22px;margin-top:44px}
+  main.guide h3{font-size:18px;margin-top:30px}
+  main.guide section:has(> p > a.button.primary){padding:20px 18px 22px;margin-top:36px}
+  main.guide p.note{padding:12px 14px}
+}
+
+/* ---- ガイド一覧 ---- */
+main:has(> article.section) .section{padding:22px 26px}
+main:has(> article.section) .section h2{font-size:19px;margin-bottom:8px}
+main:has(> article.section) .section h2 a{color:var(--text);text-decoration:none}
+main:has(> article.section) .section h2 a:hover{color:var(--accent);text-decoration:underline}
+main:has(> article.section) .section p{margin:0;color:var(--muted);font-size:16px;line-height:1.75}
+
+/* ---- 暗い表示はヘッダーのボタンで選んだときだけ ---- */
 :root[data-theme="dark"]{
   color-scheme:dark; --bg:#12151B; --surface:#1B1F28; --soft:#161A22; --text:#ECEEF2; --muted:#A3AAB6; --line:#2C323D;
   --accent:#7C97FF; --accent-soft:#232C48; --on-accent:#0E1220;}
-.theme-toggle{min-width:36px;min-height:36px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);font-size:16px;line-height:1;cursor:pointer;padding:0 10px}
-/* ガイド記事: 段落の区切りに余白、強調はマーカー線 */
-main.detail:has(ul.sources) h2{margin-top:40px}
-main.detail:has(ul.sources) h2:first-of-type{margin-top:28px}
-main.detail:has(ul.sources) strong{background:linear-gradient(transparent 62%,var(--accent-soft) 62%);padding-inline:1px}
+.theme-toggle{min-width:34px;min-height:34px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);font-size:15px;line-height:1;cursor:pointer;padding:0 9px}
+.theme-toggle:hover{border-color:var(--accent)}
