@@ -1910,167 +1910,195 @@
   },
   "6764601072": {
     "slug": "study-buddy-timer",
+    "page_title": "Study Buddy: Memorize & Focus - Photo Flashcards and Spaced Review",
     "guides": [
-      {"url": "/guides/study-tips/", "title": "12 study tips backed by research"},
-      {"url": "/guides/how-to-memorize/", "title": "How to memorize: recall practice and spaced review"},
-      {"url": "/guides/study-buddy-question-sets/", "title": "How to make question sets in Study Buddy"}
+      {
+        "url": "/guides/study-tips/",
+        "title": "12 study tips backed by research"
+      },
+      {
+        "url": "/guides/how-to-memorize/",
+        "title": "How to memorize: recall practice and spaced review"
+      },
+      {
+        "url": "/guides/study-buddy-question-sets/",
+        "title": "How to make question sets in Study Buddy"
+      }
     ],
-    "short_description": "A study timer with a chill buddy that grows with every minute you study and talks when you tap it. One-tap start and stop, plans, Pomodoro, widgets, and a Study Pair with no rankings.",
-    "meta_description": "Study Buddy Timer: a one-tap study timer with a buddy that grows and talks. Lock Screen, widgets, Pomodoro, plans, charts, Study Pair and free iCloud sync.",
+    "short_description": "Turn what you need to remember into your own question sets: snap a page and tap the words to hide, paste a list, or type. Swipe \"got it\" or \"not yet\" and the app picks the next review day. The one-tap study timer and a gentle buddy are still here.",
+    "meta_description": "Study Buddy: Memorize & Focus turns photos of your notes into fill-in-the-blank questions, spaces reviews, and keeps a one-tap timer with a gentle buddy.",
     "categories": [
       "productivity",
       "widgets"
     ],
     "overview": [
-      "Study Buddy Timer is a simple study timer. Tap Start when you begin, tap Stop when you are done — no session length to set up. The timer keeps running even if you close the app, and you can pause anytime. Daily study time, session counts, and totals show how your hours add up.",
-      "What makes it different is the buddy: every minute you study earns EXP and levels up a laid-back companion that chats when you tap it, and can even call you by the name you set (the name stays on your device and never appears in notifications). Taking a break never shrinks your buddy. It is deliberately a study timer first and a character second — the timer, elapsed time, and totals stay front and center, and the buddy is light motivation rather than a game.",
-      "You can time your study without opening the app: the elapsed time and your buddy appear on the Lock Screen and in the Dynamic Island, and you can start and stop from a Home Screen widget, Control Center, the Action button, an NFC tag on your desk (via Shortcuts), or a Focus. Beyond the timer there are study plans, Pomodoro, ambient sounds, a daily goal, exam countdowns, subject charts, CSV export, and free iCloud sync and backup.",
-      "With Study Pair you connect with one friend or family member through an invite link and grow one buddy together, with no rankings. Days when both of you do your part become pair days, and a partner can choose to cheer instead of study. Your partner sees only study-time totals, never your subjects, notes, or when you studied."
+      "Study Buddy: Memorize & Focus is a study app built around one question: how do you actually remember what you studied? Instead of rereading, you turn what you need to learn into your own question sets. Photograph a textbook page or your notes, tap the words you want to hide, and each blank becomes a fill-in-the-blank question. You can also paste a list of questions and answers (for example one you made in a spreadsheet or with an AI assistant) or type questions one at a time.",
+      "Then you practice recalling. Cards appear one by one next to your buddy: try to remember the answer first, tap to check, and swipe right for \"got it\" or left for \"not yet\". The app decides the next review day for each question, using a simplified version of the classic SM-2 spacing method, so the interval grows while you keep remembering and resets when you don't. Questions that are due show up together in Today's Review, across all your sets, on the home screen. Study Buddy does not write questions for you; the questions are always yours.",
+      "The study timer that Study Buddy started with is still one tap. Tap Start when you begin and Stop when you are done, with the elapsed time on the Lock Screen and in the Dynamic Island, plus Home Screen widgets, Control Center, the Action button, Pomodoro, study plans, exam countdowns, charts by subject, and free iCloud sync and backup.",
+      "Every minute you study grows a laid-back buddy that talks when you tap it. It cheers you on, never shrinks, and never scolds you for a day off or a pile of overdue reviews. With Study Pair you can see when one friend or family member is studying, with no rankings; both making and joining a pair are free."
     ],
     "target_users": [
-      "Students who want to log study hours without setting up a timer each time",
-      "Working adults studying for certifications or exams",
-      "Friends or family who want to study together, or cheer someone on, without rankings",
-      "People building a study habit who respond to small progress rewards",
-      "Anyone who finds full task managers too heavy for simple time tracking"
+      "Students who read their notes again and again but still forget them by test day",
+      "Learners of vocabulary, terms, dates, and formulas who want their own flashcards without typing everything",
+      "Working adults preparing for a certification or exam in short daily sessions",
+      "People who want a study timer with a small reward, not a game or a ranking",
+      "Friends or family who want to study at the same time, or cheer someone on, without comparing"
     ],
     "features": [
-      "One-tap Start / Stop study timer that keeps running when you close the app, with pause; one reminder if you forget to stop for 3 hours",
-      "Lock Screen and Dynamic Island display while the timer runs; start and stop from a Home Screen widget, Control Center, the Action button, an NFC tag (Shortcuts), or a Focus",
-      "A buddy that grows with every minute you study, talks when you tap it, and can call you by name — it never shrinks when you rest",
-      "Study plans (including pasting a plan made with AI, calendar events, and a Reminders list), subjects, and textbooks",
-      "Pomodoro, daily study-time goal, a one-line current goal, exam countdown with reminders, and ambient sounds that unlock as your buddy levels up",
-      "Summary card after each session, focus rating, study calendar, weekly review, weekly and monthly charts by subject, and CSV export",
-      "Free iCloud sync and backup: switch iPhones and get your sessions and buddy back with the same Apple ID",
-      "Study Pair: grow one buddy with one partner, with pair days and a cheer role; creating a pair needs Study Buddy Premium, and invited partners join for free"
+      "Photo blanks: photograph a page, tap the words to hide, and each blank becomes a question; text is recognized on your device and the photo is not uploaded or stored",
+      "Paste a list of questions and answers (one per line, from a spreadsheet or an AI chat) and check the preview before importing; or type questions one at a time",
+      "Recall practice with your buddy: see the question, remember first, tap to check, then swipe right for \"got it\" or left for \"not yet\"",
+      "Spaced review: the app sets the next review day per question (SM-2 style, from 1 day up to a year), and Today's Review gathers what is due across all sets",
+      "One-tap Start / Stop study timer that keeps running when the app is closed, shown on the Lock Screen and in the Dynamic Island, with widgets, Control Center, the Action button, and Pomodoro",
+      "Study plans, subjects, exam countdowns, a daily goal, charts by subject, and CSV export, plus free iCloud sync and backup",
+      "A buddy that grows with every minute you study, talks when you tap it, and never shrinks or scolds",
+      "Study Pair: see when one friend is studying and grow one buddy together, with no rankings; creating and joining a pair are free"
     ],
     "how_to_use": [
-      "Open Study Buddy Timer and tap Start when you begin studying (choose a subject or plan first if you like).",
-      "Study — the elapsed time is shown live, including on the Lock Screen and in the Dynamic Island, and the timer keeps running if you close the app.",
-      "Tap Stop when you finish; the session is saved, you earn EXP, and a summary card shows today's total and your streak.",
-      "Check your daily study time, charts, calendar, and your buddy's level, and tap your buddy to chat.",
-      "Add a Home Screen widget or a Control Center control to start and stop without opening the app.",
-      "To study with someone, create a Study Pair and send the invite link."
+      "Open the Memorize tab and tap \"Make a question set\", then give it a name such as the unit or test range.",
+      "Add questions: photograph a page and tap the words to hide, paste a list of questions and answers, or type them one by one.",
+      "Tap Start on the set. Try to recall the answer first, tap to check, and swipe right for \"got it\" or left for \"not yet\".",
+      "Come back when Today's Review shows a number: those are the questions due today, across all your sets.",
+      "To time a study session, tap Start on the timer and Stop when you finish; the buddy grows with every minute.",
+      "Add a Home Screen widget or a Control Center control to start and stop the timer without opening the app."
     ],
-    "pricing": "Study Buddy Timer is free to download on the App Store. Study Buddy Premium is an optional auto-renewing monthly or yearly subscription that adds Apple Watch timing, past weeks and monthly charts, earlier calendars, Study Pair creation, two extra ambient sounds, and up to 5 exams. The timer, records, buddy, and iCloud sync stay free, and invited partners join a Study Pair for free. Existing Study Buddy Pro owners keep all their benefits permanently. App Store pricing can change, so check the store listing for current details.",
-    "privacy": "There are no ads. Your study records are saved on your iPhone and never sent to the developer's servers, and the app works without an account. If you turn on iCloud sync, they are also saved in your own iCloud, which the developer cannot see. Data shared in a Study Pair is stored in the pair creator's iCloud, and your partner sees only study-time totals — not when you studied, your subjects, or your notes. The name your buddy calls you stays on your device. For the authoritative summary of data practices, see the privacy label on the app's App Store page.",
+    "pricing": "Study Buddy: Memorize & Focus is free to download on the App Store. For free you can keep up to 2 question sets, make unlimited photo-blank and typed questions, and paste up to 50 questions at a time; practice, spaced review, and Today's Review are all free. Study Buddy Premium is an optional auto-renewing monthly or yearly subscription for unlimited question sets and paste size, text/CSV/TSV file import, Apple Watch timing, past weeks and monthly charts, earlier calendars, two extra ambient sounds, up to 5 exams, and a fixed study spot. The timer, records, buddy, iCloud sync, and Study Pair stay free. Existing Study Buddy Pro owners keep all their benefits permanently. App Store pricing can change, so check the store listing for current details.",
+    "privacy": "There are no ads. Your study records and question sets are saved on your iPhone and are not sent to the developer's servers, and the app works without an account. Text in photos is recognized on your device; the photo is not uploaded or kept. If you turn on iCloud sync, your records are also saved in your own iCloud, which the developer cannot see. Code-based Study Pairs save display names, buddy details, study status, and the last 14 days of study totals and cheers in Apple's storage for the app, where the developer and anyone with the room ID can read them; leaving a pair deletes your shared data. Link-based pairs keep their private iCloud sharing. The name your buddy calls you stays on your device. For the authoritative summary of data practices, see the privacy label on the app's App Store page.",
     "faq": [
       {
-        "question": "Is Study Buddy Timer free?",
-        "answer": "Yes, it is free to download, and the timer, records, buddy, and iCloud sync are free. Study Buddy Premium is an optional monthly or yearly subscription for extras such as Apple Watch timing, past weeks and months, creating a Study Pair, and more exams. If you bought Study Buddy Pro before, you keep all its benefits without subscribing. Check the App Store listing for current details."
+        "question": "Is Study Buddy: Memorize & Focus free?",
+        "answer": "Yes. It is free to download, and the timer, records, buddy, iCloud sync, and Study Pair are free. Question sets are free too, with limits: up to 2 sets, and pasting imports the first 50 questions at a time. Study Buddy Premium (monthly or yearly) removes those limits and adds file import, Apple Watch timing, past months, more exams, and more. If you bought Study Buddy Pro before, you keep its benefits without subscribing. Check the App Store listing for current details."
+      },
+      {
+        "question": "How do I make questions from a photo?",
+        "answer": "In the Memorize tab, open a question set and choose \"Make blanks from a photo\". Take or choose a photo of a page; the text is recognized on your device. Tap the words you want to remember to hide them (press and drag to select several), tap Next to check the list, and add them. Each hidden word becomes one question, shown in its original sentence."
+      },
+      {
+        "question": "Does the app write questions for me with AI?",
+        "answer": "No. Study Buddy does not generate questions. You hide words in a photo, paste a list, or type questions yourself. If you make a list with an AI chat in a \"question: answer\" format, you can paste it in; the app only finds the separators and shows a preview before importing."
+      },
+      {
+        "question": "How does it decide when to review?",
+        "answer": "Each time you choose \"got it\" or \"not yet\", the app sets that question's next review day. Keep remembering and the interval grows, roughly 1 day, then 3 days, then longer, up to a year. Choose \"not yet\" and the question comes back tomorrow. This is a simplified version of the SM-2 spaced repetition method. Due questions appear together in Today's Review."
       },
       {
         "question": "Where is my study data stored?",
-        "answer": "Study records are saved on your iPhone and are not sent to the developer's servers. If you turn on iCloud sync, they are also saved in your own iCloud. See the App Store privacy label for the full summary of data practices."
+        "answer": "Study records and question sets are saved on your iPhone and are not sent to the developer's servers. Text recognition for photo blanks happens on the device, and photos are not uploaded. If you turn on iCloud sync, your data is also saved in your own iCloud. See the App Store privacy label for the full summary."
       },
       {
         "question": "Is iCloud sync free?",
         "answer": "Yes. iCloud sync and backup are free for everyone. When you switch iPhones, turn on sync with the same Apple ID to get your sessions and buddy back."
       },
       {
-        "question": "Does it have widgets?",
-        "answer": "Yes. A Home Screen widget lets you start and stop and see your study time without opening the app. While the timer runs, the elapsed time and your buddy also appear on the Lock Screen and in the Dynamic Island. You can also start and stop from Control Center or the Action button."
+        "question": "Is the study timer still there?",
+        "answer": "Yes. Tap Start when you begin and Stop when you finish; there is no length to set, and the timer keeps running if you close the app. The elapsed time shows on the Lock Screen and in the Dynamic Island, and you can start and stop from a Home Screen widget, Control Center, or the Action button. Pomodoro mode is also available."
       },
       {
         "question": "How does the buddy grow?",
-        "answer": "Every minute you study earns EXP, which levels up your buddy, and the app shows how far it is to the next level. Taking a break never shrinks your buddy. Tap your buddy to chat; if you set a name in Settings, it sometimes calls you by it."
+        "answer": "Every minute you study earns EXP, which levels up your buddy. Taking a break never shrinks it, and it never scolds you, even if reviews pile up; just start again from Today's Review. Tap your buddy to chat, and if you set a name in Settings it sometimes calls you by it."
       },
       {
         "question": "What is Study Pair?",
-        "answer": "Connect with one partner through an invite link and grow one buddy with the time you both put in. You can see each other's study time today and whether the other person is studying right now. On days when both of you do your part, it's a pair day and your buddy grows more. You can choose a cheer role instead of studying. Your partner sees only study-time totals. Only the person who creates the pair needs Premium; invited partners join for free."
-      },
-      {
-        "question": "Do I have to set a timer length before starting?",
-        "answer": "No. It works as a stopwatch: tap Start when you begin and Stop when you finish, so there is no barrier to just starting. Pomodoro mode is also available if you prefer 25 minutes of focus and 5 minutes of rest."
-      },
-      {
-        "question": "What happens if I close the app during a session?",
-        "answer": "The timer keeps running even if you close the app. If you forget to stop, you get one reminder after 3 hours, and you can adjust the end time later."
+        "answer": "Connect with one friend or family member and see when the other person is studying, with no rankings. Both making and joining a pair are free. Your partner sees study-time totals, not your subjects, notes, or question sets."
       },
       {
         "question": "Is it a game?",
-        "answer": "No. It is designed as a practical study timer first — the buddy is a light motivational touch, not a full pet-raising game, and there are no rankings."
+        "answer": "No. Study Buddy is a practical app for remembering and for timing study sessions. The buddy is a light motivational touch, not a pet-raising game, and there are no rankings."
       }
     ],
     "locales": {
       "ja": {
         "guides": [
-          {"url": "/guides/study-tips/ja/", "title": "研究で分かっている勉強のコツ12"},
-          {"url": "/guides/how-to-memorize/ja/", "title": "暗記のしかた ― 思い出す・間隔をあけて復習する"},
-          {"url": "/guides/study-buddy-question-sets/ja/", "title": "Study Buddy で問題集を作る方法"}
+          {
+            "url": "/guides/study-tips/ja/",
+            "title": "研究で分かっている勉強のコツ12"
+          },
+          {
+            "url": "/guides/how-to-memorize/ja/",
+            "title": "暗記のしかた ― 思い出す・間隔をあけて復習する"
+          },
+          {
+            "url": "/guides/study-buddy-question-sets/ja/",
+            "title": "Study Buddy で問題集を作る方法"
+          }
         ],
-        "name": "Study Buddy：勉強タイマー",
-        "short_description": "勉強した時間で、ゆるいバディが育つ勉強タイマー。さわるとしゃべります。ワンタップで開始・停止、予定、ポモドーロ、ウィジェット、ランキングなしのスタディペアにも対応。",
-        "meta_description": "Study Buddy：勉強タイマーは、勉強した時間でバディが育ち、さわるとしゃべる勉強タイマー。ロック画面・ウィジェット・ポモドーロ・予定・スタディペア・無料のiCloud同期に対応。",
+        "name": "暗記・勉強タイマー Study Buddy",
+        "page_title": "暗記・勉強タイマー Study Buddy - 写真で穴埋め問題、覚えるまで復習",
+        "short_description": "覚えたいことを、自分の問題集に。ページを撮って隠したい言葉をタップ、一覧を貼り付け、手で打つ。「覚えた」「まだ」をスワイプで選ぶと、次の復習日はアプリが決めます。ワンタップの勉強タイマーと、責めないバディはそのまま。",
+        "meta_description": "暗記・勉強タイマー Study Buddy は、ノートの写真から穴埋め問題を作り、ちょうどいい日に復習できる勉強アプリ。ワンタップの勉強タイマーと、休んでも責めないバディつき。",
         "overview": [
-          "Study Buddy：勉強タイマーは、勉強時間をシンプルに記録するためのタイマーです。始めるときに「開始」、終わったら「停止」を押すだけで、事前にタイマーの長さを設定する必要はありません。アプリを閉じても測り続け、途中で一時停止もできます。今日の勉強時間、セッション数、累計時間が記録されるので、積み重ねた時間が目に見える形で残ります。",
-          "特徴は「バディ」の存在です。測った時間はそのままバディの成長になり、レベルが上がっていきます。さわるとしゃべり、「設定」で呼び名を入れておけば、始めたときや終わったときに名前で呼んでくれることも（呼び名は端末内だけに保存され、通知には出ません）。休んでも、育ったバディは縮みません。あくまで勉強タイマーが主役で、タイマー・経過時間・累計が画面の中心。バディはゲームではなく、続けるためのささやかな動機づけとして設計されています。",
-          "アプリを開かなくても測れます。計測中はロック画面とDynamic Islandに経過時間とバディが表示され、ホーム画面のウィジェット、コントロールセンター、アクションボタン、机に貼ったNFCタグ（「ショートカット」のオートメーション）、集中モードから開始・停止できます。ほかにも、勉強予定、ポモドーロ、環境音、1日の目標、試験カウントダウン、科目ごとのグラフ、CSV書き出し、無料のiCloud同期とバックアップを備えています。",
-          "スタディペアでは、招待リンクでひとりの相手とつながり、ランキングなしで2人の勉強時間でひとつのバディを育てます。2人とも自分の役割を果たした日は「ふたりの日」。勉強のかわりに「応援する」役割も選べるので、家族の見守りにも使えます。相手に見えるのは勉強時間などの集計だけで、勉強した時刻・科目・メモは見えません。"
+          "暗記・勉強タイマー Study Buddy は、「勉強したことを、どうすれば覚えていられるか」を中心に作った勉強アプリです。読み返すかわりに、覚えたいことを自分の問題集にします。教科書やノートのページを撮って、隠したい言葉をタップすると、ひとつの穴がひとつの穴埋め問題になります。問題と答えの一覧（表計算やAIチャットで作ったものでも）を貼り付けて取り込むことも、1問ずつ手で打つこともできます。",
+          "作った問題は、バディのとなりでカードとして1枚ずつ出ます。まず何も見ずに思い出してから、タップして答えを確認し、右へスワイプで「覚えた」、左で「まだ」。次の復習日は問題ごとにアプリが決めます。間隔反復の古典的な方式 SM-2 を2択に簡略化したもので、覚えているあいだは間隔が伸び、「まだ」なら明日また出ます。復習する日が来た問題は、問題集をまたいで「今日の復習」にまとまり、ホームからそのまま始められます。問題をアプリが考えて作ることはありません。問題はいつも自分のものです。",
+          "Study Buddy の始まりだった勉強タイマーは、ワンタップのままです。始めるときに「開始」、終わったら「停止」。計測中はロック画面と Dynamic Island に経過時間が出て、ホーム画面のウィジェット、コントロールセンター、アクションボタンからも開始・停止できます。ポモドーロ、勉強予定、試験までの日数、科目ごとのグラフ、無料の iCloud 同期とバックアップもあります。",
+          "勉強した時間は、ゆるいバディの成長になります。さわるとしゃべり、応援はしますが、休んだ日があっても、復習がたまっても、縮んだり責めたりはしません。スタディペアでは、友だちや家族ひとりと、いま勉強中かどうかをランキングなしで見られます。ペアは作るのも参加するのも無料です。"
         ],
         "target_users": [
-          "毎回タイマーを設定せずに勉強時間だけ記録したい学生の方",
-          "資格や試験に向けて勉強している社会人の方",
-          "友だちや家族と、ランキングなしでいっしょに勉強したい・応援したい方",
-          "小さなごほうびがあると習慣が続きやすい方",
-          "本格的なタスク管理アプリは重すぎると感じる方"
+          "ノートを何度読み返しても、テストの日には思い出せない学生の方",
+          "英単語・用語・年号・公式を、打ち直さずに自分の問題集にしたい方",
+          "資格や試験に向けて、毎日短い時間で積み上げている社会人の方",
+          "ゲームやランキングではなく、小さなごほうびがあると続けやすい方",
+          "友だちや家族と同じ時間に勉強したい、または応援したい方"
         ],
         "features": [
-          "ワンタップで開始・停止できる勉強タイマー（アプリを閉じても計測が続き、一時停止も可能。止め忘れは3時間後に1回だけお知らせ）",
-          "計測中はロック画面とDynamic Islandに表示。ホーム画面ウィジェット、コントロールセンター、アクションボタン、NFCタグ（ショートカット）、集中モードから開始・停止",
-          "勉強時間で育ち、さわるとしゃべり、呼び名で呼んでくれるバディ（休んでも縮みません）",
-          "勉強予定（AIで作った計画の貼り付け、カレンダーの予定、リマインダー連携にも対応）、科目、教材の登録",
-          "ポモドーロ、1日の目標勉強時間、1行の「いまの目標」、お知らせつきの試験カウントダウン、バディのレベルで解放される環境音",
-          "止めたあとのふりかえりカード、集中度、勉強量カレンダー、週のまとめ、科目ごとの週・月グラフ、CSV書き出し",
-          "無料のiCloud同期とバックアップ。機種変更しても、同じApple IDでオンにすれば記録とバディが戻ります",
-          "スタディペア：ひとりの相手とひとつのバディを育てる。「ふたりの日」と「応援する」役割つき（ペアを作る人はStudy Buddy プレミアムが必要、招待された人は無料）"
+          "写真から穴埋め：ページを撮って隠したい言葉をタップすると、ひとつの穴が1問に。文字の読み取りは端末内で行い、写真は送信も保存もしません",
+          "まとめて貼り付け：問題と答えの一覧（1行に1問。表計算やAIチャットからのコピーも可）を貼り付けて、確認してから取り込み。1問ずつ手で打つこともできます",
+          "思い出す練習：バディのとなりにカードが1枚ずつ。まず思い出してからタップで答えを確認し、右へ「覚えた」、左へ「まだ」",
+          "次の復習日はアプリが決める：SM-2 方式で1日後から最長1年まで間隔が伸び、復習する日が来た問題は問題集をまたいで「今日の復習」に並びます",
+          "ワンタップで開始・停止できる勉強タイマー：アプリを閉じても計測が続き、ロック画面と Dynamic Island に表示。ウィジェット、コントロールセンター、アクションボタン、ポモドーロに対応",
+          "勉強予定、科目、試験までの日数、1日の目標、科目ごとのグラフ、CSV 書き出し、無料の iCloud 同期とバックアップ",
+          "勉強した時間で育ち、さわるとしゃべるバディ。休んでも縮まず、責めません",
+          "スタディペア：友だちひとりが勉強中かどうかが見え、ひとつのバディをいっしょに育てる。ランキングなし。作るのも参加するのも無料"
         ],
         "how_to_use": [
-          "アプリを開き、勉強を始めるタイミングで「開始」をタップします（先に科目や予定を選ぶこともできます）。",
-          "そのまま勉強します。経過時間はリアルタイムで表示され、ロック画面やDynamic Islandにも出ます。アプリを閉じても計測は続きます。",
-          "終わったら「停止」をタップすると、セッションが保存されEXPが貯まり、ふりかえりカードに今日の合計と続けた日数が出ます。",
-          "今日の勉強時間、グラフ、カレンダー、バディのレベルを確認し、バディにさわって話しかけます。",
-          "ホーム画面のウィジェットやコントロールセンターのコントロールを追加すれば、アプリを開かずに開始・停止できます。",
-          "だれかといっしょに勉強するときは、スタディペアを作って招待リンクを送ります。"
+          "下のタブの「覚える」を開き、「問題集をつくる」で名前（単元やテスト範囲など）を入れます。",
+          "問題を足します。ページを撮って隠したい言葉をタップする、問題と答えの一覧を貼り付ける、手で1問ずつ打つ、のどれでも。",
+          "問題集の「はじめる」で練習。まず思い出してからタップで答えを確認し、右へスワイプで「覚えた」、左で「まだ」。",
+          "ホームの「今日の復習 N問」に数字が出たら、その分だけ練習します。問題集をまたいで、復習する日が来た問題だけが並びます。",
+          "勉強時間を測るときは、タイマーの「開始」を押して、終わったら「停止」。測った時間でバディが育ちます。",
+          "ホーム画面のウィジェットやコントロールセンターのコントロールを追加すれば、アプリを開かずに開始・停止できます。"
         ],
-        "pricing": "Study Buddy：勉強タイマーはApp Storeで無料でダウンロードできます。任意の「Study Buddy プレミアム」は月額または年額の自動更新サブスクリプションで、Apple Watchのタイマー、過去の週・月の統計と過去月のカレンダー、スタディペアの作成、環境音2つ、試験5件までの登録が使えます。基本のタイマー・記録・バディ・iCloud同期は無料のままで、招待からのペア参加も無料です。以前「Study Buddy Pro」を購入した方は、登録なしで特典をずっと使えます。最新の価格・提供状況はApp Storeでご確認ください。",
-        "privacy": "広告は表示しません。勉強の記録はお使いのiPhone内に保存し、開発者のサーバーには送りません。アカウント登録なしで利用できます。iCloud同期をオンにしたときは、あなた自身のiCloudにも保存され、開発者は見られません。スタディペアで共有する分は、ペアを作った人のiCloudに保存され、相手に見えるのは勉強時間などの集計だけで、勉強した時刻・科目・メモは見えません。バディの呼び名は端末内だけに保存されます。データの取り扱いの正式な内容は、App Storeページのプライバシーラベルをご確認ください。",
+        "pricing": "暗記・勉強タイマー Study Buddy は App Store で無料でダウンロードできます。無料で問題集を2冊まで作れ、写真の穴埋めと手入力は問題数の上限なし、貼り付けは1回につき先頭の50問まで取り込めます。練習・次の復習日・今日の復習はすべて無料です。任意の「Study Buddy プレミアム」は月額または年額の自動更新サブスクリプションで、問題集の冊数と貼り付けの問題数が無制限になり、テキスト・CSV・TSV ファイルからの読み込み、Apple Watch のタイマー、過去の週・月の統計と過去月のカレンダー、環境音2つ、試験5件までの登録、勉強場所の固定が使えます。タイマー・記録・バディ・iCloud 同期・スタディペアは無料のままです。以前「Study Buddy Pro」を購入した方は、登録なしで特典をずっと使えます。最新の価格・提供状況は App Store でご確認ください。",
+        "privacy": "広告は表示しません。勉強の記録と問題集はお使いの iPhone 内に保存し、開発者のサーバーには送りません。アカウント登録なしで利用できます。写真の文字の読み取りは端末内で行い、写真は送信も保存もしません。iCloud 同期をオンにしたときは、あなた自身の iCloud にも保存され、開発者は見られません。コード方式のスタディペアは、表示名・バディの情報・勉強中の状態・直近14日分の勉強時間と応援を Apple のアプリ用領域に保存し、開発者や部屋の ID を知る利用者も読み取れます。ペアを抜けると自分の共有データは削除されます。リンク方式のペアは、これまでどおり自分の iCloud での共有です。バディの呼び名は端末内だけに保存されます。データの取り扱いの正式な内容は、App Store ページのプライバシーラベルをご確認ください。",
         "faq": [
           {
-            "question": "Study Buddy：勉強タイマーは無料ですか？",
-            "answer": "はい、無料でダウンロードでき、タイマー・記録・バディ・iCloud同期は無料で使えます。任意の「Study Buddy プレミアム」（月額または年額のサブスクリプション）で、Apple Watchのタイマー、過去の週・月の統計、スタディペアの作成、試験の追加登録などが使えます。以前Study Buddy Proを購入した方は、登録なしで特典をずっと使えます。最新の情報はApp Storeでご確認ください。"
+            "question": "暗記・勉強タイマー Study Buddy は無料ですか？",
+            "answer": "はい。無料でダウンロードでき、タイマー・記録・バディ・iCloud 同期・スタディペアは無料です。問題集も無料で使えますが、問題集は2冊まで、貼り付けは1回につき先頭の50問までという上限があります。任意の「Study Buddy プレミアム」（月額または年額）で上限がなくなり、ファイルからの読み込み、Apple Watch のタイマー、過去月の統計、試験の追加登録などが使えます。以前 Study Buddy Pro を購入した方は、登録なしで特典をずっと使えます。最新の情報は App Store でご確認ください。"
+          },
+          {
+            "question": "写真から問題を作るには？",
+            "answer": "「覚える」タブで問題集を開き、「写真から穴埋めをつくる」を押します。ページを撮るか写真を選ぶと、文字を端末内で読み取ります。覚えたい言葉をタップすると穴になり（長押しでなぞるとまとめて選べます）、「次へ」で一覧を確認して追加します。ひとつの穴が1問で、元の文のまま出題されます。"
+          },
+          {
+            "question": "AI が問題を自動で作ってくれますか？",
+            "answer": "いいえ。Study Buddy が問題を考えて作ることはありません。写真の言葉を隠す、一覧を貼り付ける、手で打つ、のどれかで自分で作ります。ChatGPT などに「問題：答え」の形で一覧を作ってもらった文章なら、そのまま貼り付けられます。アプリがするのは区切りを見つけて、取り込む前に確認画面を出すところまでです。"
+          },
+          {
+            "question": "復習する日は、どう決まりますか？",
+            "answer": "「覚えた」「まだ」を選ぶたびに、その問題の次の復習日が決まります。覚えていれば 1日後 → 3日後 → その先は間隔がさらに伸び、最長で1年です。「まだ」なら明日また出ます。間隔反復の古典的な方式 SM-2 を2択に簡略化したものです。復習する日が来た問題は、問題集をまたいで「今日の復習」にまとまります。"
           },
           {
             "question": "勉強データはどこに保存されますか？",
-            "answer": "勉強の記録はiPhone内に保存し、開発者のサーバーには送りません。iCloud同期をオンにしたときは、あなた自身のiCloudにも保存されます。データの取り扱いの詳細は、App Storeのプライバシーラベルをご確認ください。"
+            "answer": "勉強の記録と問題集は iPhone 内に保存し、開発者のサーバーには送りません。写真の文字の読み取りも端末内で行い、写真は送信しません。iCloud 同期をオンにしたときは、あなた自身の iCloud にも保存されます。詳細は App Store のプライバシーラベルをご確認ください。"
           },
           {
-            "question": "iCloud同期は無料ですか？",
-            "answer": "はい。iCloud同期とバックアップは誰でも無料で使えます。機種変更しても、同じApple IDでオンにすれば記録とバディが戻ります。"
+            "question": "iCloud 同期は無料ですか？",
+            "answer": "はい。iCloud 同期とバックアップは誰でも無料で使えます。機種変更しても、同じ Apple ID でオンにすれば記録とバディが戻ります。"
           },
           {
-            "question": "ウィジェットはありますか？",
-            "answer": "はい。ホーム画面のウィジェットから、アプリを開かずに開始・停止や勉強時間の確認ができます。計測中は、ロック画面とDynamic Islandにも経過時間とバディが表示されます。コントロールセンターやアクションボタンからも開始・停止できます。"
+            "question": "勉強タイマーはそのまま使えますか？",
+            "answer": "はい。始めるときに「開始」、終わったら「停止」を押すだけで、長さの設定はいりません。アプリを閉じても計測は続き、ロック画面と Dynamic Island に経過時間が出ます。ホーム画面のウィジェット、コントロールセンター、アクションボタンからも開始・停止でき、ポモドーロモードも選べます。"
           },
           {
             "question": "バディはどうやって育ちますか？",
-            "answer": "測った時間がそのままEXPになり、バディのレベルが上がります。次のレベルまでの進み具合も表示されます。休んでもバディは縮みません。さわるとしゃべり、「設定」で呼び名を入れておくと、ときどき名前で呼んでくれます。"
+            "answer": "測った時間がそのまま EXP になり、バディのレベルが上がります。休んでもバディは縮みませんし、復習がたまっても責めません。「今日の復習」から再開するだけで大丈夫です。さわるとしゃべり、「設定」で呼び名を入れておくと、ときどき名前で呼んでくれます。"
           },
           {
             "question": "スタディペアとは何ですか？",
-            "answer": "招待リンクでひとりの相手とつながり、2人の勉強時間でひとつのバディを育てる機能です。相手の今日の勉強時間と、いま勉強中かどうかが見えます。2人とも自分の役割を果たした日は「ふたりの日」になり、バディが大きく育ちます。勉強のかわりに「応援する」役割も選べます。相手に見えるのは集計だけです。ペアを作る人だけプレミアムが必要で、招待された人は無料で参加できます。"
-          },
-          {
-            "question": "始める前にタイマーの長さを設定する必要はありますか？",
-            "answer": "いいえ。ストップウォッチ方式なので、始めるときに開始、終わったら停止を押すだけです。集中25分・休憩5分をくり返すポモドーロモードも選べます。"
-          },
-          {
-            "question": "セッション中にアプリを閉じたらどうなりますか？",
-            "answer": "アプリを閉じても計測は続きます。止め忘れたときは3時間後に1回だけお知らせし、終わりの時刻はあとから直せます。"
+            "answer": "友だちや家族ひとりとつながり、相手がいま勉強中かどうかを、ランキングなしで見られる機能です。作るのも参加するのも無料です。相手に見えるのは勉強時間などの集計だけで、科目・メモ・問題集は見えません。"
           },
           {
             "question": "ゲームですか？",
-            "answer": "いいえ。まず実用的な勉強タイマーとして設計されていて、バディは続けるためのささやかな動機づけです。育成ゲームではなく、ランキングもありません。"
+            "answer": "いいえ。覚えるためと、勉強時間を測るための実用的なアプリです。バディは続けるためのささやかな動機づけで、育成ゲームではなく、ランキングもありません。"
           }
         ],
         "showcase": {

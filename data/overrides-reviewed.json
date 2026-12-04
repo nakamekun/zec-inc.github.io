@@ -60,10 +60,11 @@
     "version": "1.8"
   },
   "6764601072": {
-    "languages": 11,
+    "languages": 23,
     "price": "Free",
-    "reviewed_at": "2026-11-19",
-    "version": "1.22.0"
+    "reviewed_at": "2026-12-04",
+    "trackName": "Study Buddy: Memorize & Focus",
+    "version": "1.32.0"
   },
   "6765796575": {
     "languages": 2,
