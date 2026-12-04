@@ -77,9 +77,14 @@ App list and category detail links include the app name and its short descriptio
 App Store genres are mapped to supported `applicationCategory` values; unknown genres
 omit this optional field. App JSON-LD does not include an Organization publisher.
 
-`guide_url` and `guide_title` add a guide link in the detail hero and a card directly
-below the FAQ. Set both fields in the app's English override or the corresponding
-locale block; pages without a guide in their own language do not show the card.
+`guides` (an array of `{"url", "title"}`) lists the app's guide articles in a
+"Guides" section directly below the FAQ; the first guide also gets a button in the
+detail hero. Set it in the app's English override or the corresponding locale
+block (`locales.ja`, and `locales.ko` / `locales.zh-hant` for the light pages);
+pages without a guide in their own language do not show the section, and English
+guides are never inherited by translated pages. The legacy `guide_url` /
+`guide_title` pair is still read as the first guide. `validate_apps_pages.py`
+checks that every declared guide is linked from the generated page.
 
 Guide indexes are `/guides/` (Japanese) and `/guides/en/` (English). Existing
 articles retain `/guides/<topic>/` and `/guides/<topic>/ja/`. Both indexes and

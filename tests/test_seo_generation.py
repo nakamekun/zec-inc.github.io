@@ -30,22 +30,52 @@ class SeoGenerationTests(unittest.TestCase):
                 self.assertNotIn('Organization', data)
                 self.assertNotIn('publisher', node)
 
-    def test_guide_card_follows_faq_and_never_inherits_english(self):
+    def test_guide_section_follows_faq_and_never_inherits_english(self):
         app = {'trackId': '1', 'slug': 'test', 'trackName': 'Test'}
-        overrides = {'1': {'guide_url': '/guides/test/', 'guide_title': 'Guide & tips',
+        overrides = {'1': {'guides': [{'url': '/guides/test/', 'title': 'Guide & tips'},
+                                      {'url': '/guides/test-2/', 'title': 'Second guide'}],
                            'page_title': 'Test - Measure feet',
                            'locales': {'ja': {'name': 'テスト'}}}}
         page = gen.render_detail_page(app, overrides, gen.BuildContext())
-        self.assertRegex(page, r'</details>\s*</section>\s*<section class="block info-card app-guide"')
-        self.assertIn('id="guide-heading"><a href="/guides/test/">Guide &amp; tips</a>', page)
+        self.assertRegex(page, r'</details>\s*</section>\s*<section class="block app-guide"')
+        self.assertIn('<h2 id="guide-heading">Guides</h2>', page)
+        self.assertRegex(page, r'<li><a href="/guides/test/">Guide &amp; tips</a></li>\s*<li><a href="/guides/test-2/">Second guide</a></li>')
+        self.assertIn('<a class="button" href="/guides/test/">Guide &amp; tips</a>', page)  # hero: first guide only
+        self.assertNotIn('<a class="button" href="/guides/test-2/">', page)
         ja = gen.render_detail_page(app, overrides, gen.BuildContext(), 'ja')
         self.assertNotIn('app-guide', ja)
         self.assertNotIn('/guides/test/', ja)
         self.assertIn('<title>テスト | ZEC Apps</title>', ja)
-        overrides['1']['locales']['ja'].update(guide_url='/guides/test/ja/', guide_title='使い方')
+        overrides['1']['locales']['ja']['guides'] = [{'url': '/guides/test/ja/', 'title': '使い方'}]
         ja = gen.render_detail_page(app, overrides, gen.BuildContext(), 'ja')
-        self.assertIn('id="guide-heading"><a href="/guides/test/ja/">使い方</a>', ja)
+        self.assertIn('<h2 id="guide-heading">使い方のガイド</h2>', ja)
+        self.assertIn('<li><a href="/guides/test/ja/">使い方</a></li>', ja)
+        self.assertNotIn('/guides/test-2/', ja)
         self.assertNotIn('app-guide', gen.render_detail_page(app, {}, gen.BuildContext()))
+
+    def test_legacy_guide_url_is_first_guide_and_not_duplicated(self):
+        app = {'trackId': '1', 'slug': 'test', 'trackName': 'Test'}
+        overrides = {'1': {'guide_url': '/guides/old/', 'guide_title': 'Old guide',
+                           'guides': [{'url': '/guides/old/', 'title': 'Dup'}, {'url': '/guides/new/', 'title': 'New guide'}]}}
+        self.assertEqual(gen.app_guides(app, overrides, 'en'),
+                         [{'url': '/guides/old/', 'title': 'Old guide'}, {'url': '/guides/new/', 'title': 'New guide'}])
+        self.assertEqual(gen.app_guides(app, overrides, 'ja'), [])
+        ctx = gen.BuildContext()
+        gen.validate_overrides({'1': {'guides': [{'url': '/g/'}], 'guide_url': 3}}, ctx)
+        self.assertEqual(len(ctx.warnings), 2)
+
+    def test_light_locale_page_lists_guides_from_override_without_creating_pages(self):
+        app = {'trackId': '1', 'slug': 'test', 'trackName': 'Test',
+               'l10n': {'ko': {'trackName': '테스트', 'description': '사진에서 글자를 복사합니다.', 'screenshotUrls': []}}}
+        overrides = {'1': {'locales': {'ko': {'guides': [{'url': '/guides/test/ko/', 'title': '가이드'}]},
+                                       'zh-hant': {'guides': [{'url': '/guides/test/zh-hant/', 'title': '指南'}]}}}}
+        self.assertEqual(gen.app_locales(app, overrides), ['en', 'ko'])  # zh-hant: no storefront listing, no page
+        self.assertEqual(gen.site_locales(overrides), [])
+        ko = gen.render_light_detail_page(app, overrides, 'ko')
+        self.assertIn('<h2 id="guide-heading">사용 가이드</h2>', ko)
+        self.assertIn('<li><a href="/guides/test/ko/">가이드</a></li>', ko)
+        self.assertIn('<h1>테스트</h1>', ko)
+        self.assertNotIn('app-guide', gen.render_light_detail_page({**app, 'trackId': '2'}, overrides, 'ko'))
 
     def test_detail_links_include_localized_name_and_purpose(self):
         app = {'trackId': '1', 'slug': 'test', 'trackName': 'Test & App',

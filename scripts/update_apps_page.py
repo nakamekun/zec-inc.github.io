@@ -376,6 +376,10 @@ UI_STRINGS.update({'es': {'official_site': 'Sitio oficial',
         'highlights': 'En un coup d’œil'}})
 for _code in MANUAL_LOCALES:
     UI_STRINGS[_code]["language_names"] = LANGUAGE_NAMES
+# 「使い方のガイド」欄の見出し(アプリ詳細ページ)
+for _code, _label in {'en': 'Guides', 'ja': '使い方のガイド', 'zh-hans': '使用指南', 'zh-hant': '使用指南', 'ko': '사용 가이드',
+                      'es': 'Guías', 'de': 'Anleitungen', 'fr': 'Guides'}.items():
+    UI_STRINGS[_code]['guides'] = _label
 
 for _code, _labels in {'en': {'why': 'Why This App',
         'comparison': 'Comparison',
@@ -532,8 +536,9 @@ APP_OVERRIDE_FIELDS = {
     "comparison",
     "best_for",
     "not_for",
-    "guide_url",
+    "guide_url",  # 後方互換: ガイド1本の旧形式(guides があればそちらが正)
     "guide_title",
+    "guides",  # 使い方のガイド [{"url","title"}] ロケール別。英語は直下、他言語は locales[locale]
     "showcase",  # 画像つきの見せ場 {"title","lead"?,"items":[{"image"?,"title","text"}]}。画像は英語側の items から番号で引き継ぐ
 }
 LOCALE_OVERRIDE_FIELDS = APP_OVERRIDE_FIELDS - {"slug", "categories", "locales"}
@@ -746,6 +751,16 @@ def validate_override_object(label: str, value: dict[str, Any], allowed: set[str
         elif field_name in {"overview", "audience", "target_users", "features", "usage", "how_to_use", "screenshots", "categories", "why", "best_for", "not_for"}:
             if not isinstance(field_value, list) or not all(isinstance(item, str) for item in field_value):
                 ctx.warn(f"{label}.{field_name} must be a list of strings.")
+        elif field_name in {"guide_url", "guide_title", "site_url"}:
+            if not isinstance(field_value, str):
+                ctx.warn(f"{label}.{field_name} must be a string.")
+        elif field_name == "guides":
+            if not isinstance(field_value, list):
+                ctx.warn(f"{label}.guides must be a list of url/title objects.")
+            else:
+                for index, item in enumerate(field_value):
+                    if not isinstance(item, dict) or not isinstance(item.get("url"), str) or not isinstance(item.get("title"), str):
+                        ctx.warn(f"{label}.guides[{index}] must contain string url and title fields.")
         elif field_name == "comparison":
             validate_comparison(f"{label}.comparison", field_value, ctx)
         elif field_name == "showcase":
@@ -878,6 +893,7 @@ def app_locales(app: dict[str, Any], overrides: dict[str, Any]) -> list[str]:
             locale
             for locale, value in locales.items()
             if locale != DEFAULT_LOCALE and isinstance(value, dict) and locale in UI_STRINGS
+            and locale not in LIGHT_LOCALES  # ko/zh の有無は App Store の掲載文で決まる(overrides の guides だけではページを作らない)
             and (locale not in MANUAL_LOCALES or has_manual_content(value))
         )
     light = [code for code in LIGHT_LOCALES if code in app.get("l10n", {})]
@@ -892,6 +908,7 @@ def site_locales(overrides: dict[str, Any]) -> list[str]:
                 locale
                 for locale, locale_value in value["locales"].items()
                 if locale != DEFAULT_LOCALE and isinstance(locale_value, dict) and locale in UI_STRINGS
+                and locale not in LIGHT_LOCALES
                 and (locale not in MANUAL_LOCALES or has_manual_content(locale_value))
             )
     return sorted(found)
@@ -1474,8 +1491,8 @@ def render_shell(
 {render_head(title, description, canonical, og_image, alternates)}{json_block}  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="{FONTS_CSS}">
-  <link rel="stylesheet" href="/assets/site.css?v=20261204">
-  <script src="/assets/theme.js?v=20261204"></script>
+  <link rel="stylesheet" href="/assets/site.css?v=20261204b">
+  <script src="/assets/theme.js?v=20261204b"></script>
 </head>
 <body>
 {SITE_HEADER.replace("{nav}", nav_html)}
@@ -1619,6 +1636,41 @@ def emphasize_lead(text: str) -> str:
 CHECK_SVG = '<svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
 
+def app_guides(app: dict[str, Any], overrides: dict[str, Any], locale: str) -> list[dict[str, str]]:
+    """使い方のガイド(/guides/...)の一覧。英語は overrides 直下、ほかの言語は locales[locale] にあるものだけ
+    (英語の記事を他言語ページに混ぜない)。旧形式 guide_url/guide_title は1本目として読む。"""
+    base = app_override_for(app, overrides)
+    source = base if locale == DEFAULT_LOCALE else ((base.get("locales") or {}).get(locale) or {})
+    guides: list[dict[str, str]] = []
+    if isinstance(source.get("guide_url"), str) and isinstance(source.get("guide_title"), str) \
+            and source["guide_url"].strip() and source["guide_title"].strip():
+        guides.append({"url": source["guide_url"].strip(), "title": source["guide_title"].strip()})
+    for item in source.get("guides") or []:
+        if not isinstance(item, dict) or not isinstance(item.get("url"), str) or not isinstance(item.get("title"), str):
+            continue
+        url, title = item["url"].strip(), item["title"].strip()
+        if url and title and all(url != seen["url"] for seen in guides):
+            guides.append({"url": url, "title": title})
+    return guides
+
+
+def render_guides(guides: list[dict[str, str]], strings: dict[str, Any]) -> str:
+    """FAQ の直下に置く「使い方のガイド」欄。記事はすべて並べる。"""
+    if not guides:
+        return ""
+    items = "\n".join(
+        f'        <li><a href="{html.escape(item["url"], quote=True)}">{html.escape(item["title"])}</a></li>'
+        for item in guides
+    )
+    return f'''    <section class="block app-guide" aria-labelledby="guide-heading">
+      <h2 id="guide-heading">{html.escape(str(strings["guides"]))}</h2>
+      <ul class="guide-list">
+{items}
+      </ul>
+    </section>
+'''
+
+
 def render_related(app: dict[str, Any], overrides: dict[str, Any], locale: str, categories: list[str]) -> str:
     strings = ui_strings(locale)
     seen = {str(app.get("slug"))}
@@ -1749,20 +1801,16 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
         f'<a class="button" href="{html.escape(str(_site_url), quote=True)}">'
         f'{html.escape(str(strings.get("official_site", "Official site")))}</a>\n          '
     ) if _site_url else ''
-    # 任意: 会社HPのガイド(/guides/...)への導線。overrides の guide_url と guide_title(ロケール別)。
-    # 英語(基本)は overrides 直下、ほかの言語は locales[locale] にあるときだけ出す(英語のガイドを他言語ページに混ぜない)。
+    # 任意: 会社HPのガイド(/guides/...)への導線。ヒーローのボタンは1本目、FAQ の下の欄には全部並べる(app_guides)。
     _base = app_override_for(app, overrides)
     _guide = _base if locale == "en" else ((_base.get("locales") or {}).get(locale) or {})
-    guide_card = ''
-    if _guide.get('guide_url') and _guide.get('guide_title'):
+    guides = app_guides(app, overrides, locale)
+    if guides:
         site_button += (
-            f'<a class="button" href="{html.escape(str(_guide["guide_url"]), quote=True)}">'
-            f'{html.escape(str(_guide["guide_title"]))}</a>\n          '
+            f'<a class="button" href="{html.escape(guides[0]["url"], quote=True)}">'
+            f'{html.escape(guides[0]["title"])}</a>\n          '
         )
-        guide_card = f'''    <section class="block info-card app-guide" aria-labelledby="guide-heading">
-      <h2 id="guide-heading"><a href="{html.escape(str(_guide['guide_url']), quote=True)}">{html.escape(str(_guide['guide_title']))}</a></h2>
-    </section>
-'''
+    guide_card = render_guides(guides, strings)
     locales = app_locales(app, overrides)
     alternates = hreflang_alternates(locales, lambda loc: page_url(app, loc))
     lang_links = language_links(locales, locale, lambda loc: page_href(app, loc))
@@ -1932,7 +1980,7 @@ def render_light_detail_page(app: dict[str, Any], overrides: dict[str, Any], loc
       <h2>{html.escape(str(strings['overview']))}</h2>
 {overview_html}
     </section>
-
+{render_guides(app_guides(app, overrides, locale), strings)}
     <section class="cta">
       <h2>{html.escape(str(strings['store_note_heading']))}</h2>
       <p>{html.escape(str(strings['store_note']))}</p>

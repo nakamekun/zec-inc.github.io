@@ -17,6 +17,7 @@ SITE_ORIGIN = "https://zec-inc.jp"
 APPS_DIR = ROOT_DIR / "apps"
 SITEMAP_XML = ROOT_DIR / "sitemap.xml"
 APPS_MANIFEST = ROOT_DIR / "data" / "apps-manifest.json"
+DETAIL_OVERRIDES = ROOT_DIR / "data" / "app-details-overrides.json"
 DETAIL_MARKER = ".generated-app-detail"
 CATEGORY_MARKER = ".generated-app-category"
 LOCALE_INDEX_MARKER = ".generated-app-locale-index"
@@ -141,6 +142,48 @@ def validate_sitemap(expected_urls: set[str], errors: list[str]) -> None:
         errors.append(f"sitemap.xml missing {url}")
 
 
+def override_guides(value: dict) -> list[dict]:
+    """Guides declared in one override block: `guides` [{url,title}] plus the legacy guide_url/guide_title pair."""
+    guides = []
+    if isinstance(value.get("guide_url"), str) and isinstance(value.get("guide_title"), str):
+        guides.append({"url": value["guide_url"], "title": value["guide_title"]})
+    guides.extend(item for item in (value.get("guides") or []) if isinstance(item, dict) and isinstance(item.get("url"), str))
+    return guides
+
+
+def validate_guide_sections(errors: list[str]) -> None:
+    """Every guide in the overrides must be linked from the app page of that language, inside the guide section."""
+    if not DETAIL_OVERRIDES.exists():
+        return
+    try:
+        overrides = json.loads(DETAIL_OVERRIDES.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        errors.append(f"invalid app detail overrides: {exc}")
+        return
+    for value in overrides.values():
+        if not isinstance(value, dict) or not isinstance(value.get("slug"), str):
+            continue
+        blocks = {"en": value, **{code: loc for code, loc in (value.get("locales") or {}).items() if isinstance(loc, dict)}}
+        for locale, block in blocks.items():
+            guides = override_guides(block)
+            if not guides:
+                continue
+            page = APPS_DIR / value["slug"] / ("index.html" if locale == "en" else f"{locale}/index.html")
+            if not page.exists():
+                continue  # ko/zh pages exist only when the App Store listing is in that language
+            text = page.read_text(encoding="utf-8")
+            match = re.search(r'<section class="block app-guide".*?</section>', text, re.DOTALL)
+            if not match:
+                errors.append(f"{page}: missing guide section for {len(guides)} guide(s)")
+                continue
+            for guide in guides:
+                if f'href="{guide["url"]}"' not in match.group(0):
+                    errors.append(f"{page}: guide section does not link {guide['url']}")
+                target = page_path_for_url(guide["url"], page)
+                if target is not None and not target.exists():
+                    errors.append(f"{page}: guide {guide['url']} has no page")
+
+
 def load_manifest(errors: list[str]) -> tuple[set[str], set[str]] | None:
     if not APPS_MANIFEST.exists():
         errors.append(f"missing {APPS_MANIFEST.relative_to(ROOT_DIR)} (run scripts/update_apps_page.py first)")
@@ -192,6 +235,7 @@ def main(argv: list[str] | None = None) -> int:
         validate_links(path, parsed, errors)
 
     validate_sitemap(expected_sitemap_urls, errors)
+    validate_guide_sections(errors)
 
     if errors:
         for error in errors:

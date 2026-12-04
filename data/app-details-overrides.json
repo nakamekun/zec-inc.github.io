@@ -1910,8 +1910,11 @@
   },
   "6764601072": {
     "slug": "study-buddy-timer",
-    "guide_url": "/guides/study-tips/",
-    "guide_title": "12 study tips backed by research",
+    "guides": [
+      {"url": "/guides/study-tips/", "title": "12 study tips backed by research"},
+      {"url": "/guides/how-to-memorize/", "title": "How to memorize: recall practice and spaced review"},
+      {"url": "/guides/study-buddy-question-sets/", "title": "How to make question sets in Study Buddy"}
+    ],
     "short_description": "A study timer with a chill buddy that grows with every minute you study and talks when you tap it. One-tap start and stop, plans, Pomodoro, widgets, and a Study Pair with no rankings.",
     "meta_description": "Study Buddy Timer: a one-tap study timer with a buddy that grows and talks. Lock Screen, widgets, Pomodoro, plans, charts, Study Pair and free iCloud sync.",
     "categories": [
@@ -1991,8 +1994,11 @@
     ],
     "locales": {
       "ja": {
-        "guide_url": "/guides/study-tips/ja/",
-        "guide_title": "研究で分かっている勉強のコツ12",
+        "guides": [
+          {"url": "/guides/study-tips/ja/", "title": "研究で分かっている勉強のコツ12"},
+          {"url": "/guides/how-to-memorize/ja/", "title": "暗記のしかた ― 思い出す・間隔をあけて復習する"},
+          {"url": "/guides/study-buddy-question-sets/ja/", "title": "Study Buddy で問題集を作る方法"}
+        ],
         "name": "Study Buddy：勉強タイマー",
         "short_description": "勉強した時間で、ゆるいバディが育つ勉強タイマー。さわるとしゃべります。ワンタップで開始・停止、予定、ポモドーロ、ウィジェット、ランキングなしのスタディペアにも対応。",
         "meta_description": "Study Buddy：勉強タイマーは、勉強した時間でバディが育ち、さわるとしゃべる勉強タイマー。ロック画面・ウィジェット・ポモドーロ・予定・スタディペア・無料のiCloud同期に対応。",
@@ -3547,8 +3553,11 @@
   },
   "6780724192": {
     "slug": "ocr-copy",
-    "guide_url": "/guides/copy-text-from-image/",
-    "guide_title": "How to copy text from an image on iPhone",
+    "guides": [
+      {"url": "/guides/copy-text-from-image/", "title": "How to copy text from an image on iPhone"},
+      {"url": "/guides/table-image-to-excel/", "title": "Turn a table in a screenshot into Excel or CSV"},
+      {"url": "/guides/searchable-pdf-scan/", "title": "Make a searchable PDF from paper documents"}
+    ],
     "short_description": "Copy text from photos, screenshots, documents, and PDFs. Read many images, preserve tables, search a private on-device library, and export searchable PDFs.",
     "meta_description": "OCR Copy reads photos, screenshots, documents and PDFs on device, preserves tables for CSV, joins broken lines, and keeps a searchable private library.",
     "categories": [
@@ -3622,8 +3631,11 @@
     ],
     "locales": {
       "ja": {
-        "guide_url": "/guides/copy-text-from-image/ja/",
-        "guide_title": "画像やスクショの文字をコピーする方法",
+        "guides": [
+          {"url": "/guides/copy-text-from-image/ja/", "title": "画像やスクショの文字をコピーする方法"},
+          {"url": "/guides/table-image-to-excel/ja/", "title": "スクショや画像の表を Excel・CSV にする方法"},
+          {"url": "/guides/searchable-pdf-scan/ja/", "title": "紙の書類を「検索できる PDF」にする方法"}
+        ],
         "name": "OCRコピー - 画像を文字起こし",
         "short_description": "写真・スクショ・カメラの文字を読み取ってコピー。最大20枚まとめて文字起こしでき、認識はiPhone内で行います。",
         "meta_description": "OCRコピーは、写真・スクリーンショット・カメラの文字をコピーできるテキストにするアプリ。最大20枚まで一括で文字起こし、端末内で処理、オフライン対応です。",
@@ -5031,6 +5043,9 @@
     ],
     "locales": {
       "ja": {
+        "guides": [
+          {"url": "/guides/remove-photo-location/ja/", "title": "iPhone の写真から位置情報を消す3つの方法"}
+        ],
         "name": "写真の位置情報を消す - ExifOff",
         "short_description": "写真の位置情報やEXIFなどの撮影情報を消してから共有。撮影場所を地図で確認し、何が入っているかを見て、撮影情報を外したコピーを作れます。",
         "meta_description": "ExifOffは、写真の位置情報やEXIFなどのメタデータを消してから送れるiPhone・iPadアプリ。撮影場所を地図で確認し、最大50枚をまとめて処理。無料・端末内で完結。",
@@ -5100,8 +5115,9 @@
   "6789844290": {
     "slug": "foot-size-check",
     "page_title": "Foot Size Check - Measure Feet & Track Growth",
-    "guide_url": "/guides/child-foot-size/",
-    "guide_title": "How to measure your child's foot size",
+    "guides": [
+      {"url": "/guides/child-foot-size/", "title": "How to measure your child's foot size"}
+    ],
     "short_description": "Measure kids' feet with just a sheet of Letter or A4 paper and a photo. Get foot length, width, a suggested shoe size, true-size foot outlines, and a growth record.",
     "meta_description": "Foot Size Check measures kids' feet with Letter or A4 paper and a photo: foot length, width, shoe size guide, true-size outline and growth history.",
     "categories": [
@@ -5176,8 +5192,10 @@
     ],
     "locales": {
       "ja": {
-        "guide_url": "/guides/child-foot-size/ja/",
-        "guide_title": "子どもの足のサイズの測り方",
+        "guides": [
+          {"url": "/guides/child-foot-size/ja/", "title": "子どもの足のサイズの測り方"},
+          {"url": "/guides/uwabaki-size/ja/", "title": "上履きのサイズの選び方"}
+        ],
         "name": "足はかる",
         "page_title": "足はかる - 足サイズ自動計測と成長記録",
         "short_description": "A4用紙と写真だけで、子どもの足のサイズを測るアプリ。足長・足幅と靴サイズの目安、実寸の足型、成長記録まで。専用の道具は要りません。",
@@ -5307,6 +5325,16 @@
           "試し履きしてその場で決めたいなら、靴店での計測とフィッティングが合います。",
           "紙になぞる手順を省きたいなら、店頭の計測器を利用してください。"
         ]
+      },
+      "ko": {
+        "guides": [
+          {"url": "/guides/child-foot-size/ko/", "title": "집에서 아이 발 사이즈 재는 법"}
+        ]
+      },
+      "zh-hant": {
+        "guides": [
+          {"url": "/guides/child-foot-size/zh-hant/", "title": "在家量小孩腳長的方法"}
+        ]
       }
     },
     "why": [
@@ -5371,6 +5399,9 @@
   },
   "6789844298": {
     "slug": "foodsnapquest",
+    "guides": [
+      {"url": "/guides/photo-food-diary/", "title": "Keep a food diary with photos only"}
+    ],
     "short_description": "A meal photo diary that turns your food photos into a calendar of everyday memories. Just take a photo; add a dish name or calorie note only when you want to.",
     "meta_description": "GohanSnap is a food photo diary for iPhone: snap your meals, see them on a calendar, and add a dish name or calorie note only if you like. No ads.",
     "categories": [
@@ -5447,6 +5478,9 @@
     ],
     "locales": {
       "ja": {
+        "guides": [
+          {"url": "/guides/photo-food-diary/ja/", "title": "写真だけで食事記録を続ける方法"}
+        ],
         "name": "ごはんスナップ",
         "page_title": "ごはんスナップ - 写真で続ける食事記録・食事日記",
         "short_description": "写真で残す食事記録アプリ。写真を撮るだけで、カレンダーが自分のごはんで埋まっていきます。メニューやカロリーメモは、入れたいときだけ。",
