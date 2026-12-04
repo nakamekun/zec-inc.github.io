@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>紙の書類を「検索できる PDF」にする方法(iPhone) | ZEC</title>
+  <meta name="description" content="紙の書類を iPhone で撮って、文字で検索できる PDF にする方法。標準の「メモ」のスキャンでできること、Microsoft Lens 終了後の選び方、撮影済みの写真からでも四隅を直して複数ページの検索できる PDF にできる OCR アプリの手順をまとめました。処理は端末内、登録不要。">
+  <link rel="canonical" href="https://zec-inc.jp/guides/searchable-pdf-scan/ja/">
+  <link rel="alternate" hreflang="en" href="https://zec-inc.jp/guides/searchable-pdf-scan/">
+  <link rel="alternate" hreflang="ja" href="https://zec-inc.jp/guides/searchable-pdf-scan/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://zec-inc.jp/guides/searchable-pdf-scan/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ZEC">
+  <meta property="og:title" content="紙の書類を「検索できる PDF」にする方法(iPhone)">
+  <meta property="og:description" content="標準の「メモ」のスキャンでできること、Microsoft Lens 終了後の選び方、撮影済みの写真からでも複数ページの検索できる PDF にできる OCR アプリの手順。">
+  <meta property="og:url" content="https://zec-inc.jp/guides/searchable-pdf-scan/ja/">
+  <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/68/37/85683753-1aff-d894-f452-2ad57164972f/01-share-to-text.png/320x480bb.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "iPhone の標準機能だけで、紙の書類を検索できる PDF にできる？", "acceptedAnswer": {"@type": "Answer", "text": "「メモ」アプリの「書類をスキャン」で撮ると PDF としてメモに保存され、メモの検索ではスキャンした書類の中の文字も探せます(Apple サポート)。メモの外へ PDF として書き出したときにも文字で検索できるかは Apple の説明に書かれていないので、お使いの iOS で確かめてください。"}},
+        {"@type": "Question", "name": "Microsoft Lens はいつ使えなくなった？", "acceptedAnswer": {"@type": "Answer", "text": "Microsoft のサポートページによると、Microsoft Lens は 2026年1月9日から iOS・Android で提供終了が始まり、2月9日以降はサポートされず、2026年3月9日以降は新しいスキャンができなくなりました(過去のスキャンはアプリが残っていれば見られます)。Microsoft は代わりに OneDrive のスキャンを案内しています。"}},
+        {"@type": "Question", "name": "すでに撮ってある書類の写真を、検索できる PDF にできる？", "acceptedAnswer": {"@type": "Answer", "text": "OCRコピーなら、写真ライブラリの書類の写真を選んで読み取り、四隅を調整して台形を補正し、複数枚を1つの検索できる PDF にできます。処理は端末内で、画像を外部に送りません。"}}
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "紙の書類を「検索できる PDF」にする方法 ― iPhone 標準と OCR アプリの使い分け",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "inLanguage": "ja",
+      "author": {"@type": "Organization", "name": "合同会社ゼク", "logo": "https://zec-inc.jp/favicon.svg"},
+      "publisher": {"@type": "Organization", "name": "合同会社ゼク", "logo": "https://zec-inc.jp/favicon.svg"},
+      "mainEntityOfPage": "https://zec-inc.jp/guides/searchable-pdf-scan/ja/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/68/37/85683753-1aff-d894-f452-2ad57164972f/01-share-to-text.png/320x480bb.jpg"
+    }
+  ]
+}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <header class="site">
+    <div class="site-in">
+      <a class="logo" href="/"><i></i>ZEC</a>
+      <nav aria-label="Primary">
+        <a href="/">ホーム</a>
+        <a href="/apps/ja/">アプリ</a>
+        <a href="/guides/">ガイド一覧</a>
+        <a href="/guides/searchable-pdf-scan/">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="detail">
+    <nav class="crumbs" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/apps/ocr-copy/ja/">OCRコピー</a></li><li aria-current="page">紙の書類を検索できる PDF にする</li></ol></nav>
+
+    <section>
+      <h1>紙の書類を「検索できる PDF」にする方法 ― iPhone 標準と OCR アプリの使い分け</h1>
+      <p>紙の書類をスマホで撮っておくだけだと、あとで「あの書類どこだっけ」と写真を延々とスクロールすることになります。<strong>文字で検索できる PDF</strong>にしておけば、ファイルアプリやメールの検索で言葉から探せます。iPhone では、標準の「メモ」のスキャンで足りる場面と、OCR アプリが向く場面があります。このページでは、その使い分けと手順、Microsoft Lens が終了したあとの選び方をまとめます。</p>
+    </section>
+
+    <section>
+      <h2>まず、どれを使うか</h2>
+      <ul>
+        <li><strong>その場で撮って、メモの中で探せればよい</strong> → 標準の「メモ」のスキャン</li>
+        <li><strong>すでに撮ってある写真から PDF にしたい、複数ページをまとめたい、PDF をほかのアプリや相手に渡して検索してほしい</strong> → OCR アプリ(OCRコピー)</li>
+        <li><strong>Microsoft Lens を使っていた</strong> → 下の「Microsoft Lens の終了」へ</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>標準の「メモ」で書類をスキャンする</h2>
+      <p>iPhone の「メモ」アプリは、カメラで書類をスキャンして <strong>PDF としてメモに保存</strong>できます(Apple サポート)。メモの中で添付のボタンから「書類をスキャン」を選び、書類にカメラを向けます。</p>
+      <p>「メモ」の検索は、入力した文字や手書きだけでなく、<strong>スキャンした書類の中の文字</strong>も対象になります(Apple サポート)。メモの中に書類をためて、メモで探す使い方なら、これで十分です。</p>
+      <p>知っておくこと: メモの外へ PDF として書き出したときにも文字で検索できるか(PDF に文字の層が入るか)は、Apple の説明には書かれていません。ほかのアプリや相手に渡して検索してほしいときは、お使いの iOS で一度確かめるか、次の方法を使ってください。</p>
+    </section>
+
+    <section>
+      <h2>Microsoft Lens の終了</h2>
+      <p>書類スキャンの定番だった Microsoft Lens は、Microsoft のサポートページによると、<strong>2026年1月9日</strong>から iOS・Android で提供終了が始まり、2月9日以降はサポートされず、<strong>2026年3月9日以降は新しいスキャンができなくなりました</strong>。アプリを残しておけば過去のスキャンは見られます。Microsoft は代わりに OneDrive アプリのスキャンを案内しています(確認日: 2026年12月4日)。</p>
+      <p>OneDrive に保存する運用でよければそれが近道です。クラウドに置かずに端末の中だけで済ませたい、アカウントを作りたくない、という場合は次の方法が向いています。</p>
+    </section>
+
+    <section>
+      <h2>OCRコピーで、撮影済みの写真からでも検索できる PDF に</h2>
+      <p>ZEC の <a href="/apps/ocr-copy/ja/">OCRコピー</a>は、書類を撮るか写真ライブラリから選ぶと、文字を読み取って<strong>検索できる PDF</strong>にします。処理は端末の中で終わり、画像を外部のサーバーに送りません。アカウント登録も要りません。</p>
+      <h3>撮る: 書類カメラ</h3>
+      <ol>
+        <li>OCRコピーの書類カメラを開き、書類にかざします。四隅を見つけると自動で撮影します。</li>
+        <li>複数ページの書類は続けて撮ります。結果はページごとに並びます。</li>
+      </ol>
+      <h3>撮ってある写真から: 四隅を調整して補正</h3>
+      <ol>
+        <li>写真ライブラリから書類の写真を選びます(複数枚まとめて選べます)。</li>
+        <li>斜めから撮った写真は、「四隅を調整」で書類の角を合わせて「補正して読み直す」を押すと、台形を直してから読み取ります。「補正前」「補正後」を見比べられます。</li>
+        <li>紙の色や影が気になるときは「きれいなスキャン」で「白く」「くっきり白黒」に仕上げた画像を保存できます。</li>
+      </ol>
+      <h3>PDF にする</h3>
+      <ul>
+        <li>結果画面の「書き出す」から<strong>「ファイルに保存」</strong>で保存先を選ぶか、<strong>「検索できるPDFで共有」</strong>でほかのアプリや相手に渡します。どちらも、写真を残したまま文字を検索・選択できる PDF になります。</li>
+        <li>複数枚を「1つにまとめる」で読むと、1つの PDF に複数ページで入ります。</li>
+        <li>読み取りが不安定な行には色がつきます。対応する iPhone では、端末内の AI が直し案を出し、確認したものだけ反映します。</li>
+      </ul>
+      <h3>ためて、探す</h3>
+      <ul>
+        <li>読んだ書類は保管庫に残り、全文検索ができます(ひらがな・カタカナ、全角・半角、改行の違いもまとめて探せます)。iPhone の検索からも探せる設定があります。</li>
+        <li>保管庫まるごとを、テキスト・検索できる PDF・ZIP で書き出せます。</li>
+        <li>すでに持っている PDF も読めます。文字入りの PDF はそのまま取り出し、スキャンの PDF はページごとに読み取ります(1回50ページまで)。</li>
+        <li>Face ID でロックできます。</li>
+      </ul>
+      <p>無料では1日5回まで読み取れます(書類カメラで撮った1ページ、写真1枚がそれぞれ1回)。Pro(サブスクリプション)にすると回数の上限がなくなります。</p>
+      <p><a class="button primary" href="https://apps.apple.com/jp/app/id6780724192">App Store で見る(無料で始められます)</a></p>
+    </section>
+
+    <section>
+      <h2>きれいに読ませるコツ</h2>
+      <ul>
+        <li><strong>真上から、紙全体が入るように。</strong> 四隅が写っていると補正が正確になります。</li>
+        <li><strong>影を避ける。</strong> 自分の影が紙にかかると、その部分の文字が読みにくくなります。窓際や照明の下で、体をずらして撮ります。</li>
+        <li><strong>1ページずつ。</strong> 見開きは左右で1枚ずつ撮る方が、行の順番が崩れません。</li>
+      </ul>
+      <p>関連: 文字だけをコピーしたいときは <a href="/guides/copy-text-from-image/ja/">画像やスクショの文字をコピーする方法</a>、表を表計算に入れたいときは <a href="/guides/table-image-to-excel/ja/">スクショや画像の表を Excel・CSV にする方法</a> へ。</p>
+    </section>
+
+    <section>
+      <h2>出典</h2>
+      <ul class="sources">
+        <li><a href="https://support.apple.com/ja-jp/guide/iphone/iph653f28965/ios">Apple サポート iPhone ユーザガイド: メモでテキストや書類をスキャンする</a>(書類をスキャンして PDF としてメモに保存)</li>
+        <li><a href="https://support.apple.com/ja-jp/guide/iphone/iphb8628c6b8/ios">Apple サポート iPhone ユーザガイド: iPhone でメモを検索する</a>(スキャンした書類内のテキストも検索の対象)</li>
+        <li><a href="https://support.microsoft.com/ja-jp/lens/retirement-of-microsoft-lens">Microsoft サポート Microsoft Lens の廃止</a>(2026年1月9日 提供終了開始・2月9日 サポート終了・3月9日 新規スキャン停止・OneDrive を案内。英語版 <a href="https://support.microsoft.com/en-us/lens/retirement-of-microsoft-lens">Retirement of Microsoft Lens</a> で日付を確認)</li>
+      </ul>
+      <p class="note">確認日: 2026年12月4日。OCRコピーの機能は 1.29 時点のものです。機能と料金は App Store の最新の説明をご確認ください。</p>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="site-in">
+      <nav aria-label="Footer"><a href="/apps/">Apps</a><a href="/works/">Works</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
