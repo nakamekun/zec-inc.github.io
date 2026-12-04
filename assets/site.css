@@ -7,9 +7,6 @@
   --body:"Zen Kaku Gothic New",-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Segoe UI",sans-serif;
   --mono:"DM Mono",ui-monospace,Menlo,monospace;
 }
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  color-scheme:dark; --bg:#12151B; --surface:#1B1F28; --soft:#161A22; --text:#ECEEF2; --muted:#A3AAB6; --line:#2C323D;
-  --accent:#7C97FF; --accent-soft:#232C48; --on-accent:#0E1220;}}
 *{box-sizing:border-box}
 body{margin:0;padding-inline:20px;font-family:var(--body);background:var(--bg);color:var(--text);line-height:1.75}
 a{color:var(--accent)}
@@ -170,3 +167,20 @@ summary{cursor:pointer;font-weight:700}
 .show-card img{width:100%;max-width:120px;height:auto;aspect-ratio:1;object-fit:contain;align-self:center;margin-bottom:4px}
 .show-card h3{font-family:var(--body);font-weight:700;font-size:16px;line-height:1.4;margin:0}
 .show-card p{color:var(--muted);font-size:14px;line-height:1.7;margin:0}
+
+/* 会社サイトは明るい背景だけ・PC で読みやすい文字(2026-12-04)。
+   本文は少し太く字間を空け、PC では本文17px/記事18px、小さい文字を1〜2px底上げ。 */
+body{font-weight:500;letter-spacing:.02em}
+@media (min-width:900px){
+  body{font-size:17px}
+  .prose p{font-size:18px}
+  .tagline,.lead{font-size:17px}
+  header.site nav,footer.site-foot nav{font-size:15px}
+  .meta,.app-card p,.app-mini-card p,.show-card p,.audience-grid li{font-size:15px}
+  .feature-grid li,.steps li,.info-card p,.faq details p{font-size:16px}
+  .crumbs ol,.chip,.related-card p,footer.site-foot .site-in,.app-card .app-link,.app-mini-card .app-link{font-size:14px}
+  .app-card h2,.app-mini-card h2,.app-mini-card h3,.show-card h3{font-size:18px}
+  .eyebrow{font-size:13px}
+}
+/* ガイド記事(出典リストのあるページ)は1行を約45字に絞る(2026-12-04) */
+main.detail:has(ul.sources){max-width:46em}

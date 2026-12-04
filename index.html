@@ -27,12 +27,6 @@
   --body:"Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;
   --mono:"DM Mono",ui-monospace,Menlo,monospace;
 }
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --paper:#12151B; --card:#1B1F28; --ink:#ECEEF2; --muted:#A3AAB6; --line:#2C323D;
-  --tap:#7C97FF; --tap-soft:#232C48; --on-tap:#0E1220; --warm:#FFB26B; color-scheme:dark;}}
-:root[data-theme="dark"]{
-  --paper:#12151B; --card:#1B1F28; --ink:#ECEEF2; --muted:#A3AAB6; --line:#2C323D;
-  --tap:#7C97FF; --tap-soft:#232C48; --on-tap:#0E1220; --warm:#FFB26B; color-scheme:dark;}
 *{box-sizing:border-box}
 body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.8;margin:0;padding-inline:20px}
 a{color:inherit}
@@ -123,6 +117,16 @@ footer nav{gap:16px}
   nav{gap:14px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* 会社サイトは明るい背景だけ・PC で読みやすい文字(2026-12-04) */
+body{font-weight:500;letter-spacing:.02em}
+@media (min-width:900px){
+  body{font-size:17px}
+  nav{font-size:15px}
+  .answer span,.facts span,.work p,.other span{font-size:15px}
+  .work q,footer,.work-actions a{font-size:14px}
+  .way p,dl{font-size:16px}
+  .eyebrow,.langs,.work .go,.counter,.tapcard .label{font-size:13px}
+}
 </style>
 </head>
 <body>
