@@ -13,12 +13,12 @@
   {
     "bundleId": "com.zec.footsizecheck",
     "name": "足はかる",
-    "q": "子どもの靴、いまのサイズが分からない。",
-    "d": "紙とカメラで足の長さを測って、成長を記録。",
+    "q": "じっとしない子の足、サイズをかんたんに残したい。",
+    "d": "紙をなぞって撮るだけで、足の長さを測って記録。",
     "en": {
       "name": "Foot Size Check",
-      "q": "You're never sure what size your kid's shoes are now.",
-      "d": "Measure foot length with a sheet of paper and your camera, and track growth."
+      "q": "Little feet never stay still. You just want their size on record.",
+      "d": "Trace on paper, snap a photo, and the length is measured and saved."
     }
   },
   {
@@ -35,12 +35,12 @@
   {
     "bundleId": "com.zec.FoodSnapQuest",
     "name": "ごはんスナップ",
-    "q": "何を食べたか、すぐ忘れてしまう。",
-    "d": "食事の写真をとるだけの、かんたん食事記録。",
+    "q": "食べた写真、かんたんに記録しておきたい。",
+    "d": "撮るだけで、日付つきのごはん記録に。",
     "en": {
       "name": "GohanSnap",
-      "q": "You forget what you ate almost right away.",
-      "d": "Just take a photo of your meal for an easy food diary."
+      "q": "You just want an easy way to keep your meal photos.",
+      "d": "Snap your meal and it becomes a dated food diary."
     }
   },
   {
