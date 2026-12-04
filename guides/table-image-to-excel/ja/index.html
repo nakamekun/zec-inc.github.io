@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>スクショや画像の表を Excel・CSV にする方法(iPhone) | ZEC</title>
+  <meta name="description" content="スクショや写真に写った表を、行と列のまま Excel・CSV にする3つの方法。Excel の「画像からのデータ」は日本語の表に対応していないので、日本語の表は OCR アプリで CSV にして Numbers・Google スプレッドシート・Excel に取り込みます。iPhone だけで完結する手順をまとめました。">
+  <link rel="canonical" href="https://zec-inc.jp/guides/table-image-to-excel/ja/">
+  <link rel="alternate" hreflang="en" href="https://zec-inc.jp/guides/table-image-to-excel/">
+  <link rel="alternate" hreflang="ja" href="https://zec-inc.jp/guides/table-image-to-excel/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://zec-inc.jp/guides/table-image-to-excel/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ZEC">
+  <meta property="og:title" content="スクショや画像の表を Excel・CSV にする方法(iPhone)">
+  <meta property="og:description" content="画像の表を行と列のまま Excel・CSV にする3つの方法。Excel の「画像からのデータ」は日本語非対応なので、日本語の表は OCR アプリで CSV に。iPhone だけで完結する手順。">
+  <meta property="og:url" content="https://zec-inc.jp/guides/table-image-to-excel/ja/">
+  <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/68/37/85683753-1aff-d894-f452-2ad57164972f/01-share-to-text.png/320x480bb.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "スクショの表を Excel に貼ると1列になってしまう。どうすれば表のまま入る？", "acceptedAnswer": {"@type": "Answer", "text": "画像の文字をそのままコピーすると、行だけが残って列の区切りが失われます。表を行と列のまま取り込むには、画像の表を認識して CSV や Excel ファイルにする機能が要ります。Excel の「画像からのデータ」(英語など対応言語の表のみ)か、OCR アプリの表の書き出しを使います。"}},
+        {"@type": "Question", "name": "Excel の「画像からのデータ」は日本語の表に使える？", "acceptedAnswer": {"@type": "Answer", "text": "Microsoft のサポートページでは、対応する文字セットとして英語・フランス語・ドイツ語・スペイン語など欧州の言語が挙げられており、日本語は含まれていません(2026年12月4日確認)。日本語の表は、OCR アプリで CSV にしてから Excel で開く方法が確実です。"}},
+        {"@type": "Question", "name": "Excel を入れていなくても、スクショの表を表計算に貼れる？", "acceptedAnswer": {"@type": "Answer", "text": "はい。OCRコピーの「表として書き出す(CSV)」で CSV ファイルにすれば、Numbers・Google スプレッドシート・Excel のどれでも開けます。表の検出は iOS 26 以降の iPhone で使えます。"}}
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "スクショや画像の表を Excel・CSV にする方法 ― iPhone だけで、行と列のまま",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "inLanguage": "ja",
+      "author": {"@type": "Organization", "name": "合同会社ゼク", "logo": "https://zec-inc.jp/favicon.svg"},
+      "publisher": {"@type": "Organization", "name": "合同会社ゼク", "logo": "https://zec-inc.jp/favicon.svg"},
+      "mainEntityOfPage": "https://zec-inc.jp/guides/table-image-to-excel/ja/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/68/37/85683753-1aff-d894-f452-2ad57164972f/01-share-to-text.png/320x480bb.jpg"
+    }
+  ]
+}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <header class="site">
+    <div class="site-in">
+      <a class="logo" href="/"><i></i>ZEC</a>
+      <nav aria-label="Primary">
+        <a href="/">ホーム</a>
+        <a href="/apps/ja/">アプリ</a>
+        <a href="/guides/">ガイド一覧</a>
+        <a href="/guides/table-image-to-excel/">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="detail">
+    <nav class="crumbs" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/apps/ocr-copy/ja/">OCRコピー</a></li><li aria-current="page">画像の表を Excel・CSV にする</li></ol></nav>
+
+    <section>
+      <h1>スクショや画像の表を Excel・CSV にする方法 ― iPhone だけで、行と列のまま</h1>
+      <p>スクショや写真に写った表を表計算に貼りたいとき、文字をそのままコピーすると<strong>列の区切りが消えて1列になります</strong>。行と列のまま取り込むには、画像の表を「表として」認識する機能が要ります。方法は3つあります。英語の表なら Excel の「画像からのデータ」、短い表なら iPhone 標準のテキスト認識表示で文字を取って手で直す、<strong>日本語の表や、Excel を入れていないときは OCR アプリで CSV にする</strong>、です。このページでは、iPhone だけで完結する手順をまとめます。</p>
+    </section>
+
+    <section>
+      <h2>まず、どれを使うか</h2>
+      <ul>
+        <li><strong>英語(欧州の言語)の表で、Excel を使っている</strong> → 方法1: Excel の「画像からのデータ」</li>
+        <li><strong>数行の表で、手で直してもよい</strong> → 方法2: iPhone 標準のテキスト認識表示</li>
+        <li><strong>日本語の表、または Excel を入れていない(Numbers・Google スプレッドシートに貼りたい)</strong> → 方法3: OCR アプリで CSV・Excel ファイルに</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>方法1: Excel の「画像からのデータ」(英語などの表)</h2>
+      <p>Microsoft の Excel には、画像の表を読み取ってセルに入れる「画像からのデータ」があります。iPhone では Excel アプリや Microsoft 365 アプリから、写真を撮るか画像ファイルを選んで取り込みます。取り込みの途中で、読み取りに自信がないセルを「編集」で直してから「挿入」します。</p>
+      <p><strong>注意: 日本語の表には使えません。</strong> Microsoft のサポートページでは、対応する文字セットとして英語・ボスニア語・クロアチア語・チェコ語・デンマーク語・オランダ語・フィンランド語・フランス語・ドイツ語・ハンガリー語・イタリア語・ノルウェー語・ポーランド語・ポルトガル語・ルーマニア語・セルビア語・スロバキア語・スロベニア語・スペイン語・スウェーデン語・トルコ語が挙げられており、日本語は含まれていません(2026年12月4日確認)。英語の価格表や成績表なら、この方法がいちばん手数が少なくて済みます。</p>
+    </section>
+
+    <section>
+      <h2>方法2: iPhone 標準のテキスト認識表示(文字だけ取って、手で直す)</h2>
+      <p>iPhone の「テキスト認識表示」(Live Text)は、写真やスクショの文字を選んでコピーできます(Apple サポート)。写真アプリで画像を開き、表の文字を長押しして範囲を選び、「コピー」します。</p>
+      <p>ただし、取れるのは<strong>文字の並び</strong>で、セルの区切りは残りません。表計算に貼ると行ごとに1セルに入ることが多く、列は自分で分けることになります。数行の表なら、これで十分なこともあります。くわしくは <a href="/guides/copy-text-from-image/ja/">画像やスクショの文字をコピーする方法</a> にまとめています。</p>
+    </section>
+
+    <section>
+      <h2>方法3: OCR アプリで CSV・Excel ファイルにする(日本語の表・Excel なし)</h2>
+      <p>ZEC の <a href="/apps/ocr-copy/ja/">OCRコピー</a>は、写真やスクショを読んだときに表を見つけると、<strong>行と列のまま CSV か Excel ファイルに書き出せます</strong>。処理は端末の中で終わり、画像を外部のサーバーに送りません。アカウント登録も要りません。</p>
+      <ol>
+        <li>OCRコピーを開き、スクショや写真を選びます(一度に複数枚も選べます。無料は1日5回まで読み取れます)。</li>
+        <li>読み取りが終わると結果の画面になります。表が見つかっていると、「書き出す」メニューに<strong>「表として書き出す(CSV)」</strong>と<strong>「表として書き出す(Excel)」</strong>が出ます。</li>
+        <li>CSV を選ぶと共有シートが開きます。「"ファイル"に保存」で iPhone に置くか、Numbers・Google スプレッドシート・Excel のアプリにそのまま渡します。</li>
+        <li>貼り付け先で、数字と行の数を元の画像と見比べます。読み取りが不安定な行は結果の画面で色がついているので、そこから先に確かめると早く済みます。</li>
+      </ol>
+      <p>知っておくこと:</p>
+      <ul>
+        <li><strong>表の検出は iOS 26 以降</strong>で使えます。それより前の iOS では、文字としては読めますが表の書き出しは出ません。</li>
+        <li>CSV は <strong>UTF-8(BOM 付き)</strong>で書き出すので、Excel で開いても日本語が文字化けしにくい形です。</li>
+        <li>1枚の画像に表が複数あるときは、table-1.csv、table-2.csv のように分かれて書き出されます。Excel 形式では表ごとにシートになります。</li>
+        <li>表計算に貼るときの数字の読み違い(0 と O、1 と l など)は、どの方法でも起こります。金額や点数は貼ったあとに合計で確かめるのが確実です。</li>
+      </ul>
+      <p><a class="button primary" href="https://apps.apple.com/jp/app/id6780724192">App Store で見る(無料で始められます)</a></p>
+    </section>
+
+    <section>
+      <h2>うまく読ませるコツ(どの方法でも)</h2>
+      <ul>
+        <li><strong>真正面から、表だけを写す。</strong> 斜めからの写真は列がずれます。Microsoft の案内も、正面から撮り、必要な部分だけに切り取ることを勧めています。</li>
+        <li><strong>スクショは拡大してから撮る。</strong> 小さい文字は読み違いが増えます。表が画面に収まる最大の大きさにしてからスクショします。</li>
+        <li><strong>罫線がないときは行間を見る。</strong> 行間が詰まった表は行がくっつくことがあります。読み取り後に行の数を数えてから貼ります。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>出典</h2>
+      <ul class="sources">
+        <li><a href="https://support.microsoft.com/ja-jp/excel/insert-data-from-picture">Microsoft サポート 画像からデータを挿入する</a>(対応する文字セットの一覧・iPhone での手順・正面から撮るコツ)</li>
+        <li><a href="https://support.apple.com/ja-jp/HT212630">Apple サポート iPhone や iPad で写真の中のテキストをコピーおよび翻訳する</a>(テキスト認識表示でのコピー)</li>
+      </ul>
+      <p class="note">確認日: 2026年12月4日。OCRコピーの機能は 1.29 時点のものです。機能と料金は App Store の最新の説明をご確認ください。他人の資料は、著作権法で認められる範囲でお使いください。</p>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="site-in">
+      <nav aria-label="Footer"><a href="/apps/">Apps</a><a href="/works/">Works</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

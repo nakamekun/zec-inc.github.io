@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turn a Table in a Screenshot into Excel or CSV on iPhone | ZEC</title>
+  <meta name="description" content="Three ways to get a table from a screenshot or photo into a spreadsheet with rows and columns intact: Excel's Data from Picture (Latin-script languages only), iPhone's Live Text for small tables, or an OCR app that exports CSV and Excel files you can open in Numbers, Google Sheets or Excel.">
+  <link rel="canonical" href="https://zec-inc.jp/guides/table-image-to-excel/">
+  <link rel="alternate" hreflang="en" href="https://zec-inc.jp/guides/table-image-to-excel/">
+  <link rel="alternate" hreflang="ja" href="https://zec-inc.jp/guides/table-image-to-excel/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://zec-inc.jp/guides/table-image-to-excel/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ZEC">
+  <meta property="og:title" content="Turn a Table in a Screenshot into Excel or CSV on iPhone">
+  <meta property="og:description" content="Excel's Data from Picture, iPhone's Live Text, or an OCR app that exports CSV and Excel files. Which one to use, and the steps on iPhone only.">
+  <meta property="og:url" content="https://zec-inc.jp/guides/table-image-to-excel/">
+  <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/db/77/f0db7755-dcd2-cb91-8d77-b3ecd651f6bf/01-share-to-text.png/320x480bb.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Why does a table from a screenshot paste into one column?", "acceptedAnswer": {"@type": "Answer", "text": "Copying the text in an image keeps the lines but loses the cell boundaries. To keep rows and columns you need a tool that recognizes the table as a table and writes a CSV or Excel file: Excel's Data from Picture (for supported languages) or an OCR app with table export."}},
+        {"@type": "Question", "name": "Which languages does Excel's Data from Picture support?", "acceptedAnswer": {"@type": "Answer", "text": "Microsoft's support page lists English, Bosnian, Croatian, Czech, Danish, Dutch, Finnish, French, German, Hungarian, Italian, Norwegian, Polish, Portuguese, Romanian, Serbian, Slovak, Slovenian, Spanish, Swedish and Turkish (checked December 4, 2026). Japanese, Chinese and Korean tables are not in the list."}},
+        {"@type": "Question", "name": "Can I get a table into a spreadsheet without Excel?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Export the table as a CSV file from an OCR app such as OCR Copy and open it in Numbers, Google Sheets or Excel. Table detection in OCR Copy requires iOS 26 or later."}}
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "How to Turn a Table in a Screenshot into Excel or CSV on iPhone",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "inLanguage": "en",
+      "author": {"@type": "Organization", "name": "ZEC Inc.", "logo": "https://zec-inc.jp/favicon.svg"},
+      "publisher": {"@type": "Organization", "name": "ZEC Inc.", "logo": "https://zec-inc.jp/favicon.svg"},
+      "mainEntityOfPage": "https://zec-inc.jp/guides/table-image-to-excel/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/db/77/f0db7755-dcd2-cb91-8d77-b3ecd651f6bf/01-share-to-text.png/320x480bb.jpg"
+    }
+  ]
+}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <header class="site">
+    <div class="site-in">
+      <a class="logo" href="/"><i></i>ZEC</a>
+      <nav aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/apps/">Apps</a>
+        <a href="/guides/en/">All guides</a>
+        <a href="/guides/table-image-to-excel/ja/">日本語</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="detail">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/apps/ocr-copy/">OCR Copy</a></li><li aria-current="page">Table in an image to Excel or CSV</li></ol></nav>
+
+    <section>
+      <h1>How to Turn a Table in a Screenshot into Excel or CSV on iPhone</h1>
+      <p>When you copy the text of a table from a screenshot or photo, the lines survive but the <strong>columns collapse into one</strong>. To keep rows and columns, you need something that recognizes the table as a table. There are three ways: Excel's "Data from Picture" for tables in English and other Latin-script languages, iPhone's built-in Live Text for a few rows you don't mind fixing by hand, and <strong>an OCR app that exports a CSV or Excel file</strong> when the table is in Japanese, Chinese or Korean, or when you don't have Excel at all. Here are the steps, all on the iPhone.</p>
+    </section>
+
+    <section>
+      <h2>Which one to use</h2>
+      <ul>
+        <li><strong>The table is in English (or another supported language) and you use Excel</strong> → Method 1: Excel's Data from Picture</li>
+        <li><strong>A few rows, and fixing columns by hand is fine</strong> → Method 2: Live Text</li>
+        <li><strong>Japanese, Chinese or Korean text, or no Excel (you want Numbers or Google Sheets)</strong> → Method 3: an OCR app that writes CSV or Excel files</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Method 1: Excel's Data from Picture</h2>
+      <p>Microsoft Excel has a "Data from Picture" feature that reads a table in an image and puts it into cells. On iPhone you use the Excel app or the Microsoft 365 app, take a photo or pick an image, review the cells Excel is unsure about with Edit, and tap Insert.</p>
+      <p><strong>Check the language first.</strong> Microsoft's support page lists the supported character sets as English, Bosnian, Croatian, Czech, Danish, Dutch, Finnish, French, German, Hungarian, Italian, Norwegian, Polish, Portuguese, Romanian, Serbian, Slovak, Slovenian, Spanish, Swedish and Turkish (checked December 4, 2026). Japanese, Chinese and Korean are not on the list. For an English price list or grade sheet, this is the method with the fewest steps.</p>
+    </section>
+
+    <section>
+      <h2>Method 2: Live Text (copy the text, fix the columns yourself)</h2>
+      <p>iPhone's Live Text lets you select and copy text in photos and screenshots (Apple Support). Open the image in Photos, touch and hold the text in the table, extend the selection and tap Copy.</p>
+      <p>What you get is the <strong>sequence of text</strong>, not cells. Pasted into a spreadsheet it usually lands one row per cell, and you split the columns yourself. For a handful of rows that can be enough. More on this in <a href="/guides/copy-text-from-image/">How to Copy Text from an Image or Screenshot on iPhone</a>.</p>
+    </section>
+
+    <section>
+      <h2>Method 3: An OCR app that exports CSV or Excel files</h2>
+      <p><a href="/apps/ocr-copy/">OCR Copy</a> from ZEC detects tables when it reads a photo or screenshot and <strong>exports them as a CSV or an Excel file with rows and columns intact</strong>. Everything runs on the device; images are never sent to a server, and there is no account to create.</p>
+      <ol>
+        <li>Open OCR Copy and pick the screenshot or photo (you can pick several at once; the free plan reads 5 times a day).</li>
+        <li>When reading finishes you see the result screen. If a table was found, the Export menu shows <strong>Export Table as CSV</strong> and <strong>Export Table as Excel</strong>.</li>
+        <li>Choose CSV and the share sheet opens. Save to Files, or hand the file straight to Numbers, Google Sheets or Excel.</li>
+        <li>In the spreadsheet, compare the numbers and the row count with the original image. Lines the reader was unsure about are highlighted on the result screen, so check those first.</li>
+      </ol>
+      <p>Good to know:</p>
+      <ul>
+        <li><strong>Table detection needs iOS 26 or later.</strong> On earlier versions the text is still read, but the table export does not appear.</li>
+        <li>The CSV is written as <strong>UTF-8 with a byte order mark</strong>, so Excel opens Japanese and other non-Latin text correctly.</li>
+        <li>If one image has several tables, you get table-1.csv, table-2.csv and so on. The Excel export puts each table on its own sheet.</li>
+        <li>Misread digits (0 and O, 1 and l) happen with every method. For amounts and scores, add them up after pasting and compare with the original.</li>
+      </ul>
+      <p><a class="button primary" href="https://apps.apple.com/us/app/id6780724192">View on the App Store (free to start)</a></p>
+    </section>
+
+    <section>
+      <h2>Tips that help every method</h2>
+      <ul>
+        <li><strong>Shoot head-on, and only the table.</strong> An angled photo shifts the columns. Microsoft's guidance also says to avoid angled images and to crop to the data you want.</li>
+        <li><strong>Zoom in before you take a screenshot.</strong> Small text means more misreads. Make the table as large as fits on the screen first.</li>
+        <li><strong>Watch the row spacing when there are no grid lines.</strong> Tightly spaced rows can merge. Count the rows after reading, before you paste.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Sources</h2>
+      <ul class="sources">
+        <li><a href="https://support.microsoft.com/en-us/excel/insert-data-from-picture">Microsoft Support: Insert data from picture</a> (supported character sets, iPhone steps, head-on photo tip)</li>
+        <li><a href="https://support.apple.com/en-us/120004">Apple Support: Copy and translate text from photos on your iPhone or iPad</a> (Live Text)</li>
+      </ul>
+      <p class="note">Checked December 4, 2026. OCR Copy features are as of version 1.29. See the App Store page for current features and pricing. Use other people's documents only as copyright law allows where you live.</p>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="site-in">
+      <nav aria-label="Footer"><a href="/apps/">Apps</a><a href="/works/">Works</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
