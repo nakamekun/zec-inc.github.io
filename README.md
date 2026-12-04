@@ -3,6 +3,8 @@
 This repository contains the source for the ZEC Inc. company website.
 The site is published as a static site on GitHub Pages.
 
+Design rules (colors, type, spacing, components, don'ts): [`DESIGN.md`](DESIGN.md)
+
 ## Pages
 
 - Home page: `index.html`
