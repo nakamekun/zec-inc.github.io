@@ -66,25 +66,25 @@
     }
   },
   {
-    "bundleId": "com.zec.photometadatacleaner",
-    "name": "ExifOff",
-    "q": "この写真、家の場所が分かってしまう？",
-    "d": "送る前に、写真の位置情報を消す。",
+    "bundleId": "com.zec.VideoSpeed",
+    "name": "動画のスロー・倍速",
+    "q": "この動画、もっとゆっくり見せたい。",
+    "d": "動画をスローや倍速にして、そのまま保存。",
     "en": {
-      "name": "ExifOff",
-      "q": "Could this photo give away where I live?",
-      "d": "Remove location data from photos before you send them."
+      "name": "Slow Motion & Speed Up",
+      "q": "You want this clip slower, or faster.",
+      "d": "Turn any video into slow motion or speed it up, then save it."
     }
   },
   {
-    "bundleId": "com.zec.PillTap",
-    "name": "おくすりタップ",
-    "q": "あれ、今日の薬はのんだっけ？",
-    "d": "毎日鳴って、飲んだら1タップで記録するお薬リマインダー。",
+    "bundleId": "com.zec.todayready",
+    "name": "Today Ready",
+    "q": "今日、傘いる？何を着ればいい？",
+    "d": "天気から、傘と服装のめやすをひと目で。",
     "en": {
-      "name": "PillTap",
-      "q": "Wait, did I take my medicine today?",
-      "d": "A daily medication reminder that logs each dose with one tap."
+      "name": "Today Ready",
+      "q": "Do I need an umbrella? What should I wear?",
+      "d": "See at a glance whether to take an umbrella and what to wear."
     }
   }
 ]
