@@ -57,7 +57,7 @@ h1 em{font-style:normal;color:var(--tap)}
 .tapbtn .dot{width:22px;height:22px;border-radius:50%;background:var(--on-tap);position:relative}
 .tapbtn .dot::after{content:"";position:absolute;inset:6px;border-radius:50%;background:var(--tap)}
 .tapbtn:active{transform:scale(.97)}
-.tapbtn:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+.tapbtn:focus-visible{outline:3px solid var(--tap);outline-offset:3px}
 .ripple{position:absolute;width:24px;height:24px;border-radius:50%;border:2px solid var(--tap);pointer-events:none;animation:rip .6s ease-out forwards}
 @keyframes rip{to{transform:scale(6);opacity:0}}
 .counter{font-family:var(--mono);font-size:12px;color:var(--muted);position:absolute;top:28px;right:28px}
@@ -121,7 +121,11 @@ footer nav{gap:16px}
 :root[data-theme="dark"]{
   --paper:#12151B; --card:#1B1F28; --ink:#ECEEF2; --muted:#A3AAB6; --line:#2C323D;
   --tap:#7C97FF; --tap-soft:#232C48; --on-tap:#0E1220; --warm:#FFB26B; color-scheme:dark;}
-.theme-toggle{min-width:36px;min-height:36px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:16px;line-height:1;cursor:pointer;padding:0 10px}
+.theme-toggle{min-width:44px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:16px;line-height:1;cursor:pointer;padding:0 10px}
+/* アクセシビリティ(2026-12-04 点検, docs/a11y-audit-2026-12.md): 焦点はアクセント色 3px の輪郭・小さい文字のリンクは上下に余白を足して高さ 24px 以上 */
+a:focus-visible,button:focus-visible{outline:3px solid var(--tap);outline-offset:3px}
+nav a,footer nav a,.langs a{padding-block:4px}
+nav .lang{padding-inline:4px;margin-inline:-4px}
 /* 会社サイトは明るい背景だけ・PC で読みやすい文字(2026-12-04) */
 body{font-weight:500;letter-spacing:.02em}
 @media (min-width:900px){
@@ -133,7 +137,7 @@ body{font-weight:500;letter-spacing:.02em}
   .eyebrow,.langs,.work .go,.counter,.tapcard .label{font-size:13px}
 }
 </style>
-  <script src="/assets/theme.js?v=20261204b"></script>
+  <script src="/assets/theme.js?v=20261204c"></script>
 </head>
 <body>
 

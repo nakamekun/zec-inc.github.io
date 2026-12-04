@@ -263,5 +263,12 @@ main:has(> article.section) .section p{margin:0;color:var(--muted);font-size:16p
 :root[data-theme="dark"]{
   color-scheme:dark; --bg:#12151B; --surface:#1B1F28; --soft:#161A22; --text:#ECEEF2; --muted:#A3AAB6; --line:#2C323D;
   --accent:#7C97FF; --accent-soft:#232C48; --on-accent:#0E1220;}
-.theme-toggle{min-width:34px;min-height:34px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);font-size:15px;line-height:1;cursor:pointer;padding:0 9px}
+.theme-toggle{min-width:44px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);font-size:15px;line-height:1;cursor:pointer;padding:0 12px}
 .theme-toggle:hover{border-color:var(--accent)}
+
+/* ---- アクセシビリティ(2026-12-04 点検, docs/a11y-audit-2026-12.md) ----
+   - キーボードの焦点はアクセント色 3px の輪郭(背景との比 4.8:1 以上、明暗とも)
+   - 押せる所は最小 24px(WCAG 2.5.8)。小さい文字のリンクは上下に余白を足して高さを確保(行送りの見た目は変えない) */
+a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+header.site nav a,footer.site-foot nav a,.crumbs a,main.guide .crumbs a,main.guide ul.sources a{padding-block:4px}
+.chip-link a{display:inline-block;margin:-8px -12px;padding:8px 12px;border-radius:999px}
