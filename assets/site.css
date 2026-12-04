@@ -184,3 +184,12 @@ body{font-weight:500;letter-spacing:.02em}
 }
 /* ガイド記事(出典リストのあるページ)は1行を約45字に絞る(2026-12-04) */
 main.detail:has(ul.sources){max-width:46em}
+/* 暗い表示はヘッダーのボタンで選んだときだけ(2026-12-04) */
+:root[data-theme="dark"]{
+  color-scheme:dark; --bg:#12151B; --surface:#1B1F28; --soft:#161A22; --text:#ECEEF2; --muted:#A3AAB6; --line:#2C323D;
+  --accent:#7C97FF; --accent-soft:#232C48; --on-accent:#0E1220;}
+.theme-toggle{min-width:36px;min-height:36px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);font-size:16px;line-height:1;cursor:pointer;padding:0 10px}
+/* ガイド記事: 段落の区切りに余白、強調はマーカー線 */
+main.detail:has(ul.sources) h2{margin-top:40px}
+main.detail:has(ul.sources) h2:first-of-type{margin-top:28px}
+main.detail:has(ul.sources) strong{background:linear-gradient(transparent 62%,var(--accent-soft) 62%);padding-inline:1px}

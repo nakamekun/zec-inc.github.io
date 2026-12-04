@@ -1475,6 +1475,7 @@ def render_shell(
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="{FONTS_CSS}">
   <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/theme.js"></script>
 </head>
 <body>
 {SITE_HEADER.replace("{nav}", nav_html)}

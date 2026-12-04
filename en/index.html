@@ -117,6 +117,10 @@ footer nav{gap:16px}
   nav{gap:14px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+:root[data-theme="dark"]{
+  --paper:#12151B; --card:#1B1F28; --ink:#ECEEF2; --muted:#A3AAB6; --line:#2C323D;
+  --tap:#7C97FF; --tap-soft:#232C48; --on-tap:#0E1220; --warm:#FFB26B; color-scheme:dark;}
+.theme-toggle{min-width:36px;min-height:36px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:16px;line-height:1;cursor:pointer;padding:0 10px}
 /* 会社サイトは明るい背景だけ・PC で読みやすい文字(2026-12-04) */
 body{font-weight:500;letter-spacing:.02em}
 @media (min-width:900px){
@@ -128,6 +132,7 @@ body{font-weight:500;letter-spacing:.02em}
   .eyebrow,.langs,.work .go,.counter,.tapcard .label{font-size:13px}
 }
 </style>
+  <script src="/assets/theme.js"></script>
 </head>
 <body>
 
