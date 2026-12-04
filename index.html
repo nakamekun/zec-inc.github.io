@@ -84,6 +84,7 @@ h2{font-family:var(--display);font-weight:900;font-size:clamp(26px,3.6vw,36px);l
 .work-actions a{display:inline-flex;align-items:center;min-height:40px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:700;color:var(--tap);text-decoration:none}
 .work-actions a:hover{border-color:var(--tap)}
 .all{display:inline-flex;margin-top:24px;font-weight:700;color:var(--tap);text-decoration:none}
+.all+.all{margin-left:22px}
 
 .ways{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
 .way h3{font-family:var(--display);font-size:20px;margin:0 0 8px}
@@ -132,7 +133,7 @@ body{font-weight:500;letter-spacing:.02em}
   .eyebrow,.langs,.work .go,.counter,.tapcard .label{font-size:13px}
 }
 </style>
-  <script src="/assets/theme.js?v=20261204"></script>
+  <script src="/assets/theme.js?v=20261204b"></script>
 </head>
 <body>
 
@@ -179,13 +180,8 @@ body{font-weight:500;letter-spacing:.02em}
     <script type="application/json" id="featured-data">[{"name": "OCRコピー", "q": "紙やスクショの文字、打ち直すのが面倒。", "d": "写すだけで文字を読み取って、そのままコピーできる。", "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/ae/6a/76ae6a50-593e-7944-5aee-1f28ec601500/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/128x128bb.jpg", "url": "https://apps.apple.com/jp/app/image-to-text-ocr-copy/id6780724192?uo=4", "detail_url": "/apps/ocr-copy/ja/"}, {"name": "足はかる", "q": "子どもの靴、いまのサイズが分からない。", "d": "紙とカメラで足の長さを測って、成長を記録。", "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/23/79/cb2379b1-ee52-0c67-d35f-f08e344000bf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg", "url": "https://apps.apple.com/jp/app/foot-size-check/id6789844290?uo=4", "detail_url": "/apps/foot-size-check/ja/"}, {"name": "Study Buddy", "q": "ひとりだと、勉強が続かない。", "d": "となりで一緒にがんばるバディのいる勉強タイマー。", "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/fa/e1/dffae139-6ebd-0db7-fa5c-3f5e63b4f6d8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/128x128bb.jpg", "url": "https://apps.apple.com/jp/app/study-timer-log-study-buddy/id6764601072?uo=4", "detail_url": "/apps/study-buddy-timer/ja/"}, {"name": "ごはんスナップ", "q": "何を食べたか、すぐ忘れてしまう。", "d": "食事の写真をとるだけの、かんたん食事記録。", "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/21/19/8f2119f5-8231-4f72-1650-aa860c470071/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg", "url": "https://apps.apple.com/jp/app/food-photo-diary-meal-tracker/id6789844298?uo=4", "detail_url": "/apps/foodsnapquest/ja/"}, {"name": "1枚かざる", "q": "スマホの写真、増えるばかりで見返さない。", "d": "1日1枚だけ選んで、カレンダーに飾る写真日記。", "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/b5/c9/42b5c967-292f-f45f-5a77-41c314b24ed4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg", "url": "https://apps.apple.com/jp/app/dailyalbum-one-photo-a-day/id6761641437?uo=4", "detail_url": "/apps/photo-day/ja/"}, {"name": "大きい文字メモ", "q": "騒がしい場所で、声が届かない。", "d": "打った言葉を画面いっぱいの文字で見せる筆談メモ。", "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/5f/81/9a5f818b-4a18-7d1c-0ab4-2d935a28df1e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg", "url": "https://apps.apple.com/jp/app/big-text-note/id6767796126?uo=4", "detail_url": "/apps/big-text-note/ja/"}, {"name": "動画のスロー・倍速", "q": "この動画、もっとゆっくり見せたい。", "d": "動画をスローや倍速にして、そのまま保存。", "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/41/85/434185e3-5f90-a2d3-2ccb-74e8cb4a634b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg", "url": "https://apps.apple.com/jp/app/slow-motion-speed-up-video/id6829111009?uo=4", "detail_url": "/apps/slow-motion-speed-up-video/ja/"}, {"name": "Today Ready", "q": "今日、傘いる？何を着ればいい？", "d": "天気から、傘と服装のめやすをひと目で。", "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/51/ae/be51ae2b-6a91-6fbc-5ba3-0b408a732d7a/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/128x128bb.jpg", "url": "https://apps.apple.com/jp/app/what-to-wear-today-ready/id6766366722?uo=4", "detail_url": "/apps/today-ready/ja/"}]</script>
     <!-- HOME_FEATURED_END -->
   <a class="all" href="/apps/ja/">すべてのアプリを見る →</a>
+  <a class="all" href="/guides/">使い方のガイド →</a>
 </section>
-
-    <section class="section">
-      <h2>使い方のガイド</h2>
-      <p>子どもの足の測り方、勉強のコツ、画像の文字をコピーする方法を紹介します。</p>
-      <a class="button" href="/guides/">ガイド一覧を見る</a>
-    </section>
 
 <section id="ways">
   <div class="eyebrow">HOW WE MAKE</div>
