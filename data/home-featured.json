@@ -24,12 +24,12 @@
   {
     "bundleId": "com.zec.studybuddytimer",
     "name": "Study Buddy",
-    "q": "ひとりだと、勉強が続かない。",
-    "d": "となりで一緒にがんばるバディのいる勉強タイマー。",
+    "q": "ノートを読み返しても、なかなか覚えられない。",
+    "d": "写真の言葉を隠して穴埋め問題に。ちょうどいい日に、バディと復習。",
     "en": {
       "name": "Study Buddy",
-      "q": "Studying alone, it is hard to keep going.",
-      "d": "A study timer with a buddy who works right alongside you."
+      "q": "You read it again and again, and it still slips away.",
+      "d": "Hide words in a photo of your notes, then recall them with a buddy on the right day."
     }
   },
   {
