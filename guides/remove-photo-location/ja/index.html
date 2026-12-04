@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iPhone の写真から位置情報を消す3つの方法｜送る前に確かめる | ZEC</title>
+  <meta name="description" content="iPhone の写真に入っている位置情報(GPS)を消す方法を3つ。共有するときだけ外す、写真そのものから消す、撮るときから入れない。Apple の案内どおりの手順と、送る前にどこが写っているか地図で確かめて、最大50枚まとめて位置情報なしのコピーを作る無料アプリ ExifOff の使い方。">
+  <link rel="canonical" href="https://zec-inc.jp/guides/remove-photo-location/ja/">
+  <link rel="alternate" hreflang="ja" href="https://zec-inc.jp/guides/remove-photo-location/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://zec-inc.jp/guides/remove-photo-location/ja/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ZEC">
+  <meta property="og:title" content="iPhone の写真から位置情報を消す3つの方法｜送る前に確かめる">
+  <meta property="og:description" content="共有するときだけ外す・写真そのものから消す・撮るときから入れない。Apple の案内どおりの手順と、送る前に地図で確かめて最大50枚まとめて消せる無料アプリ ExifOff。">
+  <meta property="og:url" content="https://zec-inc.jp/guides/remove-photo-location/ja/">
+  <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/62/7f/17627fc6-b56a-4d6b-d535-ba956a737669/01.png/320x480bb.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "iPhone の写真を送るとき、位置情報を外すには？", "acceptedAnswer": {"@type": "Answer", "text": "写真アプリで写真を選び、共有ボタンを押してから「オプション」をタップし、「位置情報」をオフにします。「オプション」ボタンの上に「位置情報なし」と出れば、そのまま共有シートのどの方法で送っても位置情報は含まれません(Apple サポート)。"}},
+        {"@type": "Question", "name": "写真そのものから位置情報を消すには？", "acceptedAnswer": {"@type": "Answer", "text": "写真アプリで写真を開き、ⓘ(情報)ボタンから「情報を調整」→「位置情報を調整」→「位置情報なし」を選びます(Apple サポート)。1枚ずつの操作になります。"}},
+        {"@type": "Question", "name": "何枚もまとめて、しかも消えたことを確かめてから送りたい", "acceptedAnswer": {"@type": "Answer", "text": "無料アプリ ExifOff は、写真に位置情報が入っているかを表示し、入っていれば撮影場所を地図で見せたうえで、位置情報などの撮影情報を外した新しいコピーを作ります。最大50枚を一度に処理でき、元の写真は書き換えも削除もしません。処理は端末内で、アップロードはありません。"}}
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "iPhone の写真から位置情報を消す3つの方法 ― 共有時に外す・写真から消す・まとめて消す",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "inLanguage": "ja",
+      "author": {"@type": "Organization", "name": "合同会社ゼク", "logo": "https://zec-inc.jp/favicon.svg"},
+      "publisher": {"@type": "Organization", "name": "合同会社ゼク", "logo": "https://zec-inc.jp/favicon.svg"},
+      "mainEntityOfPage": "https://zec-inc.jp/guides/remove-photo-location/ja/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/62/7f/17627fc6-b56a-4d6b-d535-ba956a737669/01.png/320x480bb.jpg"
+    }
+  ]
+}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <header class="site">
+    <div class="site-in">
+      <a class="logo" href="/"><i></i>ZEC</a>
+      <nav aria-label="Primary">
+        <a href="/">ホーム</a>
+        <a href="/apps/ja/">アプリ</a>
+        <a href="/guides/">ガイド一覧</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="detail">
+    <nav class="crumbs" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/apps/exifoff/ja/">ExifOff</a></li><li aria-current="page">写真の位置情報を消す</li></ol></nav>
+
+    <section>
+      <h1>iPhone の写真から位置情報を消す3つの方法 ― 共有時に外す・写真から消す・まとめて消す</h1>
+      <p>iPhone で撮った写真には、ふつう撮影場所(GPS の緯度経度)が入っています。自宅で撮ったフリマの出品写真、子どもの写真、家の中の写真をそのまま送ると、受け取った側は撮影場所を地図で見られることがあります。消し方は3つ。<strong>送るときだけ外す</strong>、<strong>写真そのものから消す</strong>、<strong>撮るときから入れない</strong>。どれも iPhone の標準機能でできます。このページでは Apple の案内どおりの手順を先に書き、そのうえで「何枚もまとめて、消えたことを確かめてから送りたい」ときのアプリを紹介します。</p>
+    </section>
+
+    <section>
+      <h2>方法1: 共有するときだけ、位置情報を外す</h2>
+      <p>いちばん手軽で、ふだんの共有はこれで足ります。写真アプリ(またはカメラアプリのカメラロール)で送りたい写真を1枚以上選び、</p>
+      <ol>
+        <li>共有ボタンをタップしてから、上の<strong>「オプション」</strong>をタップします。</li>
+        <li><strong>「位置情報」をオフ</strong>にします。「オプション」ボタンの上に「位置情報なし」と表示されます。</li>
+        <li>共有シートに出ているどの方法(メッセージ、メール、AirDrop など)で送っても、位置情報は含まれません。</li>
+      </ol>
+      <p>(Apple サポート「『写真』で位置情報メタデータを管理する」より)。写真そのものには位置情報が残るので、自分のアルバムの「撮影地」はそのまま使えます。</p>
+    </section>
+
+    <section>
+      <h2>方法2: 写真そのものから、位置情報を消す</h2>
+      <p>写真アプリで写真を開き、<strong>ⓘ(情報)ボタン</strong>をタップします。<strong>「情報を調整」→「位置情報を調整」→「位置情報なし」</strong>の順に選ぶと、その写真の位置情報が外れます(Apple サポート)。1枚ずつの操作です。</p>
+    </section>
+
+    <section>
+      <h2>方法3: 撮るときから、位置情報を入れない</h2>
+      <p>写真や動画の位置情報は、カメラアプリが位置情報サービスを使える場合にだけ記録されます。<strong>「設定」→「プライバシーとセキュリティ」→「位置情報サービス」→「カメラ」</strong>で「しない」を選ぶと、それ以降に撮る写真には位置情報が入りません(Apple サポート)。撮影地で写真を探す機能も使えなくなるので、家の中だけで使うサブ端末などに向いています。</p>
+    </section>
+
+    <section>
+      <h2>何枚もまとめて、消えたことを確かめてから送りたいとき(ExifOff)</h2>
+      <p>標準の方法で困るのは、「この写真に本当に位置情報が入っているのか」「外したつもりのコピーから本当に消えたのか」を自分の目で確かめにくいことと、何十枚もあるときに1枚ずつになることです。ZEC の <a href="/apps/exifoff/ja/">ExifOff</a>(無料・広告なし)は、そこだけを受け持つアプリです。</p>
+      <ol>
+        <li>ExifOff で写真を選びます(写真アプリの共有シートから ExifOff を選んでも同じです)。</li>
+        <li><strong>位置情報(GPS)が入っているか</strong>が表示されます。入っていれば、<strong>撮影場所を地図のピンで</strong>見せます。撮影日時・カメラ・画像サイズ・元のファイル形式・ファイルサイズも確認できます。</li>
+        <li>位置情報などの撮影情報を外した<strong>新しいコピー</strong>を作って、保存するか、そのまま共有します。元の写真は書き換えも削除もしません。</li>
+      </ol>
+      <ul>
+        <li><strong>最大 50 枚</strong>を一度に処理して、まとめて保存・共有できます。</li>
+        <li><strong>動画にも対応。</strong> 動画を選ぶと、位置情報・撮影日時・カメラ・ソフトウェアが入っているかを確認し、外したコピーを保存・共有できます。画質と音声はそのままです。</li>
+        <li><strong>消えたことを再確認。</strong> 作ったコピーは、保存・共有の前に撮影情報が残っていないかをもう一度確かめ、確かめられなかったものは保存も共有もしません。</li>
+        <li>処理はすべて端末の中。アカウント不要、アップロードなし、トラッキングなし。ショートカットからも使えます。</li>
+      </ul>
+      <p><a class="button primary" href="https://apps.apple.com/jp/app/id6789844259">App Store で見る(無料)</a></p>
+    </section>
+
+    <section>
+      <h2>こんなときに</h2>
+      <ul>
+        <li>フリマアプリやネットオークションに、自宅で撮った出品写真を載せる前に。</li>
+        <li>家族や子どもの写真を、メール・AirDrop・ファイル共有で送る前に。</li>
+        <li>園や学校、サークルの連絡で、家の中で撮った写真を出す前に。</li>
+      </ul>
+      <p>SNS や各サービスが、投稿時に位置情報を自動で外すかどうかはサービスごとに違い、ここでは断定しません。送る側で先に外しておけば、相手の設定に左右されません。</p>
+    </section>
+
+    <section>
+      <h2>出典</h2>
+      <ul class="sources">
+        <li><a href="https://support.apple.com/ja-jp/guide/personal-safety/ips0d7a5df82/web">Apple サポート パーソナルセーフティユーザガイド: 「写真」で位置情報メタデータを管理する</a>(共有時のオプション → 位置情報オフ、情報を調整 → 位置情報なし、カメラの位置情報サービスを「しない」)</li>
+      </ul>
+      <p class="note">確認日: 2026年12月4日。ExifOff の機能は 1.8 時点のものです。iOS の画面の文言は版によって少し違うことがあります。</p>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="site-in">
+      <nav aria-label="Footer"><a href="/apps/">Apps</a><a href="/works/">Works</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
