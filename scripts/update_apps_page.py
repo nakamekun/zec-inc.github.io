@@ -1474,8 +1474,8 @@ def render_shell(
 {render_head(title, description, canonical, og_image, alternates)}{json_block}  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="{FONTS_CSS}">
-  <link rel="stylesheet" href="/assets/site.css">
-  <script src="/assets/theme.js"></script>
+  <link rel="stylesheet" href="/assets/site.css?v=20261204">
+  <script src="/assets/theme.js?v=20261204"></script>
 </head>
 <body>
 {SITE_HEADER.replace("{nav}", nav_html)}
