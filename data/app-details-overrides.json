@@ -6560,5 +6560,663 @@
         "privacy": "動画は端末内で処理し、アップロードしません。アカウント・広告・追跡はなく、元動画は変更しません。"
       }
     }
+  },
+  "6829667946": {
+    "slug": "station-alarm-gps-stop-alert",
+    "short_description": "Doze off on the train without worrying about missing your stop. Set a station or any place, and Station Alarm alerts you as you get close, with vibration and headphones or with sound.",
+    "meta_description": "Station Alarm is a GPS stop alert for trains and buses: set a station or place, add a backup arrival time, and get a quiet vibration or headphone alert.",
+    "categories": [
+      "travel"
+    ],
+    "why": [
+      "Station Alarm is for the moment you want to close your eyes on a train or bus but are afraid of riding past your stop. You choose the station once, start watching, and the app tells you when you are getting close, so you can rest instead of checking the map.",
+      "It is designed to be considerate to people around you. Choose vibration plus wired headphones, vibration only in Silent Mode, or sound too. On iOS 26 or later, permitted system alarms can sound through Silent mode and Focus.",
+      "Location is not always available underground, so you can add an expected arrival time as a backup: whichever comes first, place or time, triggers one alert. For a short nap there is also a time-only alarm that needs no location permission."
+    ],
+    "best_for": [
+      "Commuters who doze off on the train and do not want to miss their stop.",
+      "Travellers riding an unfamiliar line or bus to a place that is not a station.",
+      "People who want a quiet alert through vibration or wired headphones."
+    ],
+    "not_for": [
+      "If you need a guaranteed wake-up, also set a time alarm you trust. Location can be delayed underground, and arrival alerts are not guaranteed.",
+      "If you want trips to start automatically, this app will not do that: you start each trip yourself."
+    ],
+    "overview": [
+      "Station Alarm alerts you before you reach your stop. Search for a station, or move the map to place any destination under the center pin, then start watching. The Lock Screen shows the station and the approximate distance left, and watching ends after three hours by default.",
+      "Add an expected arrival time as a backup, and the place or time that comes first triggers one alert. A time-only alarm for a short nap needs no location permission: choose 10, 15, 20 or 30 minutes, your own duration, or a clock time. The Live Activity shows the distance or time remaining.",
+      "The core arrival alert, time alarms, both together, all three distance levels and two saved stations are free. Station Alarm Pro is an optional monthly or yearly subscription for unlimited saved stations, days and time windows, and alarm sound choices. No account and no ads."
+    ],
+    "target_users": [
+      "Commuters who want to rest on the train without missing their stop",
+      "Travellers going to a station or place they do not know well",
+      "People who prefer a vibration or headphone alert over a loud alarm",
+      "Anyone who wants a short nap timer while on the move"
+    ],
+    "features": [
+      "Arrival alert for a station or any place on the map",
+      "Wake method: vibration plus wired headphones, vibration only in Silent Mode, or sound too",
+      "Expected arrival time as a backup; the first of place or time triggers one alert",
+      "Time-only alarm (10, 15, 20, 30 minutes, your own duration, or a clock time) with no location permission",
+      "Lock Screen and Live Activity showing the station and distance or time remaining",
+      "Saved stations, plus Shortcuts and Control Center to start the last destination",
+      "Station Alarm Pro (optional): unlimited saved stations, days and time windows, alarm sound choices"
+    ],
+    "how_to_use": [
+      "Search for a station, or move the map so your destination sits under the center pin.",
+      "Tap \"Set this location\" and choose how you want to be woken.",
+      "Optionally add an expected arrival time as a backup.",
+      "Start watching. Stop any time, or let the alert tell you when you are close."
+    ],
+    "pricing": "Station Alarm is free to download. The arrival alert, time alarms, both together, all three distance levels and two saved stations are free. Station Alarm Pro is an optional monthly or yearly auto-renewing subscription that adds unlimited saved stations, days and time windows, and alarm sound choices. Check the App Store for current prices.",
+    "privacy": "No account and no ads. Location checks and saved stations stay on your device; location is used during a trip, including in the background. Apple provides the map and search services and processes purchases. There are no advertising or analytics SDKs.",
+    "faq": [
+      {
+        "question": "Will it work underground?",
+        "answer": "Location can be delayed or unavailable underground. Add an expected arrival time as a backup so that the first of place or time triggers the alert. Arrival alerts are not guaranteed."
+      },
+      {
+        "question": "Can it wake me without disturbing people nearby?",
+        "answer": "Yes. Choose vibration plus wired headphones, or vibration only in Silent Mode. App audio goes only to recognized wired headphones; unverified Bluetooth outputs fall back to vibration."
+      },
+      {
+        "question": "Does it start trips automatically?",
+        "answer": "No. You start each trip yourself. Shortcuts and Control Center can start the last destination."
+      },
+      {
+        "question": "What is free?",
+        "answer": "The arrival alert, time alarms, both together, all three distance levels and two saved stations. Pro adds unlimited saved stations, days and time windows, and alarm sound choices."
+      }
+    ],
+    "locales": {
+      "ja": {
+        "name": "乗り過ごし・寝過ごし防止アラーム",
+        "short_description": "電車やバスでうとうとしても、降りる駅を逃さない。駅や好きな場所を決めておくと、近づいたときに振動やイヤホン、音で知らせます。",
+        "meta_description": "乗り過ごし・寝過ごし防止アラームは、駅や場所に近づくと知らせるアプリ。到着予定時刻の保険、振動＋イヤホンの静かな起こし方、時間だけのアラームにも対応。",
+        "why": [
+          "電車やバスで目を閉じたいのに、乗り過ごしが心配で眠れない。そんなときのためのアプリです。降りる駅を一度決めて見守りを始めれば、近づいたところで知らせます。地図を何度も確かめる必要はありません。",
+          "周りに配慮した起こし方を選べます。「振動＋イヤホン」「マナーモードでは振動だけ」「音も鳴らす」の3つ。iOS 26 以降では、許可したシステムアラームが消音・集中モード中でも鳴ります。",
+          "地下では位置が取れないこともあるので、到着予定の時間を保険として足せます。場所と時間の早いほうで1回だけ知らせます。軽い仮眠には、位置情報の許可なしで使える時間だけのアラームもあります。"
+        ],
+        "best_for": [
+          "通勤電車でうとうとしても、降りる駅を逃したくない人。",
+          "慣れない路線やバスで、駅以外の場所へ向かう人。",
+          "大きなアラーム音ではなく、振動や有線イヤホンで静かに起きたい人。"
+        ],
+        "not_for": [
+          "確実に起きる必要があるときは、信頼できる時刻のアラームも併用してください。地下では位置の取得が遅れることがあり、到着のお知らせは保証されません。",
+          "見守りを自動で始めたい人には向きません。見守りは毎回自分で始めます。"
+        ],
+        "overview": [
+          "乗り過ごし・寝過ごし防止アラームは、降りる駅の手前で知らせるアプリです。駅名で検索するか、地図を動かして中央のピンを目的地に合わせ、見守りを始めます。駅以外の好きな場所にも使えます。ロック画面で駅名と大まかな残りの距離を確認でき、既定では3時間で見守りを終了します。",
+          "到着予定の時間も設定すると、場所と時間の早いほうで1回だけ知らせます。位置情報の許可なしで使える時間だけのアラームは、10・15・20・30分後、自由な分数、時刻指定から選べます。ライブアクティビティで残りの距離や時間を確認できます。",
+          "基本の到着アラーム、時刻アラーム、その両方、3段階の距離、駅2件の保存は無料です。任意の Pro（月額・年額）では、駅の保存が無制限になり、使う曜日と時間帯、起こす音の選択が使えます。アカウント登録・広告はありません。"
+        ],
+        "target_users": [
+          "電車で休みたいけれど乗り過ごしが心配な通勤・通学の方",
+          "よく知らない駅や場所へ向かう旅行中の方",
+          "大きな音ではなく振動やイヤホンで知らせてほしい方",
+          "移動中に短い仮眠のタイマーがほしい方"
+        ],
+        "features": [
+          "駅や地図上の好きな場所への到着アラーム",
+          "起こし方は「振動＋イヤホン」「マナーモードでは振動だけ」「音も鳴らす」から",
+          "到着予定時刻を保険に。場所と時間の早いほうで1回だけ知らせる",
+          "位置情報なしの時間だけのアラーム（10・15・20・30分、自由な分数、時刻指定）",
+          "ロック画面とライブアクティビティで駅名と残りの距離・時間",
+          "よく使う駅の保存、ショートカットやコントロールセンターから最後の目的地で開始",
+          "Pro（任意）：駅の保存無制限、曜日と時間帯、起こす音の選択"
+        ],
+        "how_to_use": [
+          "駅名で検索するか、地図を動かして中央のピンを目的地に合わせます。",
+          "「ここに設定」を押し、起こし方を選びます。",
+          "必要なら到着予定の時間を保険として足します。",
+          "見守りを始めます。いつでも停止でき、近づいたら知らせます。"
+        ],
+        "pricing": "ダウンロードは無料です。基本の到着アラーム、時刻アラーム、その両方、3段階の距離、駅2件の保存は無料で使えます。任意の Pro は月額・年額の自動更新サブスクリプションで、駅の保存無制限、使う曜日と時間帯、起こす音の選択を追加します。最新の価格は App Store でご確認ください。",
+        "privacy": "アカウント登録・広告はありません。位置の判定と保存した駅は端末内で扱い、位置情報は見守り中だけ（バックグラウンドを含む）使います。地図・検索は Apple のサービス、購入は Apple の決済を使います。広告・分析 SDK はありません。",
+        "faq": [
+          {
+            "question": "地下鉄でも使えますか？",
+            "answer": "地下では位置の取得が遅れたり、取れなかったりします。到着予定の時間を保険として設定すると、場所と時間の早いほうで知らせます。到着のお知らせを保証するものではありません。"
+          },
+          {
+            "question": "周りに迷惑をかけずに起きられますか？",
+            "answer": "「振動＋イヤホン」か「マナーモードでは振動だけ」を選べます。アプリの音は識別できる有線イヤホンだけに流し、確認できない Bluetooth 出力では振動に戻します。"
+          },
+          {
+            "question": "見守りは自動で始まりますか？",
+            "answer": "いいえ。毎回自分で始めます。ショートカットやコントロールセンターから最後の目的地で始めることもできます。"
+          },
+          {
+            "question": "無料でどこまで使えますか？",
+            "answer": "到着アラーム、時刻アラーム、その両方、3段階の距離、駅2件の保存まで無料です。Pro で駅の保存無制限、曜日と時間帯、起こす音の選択が加わります。"
+          }
+        ]
+      }
+    }
+  },
+  "6834786594": {
+    "slug": "expiry-catch-coupon-tracker",
+    "short_description": "Stop finding a gift card or coupon the day after it expired. Expiry Catch reads expiration dates from screenshots and photos of paper vouchers and lists the nearest first.",
+    "meta_description": "Expiry Catch keeps coupon and gift card screenshots and paper vouchers in one list, reads their expiry dates on your iPhone, and reminds you before they expire.",
+    "categories": [
+      "productivity"
+    ],
+    "why": [
+      "Coupons and gift codes end up scattered: some as screenshots buried in your photo library, some as paper in your wallet. Expiry Catch brings both into one list and puts the nearest expiry date at the top, so the ones that matter are never out of sight.",
+      "You do not type the dates yourself. The app reads expiry labels from screenshots and photos, and with a Shortcuts screenshot automation on a supported iOS version, taking a screenshot is enough to save it. Results depend on the wording and image clarity, and you can always correct a date.",
+      "Ticket-style cards show the days remaining, with upcoming deadlines highlighted in vermilion. Allow notifications and you get a reminder before an item expires and on its expiration date."
+    ],
+    "best_for": [
+      "People who screenshot coupons, gift codes and points notices and then forget them.",
+      "People who keep paper coupons in a wallet and want them in the same list.",
+      "People who want a reminder before something expires, without typing dates."
+    ],
+    "not_for": [
+      "If you only have one or two coupons, a reminder in the Reminders app may be enough.",
+      "If you want an app that finds new coupons or deals for you, this is not it: Expiry Catch only keeps track of the ones you already have."
+    ],
+    "overview": [
+      "Expiry Catch keeps saved screenshots and paper coupons together. It reads expiration dates from screenshots and photos of paper vouchers, then lists the nearest dates first. Ticket-style cards show the days remaining, with upcoming deadlines highlighted in vermilion.",
+      "On a supported iOS version, a Shortcuts screenshot automation passes each screenshot to Expiry Catch to read and save its expiry date. Otherwise, choose a photo or use the share sheet. Photograph paper coupons in the app, organize with your own folders and words, and add words to ignore so unwanted captures stay out.",
+      "Images and text are not uploaded for recognition, and no account is needed. Expiry Catch Pro is a monthly or yearly subscription for unlimited saved items and folders; the yearly plan includes a one-week free trial for eligible subscribers."
+    ],
+    "target_users": [
+      "People who save coupons, gift codes and points notices as screenshots",
+      "People who carry paper coupons and vouchers in a wallet",
+      "Anyone who wants a reminder before a coupon or voucher expires"
+    ],
+    "features": [
+      "Reads expiry dates from screenshots and photos of paper vouchers",
+      "Nearest dates first, with days remaining and upcoming deadlines highlighted",
+      "Screenshot automation through Shortcuts on supported iOS versions",
+      "Camera, photo import and share sheet capture",
+      "Your own folders and words, plus words to ignore",
+      "Reminder before an item expires and on its expiration date",
+      "Recognition on your device; no account"
+    ],
+    "how_to_use": [
+      "Take a screenshot of a coupon, choose a photo, or photograph a paper voucher in the app.",
+      "Check the expiry date the app read, and correct it if needed.",
+      "Look at the list: the nearest dates are at the top.",
+      "Allow notifications to get a reminder before items expire."
+    ],
+    "pricing": "Expiry Catch Pro is an auto-renewing monthly or yearly subscription for unlimited saved items and folders. The yearly plan includes a one-week free trial for eligible subscribers; the monthly plan has no free trial. A subscription is required after the trial. Check the App Store for current prices.",
+    "privacy": "Images and text are not uploaded for recognition. No account is needed. If you add an item to Reminders, its name and expiry date may sync with that account, and later edits in Expiry Catch do not update that reminder.",
+    "faq": [
+      {
+        "question": "Do I have to type the expiry dates?",
+        "answer": "No. The app reads expiry labels from screenshots and photos. Results depend on the wording and image clarity, so check the date and correct it if needed."
+      },
+      {
+        "question": "Can it save screenshots automatically?",
+        "answer": "On a supported iOS version, set up a screenshot automation in Shortcuts. If your iOS version has no screenshot trigger, choose a photo or use the share sheet."
+      },
+      {
+        "question": "Are my coupon images uploaded?",
+        "answer": "No. Images and text are not uploaded for recognition, and no account is needed."
+      }
+    ],
+    "locales": {
+      "ja": {
+        "name": "期限キャッチ - クーポン・ギフト券・ポイントの期限管理",
+        "short_description": "ギフト券やクーポンの期限、気づいたら切れていた、をなくす。スクショや紙の写真から期限を読み取り、近い順に並べるアプリです。",
+        "meta_description": "期限キャッチは、スクショのギフト券も財布の紙クーポンもひとつの一覧にまとめ、期限を読み取って近い順に表示。期限の前日と当日にお知らせします。",
+        "why": [
+          "クーポンやギフト券は、写真の中のスクショと財布の紙に散らばりがちです。期限キャッチは両方をひとつの一覧にまとめ、期限が近いものを一番上に出します。大事なものが埋もれません。",
+          "日付を自分で打ち込む必要はありません。スクショや写真から期限を読み取ります。対応する iOS で「ショートカット」のオートメーションを設定すれば、スクショを撮るだけで保存されます。表現や画像の鮮明さによっては読み取れないこともあり、日付はいつでも直せます。",
+          "紙の半券を綴じたような画面で、近い期限の残り日数を朱色で示します。通知を許可すると、期限の前日と当日にお知らせします。"
+        ],
+        "best_for": [
+          "クーポンやギフトコード、ポイントの案内をスクショしたまま忘れてしまう人。",
+          "財布の紙クーポンも同じ一覧で管理したい人。",
+          "日付を打ち込まずに、期限切れの前に知らせてほしい人。"
+        ],
+        "not_for": [
+          "クーポンが1〜2枚だけなら、リマインダーアプリで足りることもあります。",
+          "新しいクーポンやお得情報を探すアプリではありません。手元にあるものの期限を管理するためのアプリです。"
+        ],
+        "overview": [
+          "期限キャッチは、スクショのギフト券も、財布の紙クーポンも、ひとつの一覧にまとめるアプリです。スクショや紙の写真から期限を読み取り、近い順に並べます。紙の半券を綴じたような画面で、近い期限の残り日数を朱色で示します。",
+          "対応する iOS では「ショートカット」のオートメーションで、スクショを撮るだけで期限を読み取って保存します。スクショ保存のトリガーがない iOS では、写真を選ぶか共有から取り込めます。紙のクーポンはアプリのカメラで撮影。フォルダと言葉で分け、拾いたくない言葉を登録して不要な画像を外せます。",
+          "画像と文字は読み取りのためにアップロードせず、アカウント登録も不要です。期限キャッチ Pro は保存件数とフォルダ数が無制限になる月額・年額のサブスクリプションで、年額プランは対象の方に1週間の無料体験があります。"
+        ],
+        "target_users": [
+          "クーポンやギフトコード、ポイントの案内をスクショで残している方",
+          "紙のクーポンや割引券を財布に入れている方",
+          "期限が切れる前に知らせてほしい方"
+        ],
+        "features": [
+          "スクショや紙の写真から期限を読み取り",
+          "期限が近い順に並べ、残り日数と近い期限を朱色で表示",
+          "対応する iOS ではショートカットのオートメーションでスクショから自動保存",
+          "カメラ撮影・写真の取り込み・共有から追加",
+          "フォルダと言葉で整理、拾いたくない言葉の登録",
+          "期限の前日と当日のお知らせ",
+          "読み取りは端末内、アカウント登録不要"
+        ],
+        "how_to_use": [
+          "クーポンのスクショを撮るか、写真を選ぶか、紙のクーポンをアプリで撮影します。",
+          "読み取った期限を確かめ、必要なら直します。",
+          "一覧を見ます。期限が近いものが一番上に並びます。",
+          "通知を許可すると、期限の前日と当日にお知らせします。"
+        ],
+        "pricing": "期限キャッチ Pro は、保存件数とフォルダ数が無制限になる月額・年額の自動更新サブスクリプションです。年額プランは対象の方に1週間の無料体験があり、月額プランに無料体験はありません。無料体験の後の利用には購読が必要です。最新の価格は App Store でご確認ください。",
+        "privacy": "画像と文字は読み取りのためにアップロードしません。アカウント登録は不要です。リマインダーに追加した名前と期限はそのアカウントで同期される場合があり、期限キャッチで後から編集・削除しても反映されません。",
+        "faq": [
+          {
+            "question": "期限は自分で入力するのですか？",
+            "answer": "いいえ。スクショや写真から期限の表記を読み取ります。表現や画像の鮮明さによって読み取れないこともあるので、日付を確かめて必要なら直してください。"
+          },
+          {
+            "question": "スクショを自動で取り込めますか？",
+            "answer": "対応する iOS では「ショートカット」でスクショのオートメーションを設定できます。トリガーがない iOS では、写真を選ぶか共有から取り込めます。"
+          },
+          {
+            "question": "クーポンの画像はアップロードされますか？",
+            "answer": "いいえ。画像と文字は読み取りのためにアップロードしません。アカウント登録も不要です。"
+          }
+        ]
+      }
+    }
+  },
+  "6832801085": {
+    "slug": "voicecopy-audio-to-text",
+    "short_description": "Read what was said instead of replaying it. VoiceCopy turns speech in videos, voice messages and recordings into text on your iPhone, ready to copy.",
+    "meta_description": "VoiceCopy transcribes videos, voice messages and audio files into text on your iPhone in 23 languages, with copy at the top, offline speech models and no uploads.",
+    "categories": [
+      "productivity"
+    ],
+    "why": [
+      "A video you saved from social media, a voice message someone sent you, a recorded lecture or meeting: sometimes you just want to read the words, or copy one line, without replaying the whole thing. VoiceCopy turns that speech into text on your iPhone.",
+      "Copy and Share sit above the text, so even a long transcript is one tap away. Words appear as they are recognized, and you can fix a name in place before copying. It also helps when listening is hard: a voice message or video can be read as text instead.",
+      "Speech is recognized on the device, and audio and text are not sent to our servers. After the speech model for your language is downloaded once, it works offline. There is no account, no ads and no tracking."
+    ],
+    "best_for": [
+      "People who want to read or quote what was said in a saved video or voice message.",
+      "Students and workers who want text from a recorded lecture or meeting file.",
+      "People who find it easier to read than to listen."
+    ],
+    "not_for": [
+      "VoiceCopy does not record. To record a meeting, use a recording app first and then bring the file into VoiceCopy.",
+      "If you want summaries or meeting notes, this app does not make them; it gives you the text to copy."
+    ],
+    "overview": [
+      "VoiceCopy turns the words in a video or audio file into text on your iPhone so you can copy them right away. Choose a video from Photos, an audio or video file from Files, or send a file from another app's share sheet.",
+      "Long files keep going when you leave the app, with progress on the Lock Screen. If it stops partway, it continues from where it stopped next time, and what is done is always ready to copy. Choose a range on the waveform, preview it, and transcribe just the part you need. Translate on your device and copy the original and translation together.",
+      "VoiceCopy supports 23 languages. Free use allows up to 10 minutes per transcription, with no limit on the number of files. VoiceCopy Pro, a monthly or yearly subscription, removes the 10-minute limit."
+    ],
+    "target_users": [
+      "People who save videos or receive voice messages and want the words as text",
+      "Students and workers transcribing recorded lectures or meetings",
+      "People who are hard of hearing or prefer reading to listening",
+      "Anyone who wants transcription that stays on their iPhone"
+    ],
+    "features": [
+      "Import from Photos, Files or another app's share sheet",
+      "Copy and Share above the text; words appear as they are recognized",
+      "Edit the transcript in place before copying",
+      "Long files continue in the background and resume after interruption",
+      "Pick a range on the waveform and preview before transcribing",
+      "On-device translation with original and translation side by side",
+      "23 languages; on-device speech recognition that works offline after a one-time model download"
+    ],
+    "how_to_use": [
+      "Choose a video or audio file from Photos or Files, or share it to VoiceCopy from another app.",
+      "Pick the language spoken in the file and, if you like, the range to transcribe.",
+      "Read the text as it appears, and fix any names.",
+      "Tap Copy or Share at the top."
+    ],
+    "pricing": "VoiceCopy is free to download. Free use allows up to 10 minutes per transcription, as many times as you like, with no limit on the number of files, plus on-device translation. VoiceCopy Pro is an optional monthly or yearly auto-renewing subscription that removes the 10-minute limit. Prices vary by region and are shown before purchase.",
+    "privacy": "Speech is recognized on the device. Audio and text are not sent to our servers. No account, no ads, no tracking and no data collection. The speech model for your language is downloaded once (Wi-Fi recommended), and after that it works offline.",
+    "faq": [
+      {
+        "question": "Does it record audio?",
+        "answer": "No. VoiceCopy transcribes files you already have. It does not record, summarize or write meeting notes."
+      },
+      {
+        "question": "Is my audio uploaded?",
+        "answer": "No. Speech is recognized on your iPhone, and audio and text are not sent to our servers."
+      },
+      {
+        "question": "How long can a file be?",
+        "answer": "Free use transcribes up to 10 minutes at a time; you can choose sections again as often as you like. Pro removes the 10-minute limit so long files can be transcribed in full."
+      },
+      {
+        "question": "Which languages are supported?",
+        "answer": "23 languages, including English, Spanish, French, German, Japanese, Chinese, Cantonese and Korean. Some languages use the iPhone's built-in speech recognition and may not be available on every device or iOS setup."
+      }
+    ],
+    "locales": {
+      "ja": {
+        "name": "こえこぴ - 動画・音声を文字起こし",
+        "short_description": "聞き返さずに、読んで確かめる。動画や音声メッセージ、録音の言葉を iPhone の中で文字にして、そのままコピーできます。",
+        "meta_description": "こえこぴは、動画・音声メッセージ・録音ファイルを iPhone の中で文字起こしするアプリ。23言語、本文の上にコピー、音声は外部に送りません。",
+        "why": [
+          "SNSで保存した動画、届いた音声メッセージ、講義や会議の録音。全部を聞き返さずに、言葉だけ読みたい、1行だけコピーしたい、というときのためのアプリです。",
+          "本文の上にコピーと共有のボタンがあるので、長い本文でもすぐ持ち出せます。文字は読み取りながら順に表示され、固有名詞はその場で直してからコピーできます。音が聞き取りにくいときも、音声メッセージや動画を文字で読めます。",
+          "音声認識は端末の中で行い、音声も文字も外部のサーバーには送りません。選んだ言語の音声モデルを1度ダウンロードすれば、その後はオフラインでも使えます。アカウント登録・広告・トラッキングはありません。"
+        ],
+        "best_for": [
+          "保存した動画や届いた音声メッセージの言葉を、読んだり引用したりしたい人。",
+          "講義や会議の録音ファイルから文字を起こしたい学生・社会人。",
+          "聞くより読むほうが楽な人。"
+        ],
+        "not_for": [
+          "こえこぴは録音をしません。会議を録るときは録音アプリで録ってから、そのファイルをこえこぴに入れてください。",
+          "要約や議事録を作るアプリではありません。コピーできる本文を作るところまでです。"
+        ],
+        "overview": [
+          "こえこぴは、動画や音声の中の言葉を iPhone の中で文字にして、そのままコピーできるアプリです。写真から動画を選ぶ、ファイルから音声や動画を選ぶ、ほかのアプリの共有メニューから送る、の3通りで入れられます。",
+          "長いファイルも、アプリを離れて処理を続け、進み具合はロック画面に出ます。途中で止まっても次に開いたときに続きから再開し、読み終えた分はいつでもコピーできます。波形の上で範囲を選び、試聴してから必要なところだけ文字にできます。端末内で翻訳し、原文と訳を並べてまとめてコピーできます。",
+          "23の言語に対応。無料は1回につき最大10分で、ファイルの数に制限はありません。こえこぴ Pro（月額・年額）では1回の長さの上限がなくなります。"
+        ],
+        "target_users": [
+          "保存した動画や届いた音声メッセージの言葉を文字で読みたい方",
+          "講義や会議の録音を文字にしたい学生・社会人の方",
+          "耳が聞こえにくい方、聞くより読むほうが楽な方",
+          "音声を外に送らずに文字起こししたい方"
+        ],
+        "features": [
+          "写真・ファイル・ほかのアプリの共有から取り込み",
+          "本文の上にコピーと共有、読み取りながら順に表示",
+          "本文をその場で直してからコピー",
+          "長いファイルもバックグラウンドで続け、止まっても続きから再開",
+          "波形で範囲を選び、試聴してから文字起こし",
+          "端末内で翻訳し、原文と訳を並べてコピー",
+          "23言語対応、端末内の音声認識（初回のモデルダウンロード後はオフライン）"
+        ],
+        "how_to_use": [
+          "写真やファイルから動画・音声を選ぶか、ほかのアプリの共有メニューからこえこぴへ送ります。",
+          "話されている言語と、必要なら文字にする範囲を選びます。",
+          "表示される文字を読み、固有名詞などを直します。",
+          "上のコピーまたは共有を押します。"
+        ],
+        "pricing": "ダウンロードは無料です。無料では1回につき最大10分まで、区間の選び直しは何度でもでき、ファイルの数に制限はありません。端末内の翻訳も無料です。任意のこえこぴ Pro は月額・年額の自動更新サブスクリプションで、1回の文字起こしの長さの上限がなくなります。料金は地域によって異なり、購入画面に表示されます。",
+        "privacy": "音声認識は端末の中で行い、音声も文字も外部のサーバーには送りません。アカウント登録・広告・トラッキング・データ収集はありません。選んだ言語の音声モデルを初回に1度だけダウンロードし（Wi-Fi 推奨）、その後はオフラインでも使えます。",
+        "faq": [
+          {
+            "question": "録音はできますか？",
+            "answer": "いいえ。手元にあるファイルを文字にするアプリです。録音・要約・議事録の作成はしません。"
+          },
+          {
+            "question": "音声はアップロードされますか？",
+            "answer": "いいえ。音声認識は iPhone の中で行い、音声も文字も外部のサーバーには送りません。"
+          },
+          {
+            "question": "どのくらいの長さまで文字にできますか？",
+            "answer": "無料では1回につき最大10分で、区間の選び直しは何度でもできます。Pro では上限がなくなり、長いファイルも最後まで文字にできます。"
+          },
+          {
+            "question": "対応している言語は？",
+            "answer": "日本語・英語・中国語・広東語・韓国語など23の言語です。一部の言語は iPhone の音声認識を使うため、機種や iOS の設定によって使えない場合があります。"
+          }
+        ]
+      }
+    }
+  },
+  "6842010862": {
+    "slug": "monitor-cam",
+    "short_description": "Turn two iPhones or iPads on the same Wi-Fi into a camera and a viewer. See and hear a sleeping baby, a pet or a family member in another room, with no account and no cloud.",
+    "meta_description": "Monitor Cam turns two iPhones or iPads on the same Wi-Fi into a home monitor camera: live video and sound, direct encrypted connection, no account, no cloud.",
+    "categories": [
+      "family"
+    ],
+    "why": [
+      "Monitor Cam lets you keep an eye on a nap in the next room while you cook, or check on a dog or cat in another room, using two iPhones or iPads you already have. An old iPhone can get a new job as the camera.",
+      "There is no account, no cloud and no relay server. Video and sound travel directly between your two devices over an encrypted connection on your home Wi-Fi, and recordings stay on your paired devices.",
+      "Setup is one QR scan. Live video and sound for one viewer, night enhancement and automatic reconnection are free with no time limit."
+    ],
+    "best_for": [
+      "Parents who want to see and hear a sleeping baby from the next room.",
+      "People who want to reuse an old iPhone or iPad as a camera at home.",
+      "People who do not want video from their home to go through a cloud service."
+    ],
+    "not_for": [
+      "If you want to watch from outside your home, this app cannot: it works only on the same Wi-Fi.",
+      "This is not a medical device and does not guarantee anyone's safety. It is not a substitute for an adult checking in person."
+    ],
+    "overview": [
+      "Monitor Cam uses two iPhones or iPads on the same Wi-Fi: one as the camera, one as the viewer. Choose Camera on one device and Viewer on the other, scan the QR code once, and live video and sound start. If the connection drops, it reconnects automatically.",
+      "Free: live video and sound for one viewer, night enhancement for dark rooms and automatic reconnection, with no time limit. Monitor Cam Pro (monthly or yearly) adds cry and motion detection with notifications, automatic clips starting a few seconds before the event, up to four viewers and talk back to the camera. Pro on either device works on both paired devices.",
+      "Keep the camera app open; locking it stops capture. Guest Wi-Fi or network isolation can block the connection, and detection can miss events or react to other sounds and movement."
+    ],
+    "target_users": [
+      "Parents checking on a baby napping in another room",
+      "Pet owners checking on a dog or cat elsewhere in the house",
+      "Families checking in on a family member in another room",
+      "People with a spare iPhone or iPad"
+    ],
+    "features": [
+      "Live video and sound between two devices on the same Wi-Fi",
+      "One-time QR pairing and automatic reconnection",
+      "Night enhancement for dark rooms",
+      "Direct encrypted (TLS) connection; no account, cloud or relay server",
+      "Pro: cry and motion detection with notifications on the viewer",
+      "Pro: automatic clips kept on the device for 1, 3 or 7 days",
+      "Pro: up to four viewers and talk back to the camera"
+    ],
+    "how_to_use": [
+      "Connect both devices to the same Wi-Fi.",
+      "Choose Camera on one device and Viewer on the other.",
+      "Scan the QR code shown on the camera with the viewer.",
+      "Keep the camera app open; live video and sound appear on the viewer."
+    ],
+    "pricing": "Monitor Cam is free to download. Live video and sound for one viewer, night enhancement and automatic reconnection are free with no time limit. Monitor Cam Pro is an optional monthly or yearly auto-renewing subscription for detection and notifications, automatic clips, up to four viewers and talk back. Prices vary by region; check the App Store.",
+    "privacy": "Video, sound and clips stay on your paired devices. There is no account, cloud, relay server, advertising or analytics. Recording files contain no location or capture-date metadata, and the pairing key is stored only in the device's Keychain.",
+    "faq": [
+      {
+        "question": "Can I watch from outside my home?",
+        "answer": "No. Monitor Cam works only when both devices are on the same Wi-Fi. There is no remote viewing."
+      },
+      {
+        "question": "Does video go through a cloud service?",
+        "answer": "No. Video and sound travel directly between your two devices over an encrypted (TLS) connection, with no account and no relay server."
+      },
+      {
+        "question": "Can I lock the camera device?",
+        "answer": "Keep the camera app open; locking it stops capture. Heat or a low battery can also stop monitoring."
+      },
+      {
+        "question": "Is it a baby safety device?",
+        "answer": "No. It is not a medical device and does not guarantee anyone's safety. It is not a substitute for an adult checking in person."
+      }
+    ],
+    "locales": {
+      "ja": {
+        "name": "見守りカメラ - Monitor Cam",
+        "short_description": "同じWi-FiのiPhone/iPad 2台を、カメラと見る側に。隣の部屋で眠る赤ちゃんや別の部屋のペットを、映像と音で見られます。アカウントもクラウドも不要です。",
+        "meta_description": "見守りカメラ - Monitor Cam は、同じWi-FiのiPhone/iPad 2台で使う家の中の見守りカメラ。ライブの映像と音を端末間で直接暗号化して届け、クラウドを使いません。",
+        "why": [
+          "家事をしながら隣の部屋でお昼寝中のようすを見たい、別の部屋にいる犬や猫を確かめたい。手元の iPhone や iPad 2台でできます。使わなくなった古い iPhone を、見守りカメラとしてもう一度使えます。",
+          "アカウント登録もクラウドも中継サーバーもありません。映像と音は、家の Wi-Fi の中であなたの2台の端末の間だけを、暗号化した接続で直接通ります。録画もつないだ端末の中だけに残ります。",
+          "設定は QR コードを一度読み取るだけ。見る側1台へのライブの映像と音、夜間補正、自動再接続は無料で、時間制限もありません。"
+        ],
+        "best_for": [
+          "隣の部屋で眠る赤ちゃんのようすを、映像と音で見たい保護者。",
+          "使わなくなった iPhone や iPad を家の中のカメラにしたい人。",
+          "家の中の映像をクラウドに通したくない人。"
+        ],
+        "not_for": [
+          "外出先から見たい人には向きません。つながるのは同じ Wi-Fi の中だけです。",
+          "医療機器ではなく、安全を保証するものでもありません。大人が直接ようすを見ることの代わりにはなりません。"
+        ],
+        "overview": [
+          "見守りカメラ - Monitor Cam は、同じ Wi-Fi につないだ iPhone/iPad を2台使い、1台をカメラ、もう1台を見る側にするアプリです。カメラにする端末で「カメラ」、見る端末で「見る側」を選び、カメラに出る QR コードを一度読み取れば、ライブの映像と音が届きます。切れても自動でつなぎ直します。",
+          "無料で、見る側1台へのライブの映像と音、暗い部屋を見やすくする夜間補正、自動再接続が使えます。時間制限はありません。Pro（月額・年額）では、泣き声や動きの検知と通知、検知した瞬間の自動録画（直前の数秒から）、見る側を最大4台に、カメラ側へ話しかける、が加わります。どちらか1台を Pro にすれば、つないだ2台で使えます。",
+          "カメラ側はアプリを開いたままにしてください。ロックすると撮影が止まります。ゲスト用 Wi-Fi やネットワーク隔離ではつながらないことがあり、検知は見逃すことも、ほかの音や動きに反応することもあります。"
+        ],
+        "target_users": [
+          "別の部屋でお昼寝中の赤ちゃんを見守りたい保護者の方",
+          "家の中の別の部屋にいるペットを確かめたい方",
+          "離れた部屋の家族のようすを見たい方",
+          "使っていない iPhone や iPad がある方"
+        ],
+        "features": [
+          "同じ Wi-Fi の2台の間でライブの映像と音",
+          "QR コードを一度読み取るだけのペアリングと自動再接続",
+          "暗い部屋を見やすくする夜間補正",
+          "端末間の直接の暗号化（TLS）接続、アカウント・クラウド・中継サーバーなし",
+          "Pro：泣き声や動きの検知と見る側への通知",
+          "Pro：検知した瞬間の自動録画（1日・3日・7日から保存日数を選択）",
+          "Pro：見る側を最大4台に、カメラ側へ話しかける"
+        ],
+        "how_to_use": [
+          "2台の端末を同じ Wi-Fi につなぎます。",
+          "1台で「カメラ」、もう1台で「見る側」を選びます。",
+          "カメラに出る QR コードを見る側で読み取ります。",
+          "カメラ側はアプリを開いたままにします。見る側にライブの映像と音が届きます。"
+        ],
+        "pricing": "ダウンロードは無料です。見る側1台へのライブの映像と音、夜間補正、自動再接続は無料で、時間制限はありません。任意の Pro は月額・年額の自動更新サブスクリプションで、検知と通知、自動録画、見る側最大4台、話しかけを追加します。料金は地域により異なります。App Store でご確認ください。",
+        "privacy": "映像・音・録画は、つないだ端末の中だけに残ります。アカウント・クラウド・中継サーバー・広告・解析はありません。録画ファイルに位置情報や撮影日時のメタデータを付けず、ペアリングの鍵は端末の Keychain にだけ保存します。",
+        "faq": [
+          {
+            "question": "外出先から見られますか？",
+            "answer": "いいえ。つながるのは2台が同じ Wi-Fi にあるときだけです。外出先から見る機能はありません。"
+          },
+          {
+            "question": "映像はクラウドを通りますか？",
+            "answer": "いいえ。映像と音は2台の端末の間を暗号化（TLS）した接続で直接通ります。アカウントも中継サーバーもありません。"
+          },
+          {
+            "question": "カメラ側の端末をロックしてもいいですか？",
+            "answer": "カメラ側はアプリを開いたままにしてください。ロックすると撮影が止まります。発熱や電池切れでも止まります。"
+          },
+          {
+            "question": "赤ちゃんの安全を守る機器ですか？",
+            "answer": "いいえ。医療機器ではなく、安全を保証するものでもありません。大人が直接ようすを見ることの代わりにはなりません。"
+          }
+        ]
+      }
+    }
+  },
+  "6845295552": {
+    "slug": "baby-teeth-log",
+    "short_description": "From the first little tooth to the gap it leaves: record when each tooth came in, got wobbly or fell out, and take photos from the same angle to compare over time.",
+    "meta_description": "Baby Teeth Log records when each baby and adult tooth came in, got wobbly or fell out on a tooth chart, with same-angle photos to compare and keepsake cards.",
+    "categories": [
+      "family",
+      "photo-memory"
+    ],
+    "why": [
+      "The first tooth, the first wobbly one, the day it finally came out: these are dates parents want to remember, and they are easy to lose in a camera roll. Baby Teeth Log keeps them on a tooth chart, one record for each tooth.",
+      "Photos are what make it worth looking back. A faint overlay of the previous photo helps you shoot from the same angle each time, so you can press and hold to switch to the earlier photo, or put two side by side, and actually see the change.",
+      "Records and photos stay inside the app on your device, outside your photo library, and are not sent anywhere automatically. One child and up to 30 photos are free."
+    ],
+    "best_for": [
+      "Parents who want to keep the dates and photos of each tooth coming in and falling out.",
+      "Families who want to compare photos of their child's teeth over time.",
+      "Parents who want a tidy record to show at the dentist (PDF export with Pro)."
+    ],
+    "not_for": [
+      "This app does not assess the condition of teeth. For any concern about your child's teeth, ask a dentist.",
+      "If you only want to keep a few photos, an album in the Photos app may be enough."
+    ],
+    "overview": [
+      "Baby Teeth Log keeps the dates and photos of your child's teeth. Tap a chart of 20 baby teeth or 32 adult teeth to record when each came in, became wobbly or fell out. Baby and adult teeth have separate records, unknown dates can stay unknown, and you can switch between facing your child and viewing the chart from their side.",
+      "Take front, upper and lower views with a faint overlay of the previous photo to match the angle. Press and hold to see the previous photo, or compare two side by side. The timeline shows dates and, if you add a birthday, your child's age. Save a keepsake photo of a fallen tooth and share it as an image card.",
+      "One child and up to 30 photos are free. Pro, a monthly or yearly subscription, adds more children, unlimited photos, time-lapse video and CSV and PDF export. Existing records stay available without Pro."
+    ],
+    "target_users": [
+      "Parents of babies and young children whose teeth are coming in",
+      "Parents of school-age children whose baby teeth are falling out",
+      "Families who like to look back on how their child has grown",
+      "Parents who want a tooth record to show a dentist"
+    ],
+    "features": [
+      "Tooth chart for 20 baby teeth and 32 adult teeth, recorded separately",
+      "Dates for coming in, wobbly and fallen out; unknown dates allowed",
+      "Front, upper and lower photos with a faint overlay of the previous photo",
+      "Press and hold to see the previous photo, or compare two side by side",
+      "Timeline with dates and age, keepsake photo and image card for a fallen tooth",
+      "Optional single reminder 30 days after the last photo (off by default)",
+      "Pro: more children, unlimited photos, time-lapse video, CSV and PDF export"
+    ],
+    "how_to_use": [
+      "Tap a tooth on the chart and record when it came in, got wobbly or fell out.",
+      "Take a photo from the front, upper or lower view, lining it up with the faint previous photo.",
+      "Choose whether the photo shows the whole mouth, upper teeth, lower teeth or one tooth.",
+      "Look back on the timeline, or press and hold a photo to compare it with the previous one."
+    ],
+    "pricing": "Baby Teeth Log is free to download. One child and up to 30 photos are free. Pro is an optional monthly or yearly auto-renewing subscription for more children, unlimited photos, time-lapse video, and CSV and PDF export. Existing records stay available without Pro. Check the App Store for current prices.",
+    "privacy": "No account, ads, analytics or tracking. Records and photos stay inside the app on your device, outside your photo library, and are not automatically sent anywhere.",
+    "faq": [
+      {
+        "question": "Can it tell whether my child's teeth are healthy?",
+        "answer": "No. The app is only for keeping records and comparing photos. It does not assess the condition of teeth. Ask a dentist about any concern."
+      },
+      {
+        "question": "Are the photos added to my photo library?",
+        "answer": "No. Records and photos stay inside the app on your device and are not automatically sent anywhere."
+      },
+      {
+        "question": "What is free?",
+        "answer": "One child and up to 30 photos. Pro adds more children, unlimited photos, time-lapse video, and CSV and PDF export. Records you made stay available without Pro."
+      }
+    ],
+    "locales": {
+      "ja": {
+        "name": "歯の写真記録 - 乳歯の記録・生え変わり",
+        "short_description": "子どもの歯が生えた日、ぐらぐらし始めた日、抜けた日。歯の図をタップして日付と一緒に残し、同じ角度の写真で移り変わりを見比べられます。",
+        "meta_description": "歯の写真記録は、乳歯20本・永久歯32本の図で生えた日・ぐらぐら・抜けた日を記録し、前回と同じ角度で撮った写真を並べて生え変わりを振り返るアプリです。",
+        "why": [
+          "はじめての歯、はじめてのぐらぐら、やっと抜けた日。あとで振り返りたい日付なのに、写真の中に埋もれてしまいがちです。歯の写真記録は、歯の図に1本ずつ残します。",
+          "振り返る楽しさは写真にあります。前回の同じ角度の写真がカメラに薄く重なるので、毎回同じ位置で撮れます。長押しで前の写真に切り替えたり、2枚を並べたりして、変化をちゃんと見比べられます。",
+          "記録と写真は端末のアプリの中に保存し、写真ライブラリには入らず、自動で送信しません。1人分の記録と写真30枚までは無料です。"
+        ],
+        "best_for": [
+          "歯が生えた日・抜けた日を、写真と一緒に残しておきたい保護者。",
+          "子どもの歯の写真を、時間をおいて見比べたいご家庭。",
+          "歯医者さんに見せられる記録を残したい人（PDF の書き出しは Pro）。"
+        ],
+        "not_for": [
+          "歯の状態を判断するアプリではありません。歯のことで気になることは歯医者さんに相談してください。",
+          "写真を数枚残すだけなら、写真アプリのアルバムで足りることもあります。"
+        ],
+        "overview": [
+          "歯の写真記録は、子どもの歯の日付と写真を残すアプリです。乳歯20本と永久歯32本を、それぞれの図で別々に記録します。乳歯は「まだ・乳歯・ぐらぐら・抜けた」。歯の呼び方は歯医者さんと同じ（右上A〜E、1〜8）で、日付がわからない歯は「不明」のまま記録できます。図の向きは「向かい合って見る」と「本人から見る」を切り替えられます。",
+          "正面・上・下の3つの角度で撮るとき、前回の同じ角度の写真がカメラに薄く重なります。写真を長押しすると前の写真に切り替わり、2枚を並べることもできます。写真は日付ごとのタイムラインに並び、誕生日を入れると年齢も表示。抜けた歯の記念写真を残し、画像のカードで共有できます。",
+          "1人分の記録と写真30枚までは無料です。Pro（月額・年額）では、2人目からの登録、写真の枚数無制限、移り変わりの動画の書き出し、PDF・CSV の書き出しが使えます。作った記録は Pro がなくても見られます。"
+        ],
+        "target_users": [
+          "歯が生えはじめた赤ちゃん・幼児の保護者の方",
+          "乳歯の生え変わりが始まった小学生の保護者の方",
+          "子どもの成長を写真で振り返るのが好きなご家庭",
+          "歯医者さんに見せられる記録を残したい方"
+        ],
+        "features": [
+          "乳歯20本・永久歯32本の図で別々に記録",
+          "生えた・ぐらぐら・抜けた日付、不明のままでも記録可",
+          "正面・上・下の撮影ガイド、前回の写真を薄く重ねて同じ角度に",
+          "長押しで前の写真に切り替え、2枚を並べて見比べ",
+          "年齢つきのタイムライン、抜けた歯の記念写真と画像カード",
+          "希望する方だけ、最後の撮影から30日後に1回お知らせ（初めはオフ）",
+          "Pro：2人目から、写真無制限、移り変わりの動画、PDF・CSV の書き出し"
+        ],
+        "how_to_use": [
+          "歯の図で歯をタップし、生えた・ぐらぐら・抜けた日を記録します。",
+          "正面・上・下から、薄く重なる前回の写真に合わせて撮ります。",
+          "写っているもの（口全体・上の歯・下の歯・1本の歯）を選びます。",
+          "タイムラインで振り返り、写真を長押しして前回と見比べます。"
+        ],
+        "pricing": "ダウンロードは無料です。1人分の記録と写真30枚までは無料で使えます。任意の Pro は月額・年額の自動更新サブスクリプションで、2人目からの登録、写真の枚数無制限、移り変わりの動画の書き出し、PDF・CSV の書き出しを追加します。作った記録は Pro がなくても見られます。最新の価格は App Store でご確認ください。",
+        "privacy": "アカウント登録・広告・利用状況の解析・追跡はありません。記録と写真は端末のアプリの中に保存し、写真ライブラリには入らず、自動で送信しません。",
+        "faq": [
+          {
+            "question": "歯の状態を判断してくれますか？",
+            "answer": "いいえ。記録して写真を見比べるためのアプリで、歯の状態を判断する機能はありません。気になることは歯医者さんに相談してください。"
+          },
+          {
+            "question": "写真は写真ライブラリに入りますか？",
+            "answer": "いいえ。記録と写真は端末のアプリの中に保存し、自動で送信しません。"
+          },
+          {
+            "question": "無料でどこまで使えますか？",
+            "answer": "1人分の記録と写真30枚までです。Pro で2人目からの登録、写真無制限、移り変わりの動画、PDF・CSV の書き出しが加わります。作った記録は Pro がなくても見られます。"
+          }
+        ]
+      }
+    }
   }
 }

@@ -84,6 +84,11 @@ def drift(apps: dict[str, dict], reviewed: dict) -> list[dict]:
             if "trackName" in before and now["trackName"] != before["trackName"]:
                 reasons.append(f"名前 App Store/en: {before['trackName']} → {now['trackName']}")
         override = overrides.get(track_id) or overrides.get(app.get("bundleId")) or {}
+        if not override:
+            # 手書きが無いと英語の自動文だけになり、日本語ページも作られない(/apps/ja/ では英語のまま並ぶ)。
+            reasons.append("overrides なし(日本語ページ未作成・英語の自動文のみ)")
+        elif "JA" in (app.get("languageCodesISO2A") or []) and "ja" not in (override.get("locales") or {}):
+            reasons.append("overrides に ja なし(日本語ページ未作成)")
         reasons.extend(name_drift(app, jp_apps.get(track_id, {}), override, featured.get(app.get("bundleId"), {})))
         if reasons:
             rows.append({"id": track_id, "name": app["trackName"], "reasons": reasons, "notes": app.get("releaseNotes", "")})
