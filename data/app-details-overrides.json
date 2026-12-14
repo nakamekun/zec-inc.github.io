@@ -7218,5 +7218,105 @@
         ]
       }
     }
+  },
+  "6846755994": {
+    "slug": "utasen-vocal-pitch-monitor",
+    "short_description": "Sing, and your voice appears as one line over the notes. Measure your vocal range once, then find the key that fits the songs you want to sing.",
+    "meta_description": "Utasen shows your singing voice as a line over the notes, measures and saves your vocal range, and suggests the key change for a song. On-device, no account.",
+    "categories": ["tap-tools"],
+    "why": [
+      "When you sing, it is hard to tell whether you are really on the note until you record and listen back. Utasen draws your voice as one line over a note grid while you sing, so you can see the notes you fall short of and the ones that go sharp.",
+      "Knowing your range is what makes choosing a key easy. Measure your lowest and highest comfortable notes once, and Utasen keeps them. Enter a song's highest and lowest notes and it tells you how many keys to shift.",
+      "It has no scoring, no song data and no account. Pitch is analyzed on your device, and recordings stay there."
+    ],
+    "best_for": [
+      "People who practice singing before karaoke and want to see whether they land on the notes.",
+      "Singers who want to know their comfortable range and pick a key for a song.",
+      "Anyone who wants to record a take and compare it with a reference take."
+    ],
+    "not_for": [
+      "If you want a karaoke score or a ranking, a karaoke scoring app is a better fit. Utasen does not score singing.",
+      "Utasen does not play backing tracks or include songs or lyrics. Play the backing track on another device."
+    ],
+    "overview": [
+      "Utasen is a singing practice tool. Tap Sing and your voice appears as one line over a note grid, with the current note name and how sharp or flat you are. Only notes you hold for a moment become part of the line, so breaths and consonants do not scribble over it.",
+      "Measure your range by holding your lowest and highest comfortable notes for about half a second each. Your range is saved. Then pick a song's highest and lowest notes on the keyboard to get the key change that fits your range, with an octave option when it suits you better.",
+      "Record takes while you sing and play them back with their line. Choose one take as a reference and see how much of its line another take followed. Utasen is a one-time purchase with no in-app purchases."
+    ],
+    "target_users": [
+      "People who sing karaoke",
+      "Singers practicing on their own",
+      "People who want to know their vocal range",
+      "Choir and band members checking their pitch"
+    ],
+    "features": [
+      "Live pitch line over a note grid, with the current note and sharp/flat",
+      "Vocal range measurement that keeps only held, singing notes",
+      "Saved range and key change suggestion for a song (with an octave option)",
+      "Record takes and play them back with their line",
+      "Compare a take with a reference take",
+      "Note names as G4, Do Re Mi or mid2G/hiA"
+    ],
+    "how_to_use": [
+      "Tap Sing and sing or hum. Your voice appears as a line.",
+      "In Range, tap Measure My Range and hold your lowest and highest comfortable notes.",
+      "Tap Find a Song's Key and pick the song's highest and lowest notes.",
+      "Tap the record button while singing, then open the take to play it back with its line."
+    ],
+    "pricing": "Utasen is a paid app (one-time purchase). There are no in-app purchases or subscriptions. Check the App Store for the current price.",
+    "privacy": "No account, ads, analytics or tracking. Pitch is analyzed on your device. Recordings, pitch lines and your range stay on your device and are not sent anywhere.",
+    "faq": [
+      {"question": "Does it score my singing?", "answer": "No. It shows your pitch as a line and how much of a reference line you followed, as a practice guide. It does not give a score."},
+      {"question": "Does the app know the notes of songs?", "answer": "No. It has no song data. Enter the highest and lowest notes of the song you want to sing, and it calculates the key from your saved range."},
+      {"question": "Can I use it with a backing track playing?", "answer": "Play the backing track on another device and listen through headphones. Music playing on the same device may stop."}
+    ],
+    "locales": {
+      "ja": {
+        "name": "音程バー・音域チェック - うたせん",
+        "short_description": "歌うと、声が音階の上に1本の線で出ます。一度測った音域から、歌いたい曲のキーが分かります。",
+        "meta_description": "うたせんは、歌声の音程を音階の上の線で見せ、音域を測って保存し、歌いたい曲の「何キー」を出すアプリです。登録なし・端末の中だけ。",
+        "why": [
+          "歌っているとき、ちゃんと音に乗れているかは、録って聞き返すまで分かりにくいもの。うたせんは歌っているその場で、声を音階の上の1本の線にします。届いていない音、上ずった音が目で分かります。",
+          "自分の音域が分かれば、キー選びで迷わずにすみます。無理なく出せるいちばん低い声と高い声を一度測れば保存され、曲のいちばん高い音と低い音を入れるだけで、何キー変えればいいかが出ます。",
+          "採点はしません。曲のデータも登録もありません。音程の解析は端末の中で行い、録音も端末の中だけです。"
+        ],
+        "best_for": [
+          "カラオケの前に、音に乗れているかを確かめたい人",
+          "自分の音域を知って、曲のキーを決めたい人",
+          "録った歌を、お手本の録音と重ねて比べたい人"
+        ],
+        "not_for": [
+          "カラオケの点数やランキングがほしい人には、採点のあるカラオケアプリが向いています。うたせんは採点をしません。",
+          "伴奏の再生や、曲・歌詞のデータはありません。伴奏は別の端末で流してください。"
+        ],
+        "overview": [
+          "うたせんは、歌の練習の道具です。「歌う」を押すと、声が音階の上に1本の線で出て、いまの音名と高い・低いのずれが分かります。少し続いた音だけを線にするので、息や子音で線が暴れません。",
+          "音域は、無理なく出せるいちばん低い声と高い声を約0.5秒ずつ伸ばして測ります。測った音域は保存されます。曲のいちばん高い音と低い音を鍵盤から選ぶと、音域に合うキーを出し、オクターブ違いのほうが合う曲はその案も出します。",
+          "歌いながら録音して、線と一緒に聞き返せます。録音の1つをお手本にすると、ほかの録音がお手本の線にどれくらい重なったかが分かります。買い切りで、アプリ内課金はありません。"
+        ],
+        "target_users": ["カラオケで歌う人", "ひとりで歌の練習をする人", "自分の音域を知りたい人", "合唱やバンドで音程を確かめたい人"],
+        "features": [
+          "音階の上に出る音程の線と、いまの音名・ずれ",
+          "伸ばした歌声だけを数える音域の測定",
+          "保存した音域から、曲のキーを提案（オクターブ違いの案つき）",
+          "録音して、線と一緒に聞き返す",
+          "お手本の録音と重ねて比べる",
+          "音名は mid2G/hiA・ドレミ・G4 から選べる"
+        ],
+        "how_to_use": [
+          "「歌う」を押して歌うか、ハミングします。声が線で出ます。",
+          "「音域」で「音域を測る」を押し、いちばん低い声と高い声を伸ばします。",
+          "「曲のキーを決める」で、曲のいちばん高い音と低い音を選びます。",
+          "歌いながら ● で録音し、録音を開くと線と一緒に聞き返せます。"
+        ],
+        "pricing": "うたせんは有料（買い切り）のアプリです。アプリ内課金やサブスクリプションはありません。価格は App Store でご確認ください。",
+        "privacy": "アカウント登録・広告・解析・トラッキングはありません。音程の解析は端末の中で行い、録音・音程の線・音域は端末の中に保存して、外部には送りません。",
+        "faq": [
+          {"question": "歌の点数は出ますか？", "answer": "出ません。音程を線で見せ、お手本の線にどれくらい重なったかを練習の目安として出すだけで、採点はしません。"},
+          {"question": "曲の音域は入っていますか？", "answer": "入っていません。歌いたい曲のいちばん高い音と低い音を入れると、保存した音域からキーを計算します。"},
+          {"question": "伴奏を流しながら使えますか？", "answer": "伴奏は別の端末で再生し、イヤホンで聞いてください。この端末の音楽は止まることがあります。"}
+        ]
+      }
+    }
   }
 }
