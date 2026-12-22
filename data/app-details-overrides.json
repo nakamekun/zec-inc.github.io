@@ -6845,7 +6845,7 @@
     "overview": [
       "VoiceCopy turns the words in a video or audio file into text on your iPhone so you can copy them right away. Choose a video from Photos, an audio or video file from Files, or send a file from another app's share sheet.",
       "Long files keep going when you leave the app, with progress on the Lock Screen. If it stops partway, it continues from where it stopped next time, and what is done is always ready to copy. Choose a range on the waveform, preview it, and transcribe just the part you need. Translate on your device and copy the original and translation together.",
-      "VoiceCopy supports 23 languages. Free use allows up to 10 minutes per transcription, with no limit on the number of files. VoiceCopy Pro, a monthly or yearly subscription, removes the 10-minute limit."
+      "VoiceCopy supports 23 languages. Free use allows 3 transcriptions a day, up to 10 minutes each. VoiceCopy Pro, a monthly or yearly subscription, removes both limits."
     ],
     "target_users": [
       "People who save videos or receive voice messages and want the words as text",
@@ -6868,7 +6868,7 @@
       "Read the text as it appears, and fix any names.",
       "Tap Copy or Share at the top."
     ],
-    "pricing": "VoiceCopy is free to download. Free use allows up to 10 minutes per transcription, as many times as you like, with no limit on the number of files, plus on-device translation. VoiceCopy Pro is an optional monthly or yearly auto-renewing subscription that removes the 10-minute limit. Prices vary by region and are shown before purchase.",
+    "pricing": "VoiceCopy is free to download. Free use allows 3 transcriptions a day, up to 10 minutes each, plus on-device translation. VoiceCopy Pro is an optional monthly or yearly auto-renewing subscription that removes the daily and 10-minute limits. Prices vary by region and are shown before purchase.",
     "privacy": "Speech is recognized on the device. Audio and text are not sent to our servers. No account, no ads, no tracking and no data collection. The speech model for your language is downloaded once (Wi-Fi recommended), and after that it works offline.",
     "faq": [
       {
@@ -6881,7 +6881,7 @@
       },
       {
         "question": "How long can a file be?",
-        "answer": "Free use transcribes up to 10 minutes at a time; you can choose sections again as often as you like. Pro removes the 10-minute limit so long files can be transcribed in full."
+        "answer": "Free use allows 3 transcriptions a day, up to 10 minutes each. For a longer file, choose the section you need. Pro removes both limits, so long files can be transcribed in full."
       },
       {
         "question": "Which languages are supported?",
@@ -6910,7 +6910,7 @@
         "overview": [
           "こえこぴは、動画や音声の中の言葉を iPhone の中で文字にして、そのままコピーできるアプリです。写真から動画を選ぶ、ファイルから音声や動画を選ぶ、ほかのアプリの共有メニューから送る、の3通りで入れられます。",
           "長いファイルも、アプリを離れて処理を続け、進み具合はロック画面に出ます。途中で止まっても次に開いたときに続きから再開し、読み終えた分はいつでもコピーできます。波形の上で範囲を選び、試聴してから必要なところだけ文字にできます。端末内で翻訳し、原文と訳を並べてまとめてコピーできます。",
-          "23の言語に対応。無料は1回につき最大10分で、ファイルの数に制限はありません。こえこぴ Pro（月額・年額）では1回の長さの上限がなくなります。"
+          "23の言語に対応。無料は1日3回まで、1回につき最大10分です。こえこぴ Pro（月額・年額）では回数と長さの上限がなくなります。"
         ],
         "target_users": [
           "保存した動画や届いた音声メッセージの言葉を文字で読みたい方",
@@ -6933,7 +6933,7 @@
           "表示される文字を読み、固有名詞などを直します。",
           "上のコピーまたは共有を押します。"
         ],
-        "pricing": "ダウンロードは無料です。無料では1回につき最大10分まで、区間の選び直しは何度でもでき、ファイルの数に制限はありません。端末内の翻訳も無料です。任意のこえこぴ Pro は月額・年額の自動更新サブスクリプションで、1回の文字起こしの長さの上限がなくなります。料金は地域によって異なり、購入画面に表示されます。",
+        "pricing": "ダウンロードは無料です。無料では1日3回まで、1回につき最大10分です。端末内の翻訳も無料です。任意のこえこぴ Pro は月額・年額の自動更新サブスクリプションで、文字起こしの回数と長さの上限がなくなります。料金は地域によって異なり、購入画面に表示されます。",
         "privacy": "音声認識は端末の中で行い、音声も文字も外部のサーバーには送りません。アカウント登録・広告・トラッキング・データ収集はありません。選んだ言語の音声モデルを初回に1度だけダウンロードし（Wi-Fi 推奨）、その後はオフラインでも使えます。",
         "faq": [
           {
@@ -6946,7 +6946,7 @@
           },
           {
             "question": "どのくらいの長さまで文字にできますか？",
-            "answer": "無料では1回につき最大10分で、区間の選び直しは何度でもできます。Pro では上限がなくなり、長いファイルも最後まで文字にできます。"
+            "answer": "無料では1日3回まで、1回につき最大10分です。長いファイルは、必要な区間を選んで文字にできます。Pro では回数と長さの上限がなくなり、長いファイルも最後まで文字にできます。"
           },
           {
             "question": "対応している言語は？",
