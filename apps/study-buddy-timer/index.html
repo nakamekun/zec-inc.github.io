@@ -74,7 +74,15 @@
           "name": "How does it decide when to review?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Each time you choose \"got it\" or \"not yet\", the app sets that question's next review day. Keep remembering and the interval grows, roughly 1 day, then 3 days, then longer, up to a year. Choose \"not yet\" and the question comes back tomorrow. This is a simplified version of the SM-2 spaced repetition method. Due questions appear together in Today's Review."
+            "text": "Each time you choose \"got it\" or \"not yet\", the app sets that question's next review day to fit how well you remember it, using a method called FSRS. Keep remembering and the interval grows. You can choose from three levels of review frequency. Due questions appear together in Today's Review."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I change the question order?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The default mixes new questions with reviews each time. You can shuffle everything or practice in the order you added the questions."
           }
         },
         {
@@ -223,7 +231,7 @@
     <section class="block prose">
       <h2>Overview</h2>
       <p class="lead-para">Study Buddy: Memorize &amp; Focus is a study app built around one question: how do you actually remember what you studied? Instead of rereading, you turn what you need to learn into your own question sets. Photograph a textbook page or your notes, tap the words you want to hide, and each blank becomes a fill-in-the-blank question. You can also paste a list of questions and answers (for example one you made in a spreadsheet or with an AI assistant) or type questions one at a time.</p>
-      <p>Then you practice recalling. Cards appear one by one next to your buddy: try to remember the answer first, tap to check, and swipe right for &quot;got it&quot; or left for &quot;not yet&quot;. The app decides the next review day for each question, using a simplified version of the classic SM-2 spacing method, so the interval grows while you keep remembering and resets when you don&#x27;t. Questions that are due show up together in Today&#x27;s Review, across all your sets, on the home screen. Study Buddy does not write questions for you; the questions are always yours.</p>
+      <p>Then you practice recalling. Cards appear one by one next to your buddy: try to remember the answer first, tap to check, and swipe right for &quot;got it&quot; or left for &quot;not yet&quot;. The app decides the next review day for each question, using FSRS, a method that fits the interval to how well you remember, so it grows while you keep remembering. Questions that are due show up together in Today&#x27;s Review, across all your sets, on the home screen. Study Buddy does not write questions for you; the questions are always yours.</p>
       <p>The study timer that Study Buddy started with is still one tap. Tap Start when you begin and Stop when you are done, with the elapsed time on the Lock Screen and in the Dynamic Island, plus Home Screen widgets, Control Center, the Action button, Pomodoro, study plans, exam countdowns, charts by subject, and free iCloud sync and backup.</p>
       <p>Every minute you study grows a laid-back buddy that talks when you tap it. It cheers you on, never shrinks, and never scolds you for a day off or a pile of overdue reviews. With Study Pair you can see when one friend or family member is studying, with no rankings; both making and joining a pair are free.</p>
     </section>
@@ -234,7 +242,8 @@
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Photo blanks</strong>: photograph a page, tap the words to hide, and each blank becomes a question; text is recognized on your device and the photo is not uploaded or stored</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Paste a list of questions and answers (one per line</strong>, from a spreadsheet or an AI chat) and check the preview before importing; or type questions one at a time</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Recall practice with your buddy</strong>: see the question, remember first, tap to check, then swipe right for &quot;got it&quot; or left for &quot;not yet&quot;</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Spaced review</strong>: the app sets the next review day per question (SM-2 style, from 1 day up to a year), and Today&#x27;s Review gathers what is due across all sets</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Spaced review with FSRS</strong>: the next review day fits how well you remember, with three levels of review frequency, and Today&#x27;s Review gathers what is due across all sets</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Choose the order</strong>: a mix of reviews and new questions, everything shuffled, or the order you added them. With Premium, practice only the questions you find difficult</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>One-tap Start / Stop study timer that keeps running when the app is closed</strong>, shown on the Lock Screen and in the Dynamic Island, with widgets, Control Center, the Action button, and Pomodoro</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Study plans</strong>, subjects, exam countdowns, a daily goal, charts by subject, and CSV export, plus free iCloud sync and backup</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A buddy that grows with every minute you study, talks when you tap it, and never shrinks or scolds</span></li>
@@ -268,7 +277,7 @@
     <div class="info-pair">
       <section class="info-card">
         <h2>Pricing</h2>
-        <p>Study Buddy: Memorize &amp; Focus is free to download on the App Store. For free you can keep up to 2 question sets, make unlimited photo-blank and typed questions, and paste up to 50 questions at a time; practice, spaced review, and Today&#x27;s Review are all free. Study Buddy Premium is an optional auto-renewing monthly or yearly subscription for unlimited question sets and paste size, text/CSV/TSV file import, Apple Watch timing, past weeks and monthly charts, earlier calendars, two extra ambient sounds, up to 5 exams, and a fixed study spot. The timer, records, buddy, iCloud sync, and Study Pair stay free. Existing Study Buddy Pro owners keep all their benefits permanently. App Store pricing can change, so check the store listing for current details.</p>
+        <p>Study Buddy: Memorize &amp; Focus is free to download on the App Store. For free you can keep up to 2 question sets, make unlimited photo-blank and typed questions, and paste up to 50 questions at a time; practice, spaced review, and Today&#x27;s Review are all free. Study Buddy Premium is an optional auto-renewing monthly or yearly subscription for unlimited question sets and paste size, practice for difficult questions only, text/CSV/TSV file import, Apple Watch timing, past weeks and monthly charts, earlier calendars, two extra ambient sounds, up to 5 exams, and a fixed study spot. The timer, records, buddy, iCloud sync, and Study Pair stay free. Existing Study Buddy Pro owners keep all their benefits permanently. App Store pricing can change, so check the store listing for current details.</p>
         <p class="meta">Pricing and availability can vary by country and may change on the App Store.</p>
       </section>
       <section class="info-card">
@@ -293,7 +302,11 @@
         </details>
         <details>
           <summary>How does it decide when to review?</summary>
-          <p>Each time you choose &quot;got it&quot; or &quot;not yet&quot;, the app sets that question&#x27;s next review day. Keep remembering and the interval grows, roughly 1 day, then 3 days, then longer, up to a year. Choose &quot;not yet&quot; and the question comes back tomorrow. This is a simplified version of the SM-2 spaced repetition method. Due questions appear together in Today&#x27;s Review.</p>
+          <p>Each time you choose &quot;got it&quot; or &quot;not yet&quot;, the app sets that question&#x27;s next review day to fit how well you remember it, using a method called FSRS. Keep remembering and the interval grows. You can choose from three levels of review frequency. Due questions appear together in Today&#x27;s Review.</p>
+        </details>
+        <details>
+          <summary>Can I change the question order?</summary>
+          <p>Yes. The default mixes new questions with reviews each time. You can shuffle everything or practice in the order you added the questions.</p>
         </details>
         <details>
           <summary>Where is my study data stored?</summary>
@@ -333,7 +346,7 @@
       <h2>More apps in this category</h2>
       <div class="related">
         <a class="related-card" href="/apps/ocr-copy/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/0e/78/b60e7856-36cd-2b2f-3dba-ba936494eb52/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><span><h3>Image to Text: OCR Copy</h3><p>Copy text from photos, screenshots, documents, and PDFs. Read many images...</p></span></a>
-        <a class="related-card" href="/apps/voicecopy-audio-to-text/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/f9/1b/c5f91b54-2740-40d8-c39a-171a3fb4414d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><span><h3>VoiceCopy: Audio to Text</h3><p>Read what was said instead of replaying it. VoiceCopy turns speech in...</p></span></a>
+        <a class="related-card" href="/apps/voicecopy-audio-to-text/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/f9/1b/c5f91b54-2740-40d8-c39a-171a3fb4414d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><span><h3>VoiceCopy: Audio to Text</h3><p>Transcribe any 10 minutes of a long video free, 3 times a day. No sign-up.</p></span></a>
         <a class="related-card" href="/apps/big-text-note/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/e4/7c/79e47c9c-2660-3f29-dc45-7a7bbe2450cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><span><h3>Big Text Note</h3><p>Show one note in large, easy-to-read text to the person in front of you...</p></span></a>
       </div>
     </section>

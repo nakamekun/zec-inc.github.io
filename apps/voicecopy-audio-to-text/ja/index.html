@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>こえこぴ - 動画・音声を文字起こし | ZEC Apps</title>
-  <meta name="description" content="こえこぴは、動画・音声メッセージ・録音ファイルを iPhone の中で文字起こしするアプリ。23言語、本文の上にコピー、音声は外部に送りません。">
+  <meta name="description" content="こえこぴは、長い動画や音声の必要な部分だけをiPhoneで文字起こしします。無料で1日3回、1回10分まで。登録不要。Proでは字幕ファイル（SRT）も作れます。">
   <link rel="canonical" href="https://zec-inc.jp/apps/voicecopy-audio-to-text/ja/">
   <link rel="alternate" hreflang="en" href="https://zec-inc.jp/apps/voicecopy-audio-to-text/">
   <link rel="alternate" hreflang="ja" href="https://zec-inc.jp/apps/voicecopy-audio-to-text/ja/">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ZEC Apps">
   <meta property="og:title" content="こえこぴ - 動画・音声を文字起こし | ZEC Apps">
-  <meta property="og:description" content="こえこぴは、動画・音声メッセージ・録音ファイルを iPhone の中で文字起こしするアプリ。23言語、本文の上にコピー、音声は外部に送りません。">
+  <meta property="og:description" content="こえこぴは、長い動画や音声の必要な部分だけをiPhoneで文字起こしします。無料で1日3回、1回10分まで。登録不要。Proでは字幕ファイル（SRT）も作れます。">
   <meta property="og:url" content="https://zec-inc.jp/apps/voicecopy-audio-to-text/ja/">
   <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/f9/1b/c5f91b54-2740-40d8-c39a-171a3fb4414d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg">
   <script type="application/ld+json">
@@ -26,7 +26,7 @@
     {
       "@type": "SoftwareApplication",
       "name": "こえこぴ - 動画・音声を文字起こし",
-      "description": "こえこぴは、動画・音声メッセージ・録音ファイルを iPhone の中で文字起こしするアプリ。23言語、本文の上にコピー、音声は外部に送りません。",
+      "description": "こえこぴは、長い動画や音声の必要な部分だけをiPhoneで文字起こしします。無料で1日3回、1回10分まで。登録不要。Proでは字幕ファイル（SRT）も作れます。",
       "operatingSystem": "iOS",
       "offers": {
         "@type": "Offer",
@@ -47,34 +47,58 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "録音はできますか？",
+          "name": "長い動画の一部だけ文字起こしできますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "いいえ。手元にあるファイルを文字にするアプリです。録音・要約・議事録の作成はしません。"
+            "text": "はい。波形で必要なところを選び、試聴してから文字にできます。動画を切り直す必要はありません。"
           }
         },
         {
           "@type": "Question",
-          "name": "音声はアップロードされますか？",
+          "name": "登録なしでオフラインでも使えますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "いいえ。音声認識は iPhone の中で行い、音声も文字も外部のサーバーには送りません。"
+            "text": "はい。最初に使う言語の音声モデルをダウンロードすれば、あとはオフラインで使えます。文字起こしのために音声や文字を外部に送りません。"
           }
         },
         {
           "@type": "Question",
-          "name": "どのくらいの長さまで文字にできますか？",
+          "name": "無料で何分まで文字起こしできますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "無料では1日3回まで、1回につき最大10分です。長いファイルは、必要な区間を選んで文字にできます。Pro では回数と長さの上限がなくなり、長いファイルも最後まで文字にできます。"
+            "text": "1回10分まで、1日3回です。端末内の翻訳も無料です。Proでは回数と長さの制限がなくなります。"
           }
         },
         {
           "@type": "Question",
-          "name": "対応している言語は？",
+          "name": "動画用の字幕ファイルを作れますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "日本語・英語・中国語・広東語・韓国語など23の言語です。一部の言語は iPhone の音声認識を使うため、機種や iOS の設定によって使えない場合があります。"
+            "text": "はい。ProではSRT形式で書き出せます。直していない本文なら、無料でも時刻を付けてコピー・共有できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "届いた音声ファイルを文字にするには？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "「ファイル」から選ぶか、ほかのアプリの共有メニューからこえこぴに送ります。音声で使われている言語を選んでください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "別のアプリに移っても文字起こしは続きますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhoneがバックグラウンドでの処理を始めた場合は、アプリを離れても続きます。ロック画面で進み具合を確認できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "途中で止まったらどうやって再開しますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "日本語と、英語などヨーロッパの言語なら再開できます。アプリをもう一度開き「続ける」を押してください。"
           }
         }
       ]
@@ -138,7 +162,7 @@
       <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/f9/1b/c5f91b54-2740-40d8-c39a-171a3fb4414d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="こえこぴ - 動画・音声を文字起こし のアプリアイコン" width="96" height="96">
       <div>
         <h1>こえこぴ - 動画・音声を文字起こし</h1>
-        <p class="tagline">聞き返さずに、読んで確かめる。動画や音声メッセージ、録音の言葉を iPhone の中で文字にして、そのままコピーできます。</p>
+        <p class="tagline">長い動画の好きな10分だけを、切り直さずに無料で文字起こしできます。1日3回まで。登録はいりません。</p>
         <div class="actions">
           <a class="button primary" href="https://apps.apple.com/jp/app/voicecopy-audio-to-text/id6832801085?uo=4">App Storeで見る</a>
           <a class="button" href="/apps/ja/">ZECアプリ一覧</a>
@@ -160,21 +184,23 @@
 
     <section class="block prose" aria-labelledby="why-heading">
       <h2 id="why-heading">なぜ要るか</h2>
-          <p>SNSで保存した動画、届いた音声メッセージ、講義や会議の録音。全部を聞き返さずに、言葉だけ読みたい、1行だけコピーしたい、というときのためのアプリです。</p>
-          <p>本文の上にコピーと共有のボタンがあるので、長い本文でもすぐ持ち出せます。文字は読み取りながら順に表示され、固有名詞はその場で直してからコピーできます。音が聞き取りにくいときも、音声メッセージや動画を文字で読めます。</p>
-          <p>音声認識は端末の中で行い、音声も文字も外部のサーバーには送りません。選んだ言語の音声モデルを1度ダウンロードすれば、その後はオフラインでも使えます。アカウント登録・広告・トラッキングはありません。</p>
+          <p>1時間の講義の最後の質問だけを、動画を切り直さずに文字にできます。波形で範囲を選び、試聴してから文字起こしします。無料で1日3回、1回10分まで使えます。</p>
+          <p>届いた音声メッセージも文字にできます。話した言葉で検索して時刻を押すと、元の動画や音声をその場面から再生できます。</p>
+          <p>こえこぴは手元のファイルをiPhoneの中で文字にします。録音、要約、議事録の作成はしません。</p>
     </section>
 
     <section class="block">
       <h2>主な機能</h2>
       <ul class="feature-grid">
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>写真・ファイル・ほかのアプリの共有から取り込み</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>本文の上にコピーと共有、読み取りながら順に表示</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>本文をその場で直してからコピー</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>長いファイルもバックグラウンドで続け、止まっても続きから再開</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>波形で範囲を選び</strong>、試聴してから文字起こし</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>端末内で翻訳し</strong>、原文と訳を並べてコピー</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>23言語対応</strong>、端末内の音声認識（初回のモデルダウンロード後はオフライン）</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>動画や音声の波形で範囲を選び、試聴してから文字にできます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>23言語に対応しています</strong>。機種やiOSの設定によって使えない言語があります。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>日本語と</strong>、英語などヨーロッパの言語に限り、読み取った分から順に表示します。途中で止まっても、これらの言語なら続きから再開できます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>iPhoneがバックグラウンドでの処理を始めると</strong>、アプリを離れても文字起こしが続きます。進み具合はロック画面に出ます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>言葉で検索して時刻を押すと、その場面から再生できます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>名前などを直してからコピーできます</strong>。[01:23]のような時刻を付けてコピー・共有できるのは、直していない本文だけです。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>端末内で無料で翻訳し</strong>、原文と訳をまとめてコピーできます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Proでは動画編集用の字幕ファイル（SRT）を書き出せます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Proでは「ファイルから」で複数のファイルを選べます</strong>。言語を1つ指定すると、各ファイルを順番に最後まで文字にします。</span></li>
       </ul>
     </section>
 
@@ -182,10 +208,10 @@
     <section class="block">
       <h2>使い方</h2>
       <ol class="steps">
-        <li><span>写真やファイルから動画・音声を選ぶか、ほかのアプリの共有メニューからこえこぴへ送ります。</span></li>
-        <li><span>話されている言語と、必要なら文字にする範囲を選びます。</span></li>
-        <li><span>表示される文字を読み、固有名詞などを直します。</span></li>
-        <li><span>上のコピーまたは共有を押します。</span></li>
+        <li><span>「写真」から動画を選ぶか、「ファイル」から音声や動画を選びます。ほかのアプリの共有メニューからも送れます。</span></li>
+        <li><span>ファイルの中で話している言語を選びます。</span></li>
+        <li><span>波形で必要な範囲を選び、試聴してから文字起こしを始めます。</span></li>
+        <li><span>本文の上にあるコピーか共有を押します。時刻を付けたいときは、本文を直さずに使います。</span></li>
       </ol>
     </section>
 
@@ -193,21 +219,20 @@
       <h2 id="suitability-heading">向いている人／向いていない人</h2>
       <h3>向いている人</h3>
       <ul class="audience-grid">
-            <li>保存した動画や届いた音声メッセージの言葉を、読んだり引用したりしたい人。</li>
-            <li>講義や会議の録音ファイルから文字を起こしたい学生・社会人。</li>
-            <li>聞くより読むほうが楽な人。</li>
+            <li>長い講義の一部だけを文字にしてコピーしたい方</li>
+            <li>届いた音声を読んだり、動画の中の言葉を検索したりしたい方</li>
       </ul>
       <h3>向いていない人</h3>
       <ul class="audience-grid">
-            <li>こえこぴは録音をしません。会議を録るときは録音アプリで録ってから、そのファイルをこえこぴに入れてください。</li>
-            <li>要約や議事録を作るアプリではありません。コピーできる本文を作るところまでです。</li>
+            <li>手元にあるファイルを使います。録音はできません。</li>
+            <li>要約や議事録の作成はできません。</li>
       </ul>
     </section>
 
     <div class="info-pair">
       <section class="info-card">
         <h2>価格</h2>
-        <p>ダウンロードは無料です。無料では1日3回まで、1回につき最大10分です。端末内の翻訳も無料です。任意のこえこぴ Pro は月額・年額の自動更新サブスクリプションで、文字起こしの回数と長さの上限がなくなります。料金は地域によって異なり、購入画面に表示されます。</p>
+        <p>無料で1日3回、1回10分まで文字起こしできます。端末内の翻訳と、直していない本文の時刻つきコピー・共有も無料です。Proでは回数と長さの制限がなくなります。字幕ファイル（SRT）の書き出しと複数ファイルの文字起こしも使えます。月額・年額ともに自動更新です。</p>
         <p class="meta">価格・提供状況は国や地域によって異なり、App Store上で変更される場合があります。</p>
       </section>
       <section class="info-card">
@@ -219,20 +244,32 @@
     <section class="block faq">
       <h2>よくある質問</h2>
         <details>
-          <summary>録音はできますか？</summary>
-          <p>いいえ。手元にあるファイルを文字にするアプリです。録音・要約・議事録の作成はしません。</p>
+          <summary>長い動画の一部だけ文字起こしできますか？</summary>
+          <p>はい。波形で必要なところを選び、試聴してから文字にできます。動画を切り直す必要はありません。</p>
         </details>
         <details>
-          <summary>音声はアップロードされますか？</summary>
-          <p>いいえ。音声認識は iPhone の中で行い、音声も文字も外部のサーバーには送りません。</p>
+          <summary>登録なしでオフラインでも使えますか？</summary>
+          <p>はい。最初に使う言語の音声モデルをダウンロードすれば、あとはオフラインで使えます。文字起こしのために音声や文字を外部に送りません。</p>
         </details>
         <details>
-          <summary>どのくらいの長さまで文字にできますか？</summary>
-          <p>無料では1日3回まで、1回につき最大10分です。長いファイルは、必要な区間を選んで文字にできます。Pro では回数と長さの上限がなくなり、長いファイルも最後まで文字にできます。</p>
+          <summary>無料で何分まで文字起こしできますか？</summary>
+          <p>1回10分まで、1日3回です。端末内の翻訳も無料です。Proでは回数と長さの制限がなくなります。</p>
         </details>
         <details>
-          <summary>対応している言語は？</summary>
-          <p>日本語・英語・中国語・広東語・韓国語など23の言語です。一部の言語は iPhone の音声認識を使うため、機種や iOS の設定によって使えない場合があります。</p>
+          <summary>動画用の字幕ファイルを作れますか？</summary>
+          <p>はい。ProではSRT形式で書き出せます。直していない本文なら、無料でも時刻を付けてコピー・共有できます。</p>
+        </details>
+        <details>
+          <summary>届いた音声ファイルを文字にするには？</summary>
+          <p>「ファイル」から選ぶか、ほかのアプリの共有メニューからこえこぴに送ります。音声で使われている言語を選んでください。</p>
+        </details>
+        <details>
+          <summary>別のアプリに移っても文字起こしは続きますか？</summary>
+          <p>iPhoneがバックグラウンドでの処理を始めた場合は、アプリを離れても続きます。ロック画面で進み具合を確認できます。</p>
+        </details>
+        <details>
+          <summary>途中で止まったらどうやって再開しますか？</summary>
+          <p>日本語と、英語などヨーロッパの言語なら再開できます。アプリをもう一度開き「続ける」を押してください。</p>
         </details>
     </section>
 

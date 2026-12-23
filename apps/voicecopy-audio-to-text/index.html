@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>VoiceCopy: Audio to Text | ZEC Apps</title>
-  <meta name="description" content="VoiceCopy transcribes videos, voice messages and audio files into text on your iPhone in 23 languages, with copy at the top, offline speech models and...">
+  <meta name="description" content="VoiceCopy transcribes up to 10 minutes of video or audio on your iPhone for free, three times a day. No account or uploads. Pro exports SRT subtitles.">
   <link rel="canonical" href="https://zec-inc.jp/apps/voicecopy-audio-to-text/">
   <link rel="alternate" hreflang="en" href="https://zec-inc.jp/apps/voicecopy-audio-to-text/">
   <link rel="alternate" hreflang="ja" href="https://zec-inc.jp/apps/voicecopy-audio-to-text/ja/">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ZEC Apps">
   <meta property="og:title" content="VoiceCopy: Audio to Text | ZEC Apps">
-  <meta property="og:description" content="VoiceCopy transcribes videos, voice messages and audio files into text on your iPhone in 23 languages, with copy at the top, offline speech models and...">
+  <meta property="og:description" content="VoiceCopy transcribes up to 10 minutes of video or audio on your iPhone for free, three times a day. No account or uploads. Pro exports SRT subtitles.">
   <meta property="og:url" content="https://zec-inc.jp/apps/voicecopy-audio-to-text/">
   <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/f9/1b/c5f91b54-2740-40d8-c39a-171a3fb4414d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg">
   <script type="application/ld+json">
@@ -26,7 +26,7 @@
     {
       "@type": "SoftwareApplication",
       "name": "VoiceCopy: Audio to Text",
-      "description": "VoiceCopy transcribes videos, voice messages and audio files into text on your iPhone in 23 languages, with copy at the top, offline speech models and...",
+      "description": "VoiceCopy transcribes up to 10 minutes of video or audio on your iPhone for free, three times a day. No account or uploads. Pro exports SRT subtitles.",
       "operatingSystem": "iOS",
       "offers": {
         "@type": "Offer",
@@ -47,34 +47,58 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Does it record audio?",
+          "name": "Can I transcribe just part of a long video?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. VoiceCopy transcribes files you already have. It does not record, summarize or write meeting notes."
+            "text": "Yes. Select a range on the waveform and listen to it first. You don’t need to cut the video."
           }
         },
         {
           "@type": "Question",
-          "name": "Is my audio uploaded?",
+          "name": "Can I transcribe offline without an account?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Speech is recognized on your iPhone, and audio and text are not sent to our servers."
+            "text": "Yes. Download the speech model for your language once. Then you can work offline. Audio and text stay on your iPhone during transcription."
           }
         },
         {
           "@type": "Question",
-          "name": "How long can a file be?",
+          "name": "How many minutes can I transcribe for free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Free use allows 3 transcriptions a day, up to 10 minutes each. For a longer file, choose the section you need. Pro removes both limits, so long files can be transcribed in full."
+            "text": "Up to 10 minutes at a time, three times a day. On-device translation is also free. Pro removes both transcription limits."
           }
         },
         {
           "@type": "Question",
-          "name": "Which languages are supported?",
+          "name": "Can I make an SRT subtitle file for a video?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "23 languages, including English, Spanish, French, German, Japanese, Chinese, Cantonese and Korean. Some languages use the iPhone's built-in speech recognition and may not be available on every device or iOS setup."
+            "text": "Yes. Pro exports SRT files for video editors. For free, you can copy or share text with timestamps if you haven’t edited it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I transcribe an audio file someone sent me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open it in Files or send it to VoiceCopy from the other app’s share menu. Choose the language spoken in the file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will it keep transcribing if I leave the app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if iOS starts background processing. You can then check progress on the Lock Screen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I resume a transcription that stopped?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For Japanese, English and other European languages, reopen the app and tap Continue. Only these languages support resuming and showing text as it is recognized."
           }
         }
       ]
@@ -138,7 +162,7 @@
       <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/f9/1b/c5f91b54-2740-40d8-c39a-171a3fb4414d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="VoiceCopy: Audio to Text app icon" width="96" height="96">
       <div>
         <h1>VoiceCopy: Audio to Text</h1>
-        <p class="tagline">Read what was said instead of replaying it. VoiceCopy turns speech in videos, voice messages and recordings into text on your iPhone, ready to copy.</p>
+        <p class="tagline">Transcribe any 10 minutes of a long video free, 3 times a day. No sign-up.</p>
         <div class="actions">
           <a class="button primary" href="https://apps.apple.com/us/app/voicecopy-audio-to-text/id6832801085?uo=4">View on the App Store</a>
           <a class="button" href="/apps/">All ZEC Apps</a>
@@ -160,21 +184,22 @@
 
     <section class="block prose" aria-labelledby="why-heading">
       <h2 id="why-heading">Why This App</h2>
-          <p>A video you saved from social media, a voice message someone sent you, a recorded lecture or meeting: sometimes you just want to read the words, or copy one line, without replaying the whole thing. VoiceCopy turns that speech into text on your iPhone.</p>
-          <p>Copy and Share sit above the text, so even a long transcript is one tap away. Words appear as they are recognized, and you can fix a name in place before copying. It also helps when listening is hard: a voice message or video can be read as text instead.</p>
-          <p>Speech is recognized on the device, and audio and text are not sent to our servers. After the speech model for your language is downloaded once, it works offline. There is no account, no ads and no tracking.</p>
+          <p>Pick just the last question in an hour-long lecture without trimming the video. Select the part you want on the waveform and listen to it before you transcribe. You get up to 10 minutes at a time, three times a day for free.</p>
+          <p>You can also open an audio file someone sent you. Search the transcript for a word and tap a timestamp to play that part of the original file.</p>
+          <p>VoiceCopy transcribes existing files on your iPhone. It does not record audio, summarize conversations or write meeting notes.</p>
     </section>
 
     <section class="block">
       <h2>Main Features</h2>
       <ul class="feature-grid">
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Import from Photos</strong>, Files or another app&#x27;s share sheet</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Copy and Share above the text; words appear as they are recognized</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Edit the transcript in place before copying</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Long files continue in the background and resume after interruption</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pick a range on the waveform and preview before transcribing</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>On-device translation with original and translation side by side</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>23 languages; on-device speech recognition that works offline after a one-time model download</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Select and preview a section of a video or audio file before transcribing.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Choose from 23 languages. Some depend on your iPhone model and iOS settings.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>In Japanese</strong>, English and other European languages only, you can read the text as it appears and resume an interrupted transcription.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>If iOS starts background processing</strong>, transcription continues when you leave the app. Progress appears on the Lock Screen.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Search for a word and tap a timestamp to replay that moment.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Edit names before copying. Only unedited text can be copied or shared with timestamps such as [01:23].</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Translate on your iPhone for free and copy the original and translation together.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>With Pro</strong>, export SRT subtitles or select multiple files in Files. VoiceCopy transcribes each file in full, one at a time, using one language.</span></li>
       </ul>
     </section>
 
@@ -182,10 +207,10 @@
     <section class="block">
       <h2>How to Use</h2>
       <ol class="steps">
-        <li><span>Choose a video or audio file from Photos or Files, or share it to VoiceCopy from another app.</span></li>
-        <li><span>Pick the language spoken in the file and, if you like, the range to transcribe.</span></li>
-        <li><span>Read the text as it appears, and fix any names.</span></li>
-        <li><span>Tap Copy or Share at the top.</span></li>
+        <li><span>Choose a video from Photos, open audio or video in Files or share a file to VoiceCopy.</span></li>
+        <li><span>Select the language spoken in the file.</span></li>
+        <li><span>Select a range on the waveform, listen to it and start transcription.</span></li>
+        <li><span>Use Copy or Share above the text. To include timestamps, leave the text unedited.</span></li>
       </ol>
     </section>
 
@@ -193,21 +218,20 @@
       <h2 id="suitability-heading">Who It Suits</h2>
       <h3>Best for</h3>
       <ul class="audience-grid">
-            <li>People who want to read or quote what was said in a saved video or voice message.</li>
-            <li>Students and workers who want text from a recorded lecture or meeting file.</li>
-            <li>People who find it easier to read than to listen.</li>
+            <li>Anyone who needs a few lines from a long lecture.</li>
+            <li>People who want to read a voice message or find a word in a video.</li>
       </ul>
       <h3>Not for</h3>
       <ul class="audience-grid">
-            <li>VoiceCopy does not record. To record a meeting, use a recording app first and then bring the file into VoiceCopy.</li>
-            <li>If you want summaries or meeting notes, this app does not make them; it gives you the text to copy.</li>
+            <li>VoiceCopy works with existing files. It does not record audio.</li>
+            <li>It does not create summaries or meeting notes.</li>
       </ul>
     </section>
 
     <div class="info-pair">
       <section class="info-card">
         <h2>Pricing</h2>
-        <p>VoiceCopy is free to download. Free use allows 3 transcriptions a day, up to 10 minutes each, plus on-device translation. VoiceCopy Pro is an optional monthly or yearly auto-renewing subscription that removes the daily and 10-minute limits. Prices vary by region and are shown before purchase.</p>
+        <p>Transcribe up to 10 minutes at a time, three times a day for free. Translation and copying or sharing unedited text with timestamps are free. Pro removes both transcription limits and adds SRT export and multiple file selection. Monthly and yearly subscriptions renew automatically.</p>
         <p class="meta">Pricing and availability can vary by country and may change on the App Store.</p>
       </section>
       <section class="info-card">
@@ -219,20 +243,32 @@
     <section class="block faq">
       <h2>FAQ</h2>
         <details>
-          <summary>Does it record audio?</summary>
-          <p>No. VoiceCopy transcribes files you already have. It does not record, summarize or write meeting notes.</p>
+          <summary>Can I transcribe just part of a long video?</summary>
+          <p>Yes. Select a range on the waveform and listen to it first. You don’t need to cut the video.</p>
         </details>
         <details>
-          <summary>Is my audio uploaded?</summary>
-          <p>No. Speech is recognized on your iPhone, and audio and text are not sent to our servers.</p>
+          <summary>Can I transcribe offline without an account?</summary>
+          <p>Yes. Download the speech model for your language once. Then you can work offline. Audio and text stay on your iPhone during transcription.</p>
         </details>
         <details>
-          <summary>How long can a file be?</summary>
-          <p>Free use allows 3 transcriptions a day, up to 10 minutes each. For a longer file, choose the section you need. Pro removes both limits, so long files can be transcribed in full.</p>
+          <summary>How many minutes can I transcribe for free?</summary>
+          <p>Up to 10 minutes at a time, three times a day. On-device translation is also free. Pro removes both transcription limits.</p>
         </details>
         <details>
-          <summary>Which languages are supported?</summary>
-          <p>23 languages, including English, Spanish, French, German, Japanese, Chinese, Cantonese and Korean. Some languages use the iPhone&#x27;s built-in speech recognition and may not be available on every device or iOS setup.</p>
+          <summary>Can I make an SRT subtitle file for a video?</summary>
+          <p>Yes. Pro exports SRT files for video editors. For free, you can copy or share text with timestamps if you haven’t edited it.</p>
+        </details>
+        <details>
+          <summary>How do I transcribe an audio file someone sent me?</summary>
+          <p>Open it in Files or send it to VoiceCopy from the other app’s share menu. Choose the language spoken in the file.</p>
+        </details>
+        <details>
+          <summary>Will it keep transcribing if I leave the app?</summary>
+          <p>Only if iOS starts background processing. You can then check progress on the Lock Screen.</p>
+        </details>
+        <details>
+          <summary>How do I resume a transcription that stopped?</summary>
+          <p>For Japanese, English and other European languages, reopen the app and tap Continue. Only these languages support resuming and showing text as it is recognized.</p>
         </details>
     </section>
 

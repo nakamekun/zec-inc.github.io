@@ -74,7 +74,23 @@
           "name": "復習する日は、どう決まりますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "「覚えた」「まだ」を選ぶたびに、その問題の次の復習日が決まります。覚えていれば 1日後 → 3日後 → その先は間隔がさらに伸び、最長で1年です。「まだ」なら明日また出ます。間隔反復の古典的な方式 SM-2 を2択に簡略化したものです。復習する日が来た問題は、問題集をまたいで「今日の復習」にまとまります。"
+            "text": "「覚えた」「まだ」を選ぶたびに、覚え具合に合わせてその問題の次の復習日が決まります（FSRS という方式です）。覚えていれば間隔が伸びていきます。復習の多さは「やさしめ」「ふつう」「しっかり」から選べます。復習する日が来た問題は、問題集をまたいで「今日の復習」にまとまります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "問題を入れた順に出せますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。設定で「入れた順」を選べます。おまかせでは毎回、復習と新しい問題を混ぜます。「ぜんぶランダム」も選べます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "苦手な問題だけ練習できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。プレミアムの「苦手だけ」でまとめて練習できます。"
           }
         },
         {
@@ -223,7 +239,7 @@
     <section class="block prose">
       <h2>概要</h2>
       <p class="lead-para">暗記・勉強タイマー Study Buddy は、「勉強したことを、どうすれば覚えていられるか」を中心に作った勉強アプリです。読み返すかわりに、覚えたいことを自分の問題集にします。教科書やノートのページを撮って、隠したい言葉をタップすると、ひとつの穴がひとつの穴埋め問題になります。問題と答えの一覧（表計算やAIチャットで作ったものでも）を貼り付けて取り込むことも、1問ずつ手で打つこともできます。</p>
-      <p>作った問題は、バディのとなりでカードとして1枚ずつ出ます。まず何も見ずに思い出してから、タップして答えを確認し、右へスワイプで「覚えた」、左で「まだ」。次の復習日は問題ごとにアプリが決めます。間隔反復の古典的な方式 SM-2 を2択に簡略化したもので、覚えているあいだは間隔が伸び、「まだ」なら明日また出ます。復習する日が来た問題は、問題集をまたいで「今日の復習」にまとまり、ホームからそのまま始められます。問題をアプリが考えて作ることはありません。問題はいつも自分のものです。</p>
+      <p>作った問題は、バディのとなりでカードとして1枚ずつ出ます。まず何も見ずに思い出してから、タップして答えを確認し、右へスワイプで「覚えた」、左で「まだ」。次の復習日は問題ごとにアプリが決めます。覚え具合に合わせて間隔を決める FSRS という方式で、覚えているあいだは間隔が伸びていきます。復習する日が来た問題は、問題集をまたいで「今日の復習」にまとまり、ホームからそのまま始められます。問題をアプリが考えて作ることはありません。問題はいつも自分のものです。</p>
       <p>Study Buddy の始まりだった勉強タイマーは、ワンタップのままです。始めるときに「開始」、終わったら「停止」。計測中はロック画面と Dynamic Island に経過時間が出て、ホーム画面のウィジェット、コントロールセンター、アクションボタンからも開始・停止できます。ポモドーロ、勉強予定、試験までの日数、科目ごとのグラフ、無料の iCloud 同期とバックアップもあります。</p>
       <p>勉強した時間は、ゆるいバディの成長になります。さわるとしゃべり、応援はしますが、休んだ日があっても、復習がたまっても、縮んだり責めたりはしません。スタディペアでは、友だちや家族ひとりと、いま勉強中かどうかをランキングなしで見られます。ペアは作るのも参加するのも無料です。</p>
     </section>
@@ -234,7 +250,8 @@
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>写真から穴埋め</strong>：ページを撮って隠したい言葉をタップすると、ひとつの穴が1問に。文字の読み取りは端末内で行い、写真は送信も保存もしません</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>まとめて貼り付け</strong>：問題と答えの一覧（1行に1問。表計算やAIチャットからのコピーも可）を貼り付けて、確認してから取り込み。1問ずつ手で打つこともできます</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>思い出す練習</strong>：バディのとなりにカードが1枚ずつ。まず思い出してからタップで答えを確認し、右へ「覚えた」、左へ「まだ」</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>次の復習日はアプリが決める</strong>：SM-2 方式で1日後から最長1年まで間隔が伸び、復習する日が来た問題は問題集をまたいで「今日の復習」に並びます</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>次の復習日はアプリが決める</strong>：覚え具合に合わせる FSRS 方式。復習の多さは「やさしめ」「ふつう」「しっかり」から選べ、復習する日が来た問題は「今日の復習」に並びます</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>出題の順番は</strong>、おまかせ（復習と新しい問題を混ぜる）・ぜんぶランダム・入れた順から。プレミアムの「苦手だけ」では、苦手な問題をまとめて練習できます</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>ワンタップで開始・停止できる勉強タイマー</strong>：アプリを閉じても計測が続き、ロック画面と Dynamic Island に表示。ウィジェット、コントロールセンター、アクションボタン、ポモドーロに対応</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>勉強予定</strong>、科目、試験までの日数、1日の目標、科目ごとのグラフ、CSV 書き出し、無料の iCloud 同期とバックアップ</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>勉強した時間で育ち</strong>、さわるとしゃべるバディ。休んでも縮まず、責めません</span></li>
@@ -268,7 +285,7 @@
     <div class="info-pair">
       <section class="info-card">
         <h2>価格</h2>
-        <p>暗記・勉強タイマー Study Buddy は App Store で無料でダウンロードできます。無料で問題集を2冊まで作れ、写真の穴埋めと手入力は問題数の上限なし、貼り付けは1回につき先頭の50問まで取り込めます。練習・次の復習日・今日の復習はすべて無料です。任意の「Study Buddy プレミアム」は月額または年額の自動更新サブスクリプションで、問題集の冊数と貼り付けの問題数が無制限になり、テキスト・CSV・TSV ファイルからの読み込み、Apple Watch のタイマー、過去の週・月の統計と過去月のカレンダー、環境音2つ、試験5件までの登録、勉強場所の固定が使えます。タイマー・記録・バディ・iCloud 同期・スタディペアは無料のままです。以前「Study Buddy Pro」を購入した方は、登録なしで特典をずっと使えます。最新の価格・提供状況は App Store でご確認ください。</p>
+        <p>暗記・勉強タイマー Study Buddy は App Store で無料でダウンロードできます。無料で問題集を2冊まで作れ、写真の穴埋めと手入力は問題数の上限なし、貼り付けは1回につき先頭の50問まで取り込めます。練習・次の復習日・今日の復習はすべて無料です。任意の「Study Buddy プレミアム」は月額または年額の自動更新サブスクリプションで、問題集の冊数と貼り付けの問題数が無制限になり、「苦手だけ」の練習、テキスト・CSV・TSV ファイルからの読み込み、Apple Watch のタイマー、過去の週・月の統計と過去月のカレンダー、環境音2つ、試験5件までの登録、勉強場所の固定が使えます。タイマー・記録・バディ・iCloud 同期・スタディペアは無料のままです。以前「Study Buddy Pro」を購入した方は、登録なしで特典をずっと使えます。最新の価格・提供状況は App Store でご確認ください。</p>
         <p class="meta">価格・提供状況は国や地域によって異なり、App Store上で変更される場合があります。</p>
       </section>
       <section class="info-card">
@@ -293,7 +310,15 @@
         </details>
         <details>
           <summary>復習する日は、どう決まりますか？</summary>
-          <p>「覚えた」「まだ」を選ぶたびに、その問題の次の復習日が決まります。覚えていれば 1日後 → 3日後 → その先は間隔がさらに伸び、最長で1年です。「まだ」なら明日また出ます。間隔反復の古典的な方式 SM-2 を2択に簡略化したものです。復習する日が来た問題は、問題集をまたいで「今日の復習」にまとまります。</p>
+          <p>「覚えた」「まだ」を選ぶたびに、覚え具合に合わせてその問題の次の復習日が決まります（FSRS という方式です）。覚えていれば間隔が伸びていきます。復習の多さは「やさしめ」「ふつう」「しっかり」から選べます。復習する日が来た問題は、問題集をまたいで「今日の復習」にまとまります。</p>
+        </details>
+        <details>
+          <summary>問題を入れた順に出せますか？</summary>
+          <p>はい。設定で「入れた順」を選べます。おまかせでは毎回、復習と新しい問題を混ぜます。「ぜんぶランダム」も選べます。</p>
+        </details>
+        <details>
+          <summary>苦手な問題だけ練習できますか？</summary>
+          <p>はい。プレミアムの「苦手だけ」でまとめて練習できます。</p>
         </details>
         <details>
           <summary>勉強データはどこに保存されますか？</summary>
@@ -333,7 +358,7 @@
       <h2>同じカテゴリのアプリ</h2>
       <div class="related">
         <a class="related-card" href="/apps/ocr-copy/ja/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/0e/78/b60e7856-36cd-2b2f-3dba-ba936494eb52/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><span><h3>OCRコピー - 画像を文字起こし</h3><p>写真・スクショ・カメラの文字を読み取ってコピー。最大20枚まとめて文字起こしでき、認識はiPhone内で行います。</p></span></a>
-        <a class="related-card" href="/apps/voicecopy-audio-to-text/ja/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/f9/1b/c5f91b54-2740-40d8-c39a-171a3fb4414d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><span><h3>こえこぴ - 動画・音声を文字起こし</h3><p>聞き返さずに、読んで確かめる。動画や音声メッセージ、録音の言葉を iPhone の中で文字にして、そのままコピーできます。</p></span></a>
+        <a class="related-card" href="/apps/voicecopy-audio-to-text/ja/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/f9/1b/c5f91b54-2740-40d8-c39a-171a3fb4414d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><span><h3>こえこぴ - 動画・音声を文字起こし</h3><p>長い動画の好きな10分だけを、切り直さずに無料で文字起こしできます。1日3回まで。登録はいりません。</p></span></a>
         <a class="related-card" href="/apps/big-text-note/ja/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/e4/7c/79e47c9c-2660-3f29-dc45-7a7bbe2450cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><span><h3>大きい文字メモ - 筆談ボード</h3><p>ひとつのメモを大きな文字で目の前の相手に見せるアプリ。読み上げや音声入力にも対応し、筆談の補助や窓口でのやりとりに使えます。</p></span></a>
       </div>
     </section>

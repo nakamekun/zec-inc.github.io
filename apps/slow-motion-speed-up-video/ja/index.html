@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>動画のスロー・倍速 | ZEC Apps</title>
-  <meta name="description" content="動画のスロー・倍速は、0.25〜4倍の無料一律速度、音程設定、速度カーブ、HDR維持に対応し、動画をアップロードせず端末内で処理します。">
+  <meta name="description" content="動画のスロー・倍速は、動画全体や一部の速さを端末内で変えられます。無料の書き出しにはすべて小さな透かしが付きます。Proでは透かしが外れます。">
   <link rel="canonical" href="https://zec-inc.jp/apps/slow-motion-speed-up-video/ja/">
   <link rel="alternate" hreflang="en" href="https://zec-inc.jp/apps/slow-motion-speed-up-video/">
   <link rel="alternate" hreflang="ja" href="https://zec-inc.jp/apps/slow-motion-speed-up-video/ja/">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ZEC Apps">
   <meta property="og:title" content="動画のスロー・倍速 | ZEC Apps">
-  <meta property="og:description" content="動画のスロー・倍速は、0.25〜4倍の無料一律速度、音程設定、速度カーブ、HDR維持に対応し、動画をアップロードせず端末内で処理します。">
+  <meta property="og:description" content="動画のスロー・倍速は、動画全体や一部の速さを端末内で変えられます。無料の書き出しにはすべて小さな透かしが付きます。Proでは透かしが外れます。">
   <meta property="og:url" content="https://zec-inc.jp/apps/slow-motion-speed-up-video/ja/">
   <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/63/0a/f6630a7d-761c-f71d-5d7c-e88dbb693b9c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg">
   <script type="application/ld+json">
@@ -26,7 +26,7 @@
     {
       "@type": "SoftwareApplication",
       "name": "動画のスロー・倍速",
-      "description": "動画のスロー・倍速は、0.25〜4倍の無料一律速度、音程設定、速度カーブ、HDR維持に対応し、動画をアップロードせず端末内で処理します。",
+      "description": "動画のスロー・倍速は、動画全体や一部の速さを端末内で変えられます。無料の書き出しにはすべて小さな透かしが付きます。Proでは透かしが外れます。",
       "operatingSystem": "iOS",
       "offers": {
         "@type": "Offer",
@@ -47,26 +47,50 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Does the free version add a watermark?",
+          "name": "無料で保存すると透かしは付きますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not to constant-speed exports. Free Speed Curve exports include a small watermark, which Pro removes."
+            "text": "はい。動画全体を同じ速さにした場合も、区間ごとに変えた場合も、小さな透かしが付きます。Proではすべての書き出しで透かしが外れます。"
           }
         },
         {
           "@type": "Question",
-          "name": "Does slow motion create new interpolated frames?",
+          "name": "スローや倍速は何倍までできますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. It repeats frames when needed."
+            "text": "動画全体を同じ速さにする場合、無料で0.25〜4倍にできます。Proでは0.1〜16倍まで選べます。"
           }
         },
         {
           "@type": "Question",
-          "name": "Are videos uploaded?",
+          "name": "倍速にしても声の高さを変えずに済みますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Processing stays on your device."
+            "text": "はい。元の音の高さを保てます。速さに合わせて高さを変えたり、音を消したりすることもできます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "動画の長さに制限はありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "無料でも、アプリ側で動画の長さを制限していません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "保存すると画質は変わりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "書き出すときに動画を再エンコードします。一定速度と速度カーブでは、元の解像度・フレームレート・対応するHDRを保ちます。タイムラプスの初期設定は1080pです。元の解像度を選んでも、必ず30fps・SDRになります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "動画の一部だけスローにできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。速度カーブで区間ごとに速さを変えられます。つなぎ目もなめらかにできます。"
           }
         }
       ]
@@ -130,7 +154,7 @@
       <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/63/0a/f6630a7d-761c-f71d-5d7c-e88dbb693b9c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="動画のスロー・倍速 のアプリアイコン" width="96" height="96">
       <div>
         <h1>動画のスロー・倍速</h1>
-        <p class="tagline">動画を0.25〜4倍の一律速度に無料で変更。音程の維持・ミュート、区間ごとの速度カーブ、端末内処理に対応。</p>
+        <p class="tagline">動画をアップロードせずに、全体の速さを無料で0.25〜4倍に変えられます。無料の書き出しにはすべて小さな透かしが付きます。</p>
         <div class="actions">
           <a class="button primary" href="https://apps.apple.com/jp/app/slow-motion-speed-up-video/id6829111009?uo=4">App Storeで見る</a>
           <a class="button" href="/apps/ja/">ZECアプリ一覧</a>
@@ -152,74 +176,85 @@
 
     <section class="block prose">
       <h2>概要</h2>
-      <p class="lead-para">既存動画の速度を変え、プレビューして写真へ保存・共有できます。0.25〜4倍の一律速度は無料で透かしがなく、アプリ独自の長さ制限もありません。</p>
-      <p>区間ごとの速度カーブは無料書き出しに小さな透かしが入り、Proで透かしを外して0.1〜16倍を使えます。スローは補間フレームを作らず必要に応じてフレームを複製し、書き出し時は再エンコードします。</p>
+      <p class="lead-para">ゴルフのスイングをゆっくり見たり、料理の手元を早送りで短くまとめたりできます。動画全体を同じ速さにするなら、無料で0.25〜4倍に変えられます。無料で書き出すと、どの動画にも小さな透かしが付きます。</p>
+      <p>一瞬だけスローにしたいときは、速度カーブを使います。区間ごとに速さを決め、つなぎ目をなめらかにできます。プレビューで確かめてから写真に保存したり、共有したりできます。</p>
     </section>
 
     <section class="block">
       <h2>主な機能</h2>
       <ul class="feature-grid">
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>無料の一律速度0.25〜4倍、透かしなし</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>音程を保つ・ミュート・速度に合わせる</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>アプリ独自の長さ制限なし</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>解像度・フレームレート・向き・対応HDRを維持</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>区間ごとの速度カーブ</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Proでカーブの透かしなし・0.1〜16倍</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>共有シートとアクションから開く</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>端末内処理・広告・アカウント・追跡・アップロードなし、25言語対応</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>動画全体を同じ速さにしたり</strong>、区間ごとに速さを変えたりできます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>元の音の高さを保てます</strong>。速さに合わせて高さを変えたり、音を消したりすることもできます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>アプリに動画の長さの制限はありません。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>スローでは必要に応じて同じコマを繰り返します。コマとコマの間に新しい映像は作りません。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Proでは0.1〜16倍を使えます。どの動画にも透かしが付きません。</span></li>
       </ul>
     </section>
 
     <section class="block">
       <h2>こんな方に</h2>
       <ul class="audience-grid">
-        <li>動画全体をスロー・倍速にしたい方</li>
-        <li>区間ごとに速度を変えたい方</li>
-        <li>動画をアップロードせず処理したい方</li>
+        <li>ゴルフやテニス、野球のフォームを見直したい方</li>
+        <li>子どもの最初の一歩やペットの動きをゆっくり見たい方</li>
+        <li>料理や手作業の動画を短くまとめたい方</li>
       </ul>
     </section>
 
     <section class="block">
       <h2>使い方</h2>
       <ol class="steps">
-        <li><span>動画を選ぶか共有から開きます。</span></li>
-        <li><span>一律速度または速度カーブと音声設定を選びます。</span></li>
-        <li><span>プレビューして保存・共有します。</span></li>
+        <li><span>速さを変えたい動画を選びます。</span></li>
+        <li><span>全体の速さを決めます。一部だけ変えたいときは、速度カーブで区間ごとに速さを決めます。</span></li>
+        <li><span>音の高さを保つか、速さに合わせて変えるか、音を消すかを選びます。</span></li>
+        <li><span>プレビューで動きと音を確認します。</span></li>
+        <li><span>写真に保存するか、共有します。</span></li>
       </ol>
     </section>
 
     <div class="info-pair">
       <section class="info-card">
         <h2>価格</h2>
-        <p>0.25〜4倍の一律速度、音声設定、透かしなしの一律速度書き出しは無料です。無料の速度カーブ書き出しには小さな透かしが入ります。任意のProは月額・年額の自動更新サブスクリプションで、カーブの透かしを外し、0.1〜16倍を使えます。最新条件はApp Storeでご確認ください。</p>
+        <p>動画全体を一定の速さにする機能（0.25〜4倍）と音声設定は無料です。速度カーブを含め、無料の書き出しにはすべて小さな透かしが付きます。Proでは透かしが外れ、0.1〜16倍を使えます。月額・年額ともに自動更新です。</p>
         <p class="meta">価格・提供状況は国や地域によって異なり、App Store上で変更される場合があります。</p>
       </section>
       <section class="info-card">
         <h2>プライバシー</h2>
-        <p>動画は端末内で処理し、アップロードしません。アカウント・広告・追跡はなく、元動画は変更しません。</p>
+        <p>動画は端末内で処理し、アップロードしません。アカウントは不要で、広告や追跡もありません。</p>
       </section>
     </div>
 
     <section class="block faq">
       <h2>よくある質問</h2>
         <details>
-          <summary>Does the free version add a watermark?</summary>
-          <p>Not to constant-speed exports. Free Speed Curve exports include a small watermark, which Pro removes.</p>
+          <summary>無料で保存すると透かしは付きますか？</summary>
+          <p>はい。動画全体を同じ速さにした場合も、区間ごとに変えた場合も、小さな透かしが付きます。Proではすべての書き出しで透かしが外れます。</p>
         </details>
         <details>
-          <summary>Does slow motion create new interpolated frames?</summary>
-          <p>No. It repeats frames when needed.</p>
+          <summary>スローや倍速は何倍までできますか？</summary>
+          <p>動画全体を同じ速さにする場合、無料で0.25〜4倍にできます。Proでは0.1〜16倍まで選べます。</p>
         </details>
         <details>
-          <summary>Are videos uploaded?</summary>
-          <p>No. Processing stays on your device.</p>
+          <summary>倍速にしても声の高さを変えずに済みますか？</summary>
+          <p>はい。元の音の高さを保てます。速さに合わせて高さを変えたり、音を消したりすることもできます。</p>
+        </details>
+        <details>
+          <summary>動画の長さに制限はありますか？</summary>
+          <p>無料でも、アプリ側で動画の長さを制限していません。</p>
+        </details>
+        <details>
+          <summary>保存すると画質は変わりますか？</summary>
+          <p>書き出すときに動画を再エンコードします。一定速度と速度カーブでは、元の解像度・フレームレート・対応するHDRを保ちます。タイムラプスの初期設定は1080pです。元の解像度を選んでも、必ず30fps・SDRになります。</p>
+        </details>
+        <details>
+          <summary>動画の一部だけスローにできますか？</summary>
+          <p>はい。速度カーブで区間ごとに速さを変えられます。つなぎ目もなめらかにできます。</p>
         </details>
     </section>
 
     <section class="block">
       <h2>同じカテゴリのアプリ</h2>
       <div class="related">
-        <a class="related-card" href="/apps/foodsnapquest/ja/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/5f/0f/055f0fb9-996d-79e3-6d19-840016160dc6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><span><h3>ごはんスナップ</h3><p>写真で残す食事記録アプリ。写真を撮るだけで、カレンダーが自分のごはんで埋まっていきます。メニューやカロリーメモは、入れたいときだけ。</p></span></a>
+        <a class="related-card" href="/apps/foodsnapquest/ja/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/5f/0f/055f0fb9-996d-79e3-6d19-840016160dc6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><span><h3>ごはんスナップ</h3><p>カロリーを入力せずに、無料で食事の写真をカレンダーに残せます。撮りためた写真もまとめて記録できます。</p></span></a>
         <a class="related-card" href="/apps/undocam/ja/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/1e/9e/7f1e9e70-e34c-99ac-782c-d3b6e3729a48/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><span><h3>動画の逆再生 - UndoCam</h3><p>動画を音ごと逆再生。逆再生したい部分を選んで、巻き戻しクリップを作り、そのまま保存・共有できるiPhoneアプリです。</p></span></a>
         <a class="related-card" href="/apps/photo-day/ja/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/82/d7/0482d78f-8cb0-beeb-cb5c-b8daf79eadbf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><span><h3>1枚かざる - 1日1枚の写真日記</h3><p>1日1枚の写真日記。その日の1枚をカレンダーに残し、使わなくなったiPhoneやiPad、テレビをフォトフレームにして飾れます。iCloud同期は無料。</p></span></a>
       </div>
