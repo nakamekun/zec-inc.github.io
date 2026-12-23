@@ -32,7 +32,10 @@ class PageParser(HTMLParser):
         self._json_buffer: list[str] = []
         self.title_seen = False
         self.meta_description_seen = False
-        self.canonical_seen = False
+        self.canonical = ""
+        self.noindex = False
+        self.refresh = ""
+        self.hreflang_seen = False
         self.og_title_seen = False
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
@@ -44,7 +47,13 @@ class PageParser(HTMLParser):
         if tag == "meta" and attrs_dict.get("name") == "description" and attrs_dict.get("content"):
             self.meta_description_seen = True
         if tag == "link" and attrs_dict.get("rel") == "canonical" and attrs_dict.get("href"):
-            self.canonical_seen = True
+            self.canonical = attrs_dict["href"]
+        if tag == "link" and attrs_dict.get("hreflang"):
+            self.hreflang_seen = True
+        if tag == "meta" and attrs_dict.get("name") == "robots":
+            self.noindex = "noindex" in re.split(r"[,\s]+", attrs_dict.get("content", "").lower())
+        if tag == "meta" and attrs_dict.get("http-equiv", "").lower() == "refresh":
+            self.refresh = attrs_dict.get("content", "")
         if tag == "meta" and attrs_dict.get("property") == "og:title" and attrs_dict.get("content"):
             self.og_title_seen = True
         if tag == "script" and attrs_dict.get("type") == "application/ld+json":
@@ -120,13 +129,13 @@ def validate_page_head(path: Path, parser: PageParser, errors: list[str]) -> Non
         errors.append(f"{path}: missing title")
     if not parser.meta_description_seen:
         errors.append(f"{path}: missing meta description")
-    if not parser.canonical_seen:
+    if not parser.canonical:
         errors.append(f"{path}: missing canonical")
     if path not in {ROOT_DIR / "privacy.html", ROOT_DIR / "support.html"} and not parser.og_title_seen:
         errors.append(f"{path}: missing og:title")
 
 
-def validate_sitemap(expected_urls: set[str], errors: list[str]) -> None:
+def validate_sitemap(expected_urls: set[str], errors: list[str], redirects: set[str] | None = None) -> None:
     if not SITEMAP_XML.exists():
         errors.append("missing sitemap.xml")
         return
@@ -140,6 +149,8 @@ def validate_sitemap(expected_urls: set[str], errors: list[str]) -> None:
     missing = sorted(expected_urls - locs)
     for url in missing:
         errors.append(f"sitemap.xml missing {url}")
+    for url in sorted(locs & (redirects or set())):
+        errors.append(f"sitemap.xml includes redirect {url}")
 
 
 def override_guides(value: dict) -> list[dict]:
@@ -151,7 +162,7 @@ def override_guides(value: dict) -> list[dict]:
     return guides
 
 
-def validate_guide_sections(errors: list[str]) -> None:
+def validate_guide_sections(errors: list[str], redirects: set[Path]) -> None:
     """Every guide in the overrides must be linked from the app page of that language, inside the guide section."""
     if not DETAIL_OVERRIDES.exists():
         return
@@ -169,7 +180,7 @@ def validate_guide_sections(errors: list[str]) -> None:
             if not guides:
                 continue
             page = APPS_DIR / value["slug"] / ("index.html" if locale == "en" else f"{locale}/index.html")
-            if not page.exists():
+            if page in redirects or not page.exists():
                 continue  # ko/zh pages exist only when the App Store listing is in that language
             text = page.read_text(encoding="utf-8")
             match = re.search(r'<section class="block app-guide".*?</section>', text, re.DOTALL)
@@ -184,7 +195,7 @@ def validate_guide_sections(errors: list[str]) -> None:
                     errors.append(f"{page}: guide {guide['url']} has no page")
 
 
-def load_manifest(errors: list[str]) -> tuple[set[str], set[str]] | None:
+def load_manifest(errors: list[str]) -> tuple[set[str], set[str], set[str]] | None:
     if not APPS_MANIFEST.exists():
         errors.append(f"missing {APPS_MANIFEST.relative_to(ROOT_DIR)} (run scripts/update_apps_page.py first)")
         return None
@@ -193,7 +204,11 @@ def load_manifest(errors: list[str]) -> tuple[set[str], set[str]] | None:
     except json.JSONDecodeError as exc:
         errors.append(f"invalid apps manifest: {exc}")
         return None
-    return set(manifest.get("detail_slugs", [])), set(manifest.get("category_slugs", []))
+    return (
+        set(manifest.get("detail_slugs", [])),
+        set(manifest.get("category_slugs", [])),
+        set(manifest.get("jp_only_slugs", [])),
+    )
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -203,8 +218,17 @@ def main(argv: list[str] | None = None) -> int:
     errors: list[str] = []
     detail_pages, category_pages, locale_pages = collect_pages()
     manifest = load_manifest(errors)
+    redirects: dict[Path, str] = {}
+    ja_details: dict[Path, str] = {}
     if manifest is not None:
-        expected_detail_slugs, expected_category_slugs = manifest
+        expected_detail_slugs, expected_category_slugs, jp_only_slugs = manifest
+        for slug in jp_only_slugs:
+            app_dir = APPS_DIR / slug
+            target = f"/apps/{slug}/ja/"
+            redirects[app_dir / "index.html"] = target
+            ja_details[app_dir / "ja/index.html"] = SITE_ORIGIN + target
+            if slug not in expected_detail_slugs or set(app_dir.glob("*/index.html")) != {app_dir / "ja/index.html"}:
+                errors.append(f"apps/{slug}/ must have exactly one detail page in Japanese")
 
         detail_slugs = {path.parent.name for path in detail_pages}
         for slug in sorted(expected_detail_slugs - detail_slugs):
@@ -222,6 +246,8 @@ def main(argv: list[str] | None = None) -> int:
     pages = [ROOT_DIR / "index.html", ROOT_DIR / "en" / "index.html", APPS_DIR / "index.html", ROOT_DIR / "privacy.html", ROOT_DIR / "support.html"] + detail_pages + category_pages + locale_pages + guide_pages
     expected_sitemap_urls = {SITE_ORIGIN + "/", SITE_ORIGIN + "/en/", SITE_ORIGIN + "/apps/"}
     for path in detail_pages + category_pages + locale_pages + guide_pages:
+        if path in redirects:
+            continue
         rel = path.parent.relative_to(ROOT_DIR).as_posix()
         expected_sitemap_urls.add(f"{SITE_ORIGIN}/{rel}/")
 
@@ -230,12 +256,21 @@ def main(argv: list[str] | None = None) -> int:
             errors.append(f"missing page {path.relative_to(ROOT_DIR)}")
             continue
         parsed = parse_page(path)
+        if path in redirects:
+            target = redirects[path]
+            if not parsed.noindex or parsed.canonical != SITE_ORIGIN + target or parsed.hreflang_seen:
+                errors.append(f"{path}: invalid redirect metadata")
+            if parsed.refresh != f"0; url={target}" or target not in parsed.links:
+                errors.append(f"{path}: missing redirect or link to {target}")
+        elif path in ja_details:
+            if parsed.hreflang_seen or parsed.noindex or parsed.canonical != ja_details[path]:
+                errors.append(f"{path}: invalid Japanese detail metadata")
         validate_page_head(path, parsed, errors)
         validate_json_ld(path, parsed, errors)
         validate_links(path, parsed, errors)
 
-    validate_sitemap(expected_sitemap_urls, errors)
-    validate_guide_sections(errors)
+    validate_sitemap(expected_sitemap_urls, errors, {f"{SITE_ORIGIN}/apps/{path.parent.name}/" for path in redirects})
+    validate_guide_sections(errors, set(redirects))
 
     if errors:
         for error in errors:

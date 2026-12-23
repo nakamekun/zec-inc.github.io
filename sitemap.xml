@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://zec-inc.jp/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://zec-inc.jp/en/</loc>
@@ -773,6 +773,10 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://zec-inc.jp/apps/hiraku-tategaki-bunko/ja/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://zec-inc.jp/apps/de/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -786,7 +790,7 @@
   </url>
   <url>
     <loc>https://zec-inc.jp/apps/ja/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://zec-inc.jp/apps/zh-hans/</loc>
@@ -854,7 +858,7 @@
   </url>
   <url>
     <loc>https://zec-inc.jp/apps/family/ja/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://zec-inc.jp/apps/productivity/</loc>

@@ -154,6 +154,12 @@ class SeoGenerationTests(unittest.TestCase):
             before=[p.read_bytes() for p in (gen.HOME_PAGE,gen.HOME_PAGE_EN)]
             gen.update_home_featured(apps,ctx)
             self.assertEqual(before,[p.read_bytes() for p in (gen.HOME_PAGE,gen.HOME_PAGE_EN)])
+            apps.append({'bundleId': 'local', 'slug': 'local', 'jpOnly': True})
+            gen.HOME_FEATURED_JSON.write_text(json.dumps(entries + [dict(entries[0], bundleId='local')]))
+            gen.update_home_featured(apps, ctx)
+            self.assertEqual(gen.HOME_PAGE_EN.read_bytes(), before[1])
+            self.assertEqual(gen.HOME_PAGE.read_text(), before[0].decode().replace('1 apps', '2 apps').replace('>1<', '>2<'))
+            self.assertEqual(ctx.warnings, [])
 
     def test_jp_price_and_title_use_local_metadata(self):
         app={'trackId':'1','slug':'test','trackName':'Test','price':1.99,'priceJa':300,'currency':'USD','formattedPrice':'$1.99','trackViewUrl':'https://apps.apple.com/us/app/test/id1'}

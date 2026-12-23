@@ -17,6 +17,7 @@
     "foodsnapquest",
     "foot-size-check",
     "help-screen-sos",
+    "hiraku-tategaki-bunko",
     "hong-kong-phrase-card",
     "japanese-phrase-cards",
     "korean-travel-phrase-card",
@@ -53,5 +54,8 @@
     "tap-tools",
     "travel",
     "widgets"
+  ],
+  "jp_only_slugs": [
+    "hiraku-tategaki-bunko"
   ]
 }

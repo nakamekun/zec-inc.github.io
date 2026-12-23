@@ -188,6 +188,8 @@ UI_STRINGS = {
         "usage": "使い方",
         "pricing": "価格",
         "pricing_note": "価格・提供状況は国や地域によって異なり、App Store上で変更される場合があります。",
+        "store_note_heading": "価格とプライバシー",
+        "store_note": "価格やプライバシーの詳しい情報は、App Storeでご確認ください。",
         "privacy": "プライバシー",
         "screenshots": "スクリーンショット",
         "faq": "よくある質問",
@@ -591,12 +593,8 @@ def fetch_lookup_payload(url: str = LOOKUP_URL, cache: Path = LOOKUP_CACHE, *, o
         raise RuntimeError(f"Failed to fetch live App Store data ({url}): {exc}. No pages were regenerated.") from exc
 
 
-def fetch_apps(*, offline: bool = False) -> list[dict[str, Any]]:
-    payload = fetch_lookup_payload(offline=offline)
-    jp_payload = fetch_lookup_payload(LOOKUP_URL_JP, LOOKUP_CACHE_JP, offline=offline)
-    jp_by_id = {str(item.get("trackId", "")): item for item in jp_payload.get("results", [])}
-
-    apps: list[dict[str, Any]] = []
+def storefront_apps(payload: dict[str, Any]) -> dict[str, dict[str, Any]]:
+    by_id = {}
     for item in payload.get("results", []):
         if item.get("kind") != "software":
             continue
@@ -606,22 +604,34 @@ def fetch_apps(*, offline: bool = False) -> list[dict[str, Any]]:
         if DEVELOPER_NAME not in names:
             continue
 
-        track_name = str(item.get("trackName", "")).strip()
-        track_url = str(item.get("trackViewUrl", "")).strip()
-        if not track_name or not track_url:
+        track_id = str(item.get("trackId") or "").strip()
+        if not track_id or not all(str(item.get(key) or "").strip() for key in ("trackName", "trackViewUrl")):
             continue
+        by_id[track_id] = item
+    return by_id
 
-        jp_item = jp_by_id.get(str(item.get("trackId", "")).strip(), {})
+
+def fetch_apps(*, offline: bool = False) -> list[dict[str, Any]]:
+    us_by_id = storefront_apps(fetch_lookup_payload(offline=offline))
+    jp_by_id = storefront_apps(fetch_lookup_payload(LOOKUP_URL_JP, LOOKUP_CACHE_JP, offline=offline))
+    if not us_by_id:
+        raise RuntimeError("No ZEC Inc. software apps were found in the US App Store payload.")
+
+    # Preserve US order and metadata. Append Japan-exclusive listings after all existing apps.
+    apps: list[dict[str, Any]] = []
+    for track_id in us_by_id | jp_by_id:
+        jp_item = jp_by_id.get(track_id, {})
+        item = us_by_id.get(track_id, jp_item)
         apps.append(
             {
-                "trackId": str(item.get("trackId", "")).strip(),
+                "trackId": track_id,
                 "languages": [str(c) for c in item.get("languageCodesISO2A") or []],
                 "screenshotUrlsJa": jp_item.get("screenshotUrls") if isinstance(jp_item.get("screenshotUrls"), list) else [],
                 "ipadScreenshotUrlsJa": jp_item.get("ipadScreenshotUrls") if isinstance(jp_item.get("ipadScreenshotUrls"), list) else [],
-                "trackName": track_name,
+                "trackName": str(item["trackName"]).strip(),
                 "bundleId": str(item.get("bundleId", "")).strip(),
                 "primaryGenreName": str(item.get("primaryGenreName", "")).strip(),
-                "trackViewUrl": track_url,
+                "trackViewUrl": str(item["trackViewUrl"]).strip(),
                 "artworkUrl100": str(item.get("artworkUrl100", "")).strip(),
                 "artworkUrl512": str(item.get("artworkUrl512", "")).strip(),
                 "description": str(item.get("description", "")).strip(),
@@ -641,9 +651,8 @@ def fetch_apps(*, offline: bool = False) -> list[dict[str, Any]]:
                 "contentAdvisoryRating": str(item.get("contentAdvisoryRating", "")).strip(),
             }
         )
-
-    if not apps:
-        raise RuntimeError("No ZEC Inc. software apps were found in the App Store payload.")
+        if track_id not in us_by_id:
+            apps[-1]["jpOnly"] = True
     attach_localized_listings(apps, offline=offline)
     return apps
 
@@ -670,7 +679,7 @@ def attach_localized_listings(apps: list[dict[str, Any]], *, offline: bool = Fal
         by_id = {str(item.get("trackId", "")): item for item in payload.get("results", [])}
         for app in apps:
             item = by_id.get(app["trackId"])
-            if not item or spec["store_lang"] not in app.get("languages", []):
+            if app.get("jpOnly") or not item or spec["store_lang"] not in app.get("languages", []):
                 continue
             description = str(item.get("description", "")).strip()
             if not localized_listing_ok(description, spec["store_lang"]):
@@ -885,6 +894,8 @@ def has_manual_content(value: Any) -> bool:
 
 
 def app_locales(app: dict[str, Any], overrides: dict[str, Any]) -> list[str]:
+    if app.get("jpOnly"):
+        return ["ja"]
     override = app_override_for(app, overrides)
     locales = override.get("locales")
     extra: list[str] = []
@@ -898,6 +909,13 @@ def app_locales(app: dict[str, Any], overrides: dict[str, Any]) -> list[str]:
         )
     light = [code for code in LIGHT_LOCALES if code in app.get("l10n", {})]
     return [DEFAULT_LOCALE] + extra + light
+
+
+def listing_apps(apps: list[dict[str, Any]], overrides: dict[str, Any], locale: str) -> list[dict[str, Any]]:
+    # The Japanese directory also lists US apps awaiting Japanese copy, linking to English.
+    if locale == "ja":
+        return apps
+    return [app for app in apps if locale in app_locales(app, overrides)]
 
 
 def site_locales(overrides: dict[str, Any]) -> list[str]:
@@ -1284,6 +1302,7 @@ def list_icon_url(app: dict[str, Any]) -> str:
 # https://developers.google.com/search/docs/appearance/structured-data/software-app
 # Unknown genres omit this optional property rather than inventing a category.
 APPLICATION_CATEGORIES = {
+    "Book": "ReferenceApplication",
     "Books": "ReferenceApplication",
     "Business": "BusinessApplication",
     "Developer Tools": "DeveloperApplication",
@@ -1511,7 +1530,7 @@ def detail_link_label(app: dict[str, Any], overrides: dict[str, Any], locale: st
 
 def render_cards(apps: list[dict[str, Any]], overrides: dict[str, Any]) -> str:
     lines = [START_MARKER]
-    for app in apps:
+    for app in listing_apps(apps, overrides, DEFAULT_LOCALE):
         name = html.escape(display_name(app, overrides))
         alt = html.escape(f"{display_name(app, overrides)} app icon", quote=True)
         desc = html.escape(short_description(app, overrides))
@@ -1926,7 +1945,7 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
 
 
 def light_paragraphs(app: dict[str, Any], locale: str, limit: int = 3) -> list[str]:
-    listing = app.get("l10n", {}).get(locale, {})
+    listing = app if locale == "ja" else app.get("l10n", {}).get(locale, {})
     name = str(listing.get("trackName", "")).strip()
     parts = [clean_text(part) for part in re.split(r"\n\s*\n", str(listing.get("description", ""))) if clean_text(part)]
     return [part for part in parts if part.casefold() != name.casefold()][:limit]
@@ -1942,9 +1961,9 @@ def light_short_description(app: dict[str, Any], locale: str) -> str:
 
 
 def render_light_detail_page(app: dict[str, Any], overrides: dict[str, Any], locale: str) -> str:
-    """Detail page for a LIGHT_LOCALES language, built only from the App Store's localized listing."""
+    """Detail page built only from the App Store's localized listing."""
     strings = ui_strings(locale)
-    listing = app["l10n"][locale]
+    listing = app if locale == "ja" else app["l10n"][locale]
     name = display_name(app, overrides, locale)
     tagline = light_short_description(app, locale)
     overview = light_paragraphs(app, locale)
@@ -2148,6 +2167,23 @@ def remove_stale_locale_dirs(parent_dir: Path, expected_locales: set[str]) -> No
         child.rmdir()
 
 
+def render_ja_redirect(app: dict[str, Any], overrides: dict[str, Any]) -> str:
+    title = f"「{display_name(app, overrides, 'ja')}」の日本語ページへ移動します"
+    href = html.escape(page_href(app, "ja"), quote=True)
+    return f"""<!DOCTYPE html>
+<html lang="ja">
+<head>
+{render_head(title, title, page_url(app, "ja"))}  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0; url={href}">
+  <link rel="stylesheet" href="/assets/site.css?v=20261204c">
+</head>
+<body>
+  <main><p><a href="{href}">{html.escape(title)}</a></p></main>
+</body>
+</html>
+"""
+
+
 def write_detail_pages(apps: list[dict[str, Any]], overrides: dict[str, Any], ctx: BuildContext) -> list[str]:
     generated_urls: list[str] = []
     valid_slugs = {str(app["slug"]) for app in apps} | set(CATEGORY_DEFINITIONS)
@@ -2163,15 +2199,25 @@ def write_detail_pages(apps: list[dict[str, Any]], overrides: dict[str, Any], ct
         app_dir = APPS_DIR / str(app["slug"])
         app_dir.mkdir(parents=True, exist_ok=True)
         (app_dir / DETAIL_MARKER).write_text("Generated by scripts/update_apps_page.py\n", encoding="utf-8")
-        write_page(app_dir / "index.html", render_detail_page(app, overrides, ctx))
-        generated_urls.append(page_url(app))
+        if app.get("jpOnly"):
+            write_page(app_dir / "index.html", render_ja_redirect(app, overrides))
+        else:
+            write_page(app_dir / "index.html", render_detail_page(app, overrides, ctx))
+            generated_urls.append(page_url(app))
 
         extra_locales = [locale for locale in app_locales(app, overrides) if locale != DEFAULT_LOCALE]
         remove_stale_locale_dirs(app_dir, set(extra_locales))
         for locale in extra_locales:
             locale_dir = app_dir / locale
             locale_dir.mkdir(parents=True, exist_ok=True)
-            page = render_light_detail_page(app, overrides, locale) if locale in LIGHT_LOCALES else render_detail_page(app, overrides, ctx, locale)
+            # Until Japanese copy is available, use the JP listing without English placeholder text.
+            listing_only = app.get("jpOnly") and not has_manual_content(
+                app_override_for(app, overrides).get("locales", {}).get("ja")
+            )
+            if locale in LIGHT_LOCALES or listing_only:
+                page = render_light_detail_page(app, overrides, locale)
+            else:
+                page = render_detail_page(app, overrides, ctx, locale)
             write_page(locale_dir / "index.html", page)
             generated_urls.append(page_url(app, locale))
     return generated_urls
@@ -2199,15 +2245,10 @@ def write_category_pages(
             locale for locale in extra_locales
             if locale not in MANUAL_LOCALES or any(locale in app_locales(app, overrides) for app in apps_for_category)
         ]
-        write_page(
-            category_dir / "index.html",
-            render_category_page(slug, apps_for_category, overrides, DEFAULT_LOCALE, page_locales),
-        )
-        generated_urls.append(category_url(slug))
         remove_stale_locale_dirs(category_dir, set(page_locales[1:]))
-        for locale in page_locales[1:]:
-            locale_apps = [app for app in apps_for_category if locale in app_locales(app, overrides)] if locale in MANUAL_LOCALES else apps_for_category
-            locale_dir = category_dir / locale
+        for locale in page_locales:
+            locale_apps = listing_apps(apps_for_category, overrides, locale)
+            locale_dir = category_dir if locale == DEFAULT_LOCALE else category_dir / locale
             locale_dir.mkdir(parents=True, exist_ok=True)
             write_page(
                 locale_dir / "index.html",
@@ -2230,12 +2271,7 @@ def write_locale_indexes(apps: list[dict[str, Any]], overrides: dict[str, Any], 
     generated_urls: list[str] = []
     page_locales = [DEFAULT_LOCALE] + extra_locales
     for locale in extra_locales:
-        if locale in LIGHT_LOCALES:
-            locale_apps = [app for app in apps if locale in app.get("l10n", {})]
-        elif locale in MANUAL_LOCALES:
-            locale_apps = [app for app in apps if locale in app_locales(app, overrides)]
-        else:
-            locale_apps = apps
+        locale_apps = listing_apps(apps, overrides, locale)
         locale_dir = APPS_DIR / locale
         locale_dir.mkdir(parents=True, exist_ok=True)
         (locale_dir / LOCALE_INDEX_MARKER).write_text("Generated by scripts/update_apps_page.py\n", encoding="utf-8")
@@ -2310,6 +2346,8 @@ def update_home_featured(apps: list[dict[str, Any]], ctx: "BuildContext") -> Non
         items = []
         for entry in entries:
             app = by_bundle.get(entry["bundleId"])
+            if app and app.get("jpOnly"):
+                continue
             if not app:
                 if locale == "ja":
                     ctx.warnings.append(f"home featured app not on the App Store: {entry['bundleId']}")
@@ -2336,9 +2374,10 @@ def update_home_featured(apps: list[dict[str, Any]], ctx: "BuildContext") -> Non
                              f'    <script type="application/json" id="featured-data">{data}</script>',
                              f"    {HOME_FEATURED_END}"])
         updated = re.sub(rf"{re.escape(HOME_FEATURED_START)}.*?{re.escape(HOME_FEATURED_END)}", lambda _: block, html_text, count=1, flags=re.DOTALL)
+        count = sum(locale == "ja" or not app.get("jpOnly") for app in apps)
         updated = re.sub(rf"{re.escape(HOME_COUNT_START)}.*?{re.escape(HOME_COUNT_END)}",
-                         lambda _: f"{HOME_COUNT_START}{len(apps)}{HOME_COUNT_END}", updated, flags=re.DOTALL)
-        updated = update_home_descriptions(updated, len(apps))
+                         lambda _: f"{HOME_COUNT_START}{count}{HOME_COUNT_END}", updated, flags=re.DOTALL)
+        updated = update_home_descriptions(updated, count)
         if updated != html_text:
             CHANGED_PAGES.add(page)
             page.write_text(updated, encoding="utf-8", newline="\n")
@@ -2409,7 +2448,7 @@ def write_llms(apps: list[dict[str, Any]], overrides: dict[str, Any]) -> None:
         "",
         "## Apps",
     ]
-    for app in apps:
+    for app in listing_apps(apps, overrides, DEFAULT_LOCALE):
         summary = short_description(app, overrides)
         why = override_list(app_override_for(app, overrides).get("why"), [])
         if why:
@@ -2440,6 +2479,7 @@ def write_llms(apps: list[dict[str, Any]], overrides: dict[str, Any]) -> None:
 
 def write_manifest(apps: list[dict[str, Any]], category_urls: list[str]) -> None:
     detail_slugs = sorted(str(app["slug"]) for app in apps)
+    jp_only_slugs = sorted(str(app["slug"]) for app in apps if app.get("jpOnly"))
     category_slugs = sorted(
         {
             slug
@@ -2449,7 +2489,7 @@ def write_manifest(apps: list[dict[str, Any]], category_urls: list[str]) -> None
     )
     APPS_MANIFEST.write_text(
         json.dumps(
-            {"detail_slugs": detail_slugs, "category_slugs": category_slugs},
+            {"detail_slugs": detail_slugs, "category_slugs": category_slugs, "jp_only_slugs": jp_only_slugs},
             ensure_ascii=False,
             indent=2,
         )
@@ -2464,6 +2504,8 @@ def run_build(strict: bool = False, *, offline: bool = False) -> tuple[list[dict
     overrides = load_overrides(ctx)
     apps = assign_slugs(fetch_apps(offline=offline), overrides, ctx)
     locales = [DEFAULT_LOCALE] + site_locales(overrides)
+    if "ja" not in locales and any(app.get("jpOnly") for app in apps):
+        locales.append("ja")
     update_apps_index(apps, overrides)
     update_home_featured(apps, ctx)
     detail_urls = write_detail_pages(apps, overrides, ctx)

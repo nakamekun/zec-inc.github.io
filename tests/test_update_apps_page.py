@@ -124,6 +124,54 @@ class AppPageTests(unittest.TestCase):
         self.assertIn('공유 전 흐림', gen.render_light_detail_page(self.apps[2], self.overrides, 'ko'))
         self.assertEqual(set(gen.site_locales(self.overrides)), {'ja', 'es', 'de', 'fr'})
 
+    def test_japan_only_until_us_release(self):
+        common = dict(kind='software', artistId=gen.DEVELOPER_ID, artistName=gen.DEVELOPER_NAME)
+        shared, local, other = [dict(app, **common) for app in self.apps]
+        local['description'] = '日本のストアに掲載された説明です。'
+        us = {'results': [shared]}
+        jp = {'results': [local, dict(shared, trackName='日本語名'), other, dict(other, trackId=5, artistId='other')]}
+        self.overrides[local['trackId']]['locales']['es'] = {'name': 'Prueba'}
+        with tempfile.TemporaryDirectory() as directory, ExitStack() as stack:
+            root = Path(directory)
+            stack.enter_context(patch.object(gen, 'APPS_DIR', root))
+            stack.enter_context(patch.object(gen, 'LLMS_TXT', root / 'llms.txt'))
+            stack.enter_context(patch.object(gen, 'attach_localized_listings'))
+            stack.enter_context(patch.object(gen, 'fetch_lookup_payload', side_effect=[us, jp, us, jp]))
+            apps = gen.assign_slugs(gen.fetch_apps(offline=True), self.overrides, self.ctx)
+            self.assertEqual([a['trackName'] for a in apps], [a['trackName'] for a in self.apps])
+            self.assertEqual([a.get('jpOnly', False) for a in apps], [False, True, True])
+            self.assertEqual(gen.app_locales(apps[1], self.overrides), ['ja'])
+            urls = gen.write_detail_pages(apps, self.overrides, self.ctx)
+            gen.write_category_pages(apps, self.overrides, self.ctx, ['en', 'ja', 'es'])
+            gen.write_locale_indexes(apps, self.overrides, ['en', 'ja', 'es'])
+            gen.write_llms(apps, self.overrides)
+            target = '/apps/foot-size-check/ja/'
+            self.assertIn(gen.SITE_ORIGIN + target, urls)
+            self.assertNotIn(gen.page_url(apps[1]), urls)
+            redirect = validator.parse_page(root / 'foot-size-check/index.html')
+            self.assertTrue(redirect.noindex)
+            self.assertEqual(redirect.canonical, gen.SITE_ORIGIN + target)
+            self.assertEqual(redirect.refresh, '0; url=' + target)
+            self.assertIn(target, redirect.links)
+            self.assertFalse(redirect.hreflang_seen)
+            self.assertFalse(validator.parse_page(root / 'foot-size-check/ja/index.html').hreflang_seen)
+            self.assertIn(local['description'], (root / 'foot-size-check/ja/index.html').read_text())
+            self.assertFalse((root / 'foot-size-check/es').exists())
+            for folder in ('ja', 'productivity/ja'):
+                self.assertIn(target, (root / folder / 'index.html').read_text())
+            for folder in ('es', 'productivity', 'productivity/es', 'ocr-copy'):
+                self.assertNotIn('foot-size-check', (root / folder / 'index.html').read_text())
+            self.assertNotIn('foot-size-check', gen.render_cards(apps, self.overrides))
+            self.assertNotIn('foot-size-check', gen.LLMS_TXT.read_text())
+
+            us['results'].append(dict(local, trackName='US release'))
+            apps = gen.assign_slugs(gen.fetch_apps(offline=True), self.overrides, self.ctx)
+            self.assertNotIn('jpOnly', apps[1])
+            self.assertIn('US release', gen.render_cards(apps, self.overrides))
+            self.assertIn(gen.page_url(apps[1]), gen.write_detail_pages(apps, self.overrides, self.ctx))
+            self.assertFalse(validator.parse_page(root / 'foot-size-check/index.html').noindex)
+            self.assertTrue((root / 'foot-size-check/es/index.html').exists())
+
     def test_generation_hreflang_sitemap_indexes_and_cleanup(self):
         with tempfile.TemporaryDirectory() as directory, ExitStack() as stack:
             root = Path(directory)
