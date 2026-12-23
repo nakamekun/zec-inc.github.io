@@ -907,7 +907,7 @@
       "One note shown in large, easy-to-read text",
       "Choose Standard, Rounded, Serif, or Bold from the Aa button, with a live preview in the note",
       "Show mode with Normal, Large, and Huge sizes, fine size adjustment, and text and background colors including high-contrast pairs",
-      "Face to face: the note faces both people, so you can read it together across a table",
+      "Face to face: the note faces both people across a table. Tap Listen to see their spoken reply in large text on your side",
       "Flip the note upside down for the person across the table, or turn the iPhone sideways for one long line; the screen stays on in Show mode",
       "Read Aloud with the voices built into your iPhone or iPad; the language is detected from the text and nothing is sent to a server",
       "Voice input that turns the other person's speech into text on the device, appended to or replacing the note; audio is never saved",
@@ -936,7 +936,7 @@
       },
       {
         "question": "How do I see what someone is saying as text, like captions?",
-        "answer": "Tap the microphone, and the words heard so far appear in the note as they speak; tap the stop button when they finish. Speech is recognized on the device and the audio is not saved. It is start-and-stop, not an always-on caption."
+        "answer": "Tap the microphone, and the words heard so far appear in the note as they speak; tap the stop button when they finish. In Face to face, tap Listen to see their reply in large text on your side while your question stays on theirs. Speech is recognized on the device and the audio is not saved. It is start-and-stop, not an always-on caption."
       },
       {
         "question": "Can my iPhone speak what I typed when I cannot use my voice?",
@@ -995,7 +995,7 @@
           "ひとつのメモを大きく読みやすい文字で表示",
           "右下の「Aa」から標準・丸ゴシック・明朝・太字を選択。メモで実際の見た目を確認しながら切り替え",
           "表示モード：標準・大・特大の文字サイズと細かな調整、高コントラストの組み合わせを含む文字色・背景色",
-          "向かい合わせの2面表示：自分と相手の両方に文字が向き、テーブルを挟んで一緒に読めます",
+          "向かい合わせの2面表示：自分と相手の両方に文字が向きます。「聞く」を押すと、相手の返事が自分の側に大きな文字で出ます",
           "向かいの相手のための上下反転、iPhoneを横向きにして1行を長く表示。表示モード中は画面が消えません",
           "iPhoneやiPadに内蔵された音声での読み上げ。言語はメモの文字から自動で判定し、外部には送りません",
           "相手の話を端末内で文字にする音声入力。メモへの追記・置き換えを選べ、音声は保存されません",
@@ -1024,7 +1024,7 @@
           },
           {
             "question": "相手が話した言葉を字幕のように文字で見るには？",
-            "answer": "マイクのボタンを押すと、聞き取った言葉がその場でメモに入っていきます。話し終わったら停止ボタンを押してください。音声認識は端末内で行い、音声は保存しません。押している間だけ聞き取る方式で、常時字幕ではありません。"
+            "answer": "マイクのボタンを押すと、聞き取った言葉がその場でメモに入っていきます。話し終わったら停止ボタンを押してください。「向かい合わせ」では、「聞く」を押すと、自分の質問を相手側に出したまま、返事を自分の側に大きな文字で出せます。音声認識は端末内で行い、音声は保存しません。始めてから止めるまで聞き取る方式で、常時字幕ではありません。"
           },
           {
             "question": "声が出ないとき、書いた文字をiPhoneに読み上げてもらうには？",
