@@ -5,7 +5,7 @@
 読みやすさの根拠メモ: zec-dev 側 `apps/docs/strategy/hp-reading-layout-2026-12.md`。
 アクセシビリティ点検の結果: [docs/a11y-audit-2026-12.md](docs/a11y-audit-2026-12.md)。
 
-最終更新: 2026-12-04
+最終更新: 2026-12-23
 
 ## 1. 色(トークン)
 
@@ -87,11 +87,13 @@ Google Fonts から `display=swap` で読む。**書体の変更は未承認**(2
 | カード内 `.app-link` | min 34px | 13px(PC 14px) |
 | トップ `.tapbtn`(ほかの困りごと) | 約 46px | 15px 700 |
 | ☾ 表示切替 `.theme-toggle` | 44×44px | 15px(トップ 16px) |
+| スクショ拡大 `.shot-viewer` の閉じる・前へ・次へ | 44×44px | 記号 30px、位置は等幅 16px |
 | ナビ・パンくず・出典リンク | 文字 + 上下 4px の余白(24px 以上を確保) | |
 
 - 焦点(キーボード): `a, button, summary, [tabindex]` の `:focus-visible` に `outline:3px solid var(--accent); outline-offset:3px`。暖色は使わない(明るい背景で 3:1 に届かない)。
 - チップ(`.chip`): 薄いアクセント地、13px、`padding:8px 12px`。リンクのチップは `a` を全面に広げる(`.chip-link a`)。
 - FAQ: `details` をカードにし、`summary` の右端に `+`/`−`(等幅)。
+- スクショ: `.shot` は大きい画像へのリンク。`assets/shots.js` はスクショのあるページだけで読み、全画面の `dialog` に濃い半透明の背景と画像全体を表示する。大きい画像は選択時に読み、成功するまで元画像を使う。
 - 動き: `transition .2s` のみ。`prefers-reduced-motion:reduce` で transition/animation を全部止める。
 
 ## 5. 明るい表示が既定・暗い表示は選択だけ
@@ -103,8 +105,8 @@ Google Fonts から `display=swap` で読む。**書体の変更は未承認**(2
 
 ## 6. CSS/JS の版の印(`?v=`)
 
-- `assets/site.css` と `assets/theme.js` の参照には `?v=YYYYMMDD` + 英字 1 文字を付ける(現在 `20261204c`)。
-- 変えたら**同じ日に上げる場所が 3 つ**: すべての HTML(`grep -rl 'v=2026' --include='*.html'`)、`scripts/update_apps_page.py` のテンプレート(`<link rel="stylesheet" href="/assets/site.css?v=…">` と `<script src="/assets/theme.js?v=…">`)、トップ 2 枚(`index.html`, `en/index.html` は CSS が inline なので theme.js のみ)。
+- `assets/site.css`、`assets/theme.js`、`assets/shots.js` の参照には `?v=YYYYMMDD` + 英字 1 文字を付ける(現在 `20261223a`)。
+- 変えたら**同じ日に上げる場所が 3 つ**: すべての HTML(`grep -rl 'v=2026' --include='*.html'`)、`scripts/update_apps_page.py` のテンプレート(site.css、theme.js、shots.js)、トップ 2 枚(`index.html`, `en/index.html` は CSS が inline なので theme.js のみ)。
 - 上げたら `python3 scripts/update_apps_page.py --strict --offline` → `python3 scripts/validate_apps_pages.py` → `python3 -m unittest discover -s tests`。詳細ページのテンプレートが変わるので `tests/fixtures/app-detail-legacy-sha256.json` のハッシュを更新する。
 
 ## 7. ガイド記事の型(`guides/<topic>/` = en, `guides/<topic>/<lang>/`)

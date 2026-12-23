@@ -47,6 +47,25 @@ class AppPageTests(unittest.TestCase):
     def render(self, locale='en'):
         return gen.render_detail_page(self.apps[0], self.overrides, self.ctx, locale)
 
+    def test_screenshot_links_keep_large_images_out_of_src(self):
+        base = 'https://is1-ssl.mzstatic.com/image/thumb/app/'
+        small = base + '320x480bb.jpg'
+        large = base + '1290x2796bb.jpg'
+        self.assertEqual(gen.large_screenshot_url(base + '480x320bb.png?v=1'), base + '2796x1290bb.png?v=1')
+        for url in ('/assets/320x480bb.jpg', 'https://example.org/320x480bb.jpg', base + 'other.jpg'):
+            self.assertEqual(gen.large_screenshot_url(url), url)
+        for locale in gen.LANGUAGE_NAMES:
+            with self.subTest(locale=locale):
+                strip = gen.render_screenshot_strip([small], 'A & B', locale)
+                self.assertIn(f'href="{large}"', strip)
+                self.assertIn(f'src="{small}"', strip)
+                self.assertNotIn(f'src="{large}"', strip)
+                self.assertIn('loading="lazy"', strip)
+                self.assertRegex(strip, r'<script src="/assets/shots\.js\?v=\d{8}[a-z]" defer></script>')
+                for key in ('enlarge', 'close', 'previous', 'next'):
+                    self.assertIn(f'aria-label="{gen.UI_STRINGS[locale][key]}', strip)
+        self.assertEqual(gen.render_screenshot_strip([], 'Test', 'ja'), '')
+
     def test_sections_order_localization_and_escaping(self):
         for locale in ('en', 'ja', 'es', 'de', 'fr'):
             with self.subTest(locale=locale):

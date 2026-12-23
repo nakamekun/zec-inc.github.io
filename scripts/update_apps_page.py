@@ -383,6 +383,18 @@ for _code, _label in {'en': 'Guides', 'ja': '使い方のガイド', 'zh-hans': 
                       'es': 'Guías', 'de': 'Anleitungen', 'fr': 'Guides'}.items():
     UI_STRINGS[_code]['guides'] = _label
 
+for _code, _labels in {
+    "en": ("Enlarge", "Close", "Previous", "Next"),
+    "ja": ("拡大する", "閉じる", "前へ", "次へ"),
+    "zh-hans": ("放大", "关闭", "上一张", "下一张"),
+    "zh-hant": ("放大", "關閉", "上一張", "下一張"),
+    "ko": ("확대하기", "닫기", "이전", "다음"),
+    "es": ("Ampliar", "Cerrar", "Anterior", "Siguiente"),
+    "de": ("Vergrößern", "Schließen", "Zurück", "Weiter"),
+    "fr": ("Agrandir", "Fermer", "Précédent", "Suivant"),
+}.items():
+    UI_STRINGS[_code].update(zip(("enlarge", "close", "previous", "next"), _labels))
+
 for _code, _labels in {'en': {'why': 'Why This App',
         'comparison': 'Comparison',
         'suitability': 'Who It Suits',
@@ -1510,8 +1522,8 @@ def render_shell(
 {render_head(title, description, canonical, og_image, alternates)}{json_block}  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="{FONTS_CSS}">
-  <link rel="stylesheet" href="/assets/site.css?v=20261204c">
-  <script src="/assets/theme.js?v=20261204c"></script>
+  <link rel="stylesheet" href="/assets/site.css?v=20261223a">
+  <script src="/assets/theme.js?v=20261223a"></script>
 </head>
 <body>
 {SITE_HEADER.replace("{nav}", nav_html)}
@@ -1580,23 +1592,49 @@ def screenshot_size(url: str) -> tuple[int, int] | None:
     return None
 
 
-def render_screenshot_strip(urls: list[str], alt: str, heading: str) -> str:
+def large_screenshot_url(url: str) -> str:
+    parts = urllib.parse.urlsplit(url)
+    if not (parts.hostname or "").endswith(".mzstatic.com"):
+        return url
+    size = screenshot_size(parts.path)
+    if not size:
+        return url
+    dimensions = "2796x1290bb" if size[0] > size[1] else "1290x2796bb"
+    path = parts.path.rsplit("/", 1)[0] + "/" + dimensions + "." + parts.path.rsplit(".", 1)[1]
+    return parts._replace(path=path).geturl()
+
+
+def render_screenshot_strip(urls: list[str], alt: str, locale: str) -> str:
     if not urls:
         return ""
+    strings = ui_strings(locale)
+    heading = html.escape(strings["screenshots"])
     figures = []
-    for url in urls:
+    for index, url in enumerate(urls, 1):
         size = screenshot_size(url)
         dims = f' width="{size[0]}" height="{size[1]}"' if size else ""
+        label = f"{strings['enlarge']} — {alt} {index} / {len(urls)}"
         figures.append(
-            f'        <figure class="shot"><img src="{html.escape(url, quote=True)}" alt="{html.escape(alt, quote=True)}"{dims} loading="lazy" decoding="async"></figure>'
+            f'        <figure class="shot"><a href="{html.escape(large_screenshot_url(url))}" aria-label="{html.escape(label)}">'
+            f'<img src="{html.escape(url)}" alt="{html.escape(alt)}"{dims} loading="lazy" decoding="async"></a></figure>'
         )
     return f"""
-    <section class="shots" aria-label="{html.escape(heading, quote=True)}">
-      <h2 class="visually-hidden">{html.escape(heading)}</h2>
+    <section class="shots" aria-label="{heading}">
+      <h2 class="visually-hidden">{heading}</h2>
       <div class="shot-strip">
 {chr(10).join(figures)}
       </div>
+      <dialog class="shot-viewer" aria-label="{heading}" aria-describedby="shot-position">
+        <button type="button" class="shot-close" aria-label="{html.escape(strings['close'])}" autofocus>×</button>
+        <div class="shot-stage"></div>
+        <div class="shot-controls">
+          <button type="button" class="shot-prev" aria-label="{html.escape(strings['previous'])}">‹</button>
+          <span id="shot-position" role="status" aria-atomic="true"></span>
+          <button type="button" class="shot-next" aria-label="{html.escape(strings['next'])}">›</button>
+        </div>
+      </dialog>
     </section>
+    <script src="/assets/shots.js?v=20261223a" defer></script>
 """
 
 
@@ -1890,7 +1928,7 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
 {fact_chips(app, locale, categories)}
       </div>
     </section>
-{render_screenshot_strip(content['screenshots'], screenshot_alt, str(strings['screenshots']))}
+{render_screenshot_strip(content['screenshots'], screenshot_alt, locale)}
 {render_showcase(content)}{intro_section}
     <section class="block">
       <h2>{html.escape(str(strings['features']))}</h2>
@@ -1994,7 +2032,7 @@ def render_light_detail_page(app: dict[str, Any], overrides: dict[str, Any], loc
 {fact_chips(app, locale, [])}
       </div>
     </section>
-{render_screenshot_strip(screenshots, screenshot_alt, str(strings['screenshots']))}
+{render_screenshot_strip(screenshots, screenshot_alt, locale)}
     <section class="block prose">
       <h2>{html.escape(str(strings['overview']))}</h2>
 {overview_html}
@@ -2175,7 +2213,7 @@ def render_ja_redirect(app: dict[str, Any], overrides: dict[str, Any]) -> str:
 <head>
 {render_head(title, title, page_url(app, "ja"))}  <meta name="robots" content="noindex">
   <meta http-equiv="refresh" content="0; url={href}">
-  <link rel="stylesheet" href="/assets/site.css?v=20261204c">
+  <link rel="stylesheet" href="/assets/site.css?v=20261223a">
 </head>
 <body>
   <main><p><a href="{href}">{html.escape(title)}</a></p></main>
