@@ -9801,7 +9801,7 @@
         "iosUniversal"
       ],
       "fileSizeBytes": "24133632",
-      "formattedPrice": "¥250",
+      "formattedPrice": "無料",
       "genreIds": [
         "6018"
       ],
@@ -9824,7 +9824,7 @@
         "JA"
       ],
       "minimumOsVersion": "17.0",
-      "price": 250.0,
+      "price": 0.0,
       "primaryGenreId": 6018,
       "primaryGenreName": "Book",
       "releaseDate": "2026-12-19T08:00:00Z",
