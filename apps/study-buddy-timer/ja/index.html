@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>暗記・勉強タイマー Study Buddy - 写真で穴埋め問題、覚えるまで復習 | ZEC Apps</title>
-  <meta name="description" content="暗記・勉強タイマー Study Buddy は、ノートの写真から穴埋め問題を作り、ちょうどいい日に復習できる勉強アプリ。ワンタップの勉強タイマーと、休んでも責めないバディつき。">
+  <title>暗記・勉強タイマー Study Buddy - 写真の赤シートと問題の読み上げ | ZEC Apps</title>
+  <meta name="description" content="Study Buddy なら、Anki・Quizlet から単語帳を移して、問題と答えを耳でも確認できます。読み上げは無料。ノートの写真を赤シートのように隠して復習することもできます。">
   <link rel="canonical" href="https://zec-inc.jp/apps/study-buddy-timer/ja/">
   <link rel="alternate" hreflang="en" href="https://zec-inc.jp/apps/study-buddy-timer/">
   <link rel="alternate" hreflang="ja" href="https://zec-inc.jp/apps/study-buddy-timer/ja/">
@@ -15,8 +15,8 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ZEC Apps">
-  <meta property="og:title" content="暗記・勉強タイマー Study Buddy - 写真で穴埋め問題、覚えるまで復習 | ZEC Apps">
-  <meta property="og:description" content="暗記・勉強タイマー Study Buddy は、ノートの写真から穴埋め問題を作り、ちょうどいい日に復習できる勉強アプリ。ワンタップの勉強タイマーと、休んでも責めないバディつき。">
+  <meta property="og:title" content="暗記・勉強タイマー Study Buddy - 写真の赤シートと問題の読み上げ | ZEC Apps">
+  <meta property="og:description" content="Study Buddy なら、Anki・Quizlet から単語帳を移して、問題と答えを耳でも確認できます。読み上げは無料。ノートの写真を赤シートのように隠して復習することもできます。">
   <meta property="og:url" content="https://zec-inc.jp/apps/study-buddy-timer/ja/">
   <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/dd/da/a6ddda8b-fede-a419-155f-0042ca84bcfe/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg">
   <script type="application/ld+json">
@@ -26,7 +26,7 @@
     {
       "@type": "SoftwareApplication",
       "name": "暗記・勉強タイマー Study Buddy",
-      "description": "暗記・勉強タイマー Study Buddy は、ノートの写真から穴埋め問題を作り、ちょうどいい日に復習できる勉強アプリ。ワンタップの勉強タイマーと、休んでも責めないバディつき。",
+      "description": "Study Buddy なら、Anki・Quizlet から単語帳を移して、問題と答えを耳でも確認できます。読み上げは無料。ノートの写真を赤シートのように隠して復習することもできます。",
       "operatingSystem": "iOS",
       "offers": {
         "@type": "Offer",
@@ -47,82 +47,58 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "暗記・勉強タイマー Study Buddy は無料ですか？",
+          "name": "授業中に練習を開いたら音が出ますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。無料でダウンロードでき、タイマー・記録・バディ・iCloud 同期・スタディペアは無料です。問題集も無料で使えますが、問題集は2冊まで、貼り付けは1回につき先頭の50問までという上限があります。任意の「Study Buddy プレミアム」（月額または年額）で上限がなくなり、ファイルからの読み込み、Apple Watch のタイマー、過去月の統計、試験の追加登録などが使えます。以前 Study Buddy Pro を購入した方は、登録なしで特典をずっと使えます。最新の情報は App Store でご確認ください。"
+            "text": "「読み上げ」は練習を開くたびにオフです。右上のスピーカーを押したときだけオンになります。"
           }
         },
         {
           "@type": "Question",
-          "name": "写真から問題を作るには？",
+          "name": "読み上げが始まらないのはなぜですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "「覚える」タブで問題集を開き、「写真から穴埋めをつくる」を押します。ページを撮るか写真を選ぶと、文字を端末内で読み取ります。覚えたい言葉をタップすると穴になり（長押しでなぞるとまとめて選べます）、「次へ」で一覧を確認して追加します。ひとつの穴が1問で、元の文のまま出題されます。"
+            "text": "写真のまま隠す赤シートの問題は読みません。VoiceOver の使用中は、カードをめくったときや次の問題に進んだときに自動では読みません。"
           }
         },
         {
           "@type": "Question",
-          "name": "AI が問題を自動で作ってくれますか？",
+          "name": "Anki や Quizlet の単語帳を無料で移せますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "いいえ。Study Buddy が問題を考えて作ることはありません。写真の言葉を隠す、一覧を貼り付ける、手で打つ、のどれかで自分で作ります。ChatGPT などに「問題：答え」の形で一覧を作ってもらった文章なら、そのまま貼り付けられます。アプリがするのは区切りを見つけて、取り込む前に確認画面を出すところまでです。"
+            "text": "はい。自分で作った単語帳を書き出し、テキストを1回50問まで無料で貼り付けられます。Study Buddy の問題集の「…」から「書き出す」を選ぶと、「Anki 用」「Quizlet 用」のテキストも無料で作れます（写真・画像付きの問題を除く）。"
           }
         },
         {
           "@type": "Question",
-          "name": "復習する日は、どう決まりますか？",
+          "name": "Anki の画像や復習予定も移せますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "「覚えた」「まだ」を選ぶたびに、覚え具合に合わせてその問題の次の復習日が決まります（FSRS という方式です）。覚えていれば間隔が伸びていきます。復習の多さは「やさしめ」「ふつう」「しっかり」から選べます。復習する日が来た問題は、問題集をまたいで「今日の復習」にまとまります。"
+            "text": "画像を含めて .apkg を保存するときに「古いバージョンの Anki をサポート」をオンにし、「ファイルから読み込む」（Premium）で開きます。画像は表と裏に各1枚まで取り込めますが、音声と復習予定は引き継ぎません。"
           }
         },
         {
           "@type": "Question",
-          "name": "問題を入れた順に出せますか？",
+          "name": "ノートの写真でどうやって練習しますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。設定で「入れた順」を選べます。おまかせでは毎回、復習と新しい問題を混ぜます。「ぜんぶランダム」も選べます。"
+            "text": "問題集の「写真で隠してつくる」から写真を用意し、覚えたい言葉をタップして「保存」を押します。練習では色の四角をタップして答えを確かめます。"
           }
         },
         {
           "@type": "Question",
-          "name": "苦手な問題だけ練習できますか？",
+          "name": "復習の回数を減らせますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。プレミアムの「苦手だけ」でまとめて練習できます。"
+            "text": "「設定」の「復習の多さ」を「やさしめ」にすると、次に答えた問題から復習の間隔が長めになります。決まっている日は変わりません。"
           }
         },
         {
           "@type": "Question",
-          "name": "勉強データはどこに保存されますか？",
+          "name": "勉強時間も測れますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "勉強の記録と問題集は iPhone 内に保存し、開発者のサーバーには送りません。写真の文字の読み取りも端末内で行い、写真は送信しません。iCloud 同期をオンにしたときは、あなた自身の iCloud にも保存されます。詳細は App Store のプライバシーラベルをご確認ください。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "iCloud 同期は無料ですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "はい。iCloud 同期とバックアップは誰でも無料で使えます。機種変更しても、同じ Apple ID でオンにすれば記録とバディが戻ります。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "勉強タイマーはそのまま使えますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "はい。始めるときに「開始」、終わったら「停止」を押すだけで、長さの設定はいりません。アプリを閉じても計測は続き、ロック画面と Dynamic Island に経過時間が出ます。ホーム画面のウィジェット、コントロールセンター、アクションボタンからも開始・停止でき、ポモドーロモードも選べます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "バディはどうやって育ちますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "測った時間がそのまま EXP になり、バディのレベルが上がります。休んでもバディは縮みませんし、復習がたまっても責めません。「今日の復習」から再開するだけで大丈夫です。さわるとしゃべり、「設定」で呼び名を入れておくと、ときどき名前で呼んでくれます。"
+            "text": "はい。ホームの「勉強を始める」を押し、終わったら「勉強を終える」を押します。ロック画面や Dynamic Island でも経過時間を確認できます。"
           }
         },
         {
@@ -131,14 +107,6 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "友だちや家族ひとりとつながり、相手がいま勉強中かどうかを、ランキングなしで見られる機能です。作るのも参加するのも無料です。相手に見えるのは勉強時間などの集計だけで、科目・メモ・問題集は見えません。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "ゲームですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "いいえ。覚えるためと、勉強時間を測るための実用的なアプリです。バディは続けるためのささやかな動機づけで、育成ゲームではなく、ランキングもありません。"
           }
         }
       ]
@@ -205,7 +173,7 @@
         <p class="tagline">覚えたいことを、自分の問題集に。ページを撮って隠したい言葉をタップ、一覧を貼り付け、手で打つ。「覚えた」「まだ」をスワイプで選ぶと、次の復習日はアプリが決めます。ワンタップの勉強タイマーと、責めないバディはそのまま。</p>
         <div class="actions">
           <a class="button primary" href="https://apps.apple.com/jp/app/study-buddy-memorize-focus/id6764601072?uo=4">App Storeで見る</a>
-          <a class="button" href="/guides/study-tips/ja/">研究で分かっている勉強のコツ12</a>
+          <a class="button" href="/guides/study-buddy-question-sets/ja/">問題集の作り方・取り込み・読み上げ</a>
           <a class="button" href="/apps/ja/">ZECアプリ一覧</a>
         </div>
         <ul class="chips" aria-label="ひと目でわかるポイント"><li class="chip">ダウンロード無料</li><li class="chip">iPhone・iPad</li><li class="chip">23言語に対応</li><li class="chip chip-link"><a href="/apps/productivity/ja/">仕事効率化アプリ</a></li><li class="chip chip-link"><a href="/apps/widgets/ja/">ウィジェット対応アプリ</a></li></ul>
@@ -235,33 +203,32 @@
 
 
     <section class="block showcase" aria-labelledby="showcase-heading">
-      <h2 id="showcase-heading">タイマーで終わらない、覚えるまでの勉強アプリ</h2>
-      <p class="lead">Study Buddy は勉強タイマーから始まりますが、目指しているのは「覚えられること」です。覚えたいことを問題にして、ちょうどいい日にバディと思い出す練習ができます。</p>
+      <h2 id="showcase-heading">今ある教材で、思い出す練習を</h2>
+      <p class="lead">単語帳も授業のノートも、打ち直さずに使えます。今日はどこから始めますか？</p>
       <ul class="show-grid">
-        <li class="show-card"><h3>ページを撮って、言葉をタップ</h3><p>教科書やノートを撮って、覚えたい言葉をタップ。ひとつの穴が1問になります。</p></li>
-        <li class="show-card"><h3>手で打つ・貼り付けるでも</h3><p>自分で打つほか、一覧を貼り付けると問題集になります。AIに作ってもらった問題もそのまま入れられます。</p></li>
+        <li class="show-card"><h3>作った単語帳をそのまま使う</h3><p>Anki や Quizlet から書き出したテキストを貼り付けます。1回50問まで無料です。</p></li>
+        <li class="show-card"><h3>問題を聞いて、答えてみる</h3><p>練習中にスピーカーを押して問題を聞き、カードをめくって答えを聞きます。読み上げは無料です。</p></li>
         <li class="show-card"><h3>ちょうどいい日に復習</h3><p>右へスワイプで「覚えた」、左で「まだ」。次の復習日はアプリが決めるので、今日やる分だけが並びます。</p></li>
-        <li class="show-card"><h3>読み返すより、思い出す</h3><p>何も見ずに思い出すほうが、読み返すより残りやすいことが研究で分かっています。アプリの「勉強のコツ」で、やさしく説明しています。</p></li>
+        <li class="show-card"><h3>ノートの写真に赤シート</h3><p>写真の上で言葉をタップして隠します。練習では色の四角をひとつずつめくれます。</p></li>
         <li class="show-card"><h3>一緒に育つバディ</h3><p>勉強した時間がバディの成長になります。応援はしても、休んだことを責めたりはしません。</p></li>
         <li class="show-card"><h3>タイマーはワンタップのまま</h3><p>ウィジェット・コントロールセンター・アクションボタンから開始・停止。ポモドーロ、予定、環境音も使いたいときだけ。</p></li>
       </ul>
     </section>
     <section class="block prose">
       <h2>概要</h2>
-      <p class="lead-para">暗記・勉強タイマー Study Buddy は、「勉強したことを、どうすれば覚えていられるか」を中心に作った勉強アプリです。読み返すかわりに、覚えたいことを自分の問題集にします。教科書やノートのページを撮って、隠したい言葉をタップすると、ひとつの穴がひとつの穴埋め問題になります。問題と答えの一覧（表計算やAIチャットで作ったものでも）を貼り付けて取り込むことも、1問ずつ手で打つこともできます。</p>
-      <p>作った問題は、バディのとなりでカードとして1枚ずつ出ます。まず何も見ずに思い出してから、タップして答えを確認し、右へスワイプで「覚えた」、左で「まだ」。次の復習日は問題ごとにアプリが決めます。覚え具合に合わせて間隔を決める FSRS という方式で、覚えているあいだは間隔が伸びていきます。復習する日が来た問題は、問題集をまたいで「今日の復習」にまとまり、ホームからそのまま始められます。問題をアプリが考えて作ることはありません。問題はいつも自分のものです。</p>
-      <p>Study Buddy の始まりだった勉強タイマーは、ワンタップのままです。始めるときに「開始」、終わったら「停止」。計測中はロック画面と Dynamic Island に経過時間が出て、ホーム画面のウィジェット、コントロールセンター、アクションボタンからも開始・停止できます。ポモドーロ、勉強予定、試験までの日数、科目ごとのグラフ、無料の iCloud 同期とバックアップもあります。</p>
-      <p>勉強した時間は、ゆるいバディの成長になります。さわるとしゃべり、応援はしますが、休んだ日があっても、復習がたまっても、縮んだり責めたりはしません。スタディペアでは、友だちや家族ひとりと、いま勉強中かどうかをランキングなしで見られます。ペアは作るのも参加するのも無料です。</p>
+      <p class="lead-para">テスト前に、作っておいた単語帳を打ち直す時間は惜しいもの。Study Buddy には、Anki や Quizlet から書き出した問題を移せます。授業のノートなら、写真の上で覚えたい言葉を隠して、そのまま問題にできます。</p>
+      <p>英単語を見れば意味が分かるのに、聞いても分かるか自信がない。そんなときは、練習中に右上のスピーカーを押してみてください。問題を聞いて、自分で答えを考えてからカードをめくると、答えも声で確かめられます。</p>
+      <p>次の復習日は、これまでの答え方に合わせて問題ごとに決まります。忙しい日は「1問だけ」から。勉強した時間に応じてバディが育ち、休んだ日があっても責めません。</p>
     </section>
 
     <section class="block">
       <h2>主な機能</h2>
       <ul class="feature-grid">
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>写真から穴埋め</strong>：ページを撮って隠したい言葉をタップすると、ひとつの穴が1問に。文字の読み取りは端末内で行い、写真は送信も保存もしません</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>まとめて貼り付け</strong>：問題と答えの一覧（1行に1問。表計算やAIチャットからのコピーも可）を貼り付けて、確認してから取り込み。1問ずつ手で打つこともできます</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>思い出す練習</strong>：バディのとなりにカードが1枚ずつ。まず思い出してからタップで答えを確認し、右へ「覚えた」、左へ「まだ」</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>次の復習日はアプリが決める</strong>：覚え具合に合わせる FSRS 方式。復習の多さは「やさしめ」「ふつう」「しっかり」から選べ、復習する日が来た問題は「今日の復習」に並びます</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>出題の順番は</strong>、おまかせ（復習と新しい問題を混ぜる）・ぜんぶランダム・入れた順から。プレミアムの「苦手だけ」では、苦手な問題をまとめて練習できます</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>問題と答えの読み上げは無料</strong>。言語を自動で見分け、端末の声を使うので通信は不要です。英単語や外国語の文、歴史の年号の一問一答にも使えます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Anki・Quizlet から書き出したテキストは1回50問まで無料で貼り付けられます。Anki のデッキ（.apkg）の読み込みは Premium です。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>教科書やノートを撮って</strong>、赤シートのように言葉を隠せます。手入力や表計算からの貼り付けもできます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>FSRS で問題ごとに次の復習日を決めます</strong>。「復習の多さ」は「やさしめ」「ふつう」「しっかり」の3段階です。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>新しい問題と復習を混ぜたり</strong>、入れた順で練習したりできます。苦戦した問題を集める「苦手だけ」は Premium です。</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>ワンタップで開始・停止できる勉強タイマー</strong>：アプリを閉じても計測が続き、ロック画面と Dynamic Island に表示。ウィジェット、コントロールセンター、アクションボタン、ポモドーロに対応</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>勉強予定</strong>、科目、試験までの日数、1日の目標、科目ごとのグラフ、CSV 書き出し、無料の iCloud 同期とバックアップ</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>勉強した時間で育ち</strong>、さわるとしゃべるバディ。休んでも縮まず、責めません</span></li>
@@ -283,84 +250,68 @@
     <section class="block">
       <h2>使い方</h2>
       <ol class="steps">
-        <li><span>下のタブの「覚える」を開き、「問題集をつくる」で名前（単元やテスト範囲など）を入れます。</span></li>
-        <li><span>問題を足します。ページを撮って隠したい言葉をタップする、問題と答えの一覧を貼り付ける、手で1問ずつ打つ、のどれでも。</span></li>
-        <li><span>問題集の「はじめる」で練習。まず思い出してからタップで答えを確認し、右へスワイプで「覚えた」、左で「まだ」。</span></li>
-        <li><span>ホームの「今日の復習 N問」に数字が出たら、その分だけ練習します。問題集をまたいで、復習する日が来た問題だけが並びます。</span></li>
-        <li><span>勉強時間を測るときは、タイマーの「開始」を押して、終わったら「停止」。測った時間でバディが育ちます。</span></li>
-        <li><span>ホーム画面のウィジェットやコントロールセンターのコントロールを追加すれば、アプリを開かずに開始・停止できます。</span></li>
+        <li><span>「覚える」を開きます。初めてなら「ページを撮る」「手で1問つくる」のほか、一覧の貼り付けからも始められます。</span></li>
+        <li><span>Quizlet なら、ブラウザで自分の単語帳を開き、「エクスポート」から「テキストをコピー」を選びます。Anki なら「ノートをプレーンテキストで」を選んで書き出し、中身をコピーします。</span></li>
+        <li><span>「まとめて貼り付けてつくる」に貼ると、区切りを自動で見分けます。「取り込み内容の確認」で問題と答えを確認して取り込みます。</span></li>
+        <li><span>問題集で「はじめる」を押します。耳で練習したいときは、右上のスピーカーを押して問題を聞きます。答えが浮かんだら、カードをタップして答えを聞きます。</span></li>
+        <li><span>右へスワイプで「覚えた」、左で「まだ」。オンの間は、次の問題に進むとその問題も読み上げます。</span></li>
+        <li><span>ホームで今日の問題数を確認します。2問以上あれば、「1問だけ」からでも始められます。</span></li>
       </ol>
     </section>
 
     <div class="info-pair">
       <section class="info-card">
         <h2>価格</h2>
-        <p>暗記・勉強タイマー Study Buddy は App Store で無料でダウンロードできます。無料で問題集を2冊まで作れ、写真の穴埋めと手入力は問題数の上限なし、貼り付けは1回につき先頭の50問まで取り込めます。練習・次の復習日・今日の復習はすべて無料です。任意の「Study Buddy プレミアム」は月額または年額の自動更新サブスクリプションで、問題集の冊数と貼り付けの問題数が無制限になり、「苦手だけ」の練習、テキスト・CSV・TSV ファイルからの読み込み、Apple Watch のタイマー、過去の週・月の統計と過去月のカレンダー、環境音2つ、試験5件までの登録、勉強場所の固定が使えます。タイマー・記録・バディ・iCloud 同期・スタディペアは無料のままです。以前「Study Buddy Pro」を購入した方は、登録なしで特典をずっと使えます。最新の価格・提供状況は App Store でご確認ください。</p>
+        <p>無料で問題集を2冊まで作れます。手入力と写真の問題は問数の制限がなく、貼り付けは1回につき先頭の50問まで。通常の練習、読み上げ、復習日の設定、Anki 用・Quizlet 用のテキストの書き出しも無料です。任意の「Study Buddy プレミアム」は月額または年額の自動更新サブスクリプションです。冊数と貼り付けの50問の制限がなくなり、「苦手だけ」の練習、.apkg・テキスト・CSV・TSV ファイルからの読み込み、Apple Watch のタイマーなどが使えます。タイマー・記録・バディ・iCloud 同期・スタディペアは無料のままです。以前「Study Buddy Pro」を購入した方は、登録なしで特典をずっと使えます。最新の価格・提供状況は App Store でご確認ください。</p>
         <p class="meta">価格・提供状況は国や地域によって異なり、App Store上で変更される場合があります。</p>
       </section>
       <section class="info-card">
         <h2>プライバシー</h2>
-        <p>広告は表示しません。勉強の記録と問題集はお使いの iPhone 内に保存し、開発者のサーバーには送りません。アカウント登録なしで利用できます。写真の文字の読み取りは端末内で行い、写真は送信も保存もしません。iCloud 同期をオンにしたときは、あなた自身の iCloud にも保存され、開発者は見られません。コード方式のスタディペアは、表示名・バディの情報・勉強中の状態・直近14日分の勉強時間と応援を Apple のアプリ用領域に保存し、開発者や部屋の ID を知る利用者も読み取れます。ペアを抜けると自分の共有データは削除されます。リンク方式のペアは、これまでどおり自分の iCloud での共有です。バディの呼び名は端末内だけに保存されます。データの取り扱いの正式な内容は、App Store ページのプライバシーラベルをご確認ください。</p>
+        <p>広告は表示しません。勉強の記録と問題集はお使いの iPhone 内に保存し、開発者のサーバーには送りません。アカウント登録なしで利用できます。写真の文字の認識と問題の読み上げは端末内で行います。赤シートの写真はこの端末だけに保存します。iCloud 同期をオンにしたときは、あなた自身の iCloud にも保存され、開発者は見られません。コード方式のスタディペアは、表示名・バディの情報・勉強中の状態・直近14日分の勉強時間と応援を Apple のアプリ用領域に保存し、開発者や部屋の ID を知る利用者も読み取れます。ペアを抜けると自分の共有データは削除されます。リンク方式のペアは、これまでどおり自分の iCloud での共有です。バディの呼び名は端末内だけに保存されます。データの取り扱いの正式な内容は、App Store ページのプライバシーラベルをご確認ください。</p>
       </section>
     </div>
 
     <section class="block faq">
       <h2>よくある質問</h2>
         <details>
-          <summary>暗記・勉強タイマー Study Buddy は無料ですか？</summary>
-          <p>はい。無料でダウンロードでき、タイマー・記録・バディ・iCloud 同期・スタディペアは無料です。問題集も無料で使えますが、問題集は2冊まで、貼り付けは1回につき先頭の50問までという上限があります。任意の「Study Buddy プレミアム」（月額または年額）で上限がなくなり、ファイルからの読み込み、Apple Watch のタイマー、過去月の統計、試験の追加登録などが使えます。以前 Study Buddy Pro を購入した方は、登録なしで特典をずっと使えます。最新の情報は App Store でご確認ください。</p>
+          <summary>授業中に練習を開いたら音が出ますか？</summary>
+          <p>「読み上げ」は練習を開くたびにオフです。右上のスピーカーを押したときだけオンになります。</p>
         </details>
         <details>
-          <summary>写真から問題を作るには？</summary>
-          <p>「覚える」タブで問題集を開き、「写真から穴埋めをつくる」を押します。ページを撮るか写真を選ぶと、文字を端末内で読み取ります。覚えたい言葉をタップすると穴になり（長押しでなぞるとまとめて選べます）、「次へ」で一覧を確認して追加します。ひとつの穴が1問で、元の文のまま出題されます。</p>
+          <summary>読み上げが始まらないのはなぜですか？</summary>
+          <p>写真のまま隠す赤シートの問題は読みません。VoiceOver の使用中は、カードをめくったときや次の問題に進んだときに自動では読みません。</p>
         </details>
         <details>
-          <summary>AI が問題を自動で作ってくれますか？</summary>
-          <p>いいえ。Study Buddy が問題を考えて作ることはありません。写真の言葉を隠す、一覧を貼り付ける、手で打つ、のどれかで自分で作ります。ChatGPT などに「問題：答え」の形で一覧を作ってもらった文章なら、そのまま貼り付けられます。アプリがするのは区切りを見つけて、取り込む前に確認画面を出すところまでです。</p>
+          <summary>Anki や Quizlet の単語帳を無料で移せますか？</summary>
+          <p>はい。自分で作った単語帳を書き出し、テキストを1回50問まで無料で貼り付けられます。Study Buddy の問題集の「…」から「書き出す」を選ぶと、「Anki 用」「Quizlet 用」のテキストも無料で作れます（写真・画像付きの問題を除く）。</p>
         </details>
         <details>
-          <summary>復習する日は、どう決まりますか？</summary>
-          <p>「覚えた」「まだ」を選ぶたびに、覚え具合に合わせてその問題の次の復習日が決まります（FSRS という方式です）。覚えていれば間隔が伸びていきます。復習の多さは「やさしめ」「ふつう」「しっかり」から選べます。復習する日が来た問題は、問題集をまたいで「今日の復習」にまとまります。</p>
+          <summary>Anki の画像や復習予定も移せますか？</summary>
+          <p>画像を含めて .apkg を保存するときに「古いバージョンの Anki をサポート」をオンにし、「ファイルから読み込む」（Premium）で開きます。画像は表と裏に各1枚まで取り込めますが、音声と復習予定は引き継ぎません。</p>
         </details>
         <details>
-          <summary>問題を入れた順に出せますか？</summary>
-          <p>はい。設定で「入れた順」を選べます。おまかせでは毎回、復習と新しい問題を混ぜます。「ぜんぶランダム」も選べます。</p>
+          <summary>ノートの写真でどうやって練習しますか？</summary>
+          <p>問題集の「写真で隠してつくる」から写真を用意し、覚えたい言葉をタップして「保存」を押します。練習では色の四角をタップして答えを確かめます。</p>
         </details>
         <details>
-          <summary>苦手な問題だけ練習できますか？</summary>
-          <p>はい。プレミアムの「苦手だけ」でまとめて練習できます。</p>
+          <summary>復習の回数を減らせますか？</summary>
+          <p>「設定」の「復習の多さ」を「やさしめ」にすると、次に答えた問題から復習の間隔が長めになります。決まっている日は変わりません。</p>
         </details>
         <details>
-          <summary>勉強データはどこに保存されますか？</summary>
-          <p>勉強の記録と問題集は iPhone 内に保存し、開発者のサーバーには送りません。写真の文字の読み取りも端末内で行い、写真は送信しません。iCloud 同期をオンにしたときは、あなた自身の iCloud にも保存されます。詳細は App Store のプライバシーラベルをご確認ください。</p>
-        </details>
-        <details>
-          <summary>iCloud 同期は無料ですか？</summary>
-          <p>はい。iCloud 同期とバックアップは誰でも無料で使えます。機種変更しても、同じ Apple ID でオンにすれば記録とバディが戻ります。</p>
-        </details>
-        <details>
-          <summary>勉強タイマーはそのまま使えますか？</summary>
-          <p>はい。始めるときに「開始」、終わったら「停止」を押すだけで、長さの設定はいりません。アプリを閉じても計測は続き、ロック画面と Dynamic Island に経過時間が出ます。ホーム画面のウィジェット、コントロールセンター、アクションボタンからも開始・停止でき、ポモドーロモードも選べます。</p>
-        </details>
-        <details>
-          <summary>バディはどうやって育ちますか？</summary>
-          <p>測った時間がそのまま EXP になり、バディのレベルが上がります。休んでもバディは縮みませんし、復習がたまっても責めません。「今日の復習」から再開するだけで大丈夫です。さわるとしゃべり、「設定」で呼び名を入れておくと、ときどき名前で呼んでくれます。</p>
+          <summary>勉強時間も測れますか？</summary>
+          <p>はい。ホームの「勉強を始める」を押し、終わったら「勉強を終える」を押します。ロック画面や Dynamic Island でも経過時間を確認できます。</p>
         </details>
         <details>
           <summary>スタディペアとは何ですか？</summary>
           <p>友だちや家族ひとりとつながり、相手がいま勉強中かどうかを、ランキングなしで見られる機能です。作るのも参加するのも無料です。相手に見えるのは勉強時間などの集計だけで、科目・メモ・問題集は見えません。</p>
         </details>
-        <details>
-          <summary>ゲームですか？</summary>
-          <p>いいえ。覚えるためと、勉強時間を測るための実用的なアプリです。バディは続けるためのささやかな動機づけで、育成ゲームではなく、ランキングもありません。</p>
-        </details>
     </section>
     <section class="block app-guide" aria-labelledby="guide-heading">
       <h2 id="guide-heading">使い方のガイド</h2>
       <ul class="guide-list">
+        <li><a href="/guides/study-buddy-question-sets/ja/">問題集の作り方・取り込み・読み上げ</a></li>
         <li><a href="/guides/study-tips/ja/">研究で分かっている勉強のコツ12</a></li>
         <li><a href="/guides/how-to-memorize/ja/">暗記のしかた ― 思い出す・間隔をあけて復習する</a></li>
-        <li><a href="/guides/study-buddy-question-sets/ja/">Study Buddy で問題集を作る方法</a></li>
       </ul>
     </section>
 
