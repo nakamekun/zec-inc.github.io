@@ -443,7 +443,7 @@
       "tap-tools"
     ],
     "overview": [
-      "PoopTap is a one-tap poop tracker with no ads, no account, and no subscription. Pick the shape and color right on the home screen, then tap Record Log once. Tapped by mistake? Undo within 8 seconds. Your log lands on a private calendar on your device, your streak grows, and your poop buddy evolves through stages from Tiny Poop to Legendary, while the Throne Keeper comments on your progress, whether you asked or not.",
+      "PoopTap is a one-tap poop tracker with no ads and no account. Pick the shape and color right on the home screen, then tap Record Log once. Tapped by mistake? Undo within 8 seconds. Your log lands on a private calendar on your device, your streak grows, and your poop buddy evolves through stages from Tiny Poop to Legendary, while the Throne Keeper comments on your progress, whether you asked or not.",
       "Growth fits on one screen, and tapping your buddy brings a bit of toilet trivia once a day. In Dress up, every look shows how to unlock it, and the empty throne is a look you can keep; future forms stay a surprise until you earn them. Only a limited daily growth bonus counts toward evolution, so consistency is rewarded, not spam.",
       "Under the humor is a useful bowel movement log: shape and color, optional symptom marks, a short note per entry, a monthly calendar view, and optional reminders when your record goes quiet. A Home Screen and Lock Screen widget lets you log without opening the app, and the large inner display on iPhone Duo is supported. PoopTap is for personal tracking and entertainment. It is not a medical app and does not provide medical advice, diagnosis, or treatment."
     ],
@@ -456,14 +456,15 @@
     "features": [
       "One-tap logging: pick shape and color on the home screen, then tap Record Log; undo within 8 seconds",
       "Log from a Home Screen or Lock Screen widget without opening the app",
+      "Log on Apple Watch and get a quick reply from the Throne Keeper",
       "Optional symptom marks and a short note per entry",
       "Monthly calendar view of your history and a growing streak",
-      "A poop buddy that evolves from Tiny Poop to Legendary, watched over by the Throne Keeper; growth on one screen and daily trivia when you tap your buddy",
+      "A poop buddy that evolves from Tiny Poop to Legendary, watched over by the Throne Keeper; it keeps its look even after a break, with growth on one screen and daily trivia when you tap your buddy",
       "Dress up: see how to unlock each look, and keep the empty throne as a look",
       "Optional reminders when your record goes quiet",
       "Optional Apple Health linking that writes only the constipation, diarrhea, and bloating marks you choose",
       "Free backup: export your logs and settings to a place you choose, and restore from the Files app",
-      "Optional PoopTap Plus one-time purchase: extra evolution forms, premium trivia, extra achievements, premium share cards, Annoying reminder mode, themes, and discreet app icons"
+      "Optional PoopTap Plus subscription: extra evolution forms, premium trivia, extra achievements, premium share cards, Annoying reminder mode, themes, and discreet app icons"
     ],
     "how_to_use": [
       "Install PoopTap from the App Store.",
@@ -474,12 +475,12 @@
       "Optionally turn on reminders or Apple Health linking, and export a backup, in settings.",
       "Use PoopTap as a personal log, not as medical advice or analysis."
     ],
-    "pricing": "PoopTap is free to download and use, with no ads and no subscription. Backup is free. PoopTap Plus is an optional one-time purchase, not a subscription. App Store pricing and availability may vary by country and can change over time.",
+    "pricing": "Free to download and use, with no ads. Backup is free. PoopTap Plus is optional: a monthly or yearly subscription for new customers. If you bought Plus earlier as a one-time purchase, you keep every Plus feature. See the App Store for current pricing and availability.",
     "privacy": "Your logs stay on your device. PoopTap has no accounts, no ads, and no analytics. If you turn on Apple Health linking, PoopTap writes only the constipation, diarrhea, and bloating marks you choose; it does not infer symptoms or read Health data. A backup is created only when you export one, and you choose where to save it with the share sheet. Check the App Store product page for Apple's current privacy label.",
     "faq": [
       {
         "question": "What is PoopTap?",
-        "answer": "PoopTap is a one-tap poop tracker and bowel movement log with a private calendar and a poop buddy that grows and evolves as you log. It has no ads, no account, and no subscription."
+        "answer": "PoopTap is a one-tap poop tracker and bowel movement log with a private calendar and a poop buddy that grows and evolves as you log. It has no ads and no account, and logging is free."
       },
       {
         "question": "Is PoopTap a medical app?",
@@ -511,7 +512,7 @@
       },
       {
         "question": "What is PoopTap Plus?",
-        "answer": "PoopTap Plus is an optional one-time purchase, not a subscription. It unlocks extra evolution forms, premium trivia, extra achievements, premium share cards, Annoying reminder mode, themes, and discreet app icons."
+        "answer": "PoopTap Plus is an optional monthly or yearly subscription for new customers. If you bought Plus earlier as a one-time purchase, you keep every Plus feature. It unlocks extra evolution forms, premium trivia, extra achievements, premium share cards, Annoying reminder mode, themes, and discreet app icons."
       },
       {
         "question": "Does logging many times make my poop evolve faster?",
@@ -521,11 +522,11 @@
     "locales": {
       "ja": {
         "name": "PoopTap うんち記録・便通カレンダー",
-        "short_description": "広告なし・アカウント不要。ホームで形と色を選んで、ワンタップで記録できるうんち記録アプリ。記録するたびにうんちくんが話し、育って進化します。",
-        "meta_description": "PoopTapは、ホームで形と色を選んでワンタップで記録できるうんち記録・便通カレンダー。広告なし・アカウント不要で、うんちくんが話して育つ排便日記アプリです。",
+        "short_description": "広告なし・アカウント不要。ホームで形と色を選んで、ワンタップで記録できるうんち記録アプリ。記録するたびにうんまゆが話し、育って進化します。",
+        "meta_description": "PoopTapは、ホームで形と色を選んでワンタップで記録できるうんち記録・便通カレンダー。広告なし・アカウント不要で、うんまゆが話して育つ排便日記アプリです。",
         "overview": [
-          "PoopTapは、広告・アカウント登録・サブスクのない、ワンタップのうんち記録アプリです。トイレのあとは、ホームで形と色を選んで「記録する」をひとタップ。押し間違えても「取り消す」で8秒以内なら戻せます。記録は端末内のカレンダーに残り、連続記録が伸び、うんちくんは「ちいさなうんち」から「伝説のうんち」まで進化します。記録するたびに、うんちくん本人が「どうも、本日のうんちです」のような口ぶりでひとこと。少しとぼけた、ゆかいな相棒です。",
-          "成長は1画面にまとまっていて、うんちくんを押すと1日1回の豆知識が出ます。「着替え」には全部の姿と解放条件が並び、便座も選べます。先の姿は、育ててからのお楽しみです。進化に数えられるのは1日3回までの「成長ボーナス」だけなので、連投ではなく毎日の継続が報われます。",
+          "PoopTapは、広告もアカウント登録もない、ワンタップのうんち記録アプリです。トイレのあとは、ホームで形と色を選んで「記録する」をひとタップ。押し間違えても「取り消す」で8秒以内なら戻せます。記録は端末内のカレンダーに残り、連続記録が伸び、うんまゆは「ちいさなうんち」から「伝説のうんち」まで進化します。記録するたびに、うんまゆ本人が「どうも、本日のうんちです」のような口ぶりでひとこと。少しとぼけた、ゆかいな相棒です。",
+          "成長は1画面にまとまっていて、うんまゆを押すと1日1回の豆知識が出ます。「着替え」には全部の姿と解放条件が並び、便座も選べます。先の姿は、育ててからのお楽しみです。進化に数えられるのは1日3回までの「成長ボーナス」だけなので、連投ではなく毎日の継続が報われます。",
           "ふざけた見た目の下には、実用的な記録機能がそろっています。形と色の記録、任意の症状の印、ひとことメモ、月ごとのカレンダー表示、記録が途切れたときのリマインダー。ホーム画面・ロック画面のウィジェットから、アプリを開かずに記録することもでき、iPhone Duoの大きな内側画面にも対応しています。PoopTapは個人の記録と娯楽のためのアプリであり、医療上の助言、診断、治療は提供しません。"
         ],
         "target_users": [
@@ -537,30 +538,31 @@
         "features": [
           "ホームで形と色を選んで「記録する」をひとタップ。押し間違えても8秒以内なら「取り消す」で戻せる",
           "ホーム画面・ロック画面のウィジェットから、アプリを開かずに記録",
+          "Apple Watchで記録すると、うんまゆの顔とひとことの返事",
           "任意の症状の印と、ひとことメモ",
           "月ごとのカレンダー表示と、伸びていく連続記録",
-          "「ちいさなうんち」から「伝説のうんち」へ進化し、本人の口ぶりで話すうんちくん。成長は1画面、押すと1日1回の豆知識",
+          "「ちいさなうんち」から「伝説のうんち」へ進化し、本人の口ぶりで話すうんまゆ。記録が途切れても姿はそのまま。成長は1画面、押すと1日1回の豆知識",
           "「着替え」で全部の姿と解放条件を確認。便座も選べる",
           "記録が途切れたときのリマインダー（任意）",
           "Appleヘルスケア連携（任意）：自分で選んだ便秘・下痢・おなかの張りの印だけを書き込み",
           "無料のバックアップ。記録と設定を書き出して好きな保存先へ、復元は「ファイル」から",
-          "買い切りの「PoopTap Plus」（任意）：追加の進化フォーム、プレミアムトリビア、追加実績、プレミアムシェアカード、「おせっかい」リマインダー、テーマ、目立たないアプリアイコン"
+          "月額または年額の「PoopTap Plus」（任意）：追加の進化フォーム、プレミアムトリビア、追加実績、プレミアムシェアカード、「おせっかい」リマインダー、テーマ、目立たないアプリアイコン"
         ],
         "how_to_use": [
           "App StoreからPoopTapをインストールします。",
           "トイレのあとに、ホームで形と色を選んで「記録する」をタップします。ホーム画面・ロック画面のウィジェットからも記録できます。",
           "押し間違えたときは、8秒以内に「取り消す」をタップします。",
           "必要に応じて症状の印やひとことメモを添えます。",
-          "月ごとのカレンダーで履歴をふりかえり、うんちくんの成長を見て、「着替え」で姿を選びます。",
+          "月ごとのカレンダーで履歴をふりかえり、うんまゆの成長を見て、「着替え」で姿を選びます。",
           "必要なら設定で、リマインダーやAppleヘルスケア連携をオンにし、バックアップを書き出します。",
           "医療上の判断には使わず、自分用の記録として活用します。"
         ],
-        "pricing": "無料でダウンロード・利用でき、広告やサブスクはありません。バックアップは無料です。買い切りの「PoopTap Plus」は任意で、サブスクではありません。最新の価格・提供状況はApp Storeでご確認ください。",
+        "pricing": "無料でダウンロード・利用でき、広告はありません。バックアップは無料です。追加の姿などが使える「PoopTap Plus」は任意で、月額または年額です。以前に買い切りで購入した方は、これまでどおり全部使えます。最新の価格・提供状況はApp Storeでご確認ください。",
         "privacy": "記録は端末の中に保存されます。アカウント登録も広告も解析もありません。Appleヘルスケア連携をオンにした場合は、自分で選んだ便秘・下痢・おなかの張りの印だけを書き込み、症状の推定やヘルスケアデータの読み込みはしません。バックアップは自分で書き出したときだけ作られ、保存先は共有画面から自分で選びます。最新のプライバシーラベルはApp Storeでご確認ください。",
         "faq": [
           {
             "question": "PoopTapとはどんなアプリですか？",
-            "answer": "ワンタップで記録できるうんち記録・便通カレンダーのアプリです。記録するたびにうんちくんが話し、育って進化します。広告・アカウント登録・サブスクはありません。"
+            "answer": "ワンタップで記録できるうんち記録・便通カレンダーのアプリです。記録するたびにうんまゆが話し、育って進化します。広告もアカウント登録もなく、記録は無料で使えます。"
           },
           {
             "question": "PoopTapは医療アプリですか？",
@@ -588,11 +590,11 @@
           },
           {
             "question": "「着替え」とは何ですか？",
-            "answer": "うんちくんの全部の姿と、その解放条件が並ぶ画面です。便座も選べます。先の進化の姿は、育ててからのお楽しみです。"
+            "answer": "うんまゆの全部の姿と、その解放条件が並ぶ画面です。便座も選べます。先の進化の姿は、育ててからのお楽しみです。"
           },
           {
             "question": "PoopTap Plusとは何ですか？",
-            "answer": "任意の買い切りで、サブスクではありません。追加の進化フォーム、プレミアムトリビア、追加実績、プレミアムシェアカード、「おせっかい」リマインダー、テーマ、目立たないアプリアイコンが解放されます。"
+            "answer": "新しく利用する方には、月額または年額のサブスクで提供します。以前に買い切りで購入した方は、これまでどおり全部使えます。追加の進化フォーム、プレミアムトリビア、追加実績、プレミアムシェアカード、「おせっかい」リマインダー、テーマ、目立たないアプリアイコンが解放されます。"
           },
           {
             "question": "たくさん記録すればどんどん進化しますか？",
@@ -1970,6 +1972,7 @@
       "FSRS schedules reviews for each card. Choose Light, Standard or Frequent under Review frequency.",
       "Mix new questions with reviews, shuffle the cards or keep them in the order you added them. Tricky questions lets you focus on difficult cards with Premium.",
       "The study timer keeps running when you close the app. Check the Lock Screen or Dynamic Island, use a widget, Control Center or the Action button, or try Pomodoro.",
+      "Film while you study and get a time-lapse of your session. It plays once as soon as it’s ready, with your buddy at the beginning and end",
       "Study plans, subjects, exam countdowns, a daily goal, charts by subject, and CSV export, plus free iCloud sync and backup",
       "A buddy that grows with every minute you study, talks when you tap it, and never shrinks or scolds",
       "Study Pair: see when one friend is studying and grow one buddy together, with no rankings; creating and joining a pair are free"
@@ -2057,6 +2060,7 @@
           "FSRS で問題ごとに次の復習日を決めます。「復習の多さ」は「やさしめ」「ふつう」「しっかり」の3段階です。",
           "新しい問題と復習を混ぜたり、入れた順で練習したりできます。苦戦した問題を集める「苦手だけ」は Premium です。",
           "ワンタップで開始・停止できる勉強タイマー：アプリを閉じても計測が続き、ロック画面と Dynamic Island に表示。ウィジェット、コントロールセンター、アクションボタン、ポモドーロに対応",
+          "「撮りながら勉強」で、その日の勉強がタイムラプス動画に。できたらその場で1回流れ、始まりと終わりにバディが登場します",
           "勉強予定、科目、試験までの日数、1日の目標、科目ごとのグラフ、CSV 書き出し、無料の iCloud 同期とバックアップ",
           "勉強した時間で育ち、さわるとしゃべるバディ。休んでも縮まず、責めません",
           "スタディペア：友だちひとりが勉強中かどうかが見え、ひとつのバディをいっしょに育てる。ランキングなし。作るのも参加するのも無料"
