@@ -978,6 +978,11 @@ def assign_slugs(apps: list[dict[str, Any]], overrides: dict[str, Any], ctx: Bui
 
 
 def short_description(app: dict[str, Any], overrides: dict[str, Any] | None = None, locale: str = DEFAULT_LOCALE) -> str:
+    if locale in LIGHT_LOCALES:
+        # Keep the local listing as fallback, without inheriting English copy.
+        copy = app_override_for(app, overrides or {}).get("locales", {}).get(locale, {})
+        summary = override_string(copy.get("short_description"), "")
+        return truncate_text(summary, 110) if summary else light_short_description(app, locale)
     override = localized_override(app, overrides or {}, locale)
     explicit = override.get("short_description") or override.get("tagline")
     if isinstance(explicit, str) and explicit.strip():
@@ -1557,7 +1562,7 @@ def render_shell(
 
 def detail_link_label(app: dict[str, Any], overrides: dict[str, Any], locale: str = DEFAULT_LOCALE) -> str:
     name = display_name(app, overrides, locale)
-    purpose = light_short_description(app, locale) if locale in LIGHT_LOCALES else short_description(app, overrides, locale)
+    purpose = short_description(app, overrides, locale)
     return f"{name} — {purpose}"
 
 
@@ -2102,7 +2107,7 @@ def render_app_mini_card(app: dict[str, Any], overrides: dict[str, Any], locale:
     return f"""        <article class="app-mini-card">
           {icon}
           <h2><a href="{detail_href}">{html.escape(localized_name)}</a></h2>
-          <p>{html.escape(light_short_description(app, locale) if locale in LIGHT_LOCALES else short_description(app, overrides, locale))}</p>
+          <p>{html.escape(short_description(app, overrides, locale))}</p>
           <div class="app-actions">
             <a class="app-link primary" href="{detail_href}">{html.escape(detail_link_label(app, overrides, link_locale))}</a>
             <a class="app-link" href="{html.escape(app_store_url(app, locale), quote=True)}">{html.escape(str(strings['app_store_link']))}</a>

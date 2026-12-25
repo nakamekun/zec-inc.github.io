@@ -5,7 +5,7 @@ ZEC Apps are small iPhone apps from ZEC Inc. for everyday records, quick checks,
 Canonical app index: https://zec-inc.jp/apps/
 
 ## Apps
-- Foot Size Check: Measure kids' feet with just a sheet of Letter or A4 paper and a photo. Get foot length, width, a... Save each foot separately and compare the outlines with the last pair you traced. https://zec-inc.jp/apps/foot-size-check/
+- Foot Size Check: Trace each foot with a pen on paper. Measure length and width with your iPhone. Measuring length and width and saving both feet are free. https://zec-inc.jp/apps/foot-size-check/
 - Study Buddy: Memorize & Focus: Turn what you need to remember into your own question sets: snap a page and tap the words to hide, paste... https://zec-inc.jp/apps/study-buddy-timer/
 - Food Photo Diary: Meal Tracker: Log meal photos in batches for free. No calorie counting required. https://zec-inc.jp/apps/foodsnapquest/
 - Image to Text: OCR Copy: Copy text from photos, screenshots, documents, and PDFs. Read many images, preserve tables, search a... If a long conversation spans several screenshots, select them in order and combine the results. https://zec-inc.jp/apps/ocr-copy/

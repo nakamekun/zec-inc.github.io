@@ -5205,16 +5205,16 @@
         "title": "How to measure your child's foot size"
       }
     ],
-    "short_description": "Measure kids' feet with just a sheet of Letter or A4 paper and a photo. Get foot length, width, a suggested shoe size, true-size foot outlines, and a growth record.",
-    "meta_description": "Measure your child’s feet at home with paper and an iPhone. Save both outlines for free and check estimated UK shoe sizes in Foot Size Check.",
+    "short_description": "Trace each foot with a pen on paper. Measure length and width with your iPhone.",
+    "meta_description": "Trace your child’s feet on paper and measure them with an iPhone. Save both feet for free and see how UK shoe estimates differ from foot length.",
     "categories": [
       "family",
       "tap-tools"
     ],
     "overview": [
-      "Foot Size Check measures feet with nothing but a sheet of Letter or A4 paper and a photo. Kids' feet grow fast: place a foot on the paper, trace around it with a pen, and photograph the sheet. The app reads the outline and measures foot length, width, and a suggested shoe size automatically - no points to line up by hand (you can still fine-tune them). The outline is kept at true size.",
-      "Unlike mail-order measuring mats, there is nothing to buy or wait for. Beyond the measurement you get a growth history with left and right feet tracked separately, foot outline and growth cards to share with family, EU, US, and UK size conversion and a shoe size chart, insole measuring to see your current toe room, and tips on how to fit shoes. Reminders for the next measurement and one-time birthday messages are free.",
-      "No account and no banner ads. Photos and records stay on your device, with optional iCloud sync to your own iCloud; the developer cannot read your data. \"Find shoes\" (Japan) links include advertising (affiliate links). Foot Size Check Pro is optional, with monthly and annual plans (the annual plan starts with a one-week free trial). Results are estimates only; shoe fit varies by brand, model, and foot shape, so we recommend measuring in person before buying shoes."
+      "Have your child stand on A4 or Letter paper and trace around one foot. Once they step off, photograph the whole sheet from above to estimate foot length, width and shoe size.",
+      "Measuring length and width and saving both feet are free. Already have a foot length from a shop? Tap Add manually at the bottom of Records. You can leave width blank.",
+      "Save each foot separately to track growth. When the app detects the outline, you can save the shape at actual size. Width grades require a recorded width and a length covered by the relevant chart. The outline shows width across the foot. It cannot show girth or instep height."
     ],
     "target_users": [
       "Parents checking a child's shoe size before buying new shoes",
@@ -5224,65 +5224,65 @@
       "People who prefer a no-account, on-device tool for body measurements"
     ],
     "features": [
-      "Foot measurement on Letter or A4 paper: trace the foot, photograph the sheet, and get length and width automatically (adjust by hand if you like)",
-      "Foot outline saved as a true-size shape, with a foot outline card to send to family right after saving",
-      "Suggested shoe size (foot length plus 0.5-1.0 cm), EU, US, and UK conversion, and your own notation (JP, EU, US, or UK in Settings)",
-      "Shoe size chart for children, men, and women",
-      "Growth history over time, left and right feet tracked separately, and a growth card to share as one image",
-      "Insole measuring to see the current toe room, and how-to-fit-shoes checks based on podiatry society guidance",
-      "Find shoes by age and sex or by use, My size book, seasonal shoe reminders, and age-based measurement reminders (Japan; links include advertising)",
-      "Optional iCloud sync to your own iCloud; no account, no banner ads",
-      "Foot Size Check Pro (optional monthly or annual plan): same-age reference band on the growth chart, shoe replacement estimate, more than one child and shoe note, full \"All\" growth span, show-in-store large text, and more"
+      "Trace one foot on Letter or A4 paper and photograph the sheet to measure length and width.",
+      "When the app detects the outline, you can save it at actual size and share an outline card with family.",
+      "The shoe estimate adds 0.5–1.0 cm to foot length to suggest sizes to try. The space inside each shoe varies by style.",
+      "Choose a children’s, men’s or women’s chart to compare foot length with shoe sizes. Set your preferred size system in Settings.",
+      "Track growth separately for each foot, share a growth card and set reminders to measure your child’s feet.",
+      "Compare the length of a removable insole with foot length to estimate toe room.",
+      "Shopping online? Save the brand, model, size on the label and how the shoes felt in Belongings. Review sizes by brand in Family size book.",
+      "No account or banner ads. Sync to your own iCloud if you wish. Where available, Find shoes includes affiliate links.",
+      "Pro lets you add more people and pairs, view the full growth chart with a same-age reference band and show sizes in large text in a shop."
     ],
     "how_to_use": [
-      "Choose Letter or A4 paper, place a sheet on a flat floor, and stand the foot on it.",
-      "Trace around the foot with a pen, then photograph the sheet.",
-      "The app reads the outline and places the heel, toe, and width points for you. Fine-tune them by hand if needed.",
-      "Read the measured foot length, width, and suggested shoe size, and save the record to build a growth history (left and right feet separately).",
-      "Share the foot outline card or growth card with family, or turn on measurement reminders for the next time."
+      "Choose Letter or A4 in the app. Lay matching paper on a flat floor and have your child stand with weight on the foot.",
+      "Hold a dark pen upright and trace one foot. Once your child steps off, photograph all four corners of the sheet from above.",
+      "When the app detects the outline, it places the points. If any are missing or off the line, align the paper corners, heel, longest toe and both width points by hand.",
+      "Check the length and width. Choose a name and side, then save the result. If the other foot hasn’t been recorded today, use the button on the saved result to measure it next.",
+      "Share the growth card with family or turn on reminders to measure your child’s feet again."
     ],
-    "pricing": "Foot Size Check is free to download on the App Store, with no banner ads. Foot Size Check Pro is optional, with monthly and annual plans (the annual plan starts with a one-week free trial), and adds extras such as a same-age reference band on the growth chart, a shoe replacement estimate, and more than one child. Measuring, records, the growth graph, outlines and reminders are free. App Store pricing and availability may vary by country and can change over time.",
-    "privacy": "No account and no banner ads. Photos and records stay on your device. iCloud sync is optional: records and outlines are saved to your own iCloud, and annotated measurement photos stay on the device. The developer cannot read your data. Links in \"Find shoes\" include advertising (affiliate links). For the authoritative summary, see the privacy label on the app's App Store page.",
+    "pricing": "Measurements, records, growth charts, outlines and reminders are free. The free plan normally covers one person and one pair of shoes in total. Foot Size Check Pro offers monthly and annual plans. Pro adds more people and pairs, a same-age reference band and shoe replacement estimates for children. Eligible customers can try the annual plan free for one week. Check the offer before subscribing.",
+    "privacy": "No account is required. The app analyses measurement photos on your device. Optional iCloud sync saves measurements, outlines, memory photos, profile photos, shoe photos and clothing sizes to your own iCloud. Annotated measurement photos and original shoe size labels stay on this device. Fit history, available from version 2.43, also stays on the device. Where available, Find shoes includes affiliate links.",
     "faq": [
       {
-        "question": "How do I measure my child’s foot size at home without a ruler or foot gauge?",
-        "answer": "You need Letter or A4 paper, a pen and your iPhone. Trace the foot, lift it off the paper and photograph the sheet from above. Foot Size Check reads the outline and estimates length and width; check the points and adjust them if needed."
+        "question": "How can I measure my child’s feet at home without a ruler?",
+        "answer": "Use Letter or A4 paper, a pen and your iPhone. Trace one foot while your child stands on the paper. Have them step off, photograph the whole sheet from above and adjust the points if needed."
       },
       {
-        "question": "Can I use Foot Size Check for a baby who can’t stand yet?",
-        "answer": "Yes, if the foot is about 8 cm (3.2 in) or longer. Lay your baby down, hold the paper flat against the sole and trace around the foot with the pen upright, then photograph the whole sheet. A foot traced without weight on it can measure shorter than when standing, so treat it as a growth record rather than a shoe size, and trace again once your child can stand."
+        "question": "Can I record my baby’s foot size before they can stand?",
+        "answer": "You can save a known foot length of 8 cm or more in Records → Add manually. Small outlines can be hard to detect in a photo. Before choosing shoes, measure again when your child can stand with weight on their feet."
       },
       {
-        "question": "How can I measure foot length with paper and my iPhone camera?",
-        "answer": "Choose the paper size in Foot Size Check, place the paper on a flat floor and trace the foot. Photograph the whole sheet so the app can detect its corners. Save each foot separately to keep a history."
-      },
-      {
-        "question": "How accurate is measuring foot size with paper and an iPhone?",
-        "answer": "When the tracing and the photo go well, expect a difference of about ±3 mm. This is an estimate for good conditions, not accuracy verified in everyday use, and results are not guaranteed to stay within 3 mm. A tilted pen, a blurry photo or paper that is not flat changes the numbers. To check for yourself, measure the same foot twice and compare, or measure the traced outline with a ruler. Treat the result as a guide and try shoes on."
+        "question": "Why did I get different readings for the same foot?",
+        "answer": "A tilted pen, curled paper or misplaced points can change the result. Check the paper size and corners, then align the heel, longest toe and both width points. About ±3 mm is an estimate under good conditions, with no guarantee."
       },
       {
         "question": "My child’s foot is 14 cm long. Which UK shoe size should I try?",
-        "answer": "Open the saved measurement to see the estimated UK size, or choose UK in Settings to show it by default. Compare the 14 cm foot length with the brand’s own chart and try the shoes on, as sizing varies by brand and style."
+        "answer": "The app suggests trying UK 7.5–8 in children’s shoes. The 14 cm row in the children’s chart shows UK 6.5. The shopping estimate includes extra room. Try both shoes on, as brands and styles vary."
       },
       {
-        "question": "How often should I measure my kid’s feet, and how fast do children’s feet grow?",
-        "answer": "Growth varies, so compare your child’s saved measurements rather than assuming a fixed growth rate. Turn on measurement reminders; with a birth date entered, the app uses age-based intervals. Without one, you can choose every 1, 2, 3 or 6 months."
+        "question": "The online chart asks for foot length. Should I add extra room?",
+        "answer": "Use the measured length as it is. The app’s shoe estimate already includes extra room. If the chart lists insole or inside length, check the seller’s instructions."
       },
       {
-        "question": "How can I check how much toe room my child’s shoes have?",
-        "answer": "Trace the removable insole on paper and photograph it using the insole measurement feature. The app compares insole length with the saved foot length to show estimated toe room. Check the actual fit as well; the result is a guide."
+        "question": "How often should I measure my child’s feet?",
+        "answer": "Enter a birth date for reminders at intervals based on your child’s age. Without one, you can choose every 1, 2, 3 or 6 months if the latest record is marked as a child’s. Turn on measurement reminders and allow notifications."
+      },
+      {
+        "question": "How can I tell if my toddler’s shoes are too small?",
+        "answer": "Try both shoes on and check the sides and top as well as the toes. For a toe room estimate, choose your child in Belongings, open a saved pair and tap Measure insole. Trace the removable insole on paper and photograph the tracing. Align both ends, tap Done and save the pair. Remeasure if the foot record is over 90 days old."
       },
       {
         "question": "How do I track my child’s foot growth on iPhone?",
-        "answer": "Save measurements for the left and right foot separately. The growth graph and saved outlines let you compare records over time, and a growth card can be shared with family."
+        "answer": "Save each foot separately to compare lengths on the growth chart. You can also compare saved outlines and share a growth card with family."
       },
       {
         "question": "Is Foot Size Check free?",
-        "answer": "Measurement, records, growth graphs, outlines and reminders are free. Pro is optional, with monthly and annual plans (the annual plan starts with a one-week free trial), for extras such as additional children and same-age reference bands. Current terms appear in the App Store."
+        "answer": "Measurements, records, growth charts, outlines and reminders are free. The free plan normally covers one person and one pair of shoes in total. Pro is optional, with monthly and annual plans. Eligible customers can try the annual plan free for one week. Check the offer before subscribing."
       },
       {
-        "question": "Does a foot-measuring app upload my photos or need an account?",
-        "answer": "Foot Size Check needs no app account and analyses measurement photos on your device. Optional iCloud sync saves records and outlines to your own private iCloud storage; annotated measurement photos remain on the device."
+        "question": "Do I need an account, and where do my photos go?",
+        "answer": "No account is required. The app analyses measurement photos on your device. Optional iCloud sync saves measurements, outlines, memory photos, profile photos, shoe photos and clothing sizes to your own iCloud. Annotated measurement photos and original shoe size labels stay on this device. Fit history, available from version 2.43, also stays on the device."
       }
     ],
     "locales": {
@@ -5299,12 +5299,12 @@
         ],
         "name": "足はかる",
         "page_title": "足のサイズの測り方と無料アプリ｜子どもも大人も写真で測れる 足はかる",
-        "short_description": "A4用紙と写真だけで、子どもの足のサイズを測るアプリ。足長・足幅と靴サイズの目安、実寸の足型、成長記録まで。専用の道具は要りません。",
+        "short_description": "紙にペンでなぞった足の輪郭をiPhoneで撮り、足長・足幅と靴サイズの目安を確認できます。左右別の記録は無料です。",
         "meta_description": "子どもの足のサイズを測るアプリ「足はかる」の使い方。A4用紙に足の輪郭をなぞり、iPhoneで撮ると、足の長さと幅の目安が分かります。計測と左右別の記録は無料です。",
         "overview": [
-          "平らな床にA4用紙を置き、子どもにその上に立ってもらいます。ペンで足の輪郭をなぞり、足をどけて紙の四隅が入るように真上から撮ります。アプリが輪郭を読み取り、足の長さと幅、靴のサイズの目安を表示します。",
-          "左足と右足を別々に保存し、成長グラフで前回と今回の長さを比べてみましょう。足の形の変化は、実寸で残る足型を見比べると分かります。",
-          "アカウント不要で、バナー広告はありません。写真も記録も端末内に保存され、iCloud同期（任意）を使うとあなたのiCloudに保存されます。開発者はデータを読めません。「靴を探す」（日本）のリンクには広告（アフィリエイト）を含みます。足はかる Pro は任意の月額・年額プランです（年額は1週間の無料体験つき）。結果はあくまで目安です。靴の合い方はブランドやモデル、足の形によって変わるため、購入時は店頭での試着をおすすめします。"
+          "平らな床にA4用紙を置き、子どもにその上に立ってもらいます。ペンで足の輪郭をなぞり、足をどけて紙の四隅が入るように真上から撮ります。必要に応じて写真の点を手で合わせ、足の長さと幅、靴のサイズの目安を確認します。",
+          "足長と足幅の計測、左右別の保存は無料です。お店で測った足長だけでも、「きろく」の下にある「手動で記録」から残せます。",
+          "成長グラフで、前回と今回の足長を比べられます。輪郭を読み取れたときは、実寸の足型も残せます。"
         ],
         "target_users": [
           "新しい靴を買う前に子どもの足サイズを確かめたい保護者の方",
@@ -5314,67 +5314,71 @@
           "アカウント不要・端末内で完結するツールで身体のサイズを測りたい方"
         ],
         "features": [
-          "A4用紙（レターサイズも可）で足サイズを測定：足をなぞって紙を撮るだけで、足長・足幅を自動計測（手で直すこともできます）",
-          "足型を実寸の形で記録。保存したその場で家族に送れる足型カード",
-          "靴サイズのめやす（足長に0.5〜1.0cmを足した表示サイズ）、EU・US・UKの換算、お使いの国の表記（設定でJP・EU・US・UKから選択）",
-          "子ども・男性・女性を切り替えられるサイズ換算表",
-          "成長の記録を時系列で保存。左右の足を区別して記録でき、成長カードは1枚の画像で共有",
-          "中敷きの計測で今のつま先のゆとりを確認。学会の案内をもとにした靴の合わせ方も",
-          "年齢と性別や用途に合わせた「靴を探す」、マイサイズ帳、季節の靴のお知らせ、年齢に合った測定リマインダー（日本。リンクは広告を含みます）",
-          "iCloud同期（任意）。アカウント不要、バナー広告なし",
-          "足はかる Pro（任意の月額・年額プラン）：成長グラフの同年齢「めやす帯」、買い替えのめやす、2人目以降・2足目以降の登録、「ぜんぶ」期間の成長グラフ、お店で見せる大きな字の表示など"
+          "A4用紙かレター用紙に足をなぞり、写真から足長と足幅を測れます。",
+          "輪郭を読み取れたときは、実寸の足型を保存して足型カードを家族に送れます。",
+          "「靴のめやす」は、足長に0.5〜1.0cmのゆとりを加えた表示サイズです。靴の内寸とは異なります。",
+          "サイズ換算表では子ども・男性・女性を選べます。区分が決まり、候補がすべて表の範囲に入ると、US・UK・EUの目安も表示されます。",
+          "左右別に成長を記録し、成長カードを家族に送れます。子どもの次の測定日を通知で知らせることもできます。",
+          "取り外せる中敷きの長さと足長の差から、つま先のゆとりを見積もれます。",
+          "通販で迷ったら、「持ち物」に靴のブランド・型名・表記サイズ・履き心地を残しておけます。「家族のサイズ帳」でブランドごとのサイズを見返せます。",
+          "アカウント登録は不要です。バナー広告はありません。iCloud同期は任意です。",
+          "足はかる Proでは、同年齢の「めやす帯」や全期間の成長グラフを見られます。名前や靴の追加、お店で見せる大きな文字の表示にも対応しています。"
         ],
         "how_to_use": [
-          "A4用紙かレターサイズを選び、平らな床に紙を置いて、その上に足を乗せます。",
-          "足のまわりをペンでなぞり、紙を撮影します。",
-          "輪郭を読み取って、かかと・つま先・幅の点が自動で置かれます。必要なら手で微調整します。",
-          "足長・足幅と靴サイズの目安を確認し、記録を保存して成長の履歴を作ります（左右の足を区別して記録）。",
-          "足型カードや成長カードを家族に共有したり、次の測定のリマインダーをオンにしたりできます。"
+          "アプリでA4かレターを選び、同じサイズの紙を平らな床に置きます。紙の上に立ち、測る足に体重をかけます。",
+          "濃い色のペンを立てて片足をなぞります。足をどけ、紙の四隅が入るように真上から撮ります。",
+          "輪郭を読み取れると点が自動で付きます。点が付かないときやずれたときは、紙の四隅、かかと、一番長い指先、足幅の両端に手で合わせます。",
+          "足長と足幅を確認し、名前と左右を選んで保存します。その日、反対の足が未記録なら「左足も測る」か「右足も測る」で続けられます。",
+          "成長カードを家族に送ったり、子どもの測定リマインダーをオンにしたりできます。"
         ],
-        "pricing": "足はかるは無料でダウンロードでき、バナー広告はありません。成長グラフの同年齢「めやす帯」、買い替えのめやす、複数のお子さんの登録などは、任意の月額・年額プラン「足はかる Pro」（年額は1週間の無料体験つき）で使えます。計測・記録・成長グラフ・足型・リマインダー・たんじょうびのメッセージは無料です。最新の価格・提供状況はApp Storeでご確認ください。",
-        "privacy": "アカウント不要、バナー広告なし。写真も記録も端末内に保存されます。iCloud同期は任意で、記録と足型があなたのiCloudに保存されます（線を入れた計測写真は端末内のみ）。開発者はデータを読めません。「靴を探す」のリンクには広告（アフィリエイト）を含みます。正式な内容は、App Storeページのプライバシーラベルをご確認ください。",
+        "pricing": "計測・記録・成長グラフ・足型・測定リマインダーは無料です。名前は原則1人、靴は全員合わせて1足まで無料で登録できます。足はかる Pro（月額・年額）では、名前や靴の追加、同年齢の「めやす帯」、子どもの靴の買い替え時期の目安などが使えます。対象の方は年額プランを1週間無料で試せます。購入画面で条件をご確認ください。",
+        "privacy": "アカウント登録は不要で、計測写真は端末内で解析します。iCloud同期をオンにすると、測定記録や足型、思い出の写真、プロフィール写真、靴の写真、服などのサイズを自分のiCloudにも保存します。線入りの計測写真と入力時の靴のサイズ表記は端末だけに残ります。2.43以降の履き心地の変更履歴も同期されません。「靴を探す」が使える地域では、リンクにアフィリエイト広告を含みます。",
         "faq": [
           {
-            "question": "定規や専用の道具なしで子どもの足を家で測るには？",
-            "answer": "A4用紙かレターサイズの紙、ペン、iPhoneを用意します。足をなぞってから足をどけ、紙を真上から撮ると、足はかるが輪郭から足長・足幅を読み取ります。点がずれていたら手で直してください。"
+            "question": "定規がなくても、家で子どもの足を測れますか？",
+            "answer": "A4かレターサイズの紙、ペン、iPhoneで測れます。紙の上に立ってもらい、片足をなぞります。足をどけて紙全体を真上から撮り、必要なら点を手で合わせます。"
           },
           {
-            "question": "紙とiPhoneのカメラで足長を測るには？",
-            "answer": "アプリで用紙サイズを選び、平らな床に紙を置いて足をなぞります。紙の四隅が入るように撮影し、左右を分けて保存します。測定結果は目安です。"
+            "question": "まだ立てない赤ちゃんの足も記録できますか？",
+            "answer": "足長が分かれば、8cmから「きろく」→「手動で記録」で長さだけ残せます。小さな足は写真で輪郭を読み取れないことがあります。靴を選ぶときは、足に体重をかけて立てるようになってから測り直してください。"
           },
           {
-            "question": "紙とiPhoneで測って、どのくらい正確ですか？",
-            "answer": "うまくなぞって撮れた時で、±3mm程度の誤差を見込んでいます。これは条件がよい時の見込みで、実際の利用で確かめた精度ではなく、3mm以内に収まる保証はありません。ペンの傾き、写真のぼけ、紙の浮きで数値は変わります。同じ足を2回測って数値を比べるか、なぞった線を定規で測って比べると、自分で確かめられます。結果は目安として使い、靴は試し履きで確かめてください。"
+            "question": "測り直すと数字が違うのはなぜ？",
+            "answer": "ペンの傾きや紙の浮き、点のずれで数値が変わります。用紙の設定と四隅を確認し、かかと、一番長い指先、足幅の両端に点を合わせてください。±3mmは条件がよいときの見込みで、保証値ではありません。"
           },
           {
-            "question": "足長14cmの子どもには何cmの靴を選べばいいですか？",
-            "answer": "足はかるでは、足長に0.5〜1.0cmを足した表示サイズを目安として示します。ただしブランド・モデル・足の形で合い方が変わるので、一律には決められません。目安をもとに試し履きで確認してください。"
+            "question": "ファーストシューズ、足が14cmなら何cmから試す？",
+            "answer": "アプリの候補は14.5cmと15.0cmです。どちらもゆとりを含む靴の表示サイズです。実際に両足で試してください。"
           },
           {
-            "question": "子どもの足はどのくらいで大きくなりますか？測る頻度は？",
-            "answer": "成長には個人差があるため、一定の伸び方と決めずに記録を見比べてください。リマインダーは生年月日を登録すると年齢に応じた間隔になり、登録しない場合は1・2・3・6か月ごとから選べます。"
+            "question": "通販のサイズ表に「足長」とあります。何cmか足す？",
+            "answer": "「足長」の欄には測った長さをそのまま使います。アプリの「靴のめやす」にはすでにゆとりが含まれています。「中敷きの長さ」や「内寸」なら、お店の測り方を確認してください。"
           },
           {
-            "question": "子どもの靴のつま先にどのくらい余裕があるか調べるには？",
-            "answer": "取り出した中敷きを紙になぞって撮ると、保存した足長との差から今のつま先のゆとりを確認できます。結果は目安なので、実際の履き心地も確かめてください。"
+            "question": "子どもの足はどのくらいの間隔で測ればいい？",
+            "answer": "生年月日を登録すると、測定リマインダーが子どもの年齢に合った間隔で知らせます。生年月日がなくても、最新の記録が子ども区分なら1・2・3・6か月ごとから選べます。設定でリマインダーをオンにし、通知を許可してください。"
+          },
+          {
+            "question": "子どもの靴がきつそう。中敷きで分かる？",
+            "answer": "中敷きの長さから足長を引くと、つま先のゆとりの目安が分かります。「持ち物」で名前を選び、保存した靴を開いて「中敷きを測る」を押します。外した中敷きを紙になぞって撮り、両端に点を合わせます。「完了」を押し、靴の画面で保存します。基準にした足の測定から90日を過ぎたら測り直してください。つま先に余裕があっても、幅や甲が当たらないか両足で試してください。"
           },
           {
             "question": "子どもの足の成長をiPhoneで記録するには？",
-            "answer": "左右別に測定を保存すると、成長グラフと足型で過去の記録を比べられます。成長カードを家族に共有することもできます。"
+            "answer": "左右別に保存すると、成長グラフで足長の変化を追えます。保存した足型を見比べたり、成長カードを家族に送ったりできます。"
           },
           {
             "question": "足はかるは無料ですか？",
-            "answer": "計測・記録・成長グラフ・足型・リマインダーは無料です。Proは任意の月額・年額プラン（年額は1週間の無料体験つき）で、複数のお子さんの登録や同年齢のめやす帯などが追加されます。現在の条件はApp Storeに表示されます。"
+            "answer": "計測・記録・成長グラフ・足型・測定リマインダーは無料です。名前は原則1人、靴は全員合わせて1足まで無料で登録できます。Proは任意の月額・年額プランです。対象の方は年額プランを1週間無料で試せます。購入画面で条件をご確認ください。"
           },
           {
-            "question": "足の写真はアップロードされますか？アカウントは必要ですか？",
-            "answer": "アカウント登録は不要で、写真の解析・計測は端末内です。iCloud同期をオンにした場合だけ、記録と足型を自分のiCloudの非公開領域にも保存します。線を入れた計測写真は端末内に残ります。「靴を探す」のリンクにはアフィリエイト広告を含みます。"
+            "question": "アカウントは必要？ 写真はどこに保存されますか？",
+            "answer": "アカウント登録は不要で、計測写真は端末内で解析します。iCloud同期をオンにすると、測定記録や足型、思い出の写真、プロフィール写真、靴の写真、服などのサイズを自分のiCloudにも保存します。線入りの計測写真と入力時の靴のサイズ表記は端末だけに残ります。2.43以降の履き心地の変更履歴も同期されません。"
           }
         ],
         "why": [
-          "左足と右足を別々に保存し、成長グラフで前回と今回の長さを比べてみましょう。足の形の変化は、実寸で残る足型を見比べると分かります。",
-          "測り方は左右とも同じです。A4用紙のほか、レターサイズの紙も使えます。写真のかかとやつま先の点が線からずれたら、手で位置を直せます。",
-          "計測と記録は無料で、アカウントやバナー広告はありません。写真の解析は端末内で行い、自分のiCloudへの同期は任意です。靴サイズは目安なので、購入時には試し履きで合い方を確かめてください。"
+          "足長と足幅の計測、左右別の保存は無料です。お店で測った足長だけでも、「きろく」の下にある「手動で記録」から残せます。",
+          "成長グラフで、前回と今回の足長を比べられます。輪郭を読み取れたときは、実寸の足型も残せます。",
+          "足幅の記録があり、足長が該当する区分の表に収まると、記録の詳細にワイズの目安が出ます。足囲や甲の高さは測れません。"
         ],
         "comparison": {
           "intro": "必要な道具、記録の残し方、測れる項目で比べられます。靴サイズの目安と実際の履き心地は、分けて確認しましょう。",
@@ -5428,10 +5432,10 @@
           "足囲や甲の高さまで測りたいなら、巻き尺での手測りや店頭の足型計測が合います。",
           "医療や競技用の靴のための精密な計測は、医療機関や専門店に相談してください。",
           "試し履きしてその場で決めたいなら、靴店での計測とフィッティングが合います。",
-          "紙になぞる手順を省きたいなら、店頭の計測器を利用してください。"
+          "足長が分かれば手入力できます。足型を残すには紙になぞります。"
         ],
         "page_heading": "子どもの足のサイズの測り方｜足はかる",
-        "tagline": "平らな床にA4用紙を置き、子どもにその上に立ってもらいます。ペンで足の輪郭をなぞり、足をどけて紙の四隅が入るように真上から撮ります。アプリが輪郭を読み取り、足の長さと幅、靴のサイズの目安を表示します。"
+        "tagline": "平らな床にA4用紙を置き、子どもにその上に立ってもらいます。ペンで足の輪郭をなぞり、足をどけて紙の四隅が入るように真上から撮ります。必要に応じて写真の点を手で合わせ、足の長さと幅、靴のサイズの目安を確認します。"
       },
       "ko": {
         "guides": [
@@ -5446,9 +5450,11 @@
         "meta_description": "Foot Size Check는 아이의 발 길이와 너비를 재는 iPhone 앱입니다. 이 사이트에서 측정 방법을 확인하고 앱에서 양발의 기록을 따로 저장하세요.",
         "overview": [
           "이 사이트에서는 측정 방법을 안내합니다. 실제 측정은 iPhone에서 Foot Size Check 앱을 열고 진행하세요.",
-          "평평한 바닥에 A4 용지를 놓고 아이가 그 위에 서면 펜을 세워 발 윤곽을 그리세요. 발을 뗀 뒤 종이의 네 모서리가 모두 보이게 찍으세요. 왼발과 오른발을 따로 저장하면 지난 기록과 비교할 수 있습니다.",
-          "발 윤곽을 정확히 그리고 평평한 종이를 바로 위에서 선명하게 찍었을 때 예상 오차는 약 ±3mm입니다. 실제 오차가 이 범위 안에 든다는 보장은 없습니다. 같은 그림에서 뒤꿈치 끝부터 가장 긴 발가락 끝까지 자로 재서 앱의 결과와 비교해 보세요."
-        ]
+          "평평한 바닥에 A4 용지를 놓고 아이가 그 위에 서면 펜을 세워 발 윤곽을 그리세요. 발을 뗀 뒤 종이의 네 모서리가 모두 보이게 찍으세요. 윤곽이 인식되면 측정점이 자동으로 표시됩니다. 점이 없거나 어긋나면 종이의 네 모서리와 발 윤곽에 맞춰 직접 조정하세요. 왼발과 오른발을 따로 저장하면 지난 기록과 비교할 수 있습니다.",
+          "발 윤곽을 정확히 그리고 평평한 종이를 바로 위에서 선명하게 찍었을 때 예상 오차는 약 ±3mm입니다. 실제 오차가 이 범위 안에 든다는 보장은 없습니다. 같은 그림에서 뒤꿈치 끝부터 가장 긴 발가락 끝까지 자로 재서 앱의 결과와 비교해 보세요.",
+          "발 길이와 너비를 재고 양발을 따로 저장하는 기능은 무료입니다. 이미 잰 발 길이는 ‘기록’ 하단의 ‘직접 입력해서 기록’에서 너비 없이도 저장할 수 있습니다."
+        ],
+        "short_description": "A4 용지에 펜으로 발 윤곽을 그리고 iPhone으로 찍어 발 길이와 너비를 재세요."
       },
       "zh-hant": {
         "guides": [
@@ -5460,14 +5466,26 @@
         "overview": [
           "把 A4 紙平放在地上，請孩子站在紙上，用筆沿著腳描一圈。移開腳後，從正上方拍下整張紙，四個角都要入鏡。",
           "只有在描線準確、紙張平整、從正上方拍得清楚時，預估誤差才約為 ±3 mm。實際誤差可能更大。可以用尺量同一張圖上從腳跟最後端到最長腳趾尖的距離，再和 App 的結果比對。",
-          "App 會自動標出腳跟、腳尖和最寬的位置。若標記偏離描線，可以手動微調。左右腳的測量結果和實際大小的腳型可以分開儲存，方便和上次比較。"
+          "辨識出輪廓時，App 會自動標出測量點，也能儲存實際大小的腳型。若沒有標記或位置偏了，請手動對準紙張四角、腳跟、最長的腳趾尖和腳掌最寬處的兩側。",
+          "測量腳長、腳寬和分別儲存左右腳的記錄都是免費的。已經量過腳長的話，可在「記錄」下方點「手動記錄」，腳寬可以留空。"
+        ],
+        "tagline": "用筆在 A4 紙上描出腳的輪廓，移開腳後用 iPhone 拍下整張紙，就能估算腳長、腳寬和鞋號。",
+        "short_description": "用筆在 A4 紙上描出腳的輪廓，移開腳後用 iPhone 拍下整張紙，就能估算腳長、腳寬和鞋號。"
+      },
+      "zh-hans": {
+        "short_description": "用笔在 A4 纸上描出脚的轮廓，移开脚后用 iPhone 拍下整张纸，就能估算脚长、脚宽和鞋码。",
+        "tagline": "用笔在 A4 纸上描出脚的轮廓，移开脚后用 iPhone 拍下整张纸，就能估算脚长、脚宽和鞋码。",
+        "overview": [
+          "把 A4 或 Letter 纸平放在硬地面上，站在纸上，让要测的脚承重。把笔竖直，沿着脚描一圈。移开脚，从正上方拍下纸的四个角。",
+          "识别出轮廓时，App 会自动标出测量点，还能保存实际大小的脚型。如果没有标记或位置有偏差，请手动对准纸张四角、脚跟、最长的脚趾尖和脚掌最宽处的两侧。",
+          "测量脚长、脚宽和分别保存左右脚的记录都是免费的。如果已经量过脚长，可在“记录”下方点“手动记录”，脚宽可以留空。"
         ]
       }
     },
     "why": [
-      "Save each foot separately and compare the outlines with the last pair you traced. The growth graph shows how each foot’s measurements have changed over time.",
-      "For UK shoe sizes, choose UK in Settings or open a saved measurement to see the conversion. Check the length against the brand’s own size chart. The outline shows width across the foot, but it cannot tell you the girth or the height of the instep.",
-      "Measuring and recording are free, with no account or banner ads. Photo analysis happens on your device; syncing records to your own iCloud is optional. Shoe sizes are estimates, so check the fit by trying shoes on before buying."
+      "Measuring length and width and saving both feet are free. Already have a foot length from a shop? Tap Add manually at the bottom of Records. You can leave width blank.",
+      "Save each foot separately to track growth. When the app detects the outline, you can save the shape at actual size. Width grades require a recorded width and a length covered by the relevant chart. The outline shows width across the foot. It cannot show girth or instep height.",
+      "UK, US and EU estimates appear when the app knows which size chart to use and the whole estimate fits within its range. Check the measured length against the brand’s own chart."
     ],
     "comparison": {
       "intro": "Compare the equipment, recording steps and type of measurement each method offers. Shoe-size estimates still need a fit check.",
@@ -5521,7 +5539,7 @@
       "For foot girth or instep measurements, use a tape measure or an in-store measuring service.",
       "For medical or specialist sports footwear measurements, consult a qualified clinician or specialist fitter.",
       "To decide by trying shoes on immediately, use an in-store fitting service.",
-      "If you do not want to trace on paper, use a shop’s measuring equipment instead."
+      "You can enter a known foot length by hand. To save an outline, trace the foot on paper."
     ],
     "page_heading": "Measure your child’s feet at home with Foot Size Check",
     "tagline": "Have your child stand on A4 or Letter paper and trace around one foot. Once they step off, photograph the whole sheet from above to estimate foot length, width and shoe size.",

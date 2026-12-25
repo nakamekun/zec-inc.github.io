@@ -137,6 +137,18 @@ class AppPageTests(unittest.TestCase):
                     self.assertTrue(ctx.warnings)
                     self.assertIn(key, ' '.join(ctx.warnings))
 
+    def test_light_card_uses_only_its_own_local_summary(self):
+        listing = '사진을 공유하기 전에 내용을 확인하세요.'
+        app = dict(self.apps[0], l10n={'ko': {'trackName': '사진', 'description': listing}})
+        override = self.overrides['6780724192']
+        override['short_description'] = 'English summary'
+        self.assertEqual(gen.render_app_mini_card(app, self.overrides, 'ko').count(listing), 2)
+        summary = '사진을 올리기 전에 확인하세요.'
+        override['locales']['ko'] = {'short_description': summary}
+        card = gen.render_app_mini_card(app, self.overrides, 'ko')
+        self.assertEqual(card.count(summary), 2)
+        self.assertNotIn(listing, card)
+
     def test_locales_require_content_and_light_locales_still_work(self):
         self.assertEqual(gen.app_locales(self.apps[1], self.overrides), ['en'])
         self.assertEqual(gen.app_locales(self.apps[2], self.overrides), ['en'])

@@ -14,11 +14,11 @@
     "bundleId": "com.zec.footsizecheck",
     "name": "足はかる",
     "q": "じっとしない子の足、サイズをかんたんに残したい。",
-    "d": "紙をなぞって撮るだけで、足の長さを測って記録。",
+    "d": "足をなぞった紙を撮って計測。お店で測った長さだけでも記録できます。",
     "en": {
       "name": "Foot Size Check",
       "q": "Little feet never stay still. You just want their size on record.",
-      "d": "Trace on paper, snap a photo, and the length is measured and saved."
+      "d": "Photograph a tracing to measure each foot, or enter a length from a shop."
     }
   },
   {
