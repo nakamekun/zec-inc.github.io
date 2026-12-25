@@ -47,10 +47,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Can I transcribe just part of a recording or video?",
+          "name": "Can I transcribe just the last question in an hour-long lecture for free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Select a range on the waveform and listen to it first. You don’t need to cut the video."
+            "text": "Yes, if the section is 10 minutes or less. Drag the selection to the question on the waveform and preview it. A completed transcript uses one of your three free transcriptions for the day."
           }
         },
         {
@@ -58,31 +58,31 @@
           "name": "Can I transcribe offline without an account?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Download the speech model for your language once. Then you can work offline. Audio and text stay on your iPhone during transcription."
+            "text": "Yes, if the data for the spoken language and the recording or video are on your device. Download any files stored only in iCloud before going offline."
           }
         },
         {
           "@type": "Question",
-          "name": "How many minutes can I transcribe for free?",
+          "name": "When does a transcription count toward my daily limit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Up to 10 minutes at a time, three times a day. On-device translation is also free. Pro removes both transcription limits."
+            "text": "A finished transcript counts even if saving it fails. You don’t lose a turn if you stop early, no speech is found or transcription fails. Retrying the save or reading a saved transcript is free. A successful repeat transcription counts again. The limit resets to three when the date changes on your device."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I make an SRT subtitle file for a video?",
+          "name": "Why can’t I export an SRT file even with Pro?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Pro exports SRT files for video editors. For free, you can copy or share text with timestamps if you haven’t edited it."
+            "text": "You need timestamps that match the text. If you edited a transcript that had timestamps, try restoring the exact original wording. Then choose Share → Subtitle file (.srt)."
           }
         },
         {
           "@type": "Question",
-          "name": "How do I transcribe an audio file someone sent me?",
+          "name": "What if Voice Memos doesn’t show a transcript?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Open it in Files or send it to VoiceCopy from the other app’s share menu. Choose the language spoken in the file."
+            "text": "Tap Share on the recording and choose VoiceCopy or Transcribe with VoiceCopy. Wait for “Saved”, then open VoiceCopy. Choose the spoken language and range, then tap Transcribe section."
           }
         },
         {
@@ -95,18 +95,18 @@
         },
         {
           "@type": "Question",
-          "name": "How do I resume a transcription that stopped?",
+          "name": "Can I pick up where transcription stopped?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For Japanese, English and other European languages, reopen the app and tap Continue. Only these languages support resuming and showing text as it is recognized."
+            "text": "Yes, if Continue appears after an interruption. This works for Japanese, English and several other languages. If you tapped Stop, you can’t resume. Copy any text already shown before leaving the screen."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I turn a voice message from a chat app into text?",
+          "name": "What if VoiceCopy isn’t in the share menu for a voice message?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, if the chat app can share the message as an audio file. Send it to VoiceCopy from the share menu, choose the spoken language, and read it instead of listening. Nothing is uploaded. If VoiceCopy does not appear in the share menu, that message cannot be sent this way."
+            "text": "Look for Transcribe with VoiceCopy too. Share one audio file at a time, wait for “Saved” and open VoiceCopy. If sharing fails, save the audio to Files. In VoiceCopy, tap Choose Video or Audio → From Files. This works only if you can share or save the audio file."
           }
         },
         {
@@ -114,7 +114,7 @@
           "name": "Can I transcribe an MP4 or MOV video on my iPhone without uploading it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Choose the video from Photos or Files. VoiceCopy turns the speech into text on your iPhone, with no account. After you download the speech model for your language once, it works offline. Free: up to 10 minutes at a time, three times a day."
+            "text": "Yes. Choose the video from Photos or Files. VoiceCopy transcribes it on your iPhone without an account."
           }
         }
       ]
@@ -212,7 +212,7 @@
     <section class="block prose" aria-labelledby="why-heading">
       <h2 id="why-heading">Why This App</h2>
           <p>Pick just the last question in an hour-long lecture without trimming the video. Select the part you want on the waveform and listen to it before you transcribe. You get up to 10 minutes at a time, three times a day for free.</p>
-          <p>If your chat app lets you share a voice message as an audio file, send it to VoiceCopy. Search the transcript for a word and tap a timestamp to hear that part again.</p>
+          <p>Need to check who said what in a meeting? Open a saved transcript that has timestamps and keep the original recording available. Before editing the text, tap Separate speakers (β). Listen back, correct any speaker labels and copy the text with names.</p>
           <p>VoiceCopy requires iOS 26 or later on iPhone. Some languages depend on your device and iOS settings. The app transcribes existing files. It does not record audio, summarise conversations or write meeting notes.</p>
     </section>
 
@@ -221,12 +221,13 @@
       <ul class="feature-grid">
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Select and preview a section of a video or audio file before transcribing.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Choose from 23 languages. Some depend on your iPhone model and iOS settings.</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>In Japanese</strong>, English and other European languages only, you can read the text as it appears and resume an interrupted transcription.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>For Japanese</strong>, English and several other languages, text appears as you go. If interrupted, you can resume when Continue appears.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>If iOS starts background processing</strong>, transcription continues when you leave the app. Progress appears on the Lock Screen.</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Search for a word and tap a timestamp to replay that moment.</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Edit names before copying. Only unedited text can be copied or shared with timestamps such as [01:23].</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Translate on your iPhone for free and copy the original and translation together.</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>With Pro</strong>, export SRT subtitles or select multiple files in Files. VoiceCopy transcribes each file in full, one at a time, using one language.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Search Saved Transcriptions for a word. Each unedited transcript with timestamps shows up to the first three matching times. If the original is available, tap a time to listen from just before the match.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>You can correct names before copying. If the transcript has timestamps, copy or share the text with timestamps before editing.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>For supported language pairs</strong>, translate on your iPhone for free and copy the original and translation together.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>With Pro</strong>, export SRT subtitles from a transcript with timestamps before editing it.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>With Pro</strong>, select multiple files in Files. VoiceCopy transcribes each file in full, one at a time, using one language.</span></li>
       </ul>
     </section>
 
@@ -234,10 +235,10 @@
     <section class="block">
       <h2>How to Use</h2>
       <ol class="steps">
-        <li><span>Choose a video from Photos, open audio or video in Files or share a file to VoiceCopy.</span></li>
+        <li><span>Choose a video from Photos or open an audio or video file in Files. If you share a file from another app, wait for “Saved” and open VoiceCopy.</span></li>
         <li><span>Select the language spoken in the file.</span></li>
-        <li><span>Select a range on the waveform, listen to it and start transcription.</span></li>
-        <li><span>Use Copy or Share above the text. To include timestamps, leave the text unedited.</span></li>
+        <li><span>Select a range on the waveform. Preview it if you like, then tap Transcribe section.</span></li>
+        <li><span>Tap Copy or Share. If the transcript has timestamps, choose Copy with timestamps or Share → Share with timestamps before editing.</span></li>
       </ol>
     </section>
 
@@ -258,52 +259,52 @@
     <div class="info-pair">
       <section class="info-card">
         <h2>Pricing</h2>
-        <p>Transcribe up to 10 minutes at a time, three times a day for free. Translation and copying or sharing unedited text with timestamps are free. Pro removes both transcription limits and adds SRT export and multiple file selection. Monthly and yearly subscriptions renew automatically.</p>
+        <p>Transcribe up to 10 minutes at a time, three times a day for free. Translation is free. If your transcript has timestamps, you can include them when copying or sharing the unedited text for free. With at least two saved transcripts, use Export to create one text file or separate files for free. Pro removes both limits, adds batch transcription and lets you export unedited transcripts with timestamps as SRT files. Monthly and yearly subscriptions renew automatically.</p>
         <p class="meta">Pricing and availability can vary by country and may change on the App Store.</p>
       </section>
       <section class="info-card">
         <h2>Privacy</h2>
-        <p>Speech is recognized on the device. Audio and text are not sent to our servers. No account, no ads, no tracking and no data collection. The speech model for your language is downloaded once (Wi-Fi recommended), and after that it works offline.</p>
+        <p>Transcription runs on your device. Audio and text are not sent to our servers. No account, ads, tracking or data collection. Before going offline, download the spoken language data and the recording or video to your device. Separate speakers (β) needs an extra download of about 100 MB the first time.</p>
       </section>
     </div>
 
     <section class="block faq">
       <h2>FAQ</h2>
         <details>
-          <summary>Can I transcribe just part of a recording or video?</summary>
-          <p>Yes. Select a range on the waveform and listen to it first. You don’t need to cut the video.</p>
+          <summary>Can I transcribe just the last question in an hour-long lecture for free?</summary>
+          <p>Yes, if the section is 10 minutes or less. Drag the selection to the question on the waveform and preview it. A completed transcript uses one of your three free transcriptions for the day.</p>
         </details>
         <details>
           <summary>Can I transcribe offline without an account?</summary>
-          <p>Yes. Download the speech model for your language once. Then you can work offline. Audio and text stay on your iPhone during transcription.</p>
+          <p>Yes, if the data for the spoken language and the recording or video are on your device. Download any files stored only in iCloud before going offline.</p>
         </details>
         <details>
-          <summary>How many minutes can I transcribe for free?</summary>
-          <p>Up to 10 minutes at a time, three times a day. On-device translation is also free. Pro removes both transcription limits.</p>
+          <summary>When does a transcription count toward my daily limit?</summary>
+          <p>A finished transcript counts even if saving it fails. You don’t lose a turn if you stop early, no speech is found or transcription fails. Retrying the save or reading a saved transcript is free. A successful repeat transcription counts again. The limit resets to three when the date changes on your device.</p>
         </details>
         <details>
-          <summary>Can I make an SRT subtitle file for a video?</summary>
-          <p>Yes. Pro exports SRT files for video editors. For free, you can copy or share text with timestamps if you haven’t edited it.</p>
+          <summary>Why can’t I export an SRT file even with Pro?</summary>
+          <p>You need timestamps that match the text. If you edited a transcript that had timestamps, try restoring the exact original wording. Then choose Share → Subtitle file (.srt).</p>
         </details>
         <details>
-          <summary>How do I transcribe an audio file someone sent me?</summary>
-          <p>Open it in Files or send it to VoiceCopy from the other app’s share menu. Choose the language spoken in the file.</p>
+          <summary>What if Voice Memos doesn’t show a transcript?</summary>
+          <p>Tap Share on the recording and choose VoiceCopy or Transcribe with VoiceCopy. Wait for “Saved”, then open VoiceCopy. Choose the spoken language and range, then tap Transcribe section.</p>
         </details>
         <details>
           <summary>Will it keep transcribing if I leave the app?</summary>
           <p>Only if iOS starts background processing. You can then check progress on the Lock Screen.</p>
         </details>
         <details>
-          <summary>How do I resume a transcription that stopped?</summary>
-          <p>For Japanese, English and other European languages, reopen the app and tap Continue. Only these languages support resuming and showing text as it is recognized.</p>
+          <summary>Can I pick up where transcription stopped?</summary>
+          <p>Yes, if Continue appears after an interruption. This works for Japanese, English and several other languages. If you tapped Stop, you can’t resume. Copy any text already shown before leaving the screen.</p>
         </details>
         <details>
-          <summary>Can I turn a voice message from a chat app into text?</summary>
-          <p>Yes, if the chat app can share the message as an audio file. Send it to VoiceCopy from the share menu, choose the spoken language, and read it instead of listening. Nothing is uploaded. If VoiceCopy does not appear in the share menu, that message cannot be sent this way.</p>
+          <summary>What if VoiceCopy isn’t in the share menu for a voice message?</summary>
+          <p>Look for Transcribe with VoiceCopy too. Share one audio file at a time, wait for “Saved” and open VoiceCopy. If sharing fails, save the audio to Files. In VoiceCopy, tap Choose Video or Audio → From Files. This works only if you can share or save the audio file.</p>
         </details>
         <details>
           <summary>Can I transcribe an MP4 or MOV video on my iPhone without uploading it?</summary>
-          <p>Yes. Choose the video from Photos or Files. VoiceCopy turns the speech into text on your iPhone, with no account. After you download the speech model for your language once, it works offline. Free: up to 10 minutes at a time, three times a day.</p>
+          <p>Yes. Choose the video from Photos or Files. VoiceCopy transcribes it on your iPhone without an account.</p>
         </details>
     </section>
     <section class="block app-guide" aria-labelledby="guide-heading">

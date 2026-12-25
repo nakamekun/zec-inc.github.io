@@ -7006,7 +7006,7 @@
     ],
     "why": [
       "Pick just the last question in an hour-long lecture without trimming the video. Select the part you want on the waveform and listen to it before you transcribe. You get up to 10 minutes at a time, three times a day for free.",
-      "If your chat app lets you share a voice message as an audio file, send it to VoiceCopy. Search the transcript for a word and tap a timestamp to hear that part again.",
+      "Need to check who said what in a meeting? Open a saved transcript that has timestamps and keep the original recording available. Before editing the text, tap Separate speakers (β). Listen back, correct any speaker labels and copy the text with names.",
       "VoiceCopy requires iOS 26 or later on iPhone. Some languages depend on your device and iOS settings. The app transcribes existing files. It does not record audio, summarise conversations or write meeting notes."
     ],
     "best_for": [
@@ -7019,7 +7019,7 @@
     ],
     "overview": [
       "Transcribe any 10 minutes of a long video on your iPhone for free, up to three times a day. Preview the section on the waveform without trimming the file.",
-      "Copy the text or translate it on your device. Only unedited transcripts can be copied or shared with timestamps. Pro adds SRT subtitle export and transcription of multiple files."
+      "Copy the text or translate it on your device. If the transcript has timestamps, you can copy or share them with the text before editing. Pro lets you export that same transcript as SRT subtitles and transcribe multiple files in a batch."
     ],
     "target_users": [
       "People who want to copy part of a lecture",
@@ -7028,57 +7028,58 @@
     "features": [
       "Select and preview a section of a video or audio file before transcribing.",
       "Choose from 23 languages. Some depend on your iPhone model and iOS settings.",
-      "In Japanese, English and other European languages only, you can read the text as it appears and resume an interrupted transcription.",
+      "For Japanese, English and several other languages, text appears as you go. If interrupted, you can resume when Continue appears.",
       "If iOS starts background processing, transcription continues when you leave the app. Progress appears on the Lock Screen.",
-      "Search for a word and tap a timestamp to replay that moment.",
-      "Edit names before copying. Only unedited text can be copied or shared with timestamps such as [01:23].",
-      "Translate on your iPhone for free and copy the original and translation together.",
-      "With Pro, export SRT subtitles or select multiple files in Files. VoiceCopy transcribes each file in full, one at a time, using one language."
+      "Search Saved Transcriptions for a word. Each unedited transcript with timestamps shows up to the first three matching times. If the original is available, tap a time to listen from just before the match.",
+      "You can correct names before copying. If the transcript has timestamps, copy or share the text with timestamps before editing.",
+      "For supported language pairs, translate on your iPhone for free and copy the original and translation together.",
+      "With Pro, export SRT subtitles from a transcript with timestamps before editing it.",
+      "With Pro, select multiple files in Files. VoiceCopy transcribes each file in full, one at a time, using one language."
     ],
     "how_to_use": [
-      "Choose a video from Photos, open audio or video in Files or share a file to VoiceCopy.",
+      "Choose a video from Photos or open an audio or video file in Files. If you share a file from another app, wait for “Saved” and open VoiceCopy.",
       "Select the language spoken in the file.",
-      "Select a range on the waveform, listen to it and start transcription.",
-      "Use Copy or Share above the text. To include timestamps, leave the text unedited."
+      "Select a range on the waveform. Preview it if you like, then tap Transcribe section.",
+      "Tap Copy or Share. If the transcript has timestamps, choose Copy with timestamps or Share → Share with timestamps before editing."
     ],
-    "pricing": "Transcribe up to 10 minutes at a time, three times a day for free. Translation and copying or sharing unedited text with timestamps are free. Pro removes both transcription limits and adds SRT export and multiple file selection. Monthly and yearly subscriptions renew automatically.",
-    "privacy": "Speech is recognized on the device. Audio and text are not sent to our servers. No account, no ads, no tracking and no data collection. The speech model for your language is downloaded once (Wi-Fi recommended), and after that it works offline.",
+    "pricing": "Transcribe up to 10 minutes at a time, three times a day for free. Translation is free. If your transcript has timestamps, you can include them when copying or sharing the unedited text for free. With at least two saved transcripts, use Export to create one text file or separate files for free. Pro removes both limits, adds batch transcription and lets you export unedited transcripts with timestamps as SRT files. Monthly and yearly subscriptions renew automatically.",
+    "privacy": "Transcription runs on your device. Audio and text are not sent to our servers. No account, ads, tracking or data collection. Before going offline, download the spoken language data and the recording or video to your device. Separate speakers (β) needs an extra download of about 100 MB the first time.",
     "faq": [
       {
-        "question": "Can I transcribe just part of a recording or video?",
-        "answer": "Yes. Select a range on the waveform and listen to it first. You don’t need to cut the video."
+        "question": "Can I transcribe just the last question in an hour-long lecture for free?",
+        "answer": "Yes, if the section is 10 minutes or less. Drag the selection to the question on the waveform and preview it. A completed transcript uses one of your three free transcriptions for the day."
       },
       {
         "question": "Can I transcribe offline without an account?",
-        "answer": "Yes. Download the speech model for your language once. Then you can work offline. Audio and text stay on your iPhone during transcription."
+        "answer": "Yes, if the data for the spoken language and the recording or video are on your device. Download any files stored only in iCloud before going offline."
       },
       {
-        "question": "How many minutes can I transcribe for free?",
-        "answer": "Up to 10 minutes at a time, three times a day. On-device translation is also free. Pro removes both transcription limits."
+        "question": "When does a transcription count toward my daily limit?",
+        "answer": "A finished transcript counts even if saving it fails. You don’t lose a turn if you stop early, no speech is found or transcription fails. Retrying the save or reading a saved transcript is free. A successful repeat transcription counts again. The limit resets to three when the date changes on your device."
       },
       {
-        "question": "Can I make an SRT subtitle file for a video?",
-        "answer": "Yes. Pro exports SRT files for video editors. For free, you can copy or share text with timestamps if you haven’t edited it."
+        "question": "Why can’t I export an SRT file even with Pro?",
+        "answer": "You need timestamps that match the text. If you edited a transcript that had timestamps, try restoring the exact original wording. Then choose Share → Subtitle file (.srt)."
       },
       {
-        "question": "How do I transcribe an audio file someone sent me?",
-        "answer": "Open it in Files or send it to VoiceCopy from the other app’s share menu. Choose the language spoken in the file."
+        "question": "What if Voice Memos doesn’t show a transcript?",
+        "answer": "Tap Share on the recording and choose VoiceCopy or Transcribe with VoiceCopy. Wait for “Saved”, then open VoiceCopy. Choose the spoken language and range, then tap Transcribe section."
       },
       {
         "question": "Will it keep transcribing if I leave the app?",
         "answer": "Only if iOS starts background processing. You can then check progress on the Lock Screen."
       },
       {
-        "question": "How do I resume a transcription that stopped?",
-        "answer": "For Japanese, English and other European languages, reopen the app and tap Continue. Only these languages support resuming and showing text as it is recognized."
+        "question": "Can I pick up where transcription stopped?",
+        "answer": "Yes, if Continue appears after an interruption. This works for Japanese, English and several other languages. If you tapped Stop, you can’t resume. Copy any text already shown before leaving the screen."
       },
       {
-        "question": "Can I turn a voice message from a chat app into text?",
-        "answer": "Yes, if the chat app can share the message as an audio file. Send it to VoiceCopy from the share menu, choose the spoken language, and read it instead of listening. Nothing is uploaded. If VoiceCopy does not appear in the share menu, that message cannot be sent this way."
+        "question": "What if VoiceCopy isn’t in the share menu for a voice message?",
+        "answer": "Look for Transcribe with VoiceCopy too. Share one audio file at a time, wait for “Saved” and open VoiceCopy. If sharing fails, save the audio to Files. In VoiceCopy, tap Choose Video or Audio → From Files. This works only if you can share or save the audio file."
       },
       {
         "question": "Can I transcribe an MP4 or MOV video on my iPhone without uploading it?",
-        "answer": "Yes. Choose the video from Photos or Files. VoiceCopy turns the speech into text on your iPhone, with no account. After you download the speech model for your language once, it works offline. Free: up to 10 minutes at a time, three times a day."
+        "answer": "Yes. Choose the video from Photos or Files. VoiceCopy transcribes it on your iPhone without an account."
       }
     ],
     "locales": {
@@ -7088,7 +7089,7 @@
         "meta_description": "こえこぴは録音や動画を端末内で文字起こしするアプリです。無料で1日3回、1回10分まで。ボイスメモの録音も、波形で選んだ部分だけ文字にできます。iOS 26以降に対応。",
         "why": [
           "1時間の講義の最後の質問だけなら、波形でその部分を選んで試聴します。元のファイルを切り直す必要はありません。1時間分を一度に文字起こしするにはProが必要です。",
-          "届いたボイスメッセージも、音声ファイルとして共有できれば文字起こしできます。文字にした部分を言葉で検索し、時刻を押すと、その場面から再生できます。",
+          "会議で誰が何を言ったか、あとで確かめられます。元の録音を開ける状態で、保存した時刻付きの記録を開きます。本文を直す前に「話す人で分ける（β）」を押すと、発言を聞き直して話者を直し、名前付きでコピーできます。",
           "iPhoneではiOS 26以降が必要です。一部の言語は機種やiOSの設定によって使えません。こえこぴ自体には録音や要約、議事録の作成機能はありません。"
         ],
         "best_for": [
@@ -7101,7 +7102,7 @@
         ],
         "overview": [
           "長い動画の好きな10分だけを、1日3回まで無料で文字起こしできます。動画を切り直さずに、波形で範囲を選んで試聴できます。",
-          "本文はコピーしたり、端末内で翻訳したりできます。時刻つきでコピー・共有できるのは直していない本文だけです。Proでは字幕ファイル（SRT）の書き出しや複数ファイルの文字起こしもできます。"
+          "本文はコピーしたり、端末内で翻訳したりできます。時刻が付いた本文は、編集前なら時刻付きでコピー・共有できます。Proなら同じ本文から字幕ファイル（SRT）を書き出せます。複数の録音をまとめて文字にする機能もProで使えます。"
         ],
         "target_users": [
           "講義の一部を文字にしてコピーしたい方",
@@ -7110,58 +7111,58 @@
         "features": [
           "動画や音声の波形で範囲を選び、試聴してから文字にできます。",
           "23言語に対応しています。機種やiOSの設定によって使えない言語があります。",
-          "日本語と、英語などヨーロッパの言語に限り、読み取った分から順に表示します。途中で止まっても、これらの言語なら続きから再開できます。",
+          "日本語や英語などでは、文字が順に表示されます。中断後に「続ける」が出たら再開できます。",
           "iPhoneがバックグラウンドでの処理を始めると、アプリを離れても文字起こしが続きます。進み具合はロック画面に出ます。",
-          "言葉で検索して時刻を押すと、その場面から再生できます。",
-          "名前などを直してからコピーできます。[01:23]のような時刻を付けてコピー・共有できるのは、直していない本文だけです。",
-          "端末内で無料で翻訳し、原文と訳をまとめてコピーできます。",
-          "Proでは動画編集用の字幕ファイル（SRT）を書き出せます。",
+          "「これまでの文字起こし」で言葉を探すと、時刻付きの未編集の記録ごとに、最初の3か所まで時刻が出ます。元の録音や動画を開ければ、時刻を押して少し前から聞き直せます。",
+          "名前などを直してからコピーできます。時刻が付いた本文は、編集前なら時刻付きでコピー・共有できます。",
+          "対応する言語の組み合わせなら、端末内で無料で翻訳し、原文と訳をまとめてコピーできます。",
+          "Proでは、時刻付きの本文を編集する前に字幕ファイル（SRT）を書き出せます。",
           "Proでは「ファイルから」で複数のファイルを選べます。言語を1つ指定すると、各ファイルを順番に最後まで文字にします。"
         ],
         "how_to_use": [
-          "「写真」から動画を選ぶか、「ファイル」から音声や動画を選びます。ほかのアプリの共有メニューからも送れます。",
+          "「写真」から動画を選ぶか、「ファイル」から音声や動画を選びます。ほかのアプリから共有したときは、「保存しました」と出たらこえこぴを開きます。",
           "ファイルの中で話している言語を選びます。",
-          "波形で必要な範囲を選び、試聴してから文字起こしを始めます。",
-          "本文の上にあるコピーか共有を押します。時刻を付けたいときは、本文を直さずに使います。"
+          "波形で範囲を選びます。必要なら試聴し、「この区間を文字にする」を押します。",
+          "「コピー」か「共有」を押します。時刻が付いた本文なら、編集前に「時刻付きでコピー」か「共有」→「時刻つきで共有」を選べます。"
         ],
-        "pricing": "無料で1日3回、1回10分まで文字起こしできます。端末内の翻訳と、直していない本文の時刻つきコピー・共有も無料です。Proでは回数と長さの制限がなくなります。字幕ファイル（SRT）の書き出しと複数ファイルの文字起こしも使えます。月額・年額ともに自動更新です。",
-        "privacy": "音声認識は端末の中で行い、音声も文字も外部のサーバーには送りません。アカウント登録・広告・トラッキング・データ収集はありません。選んだ言語の音声モデルを初回に1度だけダウンロードし（Wi-Fi 推奨）、その後はオフラインでも使えます。",
+        "pricing": "無料は1日3回、1回10分までです。翻訳も無料です。時刻付きの本文は、編集前なら無料で時刻を残してコピー・共有できます。保存した記録が2件以上あれば、「書き出す」から無料でテキストファイルに保存できます。1つにまとめるか、別々にするかを選べます。Proでは回数と長さの制限がなくなり、複数の録音をまとめて文字にできます。時刻付きの本文を編集前に字幕（SRT）として書き出すにはProが必要です。月額・年額ともに自動更新です。",
+        "privacy": "文字起こしは端末内で行い、音声も文字も外部のサーバーには送りません。登録・広告・トラッキング・データ収集はありません。圏外で使う前に、話している言語のデータと録音や動画を端末にダウンロードしてください。「話す人で分ける（β）」は初回に別途約100 MBのダウンロードが必要です。",
         "faq": [
           {
-            "question": "長い動画の一部だけ文字起こしできますか？",
-            "answer": "はい。波形で必要なところを選び、試聴してから文字にできます。動画を切り直す必要はありません。"
+            "question": "1時間の講義で、最後の質問だけなら無料ですか？",
+            "answer": "はい、10分以内なら無料です。波形の枠を最後の質問まで動かし、範囲を試聴します。文字起こしが完了すると、1日3回のうち1回を使います。"
           },
           {
             "question": "登録なしでオフラインでも使えますか？",
-            "answer": "はい。最初に使う言語の音声モデルをダウンロードすれば、あとはオフラインで使えます。文字起こしのために音声や文字を外部に送りません。"
+            "answer": "はい、使う言語のデータと録音や動画が端末にあれば、登録なしで文字起こしできます。iCloudにしかないファイルは、通信できるうちにダウンロードしてください。"
           },
           {
-            "question": "無料で何分まで文字起こしできますか？",
-            "answer": "1回10分まで、1日3回です。端末内の翻訳も無料です。Proでは回数と長さの制限がなくなります。"
+            "question": "無料の回数はいつ減りますか？",
+            "answer": "文字起こしが完了した時点で、履歴への保存に失敗しても1回です。途中で停止したとき、声がなかったとき、文字起こしに失敗したときは数えません。保存のやり直しや記録の閲覧は無料です。文字起こしをやり直して成功すると、もう1回使います。端末の日付が変わると3回に戻ります。"
           },
           {
-            "question": "動画用の字幕ファイルを作れますか？",
-            "answer": "はい。ProではSRT形式で書き出せます。直していない本文なら、無料でも時刻を付けてコピー・共有できます。"
+            "question": "Proなのに字幕ファイルが出ないのはなぜですか？",
+            "answer": "時刻が取れなかったり、本文を直したりすると、字幕の項目は出ません。時刻があった場合は、本文を元どおりに戻してから「共有」→「字幕ファイル（.srt）」を選んでください。"
           },
           {
-            "question": "届いた音声ファイルを文字にするには？",
-            "answer": "「ファイル」から選ぶか、ほかのアプリの共有メニューからこえこぴに送ります。音声で使われている言語を選んでください。"
+            "question": "ボイスメモに文字起こしが出ないときは？",
+            "answer": "録音の「共有」で「こえこぴ」か「こえこぴで文字にする」を選びます。「保存しました」と出たらこえこぴを開きます。話している言語と範囲を選び、「この区間を文字にする」を押します。"
           },
           {
             "question": "別のアプリに移っても文字起こしは続きますか？",
             "answer": "iPhoneがバックグラウンドでの処理を始めた場合は、アプリを離れても続きます。ロック画面で進み具合を確認できます。"
           },
           {
-            "question": "途中で止まったらどうやって再開しますか？",
-            "answer": "日本語と、英語などヨーロッパの言語なら再開できます。アプリをもう一度開き「続ける」を押してください。"
+            "question": "途中で止まったら、続きからできますか？",
+            "answer": "日本語や英語などで、中断後に「続ける」が出たときは再開できます。自分で「停止」を押した場合は再開できません。画面を離れる前に、途中まで表示された文章をコピーしてください。"
           },
           {
-            "question": "LINE などで届いた音声メッセージを文字にできますか？",
-            "answer": "はい。音声をファイルとして共有できれば、共有メニューから「こえこぴ」に送って文字にできます。聞かずに読めます。音声は外に送りません。共有メニューに「こえこぴ」が出ない時は、この方法では送れません。"
+            "question": "LINEで届いた音声を共有するとき、こえこぴが見つからなければ？",
+            "answer": "「こえこぴで文字にする」も探してください。音声ファイルは1件ずつ共有し、「保存しました」と出たらこえこぴを開きます。共有できなければ、音声を「ファイル」に保存し、こえこぴの「動画・音声を選ぶ」→「ファイルから」で開きます。共有も保存もできない場合、この方法は使えません。"
           },
           {
-            "question": "MP4 や MOV の動画を、アップロードせずに文字起こしできますか？",
-            "answer": "はい。写真やファイルから動画を選ぶと、iPhone の中で文字にします。登録はいりません。使う言語の音声モデルを最初に1度ダウンロードすれば、オフラインで動きます。無料で1日3回、1回10分まで。"
+            "question": "MP4やMOVの動画をアップロードせずに文字起こしできますか？",
+            "answer": "はい。「写真」か「ファイル」から動画を選ぶと、iPhoneの中で音声を文字にします。登録は不要です。"
           }
         ],
         "guides": [
@@ -7184,9 +7185,9 @@
         "tagline": "녹음이나 동영상 속 말을 iPhone 기기 내에서 텍스트로 변환하고 바로 복사할 수 있습니다. 하루 3회, 한 번에 최대 10분까지 무료입니다.",
         "meta_description": "녹음이나 동영상 속 말을 iPhone 기기 내에서 텍스트로 변환하고 바로 복사할 수 있습니다. 하루 3회, 한 번에 최대 10분까지 무료입니다.",
         "overview": [
-          "음성 메모에서 녹음을 공유하거나 사진 앱에서 동영상을 선택하세요. 받은 음성 메시지도 오디오 파일로 공유할 수 있으면 VoiceCopy로 보낼 수 있습니다.",
+          "사진 앱에서 동영상을 선택하거나 음성 메모에서 녹음을 공유하세요. 음성 메시지를 오디오 파일로 공유할 수 있다면 한 번에 하나씩 보내세요. 공유 메뉴에서 VoiceCopy 또는 ‘VoiceCopy로 텍스트 변환’을 선택하고 ‘저장했습니다’가 표시되면 VoiceCopy를 여세요. 공유할 수 없다면 파일 앱에 저장한 뒤 ‘파일에서’를 선택하세요.",
           "파형에서 필요한 구간을 골라 미리 들어 보세요. 변환한 글은 바로 수정하고 복사할 수 있습니다. 10분이 넘는 녹음을 한 번에 변환하려면 Pro가 필요합니다.",
-          "iPhone에서는 iOS 26 이상이 필요합니다. 처음에 해당 언어의 음성 모델을 내려받으면 오프라인에서도 기기 안에서 처리합니다. 일부 언어는 기종과 iOS 설정에 따라 사용할 수 없습니다."
+          "iPhone에서는 iOS 26 이상이 필요합니다. 오프라인에서 사용하려면 미리 해당 언어 데이터와 녹음 또는 동영상을 기기에 내려받으세요. ‘화자 구분하기(β)’를 처음 사용할 때는 약 100 MB를 추가로 내려받아야 합니다. 일부 언어는 기종과 iOS 설정에 따라 사용할 수 없습니다."
         ]
       },
       "zh-hans": {
@@ -7195,9 +7196,9 @@
         "tagline": "在 iPhone 本机上把录音或视频中的语音转成文字，转好就能复制。每天免费 3 次，每次最多 10 分钟。",
         "meta_description": "在 iPhone 本机上把录音或视频中的语音转成文字，转好就能复制。每天免费 3 次，每次最多 10 分钟。",
         "overview": [
-          "从“语音备忘录”分享录音，或从“照片”选择视频。收到的语音消息只要能以音频文件的形式分享，就可以发给 VoiceCopy。",
+          "从“照片”选择视频，或从“语音备忘录”分享录音。语音消息如果能以音频文件分享，每次可发送一个文件。选择 VoiceCopy 或“用 VoiceCopy 转文字”，看到“已保存”后打开 VoiceCopy。如果无法分享，可以尝试把音频存到“文件”，再在 VoiceCopy 中选择“从文件选取”。",
           "在波形上选出需要的片段，先试听再转成文字。可以直接修改和复制结果。一次转写超过 10 分钟的录音需要 Pro。",
-          "iPhone 需运行 iOS 26 或更高版本。首次下载所选语言的语音模型后，可以在设备上离线转写。部分语言能否使用取决于机型和 iOS 设置。"
+          "iPhone 需运行 iOS 26 或更高版本。离线转写前，请将所需的语言数据和录音或视频下载到设备上。首次使用“区分说话人（β）”还需下载约 100 MB 的数据。部分语言能否使用取决于机型和 iOS 设置。"
         ]
       },
       "zh-hant": {
@@ -7206,9 +7207,9 @@
         "tagline": "在 iPhone 上就能將錄音或影片中的語音轉成文字，直接複製。全程在裝置內處理，每天免費 3 次，每次最多 10 分鐘。",
         "meta_description": "在 iPhone 上就能將錄音或影片中的語音轉成文字，直接複製。全程在裝置內處理，每天免費 3 次，每次最多 10 分鐘。",
         "overview": [
-          "從「語音備忘錄」分享錄音，或從「照片」選取影片。收到的語音訊息只要能以音訊檔分享，就可以傳給 VoiceCopy。",
+          "從「照片」選取影片，或從「語音備忘錄」分享錄音。語音訊息若能以音訊檔分享，每次可傳送一個檔案。選擇 VoiceCopy 或「用 VoiceCopy 轉文字」，看到「已儲存」後開啟 VoiceCopy。若無法分享，可試著將音訊存到「檔案」，再到 VoiceCopy 選擇「從檔案選取」。",
           "在波形上選取需要的片段，先試聽再轉成文字。轉好的文字可以直接修改和複製。一次轉錄超過 10 分鐘的錄音需要 Pro。",
-          "iPhone 需使用 iOS 26 或以上版本。首次下載所選語言的語音模型後，就能在裝置上離線轉錄。部分語言能否使用取決於機型和 iOS 設定。"
+          "iPhone 需使用 iOS 26 或以上版本。離線轉錄前，請先將所需的語言資料和錄音或影片下載到裝置。首次使用「區分說話者（β）」還需下載約 100 MB 的資料。部分語言能否使用取決於機型和 iOS 設定。"
         ]
       }
     },

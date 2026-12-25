@@ -47,10 +47,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "長い動画の一部だけ文字起こしできますか？",
+          "name": "1時間の講義で、最後の質問だけなら無料ですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。波形で必要なところを選び、試聴してから文字にできます。動画を切り直す必要はありません。"
+            "text": "はい、10分以内なら無料です。波形の枠を最後の質問まで動かし、範囲を試聴します。文字起こしが完了すると、1日3回のうち1回を使います。"
           }
         },
         {
@@ -58,31 +58,31 @@
           "name": "登録なしでオフラインでも使えますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。最初に使う言語の音声モデルをダウンロードすれば、あとはオフラインで使えます。文字起こしのために音声や文字を外部に送りません。"
+            "text": "はい、使う言語のデータと録音や動画が端末にあれば、登録なしで文字起こしできます。iCloudにしかないファイルは、通信できるうちにダウンロードしてください。"
           }
         },
         {
           "@type": "Question",
-          "name": "無料で何分まで文字起こしできますか？",
+          "name": "無料の回数はいつ減りますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "1回10分まで、1日3回です。端末内の翻訳も無料です。Proでは回数と長さの制限がなくなります。"
+            "text": "文字起こしが完了した時点で、履歴への保存に失敗しても1回です。途中で停止したとき、声がなかったとき、文字起こしに失敗したときは数えません。保存のやり直しや記録の閲覧は無料です。文字起こしをやり直して成功すると、もう1回使います。端末の日付が変わると3回に戻ります。"
           }
         },
         {
           "@type": "Question",
-          "name": "動画用の字幕ファイルを作れますか？",
+          "name": "Proなのに字幕ファイルが出ないのはなぜですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。ProではSRT形式で書き出せます。直していない本文なら、無料でも時刻を付けてコピー・共有できます。"
+            "text": "時刻が取れなかったり、本文を直したりすると、字幕の項目は出ません。時刻があった場合は、本文を元どおりに戻してから「共有」→「字幕ファイル（.srt）」を選んでください。"
           }
         },
         {
           "@type": "Question",
-          "name": "届いた音声ファイルを文字にするには？",
+          "name": "ボイスメモに文字起こしが出ないときは？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "「ファイル」から選ぶか、ほかのアプリの共有メニューからこえこぴに送ります。音声で使われている言語を選んでください。"
+            "text": "録音の「共有」で「こえこぴ」か「こえこぴで文字にする」を選びます。「保存しました」と出たらこえこぴを開きます。話している言語と範囲を選び、「この区間を文字にする」を押します。"
           }
         },
         {
@@ -95,26 +95,26 @@
         },
         {
           "@type": "Question",
-          "name": "途中で止まったらどうやって再開しますか？",
+          "name": "途中で止まったら、続きからできますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "日本語と、英語などヨーロッパの言語なら再開できます。アプリをもう一度開き「続ける」を押してください。"
+            "text": "日本語や英語などで、中断後に「続ける」が出たときは再開できます。自分で「停止」を押した場合は再開できません。画面を離れる前に、途中まで表示された文章をコピーしてください。"
           }
         },
         {
           "@type": "Question",
-          "name": "LINE などで届いた音声メッセージを文字にできますか？",
+          "name": "LINEで届いた音声を共有するとき、こえこぴが見つからなければ？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。音声をファイルとして共有できれば、共有メニューから「こえこぴ」に送って文字にできます。聞かずに読めます。音声は外に送りません。共有メニューに「こえこぴ」が出ない時は、この方法では送れません。"
+            "text": "「こえこぴで文字にする」も探してください。音声ファイルは1件ずつ共有し、「保存しました」と出たらこえこぴを開きます。共有できなければ、音声を「ファイル」に保存し、こえこぴの「動画・音声を選ぶ」→「ファイルから」で開きます。共有も保存もできない場合、この方法は使えません。"
           }
         },
         {
           "@type": "Question",
-          "name": "MP4 や MOV の動画を、アップロードせずに文字起こしできますか？",
+          "name": "MP4やMOVの動画をアップロードせずに文字起こしできますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。写真やファイルから動画を選ぶと、iPhone の中で文字にします。登録はいりません。使う言語の音声モデルを最初に1度ダウンロードすれば、オフラインで動きます。無料で1日3回、1回10分まで。"
+            "text": "はい。「写真」か「ファイル」から動画を選ぶと、iPhoneの中で音声を文字にします。登録は不要です。"
           }
         }
       ]
@@ -212,7 +212,7 @@
     <section class="block prose" aria-labelledby="why-heading">
       <h2 id="why-heading">なぜ要るか</h2>
           <p>1時間の講義の最後の質問だけなら、波形でその部分を選んで試聴します。元のファイルを切り直す必要はありません。1時間分を一度に文字起こしするにはProが必要です。</p>
-          <p>届いたボイスメッセージも、音声ファイルとして共有できれば文字起こしできます。文字にした部分を言葉で検索し、時刻を押すと、その場面から再生できます。</p>
+          <p>会議で誰が何を言ったか、あとで確かめられます。元の録音を開ける状態で、保存した時刻付きの記録を開きます。本文を直す前に「話す人で分ける（β）」を押すと、発言を聞き直して話者を直し、名前付きでコピーできます。</p>
           <p>iPhoneではiOS 26以降が必要です。一部の言語は機種やiOSの設定によって使えません。こえこぴ自体には録音や要約、議事録の作成機能はありません。</p>
     </section>
 
@@ -221,12 +221,12 @@
       <ul class="feature-grid">
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>動画や音声の波形で範囲を選び、試聴してから文字にできます。</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>23言語に対応しています</strong>。機種やiOSの設定によって使えない言語があります。</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>日本語と</strong>、英語などヨーロッパの言語に限り、読み取った分から順に表示します。途中で止まっても、これらの言語なら続きから再開できます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>日本語や英語などでは</strong>、文字が順に表示されます。中断後に「続ける」が出たら再開できます。</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>iPhoneがバックグラウンドでの処理を始めると</strong>、アプリを離れても文字起こしが続きます。進み具合はロック画面に出ます。</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>言葉で検索して時刻を押すと、その場面から再生できます。</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>名前などを直してからコピーできます</strong>。[01:23]のような時刻を付けてコピー・共有できるのは、直していない本文だけです。</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>端末内で無料で翻訳し</strong>、原文と訳をまとめてコピーできます。</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Proでは動画編集用の字幕ファイル（SRT）を書き出せます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>「これまでの文字起こし」で言葉を探すと</strong>、時刻付きの未編集の記録ごとに、最初の3か所まで時刻が出ます。元の録音や動画を開ければ、時刻を押して少し前から聞き直せます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>名前などを直してからコピーできます</strong>。時刻が付いた本文は、編集前なら時刻付きでコピー・共有できます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>対応する言語の組み合わせなら</strong>、端末内で無料で翻訳し、原文と訳をまとめてコピーできます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Proでは</strong>、時刻付きの本文を編集する前に字幕ファイル（SRT）を書き出せます。</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Proでは「ファイルから」で複数のファイルを選べます</strong>。言語を1つ指定すると、各ファイルを順番に最後まで文字にします。</span></li>
       </ul>
     </section>
@@ -235,10 +235,10 @@
     <section class="block">
       <h2>使い方</h2>
       <ol class="steps">
-        <li><span>「写真」から動画を選ぶか、「ファイル」から音声や動画を選びます。ほかのアプリの共有メニューからも送れます。</span></li>
+        <li><span>「写真」から動画を選ぶか、「ファイル」から音声や動画を選びます。ほかのアプリから共有したときは、「保存しました」と出たらこえこぴを開きます。</span></li>
         <li><span>ファイルの中で話している言語を選びます。</span></li>
-        <li><span>波形で必要な範囲を選び、試聴してから文字起こしを始めます。</span></li>
-        <li><span>本文の上にあるコピーか共有を押します。時刻を付けたいときは、本文を直さずに使います。</span></li>
+        <li><span>波形で範囲を選びます。必要なら試聴し、「この区間を文字にする」を押します。</span></li>
+        <li><span>「コピー」か「共有」を押します。時刻が付いた本文なら、編集前に「時刻付きでコピー」か「共有」→「時刻つきで共有」を選べます。</span></li>
       </ol>
     </section>
 
@@ -259,52 +259,52 @@
     <div class="info-pair">
       <section class="info-card">
         <h2>価格</h2>
-        <p>無料で1日3回、1回10分まで文字起こしできます。端末内の翻訳と、直していない本文の時刻つきコピー・共有も無料です。Proでは回数と長さの制限がなくなります。字幕ファイル（SRT）の書き出しと複数ファイルの文字起こしも使えます。月額・年額ともに自動更新です。</p>
+        <p>無料は1日3回、1回10分までです。翻訳も無料です。時刻付きの本文は、編集前なら無料で時刻を残してコピー・共有できます。保存した記録が2件以上あれば、「書き出す」から無料でテキストファイルに保存できます。1つにまとめるか、別々にするかを選べます。Proでは回数と長さの制限がなくなり、複数の録音をまとめて文字にできます。時刻付きの本文を編集前に字幕（SRT）として書き出すにはProが必要です。月額・年額ともに自動更新です。</p>
         <p class="meta">価格・提供状況は国や地域によって異なり、App Store上で変更される場合があります。</p>
       </section>
       <section class="info-card">
         <h2>プライバシー</h2>
-        <p>音声認識は端末の中で行い、音声も文字も外部のサーバーには送りません。アカウント登録・広告・トラッキング・データ収集はありません。選んだ言語の音声モデルを初回に1度だけダウンロードし（Wi-Fi 推奨）、その後はオフラインでも使えます。</p>
+        <p>文字起こしは端末内で行い、音声も文字も外部のサーバーには送りません。登録・広告・トラッキング・データ収集はありません。圏外で使う前に、話している言語のデータと録音や動画を端末にダウンロードしてください。「話す人で分ける（β）」は初回に別途約100 MBのダウンロードが必要です。</p>
       </section>
     </div>
 
     <section class="block faq">
       <h2>よくある質問</h2>
         <details>
-          <summary>長い動画の一部だけ文字起こしできますか？</summary>
-          <p>はい。波形で必要なところを選び、試聴してから文字にできます。動画を切り直す必要はありません。</p>
+          <summary>1時間の講義で、最後の質問だけなら無料ですか？</summary>
+          <p>はい、10分以内なら無料です。波形の枠を最後の質問まで動かし、範囲を試聴します。文字起こしが完了すると、1日3回のうち1回を使います。</p>
         </details>
         <details>
           <summary>登録なしでオフラインでも使えますか？</summary>
-          <p>はい。最初に使う言語の音声モデルをダウンロードすれば、あとはオフラインで使えます。文字起こしのために音声や文字を外部に送りません。</p>
+          <p>はい、使う言語のデータと録音や動画が端末にあれば、登録なしで文字起こしできます。iCloudにしかないファイルは、通信できるうちにダウンロードしてください。</p>
         </details>
         <details>
-          <summary>無料で何分まで文字起こしできますか？</summary>
-          <p>1回10分まで、1日3回です。端末内の翻訳も無料です。Proでは回数と長さの制限がなくなります。</p>
+          <summary>無料の回数はいつ減りますか？</summary>
+          <p>文字起こしが完了した時点で、履歴への保存に失敗しても1回です。途中で停止したとき、声がなかったとき、文字起こしに失敗したときは数えません。保存のやり直しや記録の閲覧は無料です。文字起こしをやり直して成功すると、もう1回使います。端末の日付が変わると3回に戻ります。</p>
         </details>
         <details>
-          <summary>動画用の字幕ファイルを作れますか？</summary>
-          <p>はい。ProではSRT形式で書き出せます。直していない本文なら、無料でも時刻を付けてコピー・共有できます。</p>
+          <summary>Proなのに字幕ファイルが出ないのはなぜですか？</summary>
+          <p>時刻が取れなかったり、本文を直したりすると、字幕の項目は出ません。時刻があった場合は、本文を元どおりに戻してから「共有」→「字幕ファイル（.srt）」を選んでください。</p>
         </details>
         <details>
-          <summary>届いた音声ファイルを文字にするには？</summary>
-          <p>「ファイル」から選ぶか、ほかのアプリの共有メニューからこえこぴに送ります。音声で使われている言語を選んでください。</p>
+          <summary>ボイスメモに文字起こしが出ないときは？</summary>
+          <p>録音の「共有」で「こえこぴ」か「こえこぴで文字にする」を選びます。「保存しました」と出たらこえこぴを開きます。話している言語と範囲を選び、「この区間を文字にする」を押します。</p>
         </details>
         <details>
           <summary>別のアプリに移っても文字起こしは続きますか？</summary>
           <p>iPhoneがバックグラウンドでの処理を始めた場合は、アプリを離れても続きます。ロック画面で進み具合を確認できます。</p>
         </details>
         <details>
-          <summary>途中で止まったらどうやって再開しますか？</summary>
-          <p>日本語と、英語などヨーロッパの言語なら再開できます。アプリをもう一度開き「続ける」を押してください。</p>
+          <summary>途中で止まったら、続きからできますか？</summary>
+          <p>日本語や英語などで、中断後に「続ける」が出たときは再開できます。自分で「停止」を押した場合は再開できません。画面を離れる前に、途中まで表示された文章をコピーしてください。</p>
         </details>
         <details>
-          <summary>LINE などで届いた音声メッセージを文字にできますか？</summary>
-          <p>はい。音声をファイルとして共有できれば、共有メニューから「こえこぴ」に送って文字にできます。聞かずに読めます。音声は外に送りません。共有メニューに「こえこぴ」が出ない時は、この方法では送れません。</p>
+          <summary>LINEで届いた音声を共有するとき、こえこぴが見つからなければ？</summary>
+          <p>「こえこぴで文字にする」も探してください。音声ファイルは1件ずつ共有し、「保存しました」と出たらこえこぴを開きます。共有できなければ、音声を「ファイル」に保存し、こえこぴの「動画・音声を選ぶ」→「ファイルから」で開きます。共有も保存もできない場合、この方法は使えません。</p>
         </details>
         <details>
-          <summary>MP4 や MOV の動画を、アップロードせずに文字起こしできますか？</summary>
-          <p>はい。写真やファイルから動画を選ぶと、iPhone の中で文字にします。登録はいりません。使う言語の音声モデルを最初に1度ダウンロードすれば、オフラインで動きます。無料で1日3回、1回10分まで。</p>
+          <summary>MP4やMOVの動画をアップロードせずに文字起こしできますか？</summary>
+          <p>はい。「写真」か「ファイル」から動画を選ぶと、iPhoneの中で音声を文字にします。登録は不要です。</p>
         </details>
     </section>
     <section class="block app-guide" aria-labelledby="guide-heading">
