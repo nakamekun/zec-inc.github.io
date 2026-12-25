@@ -33,6 +33,17 @@
     }
   },
   {
+    "bundleId": "com.zec.TranscribeCopy",
+    "name": "こえこぴ",
+    "q": "長い録音を、聞き返す時間がない。",
+    "d": "動画や音声を、iPhone の中だけで文字にしてコピー。",
+    "en": {
+      "name": "VoiceCopy",
+      "q": "No time to play back a long recording.",
+      "d": "Turn video or audio into text you can copy, all on your iPhone."
+    }
+  },
+  {
     "bundleId": "com.zec.FoodSnapQuest",
     "name": "ごはんスナップ",
     "q": "食べた写真、かんたんに記録しておきたい。",
@@ -74,17 +85,6 @@
       "name": "Slow Motion & Speed Up",
       "q": "You want this clip slower, or faster.",
       "d": "Turn any video into slow motion or speed it up, then save it."
-    }
-  },
-  {
-    "bundleId": "com.zec.todayready",
-    "name": "Today Ready",
-    "q": "今日、傘いる？何を着ればいい？",
-    "d": "天気から、傘と服装のめやすをひと目で。",
-    "en": {
-      "name": "Today Ready",
-      "q": "Do I need an umbrella? What should I wear?",
-      "d": "See at a glance whether to take an umbrella and what to wear."
     }
   }
 ]
