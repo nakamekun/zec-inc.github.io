@@ -1543,7 +1543,7 @@ def render_shell(
 {render_head(title, description, canonical, og_image, alternates)}{json_block}  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="{FONTS_CSS}">
-  <link rel="stylesheet" href="/assets/site.css?v=20261223a">
+  <link rel="stylesheet" href="/assets/site.css?v=20261226b">
   <script src="/assets/theme.js?v=20261223a"></script>
 </head>
 <body>
@@ -1655,7 +1655,7 @@ def render_screenshot_strip(urls: list[str], alt: str, locale: str) -> str:
         </div>
       </dialog>
     </section>
-    <script src="/assets/shots.js?v=20261223a" defer></script>
+    <script src="/assets/shots.js?v=20261226a" defer></script>
 """
 
 
@@ -2243,7 +2243,7 @@ def render_ja_redirect(app: dict[str, Any], overrides: dict[str, Any]) -> str:
 <head>
 {render_head(title, title, page_url(app, "ja"))}  <meta name="robots" content="noindex">
   <meta http-equiv="refresh" content="0; url={href}">
-  <link rel="stylesheet" href="/assets/site.css?v=20261223a">
+  <link rel="stylesheet" href="/assets/site.css?v=20261226b">
 </head>
 <body>
   <main><p><a href="{href}">{html.escape(title)}</a></p></main>

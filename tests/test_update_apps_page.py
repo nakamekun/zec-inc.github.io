@@ -4,6 +4,7 @@ from __future__ import annotations
 import hashlib
 import html
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -95,7 +96,9 @@ class AppPageTests(unittest.TestCase):
         for app in self.apps:
             for locale in gen.app_locales(app, overrides):
                 page = gen.render_detail_page(app, overrides, self.ctx, locale)
-                self.assertEqual(hashlib.sha256(page.encode()).hexdigest(), expected[app['slug'] + '/' + locale])
+                # The asset version changes with every CSS/JS edit; everything else stays pinned.
+                pinned = re.sub(r'\?v=\d{8}[a-z]', '?v=20261223a', page)
+                self.assertEqual(hashlib.sha256(pinned.encode()).hexdigest(), expected[app['slug'] + '/' + locale])
                 self.assertNotIn('id="why-heading"', page)
                 self.assertNotIn('class="comparison-table"', page)
                 self.assertNotIn('id="suitability-heading"', page)

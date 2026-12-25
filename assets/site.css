@@ -108,29 +108,33 @@ summary{cursor:pointer;font-weight:700}
 .shot-viewer[open]{
   display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:10px;
   width:100%;height:100%;height:100dvh;max-width:none;max-height:none;
-  margin:0;padding:60px 10px max(10px,env(safe-area-inset-bottom));border:0;
-  background:transparent;overflow:hidden;touch-action:pinch-zoom;
+  margin:0;padding:60px 0 max(10px,env(safe-area-inset-bottom));border:0;
+  background:transparent;overflow:hidden;touch-action:pan-x pinch-zoom;
 }
 .shot-viewer::backdrop{background:rgb(18 21 27 / 94%)}
-.shot-stage img{display:block;width:100%;height:100%;object-fit:contain}
-.shot-viewer button,.shot-controls{
-  display:flex;align-items:center;justify-content:center;
-  border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);
-}
-.shot-viewer button{width:44px;height:44px;padding:0;font:500 30px/1 var(--body);cursor:pointer}
+.shot-stage{position:relative;display:flex;align-items:center;gap:16px;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior:contain;scrollbar-width:none}
+.shot-stage::-webkit-scrollbar{display:none}
+.shot-slide{position:relative;flex:none;scroll-snap-align:center;scroll-snap-stop:always;border-radius:18px;overflow:hidden;cursor:pointer;transition:filter .2s}
+.shot-slide[aria-hidden="true"]{filter:brightness(.38)}
+.shot-slide img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}
+.shot-large{opacity:0}
+.shot-large.is-ready{opacity:1}
+.shot-viewer button,#shot-position{border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text)}
+.shot-viewer button{display:flex;align-items:center;justify-content:center;width:52px;height:52px;padding:0 0 4px;font:500 34px/1 var(--body);cursor:pointer}
 .shot-viewer button:hover{border-color:var(--accent)}
-.shot-viewer button[aria-disabled="true"]{color:var(--muted);background:var(--soft);cursor:default;opacity:.55}
-.shot-close{position:absolute;top:10px;right:10px}
-.shot-controls{justify-self:center;gap:14px;padding:3px;font:500 16px/1 var(--mono)}
-@media (orientation:landscape){
-  .shot-viewer[open]{padding:10px 64px;grid-template-rows:minmax(0,1fr)}
-  .shot-controls{display:contents}
-  .shot-prev,.shot-next,#shot-position{position:absolute}
-  .shot-prev,.shot-next{top:calc(50% - 22px)}
-  .shot-prev{left:10px}
-  .shot-next{right:10px}
-  #shot-position{right:6px;bottom:10px;min-width:52px;padding:7px 0;border-radius:999px;background:var(--surface);color:var(--text);text-align:center}
+.shot-viewer button[aria-disabled="true"]{visibility:hidden}
+.shot-viewer .shot-close{position:absolute;z-index:1;top:8px;right:10px;width:44px;height:44px;font-size:30px}
+.shot-controls{display:contents}
+/* 今の画像のすぐ外側。狭い画面では画像の端に重ねる。 */
+.shot-prev,.shot-next{position:absolute;z-index:1;top:calc(50% - 26px);box-shadow:0 4px 16px rgb(0 0 0 / 28%)}
+.shot-prev{left:max(6px,calc(50% - var(--shot-half,140px) - 64px))}
+.shot-next{right:max(6px,calc(50% - var(--shot-half,140px) - 64px))}
+#shot-position{justify-self:center;padding:7px 16px;font:500 15px/1 var(--mono)}
+@media (orientation:landscape) and (max-height:520px){
+  .shot-viewer[open]{padding:10px 0;grid-template-rows:minmax(0,1fr)}
+  #shot-position{position:absolute;right:10px;bottom:10px}
 }
+@media (prefers-reduced-motion:reduce){.shot-slide{transition:none}}
 
 .block{margin:0 0 44px}
 .block>h2,.info-card>h2,.cta>h2{font-size:22px;margin-bottom:16px;display:flex;align-items:center;gap:10px}
