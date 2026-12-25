@@ -93,7 +93,7 @@ h2{font-family:var(--display);font-weight:900;font-size:clamp(26px,3.6vw,36px);l
 .way .mark{width:40px;height:40px;border-radius:12px;background:var(--tap-soft);color:var(--tap);display:grid;place-items:center;margin-bottom:14px}
 .way svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-.other{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.other{display:grid;grid-template-columns:1fr;gap:16px}
 .other a{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;text-decoration:none;display:block}
 .other b{display:block;font-size:17px;margin-bottom:4px}
 .other span{color:var(--muted);font-size:14px}
@@ -146,6 +146,14 @@ nav{align-items:center}
 @media (min-width:900px){.work-actions a{font-size:13px}}
 @media (min-width:861px) and (max-width:980px){.work-actions{flex-wrap:wrap}}
 .sub{max-width:46em}
+.other a{display:flex;align-items:center;justify-content:space-between;gap:24px;transition:transform .2s,border-color .2s}
+.other a:hover{transform:translateY(-3px);border-color:var(--tap)}
+.other .txt{display:block}
+.other .txt b{color:var(--ink)}
+:root[data-theme="dark"] .other .pics{background:#fff;border-radius:14px;padding:6px 10px}
+.other .pics{display:flex;gap:10px;flex:none}
+.other .pics img{width:72px;height:72px;object-fit:contain}
+@media (max-width:640px){.other a{flex-direction:column;align-items:flex-start;gap:14px}.other .pics img{width:64px;height:64px}}
 h1,h2{word-break:auto-phrase}
 h2,.bubble{text-spacing-trim:trim-start}
 @media (max-width:560px){
@@ -227,8 +235,7 @@ h2,.bubble{text-spacing-trim:trim-start}
   <div class="eyebrow">ALSO</div>
   <h2>Beyond apps</h2>
   <div class="other">
-    <a href="/works/"><b>LINE stickers</b><span>Two sets of animated calico-cat stickers, on sale in the LINE STORE.</span></a>
-    <a href="https://github.com/nakamekun/app-store-monitor" target="_blank" rel="noopener"><b>app-store-monitor</b><span>A small open-source tool that sends a daily summary of App Store Connect numbers.</span></a>
+    <a href="/works/"><span class="txt"><b>LINE stickers</b><span>Two sets of animated calico-cat stickers, on sale in the LINE STORE.</span></span><span class="pics" aria-hidden="true"><img src="/works/img/mikeneko/01_still.png" alt="" width="72" height="72" loading="lazy"><img src="/works/img/mikeneko/02_still.png" alt="" width="72" height="72" loading="lazy"><img src="/works/img/mikeneko/03_still.png" alt="" width="72" height="72" loading="lazy"><img src="/works/img/mikeneko/04_still.png" alt="" width="72" height="72" loading="lazy"></span></a>
   </div>
 </section>
 
