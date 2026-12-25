@@ -86,7 +86,8 @@ h2{font-family:var(--display);font-weight:900;font-size:clamp(26px,3.6vw,36px);l
 .all{display:inline-flex;margin-top:24px;font-weight:700;color:var(--tap);text-decoration:none}
 .all+.all{margin-left:22px}
 
-.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.way{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
 .way h3{font-family:var(--display);font-size:20px;margin:0 0 8px}
 .way p{margin:0;color:var(--muted);font-size:15px}
 .way .mark{width:40px;height:40px;border-radius:12px;background:var(--tap-soft);color:var(--tap);display:grid;place-items:center;margin-bottom:14px}
@@ -135,6 +136,30 @@ body{font-weight:500;letter-spacing:.02em}
   .work q,footer,.work-actions a{font-size:14px}
   .way p,dl{font-size:16px}
   .eyebrow,.langs,.work .go,.counter,.tapcard .label{font-size:13px}
+}
+/* 2026-12-25: 見出しと中身の間・札のボタンを1段に・言葉の途中で折り返さない */
+nav{align-items:center}
+#other h2,#company h2{margin-bottom:20px}
+.lead,.sub,.work p,.work q,.way p,.other span,.answer span,.bubble,dd{word-break:auto-phrase;text-wrap:pretty}
+.work-actions{flex-wrap:nowrap;gap:6px}
+.work-actions a{padding:6px 11px;white-space:nowrap}
+@media (min-width:900px){.work-actions a{font-size:13px}}
+@media (min-width:861px) and (max-width:980px){.work-actions{flex-wrap:wrap}}
+.sub{max-width:46em}
+h1,h2{word-break:auto-phrase}
+h2,.bubble{text-spacing-trim:trim-start}
+@media (max-width:560px){
+  header{position:relative}
+  .theme-toggle{position:absolute;right:0;top:14px}
+  nav{gap:16px}
+  .works{grid-template-columns:1fr;gap:12px}
+  .work{display:grid;grid-template-columns:56px 1fr;column-gap:14px;row-gap:2px;padding:18px}
+  .work img{width:56px;height:56px;border-radius:13px;grid-row:1 / span 2;align-self:center}
+  .work b{align-self:start}
+  .work q{align-self:end}
+  .work p,.work-actions{grid-column:1 / -1;margin-top:8px}
+  .way{padding:20px}
+  section{margin-bottom:72px}
 }
 </style>
   <script src="/assets/theme.js?v=20261223a"></script>
@@ -190,10 +215,10 @@ body{font-weight:500;letter-spacing:.02em}
 <section id="ways">
   <div class="eyebrow">HOW WE MAKE</div>
   <h2>“Wouldn’t it be nice if…”, built small and fast.</h2>
-  <p class="sub">Not one big app that does everything, but many small tools that each do one thing right away.</p>
+  <p class="sub">Not one big app that does everything, but small tools that each do one thing right away, made in a way you won’t find elsewhere.</p>
   <div class="ways">
     <div class="way"><div class="mark"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg></div><h3>Runs on your device</h3><p>Your records stay on your iPhone by default. Syncing between devices is left to Apple’s own services such as iCloud.</p></div>
-    <div class="way"><div class="mark"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-16 0 8 8 0 0 1 16 0z"/><path d="M8.5 14s1.3 2 3.5 2 3.5-2 3.5-2M9 9.5h.01M15 9.5h.01"/></svg></div><h3>No guilt, no rush</h3><p>Missed a day? The app won’t scold you. Notifications come only when they’re needed, in a gentle tone.</p></div>
+    <div class="way"><div class="mark"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="M8.8 12l2.3 2.3 4.2-4.5"/></svg></div><h3>Made honestly</h3><p>No ads. When an app can’t do something, we say so. What’s free is clearly stated, too.</p></div>
     <div class="way"><div class="mark"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div><h3>Improved after launch</h3><p>We read reviews and watch how the apps are used, and ship updates almost every week. Small apps are quick to fix.</p></div>
   </div>
 </section>
