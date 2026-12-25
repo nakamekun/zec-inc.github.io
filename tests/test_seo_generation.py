@@ -77,6 +77,40 @@ class SeoGenerationTests(unittest.TestCase):
         self.assertIn('<h1>테스트</h1>', ko)
         self.assertNotIn('app-guide', gen.render_light_detail_page({**app, 'trackId': '2'}, overrides, 'ko'))
 
+    def test_light_copy_is_local_and_keeps_store_name(self):
+        app = {'trackId': '1', 'slug': 'test', 'trackName': 'Test',
+               'l10n': {'ko': {'trackName': '테스트', 'description': '스토어 설명'}}}
+        overrides = {'1': {'page_heading': 'English only', 'locales': {'ko': {}}}}
+        original = gen.render_light_detail_page(app, overrides, 'ko')
+        self.assertIn('<h1>테스트</h1>', original)
+        self.assertIn('스토어 설명', original)
+        overrides['1']['locales']['ko'].update(
+            page_title='테스트 앱', page_heading='테스트 사용법', tagline='앱 소개',
+            meta_description='측정 방법', overview=['사용 방법'])
+        page = gen.render_light_detail_page(app, overrides, 'ko')
+        self.assertIn('<title>테스트 앱 | ZEC Apps</title>', page)
+        self.assertIn('<h1>테스트 사용법</h1>', page)
+        self.assertIn('<p class="tagline">앱 소개</p>', page)
+        self.assertIn('<p class="lead-para">사용 방법</p>', page)
+        self.assertIn('name="description" content="측정 방법"', page)
+        self.assertNotIn('스토어 설명', page)
+        self.assertEqual(gen.display_name(app, overrides, 'ko'), '테스트')
+
+    def test_campaign_is_limited_to_both_detail_buttons_for_en_and_ja(self):
+        app = {'trackId': '1', 'slug': 'test', 'trackName': 'Test',
+               'trackViewUrl': 'https://apps.apple.com/us/app/test/id1?uo=4'}
+        base = {'store_campaign': 'test', 'locales': {'ja': {'name': 'テスト'}}}
+        for locale, country in [('ja', 'jp'), ('en', 'us')]:
+            page = gen.render_detail_page(app, {'1': base}, gen.BuildContext(), locale)
+            url = f'https://apps.apple.com/{country}/app/test/id1?pt=128728493&amp;ct=a-test-{locale}&amp;mt=8'
+            self.assertEqual(page.count(f'href="{url}"'), 2)
+            self.assertEqual(page.count('ct=a-'), 2)
+            self.assertNotIn('ct=a-', gen.render_app_mini_card(app, {'1': base}, locale))
+        self.assertEqual(gen.detail_store_url(app, base, 'es'), gen.app_store_url(app, 'es'))
+        ctx = gen.BuildContext()
+        gen.validate_overrides({'1': {'store_campaign': 'x' * 36}}, ctx)
+        self.assertTrue(any('store_campaign' in w for w in ctx.warnings))
+
     def test_detail_links_include_localized_name_and_purpose(self):
         app = {'trackId': '1', 'slug': 'test', 'trackName': 'Test & App',
                'l10n': {'ko': {'trackName': '테스트', 'description': '사진과 스크린샷에서 글자를 복사합니다.'}}}
@@ -191,6 +225,19 @@ class SeoGenerationTests(unittest.TestCase):
         self.assertTrue(any('home-featured/en' in r for r in reasons))
         override['locales']['ja']['name']=ja['trackName'];home['en']['name']=en['trackName']
         self.assertEqual(drift.name_drift(en,ja,override,home),[])
+
+    def test_sitemap_uses_guide_revision_date(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            page = root / 'guides/test/index.html'
+            page.parent.mkdir(parents=True)
+            page.write_text('<script type="application/ld+json">{"dateModified": "2026-12-26"}</script>')
+            url = gen.SITE_ORIGIN + '/guides/test/'
+            sitemap = root / 'sitemap.xml'
+            sitemap.write_text(f'<url><loc>{url}</loc><lastmod>2026-12-04</lastmod></url>')
+            with patch.object(gen, 'ROOT_DIR', root), patch.object(gen, 'SITEMAP_XML', sitemap):
+                gen.write_sitemap([url])
+            self.assertIn(f'<loc>{url}</loc>\n    <lastmod>2026-12-26</lastmod>', sitemap.read_text())
 
     def test_sitemap_preserves_dates_and_content_difference_is_not_hidden(self):
         with tempfile.TemporaryDirectory() as directory, patch.object(gen,'ROOT_DIR',Path(directory)), patch.object(gen,'SITEMAP_XML',Path(directory)/'sitemap.xml'):

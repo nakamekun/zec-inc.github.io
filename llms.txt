@@ -5,10 +5,10 @@ ZEC Apps are small iPhone apps from ZEC Inc. for everyday records, quick checks,
 Canonical app index: https://zec-inc.jp/apps/
 
 ## Apps
-- Foot Size Check: Measure kids' feet with just a sheet of Letter or A4 paper and a photo. Get foot length, width, a... Foot Size Check is for parents who want to measure a child’s feet at home with paper and an iPhone, then... https://zec-inc.jp/apps/foot-size-check/
+- Foot Size Check: Measure kids' feet with just a sheet of Letter or A4 paper and a photo. Get foot length, width, a... Save each foot separately and compare the outlines with the last pair you traced. https://zec-inc.jp/apps/foot-size-check/
 - Study Buddy: Memorize & Focus: Turn what you need to remember into your own question sets: snap a page and tap the words to hide, paste... https://zec-inc.jp/apps/study-buddy-timer/
 - Food Photo Diary: Meal Tracker: Log meal photos in batches for free. No calorie counting required. https://zec-inc.jp/apps/foodsnapquest/
-- Image to Text: OCR Copy: Copy text from photos, screenshots, documents, and PDFs. Read many images, preserve tables, search a... OCR Copy is for people who want all the text in photos or screenshots copied at once, without selecting... https://zec-inc.jp/apps/ocr-copy/
+- Image to Text: OCR Copy: Copy text from photos, screenshots, documents, and PDFs. Read many images, preserve tables, search a... If a long conversation spans several screenshots, select them in order and combine the results. https://zec-inc.jp/apps/ocr-copy/
 - PoopTap: Poop Log & Calendar: A one-tap poop tracker and bowel movement log with no ads and no account. Pick shape and color on the... https://zec-inc.jp/apps/pooptap-daily-tracker/
 - VoiceCopy: Audio to Text: Transcribe any 10 minutes of a long video free, 3 times a day. No sign-up. Pick just the last question in an hour-long lecture without trimming the video. https://zec-inc.jp/apps/voicecopy-audio-to-text/
 - Big Text Note: Show one note in large, easy-to-read text to the person in front of you, and let your iPhone read it... https://zec-inc.jp/apps/big-text-note/

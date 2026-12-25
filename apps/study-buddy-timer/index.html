@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Study Buddy: Memorize &amp; Focus - Photo Flashcards and Spaced Review | ZEC Apps</title>
-  <meta name="description" content="Bring your cards from Anki or Quizlet into Study Buddy. Hear questions and answers read aloud for free, hide words on photos and space out reviews.">
+  <meta name="description" content="Hide labels on a diagram and reveal them one at a time in Study Buddy. Practise with photos, listen to text questions and track study time.">
   <link rel="canonical" href="https://zec-inc.jp/apps/study-buddy-timer/">
   <link rel="alternate" hreflang="en" href="https://zec-inc.jp/apps/study-buddy-timer/">
   <link rel="alternate" hreflang="ja" href="https://zec-inc.jp/apps/study-buddy-timer/ja/">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ZEC Apps">
   <meta property="og:title" content="Study Buddy: Memorize &amp; Focus - Photo Flashcards and Spaced Review | ZEC Apps">
-  <meta property="og:description" content="Bring your cards from Anki or Quizlet into Study Buddy. Hear questions and answers read aloud for free, hide words on photos and space out reviews.">
+  <meta property="og:description" content="Hide labels on a diagram and reveal them one at a time in Study Buddy. Practise with photos, listen to text questions and track study time.">
   <meta property="og:url" content="https://zec-inc.jp/apps/study-buddy-timer/">
   <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/dd/da/a6ddda8b-fede-a419-155f-0042ca84bcfe/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg">
   <script type="application/ld+json">
@@ -26,7 +26,7 @@
     {
       "@type": "SoftwareApplication",
       "name": "Study Buddy: Memorize & Focus",
-      "description": "Bring your cards from Anki or Quizlet into Study Buddy. Hear questions and answers read aloud for free, hide words on photos and space out reviews.",
+      "description": "Hide labels on a diagram and reveal them one at a time in Study Buddy. Practise with photos, listen to text questions and track study time.",
       "operatingSystem": "iOS",
       "offers": {
         "@type": "Offer",
@@ -45,6 +45,14 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I hide several labels on one diagram and reveal them one at a time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Choose Hide words on a photo, tap the labels and save. One photo makes one question. Tap each coloured box to reveal its label, or tap Show all."
+          }
+        },
         {
           "@type": "Question",
           "name": "Will my questions play out loud if I open a set in class?",
@@ -75,14 +83,6 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Save an .apkg with media and “Support older Anki versions” turned on, then choose “Import a file” in Study Buddy (Premium). You can bring over one image per side, but audio and review dates stay behind."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I practice with a photo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Choose Hide words on a photo in your set, tap the words you want to cover and tap Save. During practice, tap the colored boxes to reveal the answers."
           }
         },
         {
@@ -170,9 +170,9 @@
       <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/dd/da/a6ddda8b-fede-a419-155f-0042ca84bcfe/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg" alt="Study Buddy: Memorize &amp; Focus app icon" width="96" height="96">
       <div>
         <h1>Study Buddy: Memorize &amp; Focus</h1>
-        <p class="tagline">Turn what you need to remember into your own question sets: snap a page and tap the words to hide, paste a list, or type. Swipe &quot;got it&quot; or &quot;not yet&quot; and the app picks the next review day. The one-tap study timer and a gentle buddy are still here.</p>
+        <p class="tagline">Take a photo of a diagram and tap the labels you want to hide. Keep the whole diagram in view as you reveal each answer, or tap Show all to check them together.</p>
         <div class="actions">
-          <a class="button primary" href="https://apps.apple.com/us/app/study-buddy-memorize-focus/id6764601072?uo=4">View on the App Store</a>
+          <a class="button primary" href="https://apps.apple.com/us/app/study-buddy-memorize-focus/id6764601072?pt=128728493&amp;ct=a-study-en&amp;mt=8">View on the App Store</a>
           <a class="button" href="/guides/study-buddy-question-sets/">Import cards and use Read aloud</a>
           <a class="button" href="/apps/">All ZEC Apps</a>
         </div>
@@ -217,7 +217,7 @@
     <section class="block prose">
       <h2>Overview</h2>
       <p class="lead-para">Already made flashcards for a test? Bring your questions over from Anki or Quizlet and skip the retyping. If your notes are on paper, snap a photo and cover the words you want to recall.</p>
-      <p>You might know a word on sight and still wonder if you’d recognize it in conversation. Tap the speaker during practice to hear the question. Say your answer, then flip the card to hear the other side.</p>
+      <p>To practise by ear, use text questions. Tap the speaker to hear a question, say your answer, then flip the card to hear the other side. Photo questions are silent.</p>
       <p>Study Buddy uses your answers to plan the next review for each card. On busy days, try “Just one question”. Your buddy grows as you log time on the study timer and won’t scold you for a day off.</p>
     </section>
 
@@ -275,6 +275,10 @@
     <section class="block faq">
       <h2>FAQ</h2>
         <details>
+          <summary>Can I hide several labels on one diagram and reveal them one at a time?</summary>
+          <p>Yes. Choose Hide words on a photo, tap the labels and save. One photo makes one question. Tap each coloured box to reveal its label, or tap Show all.</p>
+        </details>
+        <details>
           <summary>Will my questions play out loud if I open a set in class?</summary>
           <p>Read aloud is off each time you open practice. Tap the speaker at the top right to turn it on.</p>
         </details>
@@ -289,10 +293,6 @@
         <details>
           <summary>Do Anki images and review dates carry over?</summary>
           <p>Save an .apkg with media and “Support older Anki versions” turned on, then choose “Import a file” in Study Buddy (Premium). You can bring over one image per side, but audio and review dates stay behind.</p>
-        </details>
-        <details>
-          <summary>How do I practice with a photo?</summary>
-          <p>Choose Hide words on a photo in your set, tap the words you want to cover and tap Save. During practice, tap the colored boxes to reveal the answers.</p>
         </details>
         <details>
           <summary>Can I review less often?</summary>
@@ -327,7 +327,7 @@
 
     <section class="cta">
       <h2>App Store</h2>
-      <a class="button primary big" href="https://apps.apple.com/us/app/study-buddy-memorize-focus/id6764601072?uo=4">Open Study Buddy: Memorize &amp; Focus on the App Store</a>
+      <a class="button primary big" href="https://apps.apple.com/us/app/study-buddy-memorize-focus/id6764601072?pt=128728493&amp;ct=a-study-en&amp;mt=8">Open Study Buddy: Memorize &amp; Focus on the App Store</a>
       <p class="meta">Last updated: 2026-12-18</p>
     </section>
   </main>

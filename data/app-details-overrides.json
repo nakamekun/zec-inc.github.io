@@ -981,9 +981,9 @@
       "ja": {
         "name": "大きい文字メモ - 筆談ボード",
         "short_description": "ひとつのメモを大きな文字で目の前の相手に見せるアプリ。読み上げや音声入力にも対応し、筆談の補助や窓口でのやりとりに使えます。",
-        "meta_description": "筆談ボード。ひとつのメモを大きな文字で見せ、読み上げや音声入力にも対応。聞こえにくい方との会話や、声が出しにくいときに。広告なし・アカウント不要。",
+        "meta_description": "大きい文字メモは、iPhoneに書いた言葉を大きく見せて筆談できるアプリです。入力・表示・読み上げは無料。耳が遠い家族との会話や声が出ないときに使えます。",
         "overview": [
-          "大きい文字メモは、ひとつのメモを大きく読みやすい文字で表示して、目の前の相手に見せるためのアプリです。聞こえにくい方との筆談、声が出しにくいとき、駅や会場のような騒がしい場所、窓口や受付での短いやりとりに使えます。",
+          "上下の矢印をもう一度押すと「向かい合わせ」になります。「聞く」を押すと、質問は相手の側に残り、「お昼のあと」のような返事が自分の側に文字で出ます。話し終わったら停止ボタンを押します。",
           "書いて、見せて、必要なら端末に話してもらえます。読み上げはiPhoneやiPadに内蔵された音声でメモを読み上げ、音声入力は相手が話した言葉を端末内で文字にします。音声は保存されず、メモに残した文字だけが保存されます。",
           "表示モードではメモが伝言板のように大きく表示され、サイズや色を調整できます。向かいの相手のための上下反転や、iPhoneを横向きにして1行を長く見せることも可能です。定型文には4件の例文と自分の文を20件まで登録でき、1タップで表示できます。テーブルを挟むときは、向かい合わせの2面表示で両側から読めます。広告なし・アカウント不要。任意の Pro では、書いた文を端末内で翻訳できます。"
         ],
@@ -1064,9 +1064,13 @@
             "question": "普段のメモアプリの代わりになりますか？",
             "answer": "なりません。メモはひとつだけで、多数のメモやノートの管理ではなく、ひとつのメモを大きく見せることに絞ったアプリです。"
           }
-        ]
+        ],
+        "page_title": "無料で筆談できるデカ文字アプリ｜大きい文字メモ",
+        "page_heading": "大きい文字メモで、向かいの人と筆談",
+        "tagline": "耳が遠い家族に「何時に出かける？」と聞くなら、入力して「見せる」をタップ。上下の矢印で相手の方に文字を向けられます。声が出ないときは「メモを読み上げ」で伝えられます。"
       }
-    }
+    },
+    "store_campaign": "bigtext"
   },
   "6767538573": {
     "slug": "cleanurl-tap",
@@ -1948,14 +1952,14 @@
       }
     ],
     "short_description": "Turn what you need to remember into your own question sets: snap a page and tap the words to hide, paste a list, or type. Swipe \"got it\" or \"not yet\" and the app picks the next review day. The one-tap study timer and a gentle buddy are still here.",
-    "meta_description": "Bring your cards from Anki or Quizlet into Study Buddy. Hear questions and answers read aloud for free, hide words on photos and space out reviews.",
+    "meta_description": "Hide labels on a diagram and reveal them one at a time in Study Buddy. Practise with photos, listen to text questions and track study time.",
     "categories": [
       "productivity",
       "widgets"
     ],
     "overview": [
       "Already made flashcards for a test? Bring your questions over from Anki or Quizlet and skip the retyping. If your notes are on paper, snap a photo and cover the words you want to recall.",
-      "You might know a word on sight and still wonder if you’d recognize it in conversation. Tap the speaker during practice to hear the question. Say your answer, then flip the card to hear the other side.",
+      "To practise by ear, use text questions. Tap the speaker to hear a question, say your answer, then flip the card to hear the other side. Photo questions are silent.",
       "Study Buddy uses your answers to plan the next review for each card. On busy days, try “Just one question”. Your buddy grows as you log time on the study timer and won’t scold you for a day off."
     ],
     "target_users": [
@@ -1989,6 +1993,10 @@
     "privacy": "There are no ads. Your study records and question sets are saved on your iPhone and are not sent to the developer's servers, and the app works without an account. Text recognition and Read aloud run on your device. Photos you use to hide words stay on that device. If you turn on iCloud sync, your records are also saved in your own iCloud, which the developer cannot see. Code-based Study Pairs save display names, buddy details, study status, and the last 14 days of study totals and cheers in Apple's storage for the app, where the developer and anyone with the room ID can read them; leaving a pair deletes your shared data. Link-based pairs keep their private iCloud sharing. The name your buddy calls you stays on your device. For the authoritative summary of data practices, see the privacy label on the app's App Store page.",
     "faq": [
       {
+        "question": "Can I hide several labels on one diagram and reveal them one at a time?",
+        "answer": "Yes. Choose Hide words on a photo, tap the labels and save. One photo makes one question. Tap each coloured box to reveal its label, or tap Show all."
+      },
+      {
         "question": "Will my questions play out loud if I open a set in class?",
         "answer": "Read aloud is off each time you open practice. Tap the speaker at the top right to turn it on."
       },
@@ -2003,10 +2011,6 @@
       {
         "question": "Do Anki images and review dates carry over?",
         "answer": "Save an .apkg with media and “Support older Anki versions” turned on, then choose “Import a file” in Study Buddy (Premium). You can bring over one image per side, but audio and review dates stay behind."
-      },
-      {
-        "question": "How do I practice with a photo?",
-        "answer": "Choose Hide words on a photo in your set, tap the words you want to cover and tap Save. During practice, tap the colored boxes to reveal the answers."
       },
       {
         "question": "Can I review less often?",
@@ -2040,10 +2044,10 @@
         "name": "暗記・勉強タイマー Study Buddy",
         "page_title": "暗記・勉強タイマー Study Buddy - 写真の赤シートと問題の読み上げ",
         "short_description": "覚えたいことを、自分の問題集に。ページを撮って隠したい言葉をタップ、一覧を貼り付け、手で打つ。「覚えた」「まだ」をスワイプで選ぶと、次の復習日はアプリが決めます。ワンタップの勉強タイマーと、責めないバディはそのまま。",
-        "meta_description": "Study Buddy なら、Anki・Quizlet から単語帳を移して、問題と答えを耳でも確認できます。読み上げは無料。ノートの写真を赤シートのように隠して復習することもできます。",
+        "meta_description": "Study Buddyは、ノートの写真で言葉を隠して暗記できる勉強タイマーアプリです。文字で作った問題は読み上げにも対応。無料で問題集を2冊まで作れます。",
         "overview": [
           "テスト前に、作っておいた単語帳を打ち直す時間は惜しいもの。Study Buddy には、Anki や Quizlet から書き出した問題を移せます。授業のノートなら、写真の上で覚えたい言葉を隠して、そのまま問題にできます。",
-          "英単語を見れば意味が分かるのに、聞いても分かるか自信がない。そんなときは、練習中に右上のスピーカーを押してみてください。問題を聞いて、自分で答えを考えてからカードをめくると、答えも声で確かめられます。",
+          "文字の問題なら、練習中に右上のスピーカーを押すと問題を聞けます。自分で答えを考えてからカードをめくると、答えも声で確かめられます。写真の問題は読み上げません。",
           "次の復習日は、これまでの答え方に合わせて問題ごとに決まります。忙しい日は「1問だけ」から。勉強した時間に応じてバディが育ち、休んだ日があっても責めません。"
         ],
         "target_users": [
@@ -2077,6 +2081,10 @@
         "privacy": "広告は表示しません。勉強の記録と問題集はお使いの iPhone 内に保存し、開発者のサーバーには送りません。アカウント登録なしで利用できます。写真の文字の認識と問題の読み上げは端末内で行います。赤シートの写真はこの端末だけに保存します。iCloud 同期をオンにしたときは、あなた自身の iCloud にも保存され、開発者は見られません。コード方式のスタディペアは、表示名・バディの情報・勉強中の状態・直近14日分の勉強時間と応援を Apple のアプリ用領域に保存し、開発者や部屋の ID を知る利用者も読み取れます。ペアを抜けると自分の共有データは削除されます。リンク方式のペアは、これまでどおり自分の iCloud での共有です。バディの呼び名は端末内だけに保存されます。データの取り扱いの正式な内容は、App Store ページのプライバシーラベルをご確認ください。",
         "faq": [
           {
+            "question": "ノートの写真でどうやって練習しますか？",
+            "answer": "問題集の「写真で隠してつくる」から写真を用意し、覚えたい言葉をタップして「保存」を押します。練習では色の四角をタップして答えを確かめます。"
+          },
+          {
             "question": "授業中に練習を開いたら音が出ますか？",
             "answer": "「読み上げ」は練習を開くたびにオフです。右上のスピーカーを押したときだけオンになります。"
           },
@@ -2091,10 +2099,6 @@
           {
             "question": "Anki の画像や復習予定も移せますか？",
             "answer": "画像を含めて .apkg を保存するときに「古いバージョンの Anki をサポート」をオンにし、「ファイルから読み込む」（Premium）で開きます。画像は表と裏に各1枚まで取り込めますが、音声と復習予定は引き継ぎません。"
-          },
-          {
-            "question": "ノートの写真でどうやって練習しますか？",
-            "answer": "問題集の「写真で隠してつくる」から写真を用意し、覚えたい言葉をタップして「保存」を押します。練習では色の四角をタップして答えを確かめます。"
           },
           {
             "question": "復習の回数を減らせますか？",
@@ -2138,7 +2142,8 @@
               "text": "ウィジェット・コントロールセンター・アクションボタンから開始・停止。ポモドーロ、予定、環境音も使いたいときだけ。"
             }
           ]
-        }
+        },
+        "tagline": "ノートの写真で暗記したい言葉をタップすると、赤シートのように隠せます。答えはひとつずつめくれます。問題と答えを耳で聞いて練習するなら、文字で問題を作ります。"
       }
     },
     "showcase": {
@@ -2170,7 +2175,9 @@
           "text": "Start and stop from widgets, Control Center or the Action button, with Pomodoro, plans and ambient sound when you want them."
         }
       ]
-    }
+    },
+    "tagline": "Take a photo of a diagram and tap the labels you want to hide. Keep the whole diagram in view as you reveal each answer, or tap Show all to check them together.",
+    "store_campaign": "study"
   },
   "6765796575": {
     "slug": "sheep-to-sleep",
@@ -3604,7 +3611,7 @@
       }
     ],
     "short_description": "Copy text from photos, screenshots, documents, and PDFs. Read many images, preserve tables, search a private on-device library, and export searchable PDFs.",
-    "meta_description": "OCR Copy reads photos, screenshots, documents and PDFs on device, preserves tables for CSV, joins broken lines, and keeps a searchable private library.",
+    "meta_description": "Use OCR Copy to copy text from multiple images on your iPhone without selecting each line. Recognition runs on your device, with 5 free reads a day.",
     "categories": [
       "productivity",
       "tap-tools"
@@ -3612,7 +3619,7 @@
     "overview": [
       "OCR Copy turns photos, screenshots, paper documents, and PDFs into text you can use immediately. Read multiple images at once as one combined result or separate results, keep tables as rows and columns for CSV, join broken book or handout lines into paragraphs, or point the camera with Scan Live.",
       "The document camera captures and straightens pages into searchable PDFs. Text PDFs are extracted directly, while scanned PDFs are read page by page, up to 50 pages at a time. Uncertain lines are highlighted, and supported iPhones can suggest corrections with on-device AI for you to review.",
-      "Results stay in an on-device Library with titles, groups, full-text search, optional iPhone Search integration, Face ID lock, and whole-library export as text, searchable PDF, or ZIP. Free users receive 5 reads a day and up to 3 groups; Pro removes the read limit and group limit and allows up to 100 selected images. Sharing accepts up to 20 images."
+      "Results stay in an on-device Library with titles, groups, full-text search, optional iPhone Search integration, Face ID lock, and whole-library export as text, searchable PDF, or ZIP. Free users receive 5 reads a day and up to 3 groups; Pro removes the read limit and group limit and allows up to 300 selected images. Sharing accepts up to 20 images."
     ],
     "target_users": [
       "People who frequently retype text from receipts, packages, books, or paper documents",
@@ -3622,10 +3629,10 @@
       "Privacy-conscious users who don't want their photos or text sent to a server"
     ],
     "features": [
-      "Read multiple photos or screenshots as one combined result or one result per image; Pro selects up to 100, sharing up to 20, and free use up to the remaining daily reads",
+      "Select up to 300 images in the app with Pro or share up to 20 at a time. On the free plan, you can read only as many images as you have daily reads left.",
       "Document camera with automatic capture and skew correction, saved as a searchable PDF",
       "Read text PDFs directly and scanned PDFs page by page, up to 50 pages at a time",
-      "Preserve table rows and columns for CSV, and optionally join broken lines into paragraphs",
+      "Export detected tables as CSV on iOS 26 or later. You can also join broken lines into paragraphs.",
       "Highlight uncertain lines and, on supported iPhones, review corrections suggested by on-device AI",
       "Scan Live and direct reading from the share sheet and Shortcuts",
       "On-device Library with titles, groups, normalized full-text search, and optional iPhone Search",
@@ -3635,14 +3642,14 @@
       "App available in 25 languages"
     ],
     "how_to_use": [
-      "Open OCR Copy and choose photos or screenshots (up to 20 at a time), live scan, or camera capture. You can also tap Share in Photos or right after a screenshot and choose OCR Copy.",
+      "Open OCR Copy and choose photos or screenshots, live scan, or camera capture. You can also tap Share in Photos or right after a screenshot and choose OCR Copy.",
       "Let the app read the text on your device. The text is copied to your clipboard as soon as it is read.",
       "Paste it into notes, messages, or search with one tap.",
       "If needed, tap a line to fix or delete it before copying.",
       "Save the text to review and copy again later from the Home screen, or export a table as CSV.",
       "If text isn't reading well, change the OCR language or accuracy in Settings."
     ],
-    "pricing": "OCR Copy is free to download with 5 reads a day and up to 3 Library groups. Text PDFs, copying, the Library, and exports do not count as reads. OCR Copy Pro is an optional monthly or yearly auto-renewing subscription that removes the read limit in the app, share sheet, and Shortcuts, allows up to 100 selected images, and removes the group limit; eligible yearly subscribers may receive a one-week trial. People who used OCR Copy before version 1.5 keep unlimited reading. See the App Store for current terms.",
+    "pricing": "OCR Copy is free to download with 5 reads a day and up to 3 Library groups. Text PDFs, copying, the Library, and exports do not count as reads. OCR Copy Pro is an optional monthly or yearly auto-renewing subscription that removes the read limit in the app, share sheet, and Shortcuts, allows up to 300 selected images, and removes the group limit; eligible yearly subscribers may receive a one-week trial. People who used OCR Copy before version 1.5 keep unlimited reading. See the App Store for current terms.",
     "privacy": "OCR runs entirely on your iPhone with Apple Vision, works offline, and photos and text are never sent to a server. From version 1.8, images you are working on (including straightened document images) are kept temporarily on your device and deleted when they are no longer needed: when a read fails or is redone, when you close the result, or when you delete it from history; anything left over is removed the next time the app starts. Suggested fixes for misread text are made by Apple's on-device AI on supported iPhones, and neither photos nor text leave your device. Saved history keeps recognized text, line corrections, confidence values, and thumbnails locally in the app. There is no account, no ads, and no tracking. Sharing text is always user-initiated through the iOS share sheet. Subscription purchases are handled by the App Store and your Apple Account.",
     "faq": [
       {
@@ -3671,7 +3678,7 @@
       },
       {
         "question": "Is OCR Copy free, and how much is unlimited OCR?",
-        "answer": "Five reads a day are free and reset at midnight, with up to three Library groups. Text PDFs, copying, the Library and exports do not count. Pro removes the read and group limits and allows up to 100 selected images; eligible annual subscribers may receive a trial. Current terms appear in the App Store."
+        "answer": "Five reads a day are free and reset at midnight, with up to three Library groups. Text PDFs, copying, the Library and exports do not count. Pro removes the read and group limits and allows up to 300 selected images; eligible annual subscribers may receive a trial. Current terms appear in the App Store."
       }
     ],
     "locales": {
@@ -3691,10 +3698,10 @@
           }
         ],
         "name": "OCRコピー - 画像を文字起こし",
-        "short_description": "写真・スクショ・カメラの文字を読み取ってコピー。最大20枚まとめて文字起こしでき、認識はiPhone内で行います。",
-        "meta_description": "OCRコピーは、写真・スクリーンショット・カメラの文字をコピーできるテキストにするアプリ。最大20枚まで一括で文字起こし、端末内で処理、オフライン対応です。",
+        "short_description": "写真やスクショをiPhoneの中で文字起こし。複数の画像の文字をまとめてコピーできます。",
+        "meta_description": "OCRコピーでスクショや写真を文字起こし。画像の文字を指で選ばずにまとめてコピーできます。読み取りはiPhone内で行い、1日5回まで無料です。",
         "overview": [
-          "OCRコピーは、画像や目の前の文字をすばやくコピーするためのローカル完結型OCRアプリです。写真やスクリーンショットを最大20枚まとめて選ぶと、選んだ順に読み取って1つのテキストにまとめます。ライブスキャンやカメラ撮影のほか、写真アプリや撮ったスクショの「共有」から選んでも、読み取った文字はすぐクリップボードに入ります。レシート、本、荷物のラベル、スクリーンショット、看板など、日常の文字に使えます。",
+          "スクショや写真を選ぶだけで、画像の文字をコピーできます。複数枚を文字起こしするときは、1つの文章にまとめるか、1枚ずつ分けるかを選べます。",
           "重いドキュメント管理アプリやクラウドOCRサービスではなく、「読み取って、コピーして、終わり」という小さな仕事に絞りました。文字の読み取りはApple Visionで iPhone の中だけで行い、写真やテキストを外部サーバーへ送信しません。認識結果が完璧でないときは、コピーする前に行単位で修正・削除できます。信頼度や文字位置は、必要な人だけが見られる詳細情報として用意しています。表が写った画像は行と列のままCSVファイルに書き出せ（iOS 26以降）、ショートカットの「画像の文字を読む」アクションで画像の文字を受け取ることもできます。",
           "保存したテキストは端末内に残り、後から開いてもう一度コピーできます。「自動」は端末の言語を優先して読み取り、読み取り言語として日本語・英語・韓国語・中国語・ヨーロッパの言語・ロシア語・ウクライナ語・タイ語・ベトナム語も選べます。無料では1日5回まで読み取れ、OCRコピー Pro で1日の回数制限がなくなります。"
         ],
@@ -3706,10 +3713,10 @@
           "写真やテキストをサーバーに送りたくない、プライバシー重視の方"
         ],
         "features": [
-          "複数の写真・スクショを1つにまとめるか1枚ずつ分けて読み取り。Proは選択100枚まで、共有は20枚まで、無料はその日の残り回数まで",
+          "複数の写真・スクショを1つにまとめるか1枚ずつ分けて読み取り。アプリ内の選択はProで300枚まで、共有からは20枚まで。無料で読み取れるのはその日の残り回数までです。",
           "書類カメラで自動撮影・傾き補正し、検索できるPDFとして保存",
           "文字入りPDFはそのまま抽出し、スキャンPDFは1回50ページまでページごとに読み取り",
-          "表は行と列のままCSVにし、崩れた改行は段落につなげてコピー可能",
+          "iOS 26以降では、認識した表を行と列のままCSVに書き出せます。文章の途中の改行をつなげてコピーすることもできます。",
           "不安定な行を色で表示し、対応iPhoneでは端末内AIの直し案を確認して反映",
           "ライブスキャン、共有メニュー、ショートカットから直接読み取り",
           "タイトル・グループ・表記揺れに強い全文検索と、任意のiPhone検索に対応した端末内保管庫",
@@ -3719,14 +3726,14 @@
           "アプリの表示は25言語に対応"
         ],
         "how_to_use": [
-          "アプリを開き、写真・スクショ（一度に最大20枚）、ライブスキャン、カメラ撮影のいずれかを選びます。写真アプリや撮ったスクショの「共有」からOCRコピーを選ぶこともできます。",
+          "アプリを開き、写真・スクショ、ライブスキャン、カメラ撮影のいずれかを選びます。写真アプリや撮ったスクショの「共有」からOCRコピーを選ぶこともできます。",
           "端末内で文字認識が実行されるのを待ちます。読み取った文字はすぐクリップボードに入ります。",
           "メモやメッセージ、検索にそのまま貼り付けます。",
           "必要ならコピーする前に行をタップして修正・削除します。",
           "テキストを保存しておくと、ホーム画面から後で開いて再コピーできます。表はCSVとして書き出せます。",
           "うまく読み取れないときは、設定で読み取り言語や認識精度を変更します。"
         ],
-        "pricing": "無料で1日5回の読み取りと保管庫のグループ3件まで使えます。文字入りPDF・コピー・保管庫・書き出しは回数に数えません。任意のOCRコピー Proは月額・年額の自動更新サブスクリプションで、アプリ・共有・ショートカットの回数制限、選択画像100枚、グループ制限を解除します。対象者には年額の1週間無料体験があります。1.5より前から無制限の方はそのままです。最新条件はApp Storeでご確認ください。",
+        "pricing": "無料で1日5回の読み取りと保管庫のグループ3件まで使えます。文字入りPDF・コピー・保管庫・書き出しは回数に数えません。任意のOCRコピー Proは月額・年額の自動更新サブスクリプションで、読み取り回数とグループ数の制限がなくなり、アプリ内で一度に300枚まで選べます。対象者には年額の1週間無料体験があります。1.5より前から無制限の方はそのままです。最新条件はApp Storeでご確認ください。",
         "privacy": "文字の読み取りはApple Visionを使ってすべて iPhone の中で実行され、オフラインで使えます。写真やテキストを外部サーバーへ送信することはありません。1.8 からは、作業中の画像（まっすぐに整えた書類の画像を含む）を端末内に一時的に置き、読み取りの失敗や読み直しで不要になったとき、結果を閉じたとき、履歴を削除したときに消します。残ったものは次にアプリを開いたときに消します。読み間違いの直し案は、対応する iPhone で Apple の端末内 AI が作り、写真もテキストも端末の外へは出ません。保存した履歴には、認識テキスト、行の修正内容、信頼度、サムネイルだけがアプリ内に残ります。アカウント登録・広告・トラッキングもなく、テキストの共有はiOSの共有シートから自分で操作したときだけ行われます。購読のお支払いはApp StoreとApple アカウントで処理されます。",
         "faq": [
           {
@@ -3755,12 +3762,12 @@
           },
           {
             "question": "OCRコピーは無料で何回使えますか？Proの料金は？",
-            "answer": "読み取りは1日5回まで無料で0時に戻り、グループは3件までです。文字入りPDF・コピー・保管庫・書き出しは回数に含みません。Proは回数とグループの上限を外し、選択画像を100枚までにします。対象者には年額の無料体験があります。現在の条件はApp Storeに表示されます。"
+            "answer": "読み取りは1日5回まで無料で0時に戻り、グループは3件までです。文字入りPDF・コピー・保管庫・書き出しは回数に含みません。Proは回数とグループの上限を外し、選択画像を300枚までにします。対象者には年額の無料体験があります。現在の条件はApp Storeに表示されます。"
           }
         ],
         "why": [
-          "OCRコピーは、写真やスクショの文字を指で選ばず、まとめて全部コピーしたい人のためのアプリです。複数枚を順に読み取り、1つの文章にまとめるか、1枚ずつ分けるかを選べます。",
-          "写真の短い一節なら、iPhone標準のテキスト認識表示で足ります。何枚もの資料をまとめる、表をCSVにする、本の途中で切れた改行をつなぐ、あとで保管庫から検索する、といった文字の再利用を続けて行いたいときにOCRコピーが役立ちます。",
+          "何枚にも分かれたスクショをメモに貼りたいときは、順番に選んで「1つにまとめる」を使います。本のページを撮った写真なら、行の途中に入った改行をつなげてコピーできます。",
+          "表をExcelで使いたいときは、iOS 26以降のiPhoneで写真を読み取ります。表として認識されると、行と列を保ったままCSVに書き出せます。",
           "画像と文字の処理・保存は端末内で、アカウント・広告・トラッキングはありません。読み取りは1日5回まで無料で、Proでは回数制限がなくなります。"
         ],
         "comparison": {
@@ -3840,12 +3847,15 @@
               "text": "画像と文字の処理・保存は端末内で。アカウント・広告・トラッキングはありません。"
             }
           ]
-        }
+        },
+        "page_title": "スクショや写真を文字起こししてコピー｜OCRコピー",
+        "page_heading": "OCRコピーでスクショや写真の文字をコピー",
+        "tagline": "スクショや写真を選ぶだけで、画像の文字をコピーできます。複数枚を文字起こしするときは、1つの文章にまとめるか、1枚ずつ分けるかを選べます。"
       },
       "de": {
         "name": "OCR Copy: Image to Text",
         "short_description": "Text aus Fotos und Screenshots auf dem iPhone kopieren: mehrere Bilder einlesen, Tabellen als CSV exportieren und Texte offline speichern.",
-        "meta_description": "OCR Copy erkennt Text in Bildern und PDFs direkt auf dem iPhone. Mehrere Screenshots verarbeiten, Tabellen als CSV speichern und Texte ohne Upload durchsuchen.",
+        "meta_description": "Mit OCR Copy kannst du Text aus mehreren Fotos und Screenshots direkt auf dem iPhone kopieren, ohne einzelne Zeilen zu markieren.",
         "overview": [
           "OCR Copy macht Text aus Fotos, Screenshots und der Kamera kopierbar. Du kannst mehrere Bilder in der gewählten Reihenfolge einlesen und die Ergebnisse zusammenführen oder je Seite behalten. Über das Teilen-Menü lässt sich ein Screenshot direkt an OCR Copy senden.",
           "Die Texterkennung läuft mit Apple Vision auf deinem iPhone und funktioniert offline. Fehlerhafte Zeilen kannst du vor dem Kopieren korrigieren oder löschen. Tabellen lassen sich ab iOS 26 als CSV exportieren; auf Wunsch werden umgebrochene Zeilen zu einem Absatz verbunden.",
@@ -3877,7 +3887,7 @@
           "In Notizen oder Nachrichten einfügen, in der Bibliothek speichern oder eine erkannte Tabelle als CSV exportieren.",
           "Bei Problemen die Erkennungssprache oder die Genauigkeit in den Einstellungen anpassen."
         ],
-        "pricing": "Fünf Lesevorgänge pro Tag und drei Gruppen sind kostenlos. Text-PDFs, Kopieren, Bibliothek und Exporte zählen nicht mit. OCR Copy Pro ist ein optionales Monats- oder Jahresabo, hebt beide Grenzen auf und erlaubt bis zu 100 ausgewählte Bilder; berechtigte Nutzer können beim Jahresabo eine kostenlose Probewoche erhalten. Wer die App vor Version 1.5 genutzt hat, behält unbegrenzte Lesevorgänge. Aktuelle Bedingungen stehen im App Store.",
+        "pricing": "Fünf Lesevorgänge pro Tag und drei Gruppen sind kostenlos. Text-PDFs, Kopieren, Bibliothek und Exporte zählen nicht mit. OCR Copy Pro ist ein optionales Monats- oder Jahresabo, hebt beide Grenzen auf und erlaubt bis zu 300 ausgewählte Bilder; berechtigte Nutzer können beim Jahresabo eine kostenlose Probewoche erhalten. Wer die App vor Version 1.5 genutzt hat, behält unbegrenzte Lesevorgänge. Aktuelle Bedingungen stehen im App Store.",
         "privacy": "Die Texterkennung mit Apple Vision und die Speicherung erfolgen auf dem iPhone. Fotos und Texte werden nicht an externe Server gesendet. Auch KI-Korrekturvorschläge entstehen auf unterstützten Geräten lokal. Vorübergehend benötigte Arbeitsbilder werden gelöscht, wenn sie nicht mehr gebraucht werden; verbliebene temporäre Bilder werden beim nächsten Start entfernt. Gespeicherte Ergebnisse und Korrekturen bleiben lokal. Es gibt kein Konto, keine Werbung und kein Tracking. Du entscheidest selbst, ob du Text über das Teilen-Menü weitergibst. Abonnements werden über den App Store und deinen Apple Account abgewickelt.",
         "why": [
           "OCR Copy ist für alle, die den gesamten Text aus Fotos oder Screenshots auf einmal kopieren möchten, ohne ihn mit dem Finger zu markieren. Mehrere Bilder lassen sich der Reihe nach einlesen und als gemeinsamer Text oder als einzelne Seiten übernehmen.",
@@ -3959,14 +3969,17 @@
           },
           {
             "question": "Was kostet OCR Copy in Deutschland?",
-            "answer": "Fünf Lesevorgänge und drei Gruppen sind kostenlos. Pro hebt beide Grenzen auf und erlaubt bis zu 100 ausgewählte Bilder. Berechtigte Nutzer können beim Jahresabo eine kostenlose Probewoche erhalten; die aktuellen Bedingungen stehen im App Store."
+            "answer": "Fünf Lesevorgänge und drei Gruppen sind kostenlos. Pro hebt beide Grenzen auf und erlaubt bis zu 300 ausgewählte Bilder. Berechtigte Nutzer können beim Jahresabo eine kostenlose Probewoche erhalten; die aktuellen Bedingungen stehen im App Store."
           }
-        ]
+        ],
+        "page_title": "Text aus Fotos und Screenshots kopieren – OCR Copy",
+        "page_heading": "Text aus Fotos und Screenshots kopieren – OCR Copy",
+        "tagline": "Wähle mehrere Bilder auf deinem iPhone aus. Mit OCR Copy kannst du den Text aller Bilder auf einmal oder für jedes Bild einzeln kopieren."
       },
       "fr": {
         "name": "OCR Copy: Image to Text",
         "short_description": "Copiez le texte de photos et de captures d’écran sur iPhone, traitez plusieurs images et exportez vos tableaux en CSV, sans envoi sur un serveur.",
-        "meta_description": "OCR Copy extrait le texte des images et des PDF sur iPhone, hors ligne. Traitez plusieurs captures, exportez les tableaux en CSV et retrouvez vos textes enregistrés.",
+        "meta_description": "Avec OCR Copy, copiez le texte de plusieurs photos ou captures d’écran sur votre iPhone sans avoir à sélectionner chaque ligne.",
         "overview": [
           "OCR Copy permet de récupérer le texte de photos, de captures d’écran ou de la caméra. Sélectionnez plusieurs images pour les lire dans l’ordre choisi, puis regroupez le texte ou gardez un résultat par page. Vous pouvez aussi envoyer une capture directement depuis le menu de partage.",
           "La reconnaissance utilise Apple Vision sur votre iPhone et fonctionne hors ligne. Corrigez ou supprimez les lignes mal reconnues avant de copier le texte. À partir d’iOS 26, les tableaux peuvent être exportés en CSV. Une option permet de réunir les lignes coupées en un paragraphe.",
@@ -3998,7 +4011,7 @@
           "Collez le texte dans vos notes ou messages, gardez-le dans la bibliothèque ou exportez un tableau en CSV.",
           "Si la lecture pose problème, ajustez la langue ou la précision de reconnaissance dans les réglages."
         ],
-        "pricing": "Cinq lectures par jour et trois groupes sont gratuits. Les PDF texte, la copie, la bibliothèque et les exports ne sont pas décomptés. OCR Copy Pro est un abonnement mensuel ou annuel facultatif qui supprime ces limites et permet de sélectionner jusqu’à 100 images; les personnes éligibles peuvent obtenir une semaine d’essai sur l’offre annuelle. Les utilisateurs antérieurs à la version 1.5 conservent les lectures illimitées. Les conditions en vigueur figurent dans l’App Store.",
+        "pricing": "Cinq lectures par jour et trois groupes sont gratuits. Les PDF texte, la copie, la bibliothèque et les exports ne sont pas décomptés. OCR Copy Pro est un abonnement mensuel ou annuel facultatif qui supprime ces limites et permet de sélectionner jusqu’à 300 images; les personnes éligibles peuvent obtenir une semaine d’essai sur l’offre annuelle. Les utilisateurs antérieurs à la version 1.5 conservent les lectures illimitées. Les conditions en vigueur figurent dans l’App Store.",
         "privacy": "La reconnaissance Apple Vision et le stockage restent sur l’iPhone. Les photos et les textes ne sont pas envoyés à un serveur externe. Les suggestions de correction par IA sont également calculées sur les appareils compatibles. Les images de travail temporaires sont supprimées lorsqu’elles ne sont plus nécessaires ; les éventuels fichiers temporaires restants sont effacés au prochain lancement. Les résultats enregistrés et leurs corrections restent en local. Aucun compte, aucune publicité et aucun suivi publicitaire. Vous choisissez de partager le texte via le menu iOS. Les abonnements sont gérés par l’App Store et votre compte Apple.",
         "why": [
           "OCR Copy s’adresse aux personnes qui veulent copier tout le texte de photos ou de captures d’écran sans le sélectionner au doigt. Plusieurs images peuvent être lues dans l’ordre, avec un texte regroupé ou un résultat par page.",
@@ -4080,13 +4093,16 @@
           },
           {
             "question": "Combien coûte OCR Copy en France ?",
-            "answer": "Cinq lectures et trois groupes sont gratuits. Pro supprime ces limites et permet de sélectionner jusqu’à 100 images. Les personnes éligibles peuvent obtenir une semaine d’essai annuel; les conditions actuelles figurent dans l’App Store."
+            "answer": "Cinq lectures et trois groupes sont gratuits. Pro supprime ces limites et permet de sélectionner jusqu’à 300 images. Les personnes éligibles peuvent obtenir une semaine d’essai annuel; les conditions actuelles figurent dans l’App Store."
           }
-        ]
+        ],
+        "page_title": "Extraire le texte de plusieurs images sur iPhone – OCR Copy",
+        "page_heading": "Extraire le texte de plusieurs images sur iPhone – OCR Copy",
+        "tagline": "Sélectionnez vos photos ou captures d’écran sur votre iPhone. Avec OCR Copy, copiez tout le texte en une fois ou image par image."
       }
     },
     "why": [
-      "OCR Copy is for people who want all the text in photos or screenshots copied at once, without selecting it by hand. It reads several images in order and lets you combine the results or keep each page separate.",
+      "If a long conversation spans several screenshots, select them in order and combine the results. You can paste the conversation into a note in one go.",
       "For a short passage in one photo, iPhone Live Text can be enough. OCR Copy brings together batch reading, table export to CSV, optional joining of broken lines, and a searchable library when you want to reuse more than a snippet.",
       "Images and text are processed and stored on your device, with no account, ads or tracking. Five reads a day are free; Pro removes the reading limit."
     ],
@@ -4139,7 +4155,7 @@
       "For vertical text or complex layouts that OCR Copy may misread, use a specialist OCR tool and check the result."
     ],
     "showcase": {
-      "title": "Read it once, find it any time",
+      "title": "Copy all the text without selecting it first",
       "lead": "OCR Copy is not just a scanner. Everything you read is kept, organised and searchable, so you can always tell what was written where.",
       "items": [
         {
@@ -4167,7 +4183,11 @@
           "text": "Images and text are processed and stored on your device. No account, no ads, no tracking."
         }
       ]
-    }
+    },
+    "page_title": "Copy text from photos and screenshots with OCR Copy",
+    "page_heading": "Copy text from photos and screenshots with OCR Copy",
+    "tagline": "Select several photos or screenshots on your iPhone. Copy all the text as one passage or keep a separate result for each image.",
+    "store_campaign": "ocr"
   },
   "6789844137": {
     "slug": "blur-before-share",
@@ -4243,11 +4263,11 @@
       "ja": {
         "name": "モザイク・ぼかし - Blur Before Share",
         "short_description": "写真の顔・名前・住所・車のナンバーを、共有の前にぼかし・モザイク・黒塗りでサッと隠せます。処理はすべて端末内で行います。",
-        "meta_description": "写真の顔・名前・住所・ナンバーを、共有の前にぼかし・モザイク・黒塗りで隠すアプリ。顔の自動検出、位置情報なしで保存。端末内で処理。",
+        "meta_description": "Blur Before Shareで集合写真の顔をぼかす方法。見せたい顔だけ×でカバーを外せます。動画では顔にカバーを置いて追跡します。",
         "overview": [
           "モザイク・ぼかし - Blur Before Shareは、写真に写った顔・名前・住所・車のナンバーなど、見せたくない部分を共有の前にサッと隠すアプリです。隠したい場所を指でなぞって効果を選び、保存または共有するだけ。元の写真は変更されません。",
           "隠す対象に合わせて効果を選べます。顔や背景をやわらかく隠すぼかし、大きな四角で写真の雰囲気を残して隠すモザイク、完全に見えなくする黒塗り（文字を隠すならいちばん確実）の3種類で、1枚の中で自由に併用できます。写真を開くと「顔を隠す」が端末の中で顔を見つけて自動で隠し、隠さなくていい顔は×で外せます。",
-          "保存・共有するコピーは一から描き直すため、元の写真の位置情報（GPS）や撮影情報は含まれません。アカウント不要・アップロードなし・広告なしです。道具はすべて無料で、隠した写真の保存・共有は1日3枚まで無料。Blur Before Share Proなら1日の枚数制限がなくなります。25言語に対応しています。"
+          "保存・共有するコピーは一から描き直すため、元の写真の位置情報（GPS）や撮影情報は含まれません。アカウント不要・アップロードなし・広告なしです。道具はすべて無料で、写真と動画の保存・共有は合わせて1日3件まで無料。Blur Before Share Proなら1日の保存・共有の回数制限がなくなります。25言語に対応しています。"
         ],
         "target_users": [
           "名前・チャット・アカウント情報が写ったスクリーンショットを投稿する方",
@@ -4264,7 +4284,7 @@
           "保存・共有するコピーに位置情報・撮影情報なし",
           "元の写真は変更しない",
           "アカウント不要・アップロードなし・広告なし。すべて端末内で処理",
-          "保存・共有は1日3枚まで無料。制限をなくすPro（サブスクリプション）は任意",
+          "写真と動画の保存・共有は合わせて1日3件まで無料。制限をなくすPro（サブスクリプション）は任意",
           "25言語に対応"
         ],
         "how_to_use": [
@@ -4274,12 +4294,12 @@
           "効果を併用したり、ひとつ戻す・リセットで整えます。長押しで元の写真と見比べられます。",
           "コピーを保存するか、そのまま共有します。"
         ],
-        "pricing": "Blur Before Shareは無料でダウンロードでき、広告もありません。道具はすべて無料で、隠した写真の保存・共有は1日3枚まで無料です。Blur Before Share Proなら1日の枚数制限がなくなります（年額は1週間の無料体験つき、または月額）。1.4より前からお使いの方は、Proなしでも制限なく保存・共有できます。最新の価格・内容はApp Storeでご確認ください。",
+        "pricing": "Blur Before Shareは無料でダウンロードでき、広告もありません。道具はすべて無料で、写真と動画の保存・共有は合わせて1日3件まで無料です。Blur Before Share Proなら1日の保存・共有の回数制限がなくなります（年額は1週間の無料体験つき、または月額）。1.4より前からお使いの方は、Proなしでも制限なく保存・共有できます。最新の価格・内容はApp Storeでご確認ください。",
         "privacy": "処理はすべて端末内で行い、アカウント登録・アップロード・広告はありません。保存・共有するコピーは一から描き直すため、元の写真の位置情報（GPS）や撮影情報は含まれず、元の写真も変更されません。顔の検出も端末の中で行います。",
         "faq": [
           {
             "question": "iPhoneで動画の顔にモザイクをかけて追跡するには？",
-            "answer": "3分までの動画を選び、顔に楕円か四角のカバーを置いて「顔を追いかける」を使います。再生して隠れているか確かめてから書き出してください。音声は残ります。"
+            "answer": "顔に楕円か四角のカバーを置き、顔の追跡を始めます。動画は無料で3分、Proで10分までです。再生して隠れているか確かめてから書き出してください。音声は残ります。"
           },
           {
             "question": "スクショの名前や住所を共有前に黒塗りするには？",
@@ -4308,7 +4328,7 @@
         ],
         "why": [
           "Blur Before Shareは、写真や短い動画の顔・個人情報をiPhoneの中で隠してから共有したい人のためのアプリです。ぼかし・モザイク・黒塗りを1本で使えます。",
-          "写真の一部を不透明な色で塗るだけなら、iPhoneのマークアップでも足ります。Blur Before Shareでは写真で見つかった顔を自動で覆い、動画では顔にカバーを置いて追跡し、再生して確かめてから書き出せます。動画は3分まで対応しています。",
+          "動画では、顔に楕円か四角のカバーを置いて追跡を始めます。無料で3分、Proで10分までです。音声は残るので、書き出す前に最後まで再生して、映像と音を確認してください。",
           "アカウント・アップロード・広告はありません。写真のコピーには元の位置情報や撮影情報を含めず、動画も位置情報を付けずに書き出します。道具はすべて無料、保存・共有は1日3件まで無料で、Proでは制限がなくなります。名前や番号などの文字には黒塗りを使い、共有前に全体を確認してください。"
         ],
         "comparison": {
@@ -4346,7 +4366,7 @@
               "trade_off": "対応形式としてJPG・PNGが記載されています。傾いた顔や横向きの顔を見逃す場合があるとサイトに明記されています。"
             }
           ],
-          "summary": "写真を一度だけ塗るならマークアップ、声や字幕も加工するならTrackBlur、パソコンならFacepixelizerが合います。iPhoneで写真と3分までの動画をまとめて扱い、登録・アップロード・広告なしで共有前に隠したい人にはBlur Before Shareが向いています。"
+          "summary": "写真を一度だけ塗るならマークアップ、声や字幕も加工するならTrackBlur、パソコンならFacepixelizerが合います。iPhoneで写真と短い動画をまとめて扱い、登録・アップロード・広告なしで共有前に隠したい人にはBlur Before Shareが向いています。"
         },
         "best_for": [
           "家族の写真や短い動画を共有する前に、顔を隠したい人。",
@@ -4355,24 +4375,27 @@
         ],
         "not_for": [
           "写真の一部を不透明な色で塗るだけなら、iPhoneのマークアップが合います。",
-          "3分を超える動画には、その長さに対応する動画編集アプリを使ってください。声の加工や自動字幕にはTrackBlurなどが合います。",
+          "10分を超える動画を丸ごと加工するには、その長さに対応する動画編集アプリを使ってください。声の加工や自動字幕にはTrackBlurなどが合います。",
           "大量の写真を一括でぼかしたいなら、複数枚処理に対応したWatermarklyなどが合います。",
           "パソコンで加工するなら、Facepixelizerなどのブラウザツールが合います。",
           "位置情報だけ消したいなら、位置情報削除アプリや写真の共有オプションを使えます。"
-        ]
+        ],
+        "page_title": "集合写真で自分以外の顔をぼかす｜Blur Before Share",
+        "page_heading": "Blur Before Shareで集合写真の顔をぼかす",
+        "tagline": "集合写真を開くと、アプリが見つけた顔にカバーが付きます。自分の顔だけ見せたいときは、そのカバーの×を押します。写真の端や背景も確認し、隠し漏れは指でなぞってからコピーを保存します。"
       },
       "es": {
         "name": "Blur Before Share",
-        "short_description": "Difumina caras y tapa datos personales en fotos y videos antes de compartirlos. Desenfoque, mosaico y cobertura negra, sin subir archivos.",
-        "meta_description": "Oculta caras, nombres y direcciones en fotos y videos desde el iPhone. Blur Before Share procesa todo en el dispositivo y exporta copias sin ubicación.",
+        "short_description": "Difumina caras en fotos y vídeos en tu iPhone sin subir los archivos.",
+        "meta_description": "Con Blur Before Share puedes difuminar caras en fotos de grupo y seguir una cara en movimiento en vídeos de hasta 3 minutos gratis o 10 con Pro.",
         "overview": [
           "Blur Before Share permite ocultar caras, nombres, direcciones, matrículas o placas de vehículos y otros datos antes de compartir una foto. Pasa el dedo por la zona, elige el efecto y guarda o comparte una copia. La foto original no se modifica.",
           "Puedes combinar desenfoque, mosaico y cobertura negra en una misma foto. Para datos escritos, usa una cobertura negra opaca. Al abrir una foto, la app detecta caras en el dispositivo y las cubre automáticamente; toca × para quitar las coberturas que no necesites.",
-          "También puedes cubrir caras en videos de hasta tres minutos y hacer que la cobertura siga el movimiento. Revisa la reproducción antes de exportar; se conserva el sonido y se elimina la ubicación. Las copias de fotos se crean de nuevo y no conservan los metadatos originales de ubicación o cámara. No hay cuenta, subidas ni anuncios. Todas las herramientas son gratuitas y puedes guardar o compartir hasta tres archivos al día; Pro elimina ese límite. La app está disponible en 25 idiomas."
+          "También puedes cubrir caras en vídeos de hasta tres minutos gratis o diez con Pro y hacer que la cobertura siga el movimiento. Revisa la reproducción antes de exportar; se conserva el sonido y se elimina la ubicación. Las copias de fotos se crean de nuevo y no conservan los metadatos originales de ubicación o cámara. No hay cuenta, subidas ni anuncios. Todas las herramientas son gratuitas y puedes guardar o compartir hasta tres archivos al día; Pro elimina ese límite. La app está disponible en 25 idiomas."
         ],
         "target_users": [
           "Personas que comparten capturas con nombres, conversaciones o datos de cuentas.",
-          "Familias que quieren ocultar caras antes de publicar fotos o videos.",
+          "Familias que quieren ocultar caras antes de publicar fotos o vídeos.",
           "Personas que envían entradas, recibos o documentos con datos personales.",
           "Personas que publican anuncios de venta o contenido en redes y quieren tapar direcciones, placas o personas que aparecen de fondo."
         ],
@@ -4380,8 +4403,8 @@
           "Desenfoque, mosaico y cobertura negra que se pueden combinar en una foto.",
           "Oculta cualquier zona de una foto pasando el dedo por encima.",
           "Detección y cobertura automática de caras en fotos, dentro del dispositivo; toca × para quitar una cobertura.",
-          "Videos de hasta tres minutos: coloca una cobertura ovalada o rectangular y activa el seguimiento de la cara.",
-          "Revisa el video antes de exportar; el sonido se conserva y la ubicación se elimina.",
+          "Seguimiento de caras en vídeos de hasta 3 minutos en la versión gratuita y de hasta 10 minutos con Pro.",
+          "Revisa el vídeo antes de exportar; el sonido se conserva y la ubicación se elimina.",
           "Deshacer y restablecer; también puedes deshacer un restablecimiento.",
           "Mantén pulsado para comparar la foto con el original.",
           "Copias de fotos sin los metadatos originales de ubicación o cámara; la foto original no cambia.",
@@ -4393,15 +4416,15 @@
           "Abre una foto. Las caras detectadas se cubren automáticamente; toca × en las que quieras dejar visibles.",
           "Pasa el dedo por los datos que quieras ocultar y elige desenfoque, mosaico o negro. Para texto sensible, usa negro opaco.",
           "Combina efectos, deshaz cambios o restablece la edición. Mantén pulsado para comparar con la foto original.",
-          "Para un video, elige uno de hasta tres minutos, coloca una cobertura en una cara y activa el seguimiento.",
-          "Revisa toda la foto o reproduce el video para comprobar las coberturas antes de guardar o compartir la copia."
+          "En los vídeos, coloca una máscara sobre la cara y activa el seguimiento.",
+          "Revisa toda la foto o reproduce el vídeo para comprobar las coberturas antes de guardar o compartir la copia."
         ],
-        "pricing": "Todas las herramientas son gratuitas y no hay anuncios. Puedes guardar o compartir hasta tres fotos o videos al día. Pro es una suscripción mensual o anual opcional que elimina el límite diario; las personas elegibles pueden recibir una semana de prueba anual. Quienes usaban la app antes de la versión 1.4 mantienen los guardados y el uso de compartir sin límite. Consulta las condiciones vigentes en el App Store.",
-        "privacy": "Todo se procesa en el dispositivo, incluida la detección de caras. No hay cuenta, subidas ni anuncios. Las fotos se vuelven a generar como copias sin los metadatos originales de GPS o cámara; la foto original no se modifica. Los videos se exportan sin ubicación y conservan el sonido. Revisa también los datos que se puedan ver en la imagen antes de compartir.",
+        "pricing": "Todas las herramientas son gratuitas y no hay anuncios. Puedes guardar o compartir hasta tres fotos o vídeos al día. Pro es una suscripción mensual o anual opcional que elimina el límite diario; las personas elegibles pueden recibir una semana de prueba anual. Quienes usaban la app antes de la versión 1.4 mantienen los guardados y el uso de compartir sin límite. Consulta las condiciones vigentes en el App Store.",
+        "privacy": "Todo se procesa en el dispositivo, incluida la detección de caras. No hay cuenta, subidas ni anuncios. Las fotos se vuelven a generar como copias sin los metadatos originales de GPS o cámara; la foto original no se modifica. Los vídeos se exportan sin ubicación y conservan el sonido. Revisa también los datos que se puedan ver en la imagen antes de compartir.",
         "why": [
-          "Blur Before Share sirve para ocultar caras y datos personales en fotos y videos cortos desde el iPhone antes de compartirlos. Reúne desenfoque, mosaico y cobertura negra, con procesamiento en el propio dispositivo.",
-          "Si solo necesitas tapar una zona de una foto con un color opaco, Marcación del iPhone puede bastar. Blur Before Share cubre las caras detectadas al abrir una foto y permite seguir una cara en un video de hasta tres minutos. Puedes revisar el resultado antes de exportarlo.",
-          "No necesitas una cuenta y no se suben archivos ni se muestran anuncios. Las copias de fotos no conservan la ubicación ni los datos originales de cámara, y los videos se exportan sin ubicación. Todas las herramientas son gratuitas, con tres guardados o usos de compartir al día; Pro elimina ese límite. Para nombres o números, usa negro opaco y comprueba que todo quede cubierto."
+          "Blur Before Share sirve para ocultar caras y datos personales en fotos y vídeos cortos desde el iPhone antes de compartirlos. Reúne desenfoque, mosaico y cobertura negra, con procesamiento en el propio dispositivo.",
+          "Reproduce el vídeo completo antes de exportarlo para comprobar que la cara sigue cubierta. El sonido se conserva. Puedes procesar hasta 3 minutos gratis o 10 con Pro.",
+          "No necesitas una cuenta y no se suben archivos ni se muestran anuncios. Las copias de fotos no conservan la ubicación ni los datos originales de cámara, y los vídeos se exportan sin ubicación. Todas las herramientas son gratuitas, con tres guardados o usos de compartir al día; Pro elimina ese límite. Para nombres o números, usa negro opaco y comprueba que todo quede cubierto."
         ],
         "comparison": {
           "intro": "Elige según lo que quieras hacer: tapar una zona, seguir una cara en movimiento, editar muchas fotos o trabajar desde una computadora.",
@@ -4411,24 +4434,24 @@
               "option": "Marcación en Fotos del iPhone",
               "kind": "built-in",
               "good_at": "Dibujar sobre fotos y capturas con controles de color, grosor y opacidad, sin instalar otra app.",
-              "trade_off": "La guía de Apple describe herramientas de dibujo, no de desenfoque o mosaico. Un color opaco permite tapar texto; la guía citada no explica un flujo para videos."
+              "trade_off": "La guía de Apple describe herramientas de dibujo, no de desenfoque o mosaico. Un color opaco permite tapar texto; la guía citada no explica un flujo para vídeos."
             },
             {
               "option": "Blur Photo Editor & Mosaic / Video Mosaic (GIGABUBBLE)",
               "kind": "app",
               "good_at": "Desenfoque y mosaico ajustables, detección de caras y placas en fotos, collages y texto.",
-              "trade_off": "La edición de video se ofrece en otra app. La app de fotos incluye planes de pago y una compra para quitar anuncios; su ficha de privacidad indica datos usados para rastreo."
+              "trade_off": "La edición de vídeo se ofrece en otra app. La app de fotos incluye planes de pago y una compra para quitar anuncios; su ficha de privacidad indica datos usados para rastreo."
             },
             {
               "option": "Video Blur / Blur-Video (Honk Honk Punch)",
               "kind": "app",
-              "good_at": "Difuminar caras, logotipos y objetos en videos con seguimiento automático.",
+              "good_at": "Difuminar caras, logotipos y objetos en vídeos con seguimiento automático.",
               "trade_off": "El seguimiento completo, los bordes suavizados y el uso sin anuncios son funciones PRO. Las fotos se trabajan en otra app."
             },
             {
               "option": "TrackBlur",
               "kind": "app",
-              "good_at": "Seguir caras en videos dentro del dispositivo, revisar una línea de tiempo, modificar voces, generar subtítulos y silenciar palabras.",
+              "good_at": "Seguir caras en vídeos dentro del dispositivo, revisar una línea de tiempo, modificar voces, generar subtítulos y silenciar palabras.",
               "trade_off": "La versión gratuita permite tres exportaciones al día, hasta 1080p y con una pequeña marca de agua. Pro elimina esas restricciones; las fotos se trabajan en otra app."
             },
             {
@@ -4438,24 +4461,24 @@
               "trade_off": "Los formatos indicados son JPG y PNG. El sitio advierte que la detección puede omitir caras inclinadas o de perfil."
             }
           ],
-          "summary": "Marcación sirve para una cobertura opaca ocasional; TrackBlur ofrece herramientas de voz y subtítulos; Facepixelizer permite editar en el navegador. Blur Before Share encaja si quieres cubrir fotos y videos de hasta tres minutos en el iPhone sin cuenta, subidas ni anuncios."
+          "summary": "Marcación sirve para una cobertura opaca ocasional; TrackBlur ofrece herramientas de voz y subtítulos; Facepixelizer permite editar en el navegador. Blur Before Share encaja si quieres cubrir fotos y vídeos cortos en el iPhone sin cuenta, subidas ni anuncios."
         },
         "best_for": [
-          "Personas que quieren ocultar caras en fotos familiares o videos cortos antes de compartirlos.",
+          "Personas que quieren ocultar caras en fotos familiares o vídeos cortos antes de compartirlos.",
           "Personas que necesitan tapar nombres, direcciones o números en capturas.",
           "Personas que prefieren editar en el dispositivo y compartir copias sin ubicación."
         ],
         "not_for": [
           "Si solo necesitas pintar una zona de una foto, usa Marcación con un color totalmente opaco.",
-          "Para videos de más de tres minutos, elige un editor compatible con su duración. Para modificar voces o añadir subtítulos automáticos, considera TrackBlur.",
+          "Para vídeos de más de diez minutos, elige un editor compatible con su duración. Para modificar voces o añadir subtítulos automáticos, considera TrackBlur.",
           "Para difuminar caras en muchas fotos a la vez, considera las funciones por lotes de Watermarkly.",
           "Para trabajar desde una computadora, puedes usar Facepixelizer en el navegador.",
           "Si solo quieres quitar la ubicación, utiliza una app de eliminación de metadatos o las opciones de ubicación al compartir fotos."
         ],
         "faq": [
           {
-            "question": "¿Cómo difuminar una cara en un video desde el iPhone?",
-            "answer": "Elige un video de hasta tres minutos en Blur Before Share, coloca una cobertura ovalada o rectangular sobre la cara y activa el seguimiento de la cara. Reproduce el resultado para comprobarlo antes de exportar. El sonido se conserva."
+            "question": "¿Cómo difuminar una cara en un vídeo desde el iPhone?",
+            "answer": "Coloca una máscara ovalada o rectangular sobre la cara y activa el seguimiento. Reproduce el vídeo antes de exportarlo y comprueba que la cara siga cubierta. El sonido se conserva. El límite es de 3 minutos en la versión gratuita y de 10 con Pro."
           },
           {
             "question": "¿Cómo pixelar la cara de un niño en una foto antes de subirla a redes sociales?",
@@ -4467,7 +4490,7 @@
           },
           {
             "question": "¿Hay alguna app para difuminar caras que no suba las fotos a internet?",
-            "answer": "Blur Before Share procesa fotos y videos en el dispositivo, sin cuenta, subidas ni anuncios. La detección de caras también es local. Revisa las coberturas antes de compartir."
+            "answer": "Blur Before Share procesa fotos y vídeos en el dispositivo, sin cuenta, subidas ni anuncios. La detección de caras también es local. Revisa las coberturas antes de compartir."
           },
           {
             "question": "¿Cómo censurar la matrícula o placa de un coche en una foto?",
@@ -4478,14 +4501,17 @@
             "answer": "No conviene asumir que el mosaico o el desenfoque impiden deducir el texto. Para datos sensibles, cubre toda la zona con negro opaco y revisa el archivo guardado antes de compartirlo."
           },
           {
-            "question": "¿Cómo quitar la ubicación de una foto o un video antes de publicarlo?",
-            "answer": "Blur Before Share crea una copia de la foto sin los metadatos originales de GPS o cámara y exporta los videos sin ubicación. La foto original no cambia. Comprueba también si hay direcciones visibles en la imagen."
+            "question": "¿Cómo quitar la ubicación de una foto o un vídeo antes de publicarlo?",
+            "answer": "Blur Before Share crea una copia de la foto sin los metadatos originales de GPS o cámara y exporta los vídeos sin ubicación. La foto original no cambia. Comprueba también si hay direcciones visibles en la imagen."
           },
           {
-            "question": "¿Cuánto cuesta una app para difuminar caras en fotos y videos?",
+            "question": "¿Cuánto cuesta una app para difuminar caras en fotos y vídeos?",
             "answer": "Todas las herramientas y tres guardados o usos de compartir diarios son gratuitos. La suscripción Pro opcional elimina el límite, y las personas elegibles pueden recibir una semana de prueba anual. Consulta las condiciones vigentes en el App Store."
           }
-        ]
+        ],
+        "page_title": "Difuminar caras en fotos y vídeos con Blur Before Share",
+        "page_heading": "Difuminar caras en fotos y vídeos con Blur Before Share",
+        "tagline": "En un vídeo, coloca una máscara sobre la cara y activa el seguimiento. En una foto de grupo, la app cubre las caras que detecta. Toca la × para dejar visible la tuya y cubre a mano las que falten."
       }
     },
     "why": [
@@ -4541,7 +4567,8 @@
       "For batch face blurring across many photos, consider Watermarkly’s batch photo tools.",
       "For editing on a computer, use a browser tool such as Facepixelizer.",
       "If you only want to remove location data, use a metadata-removal app or the photo-sharing location options."
-    ]
+    ],
+    "store_campaign": "blur"
   },
   "6789844158": {
     "slug": "mute-video-before-share",
@@ -5171,7 +5198,7 @@
   },
   "6789844290": {
     "slug": "foot-size-check",
-    "page_title": "Foot Size Check - Measure Feet & Track Growth",
+    "page_title": "Foot Size Check – An app to measure your child’s feet",
     "guides": [
       {
         "url": "/guides/child-foot-size/",
@@ -5179,7 +5206,7 @@
       }
     ],
     "short_description": "Measure kids' feet with just a sheet of Letter or A4 paper and a photo. Get foot length, width, a suggested shoe size, true-size foot outlines, and a growth record.",
-    "meta_description": "Foot Size Check measures kids' feet with Letter or A4 paper and a photo: foot length, width, shoe size guide, true-size outline and growth history.",
+    "meta_description": "Measure your child’s feet at home with paper and an iPhone. Save both outlines for free and check estimated UK shoe sizes in Foot Size Check.",
     "categories": [
       "family",
       "tap-tools"
@@ -5222,6 +5249,10 @@
         "answer": "You need Letter or A4 paper, a pen and your iPhone. Trace the foot, lift it off the paper and photograph the sheet from above. Foot Size Check reads the outline and estimates length and width; check the points and adjust them if needed."
       },
       {
+        "question": "Can I use Foot Size Check for a baby who can’t stand yet?",
+        "answer": "Yes, if the foot is about 8 cm (3.2 in) or longer. Lay your baby down, hold the paper flat against the sole and trace around the foot with the pen upright, then photograph the whole sheet. A foot traced without weight on it can measure shorter than when standing, so treat it as a growth record rather than a shoe size, and trace again once your child can stand."
+      },
+      {
         "question": "How can I measure foot length with paper and my iPhone camera?",
         "answer": "Choose the paper size in Foot Size Check, place the paper on a flat floor and trace the foot. Photograph the whole sheet so the app can detect its corners. Save each foot separately to keep a history."
       },
@@ -5230,8 +5261,8 @@
         "answer": "When the tracing and the photo go well, expect a difference of about ±3 mm. This is an estimate for good conditions, not accuracy verified in everyday use, and results are not guaranteed to stay within 3 mm. A tilted pen, a blurry photo or paper that is not flat changes the numbers. To check for yourself, measure the same foot twice and compare, or measure the traced outline with a ruler. Treat the result as a guide and try shoes on."
       },
       {
-        "question": "What shoe size should my toddler wear for a 14 cm foot length?",
-        "answer": "Foot Size Check uses foot length plus 0.5–1.0 cm as a label-size guide and provides EU, US and UK conversions. There is no single size that fits every brand or foot shape. Use the guide as a starting point and try the shoes on."
+        "question": "My child’s foot is 14 cm long. Which UK shoe size should I try?",
+        "answer": "Open the saved measurement to see the estimated UK size, or choose UK in Settings to show it by default. Compare the 14 cm foot length with the brand’s own chart and try the shoes on, as sizing varies by brand and style."
       },
       {
         "question": "How often should I measure my kid’s feet, and how fast do children’s feet grow?",
@@ -5267,12 +5298,12 @@
           }
         ],
         "name": "足はかる",
-        "page_title": "足はかる - 足サイズ自動計測と成長記録",
+        "page_title": "足のサイズの測り方と無料アプリ｜子どもも大人も写真で測れる 足はかる",
         "short_description": "A4用紙と写真だけで、子どもの足のサイズを測るアプリ。足長・足幅と靴サイズの目安、実寸の足型、成長記録まで。専用の道具は要りません。",
-        "meta_description": "足はかるは、A4用紙と写真だけで子どもの足のサイズを測るアプリ。足長・足幅と靴サイズの目安を自動で出し、実寸の足型と成長記録も残せます。結果はあくまで目安です。",
+        "meta_description": "子どもの足のサイズを測るアプリ「足はかる」の使い方。A4用紙に足の輪郭をなぞり、iPhoneで撮ると、足の長さと幅の目安が分かります。計測と左右別の記録は無料です。",
         "overview": [
-          "足はかるは、A4用紙と写真だけで足のサイズを測るアプリです。子どもの足は数ヶ月で驚くほど育ちます。A4用紙（またはレターサイズ）の上に足を置いてペンでなぞり、紙を撮るだけ。輪郭を読み取って、足長・足幅と靴サイズの目安を自動で出します。点を合わせる手間はなく、手で直すこともできます。足型も実寸で残ります。",
-          "通販の計測マットと違い、買って届くのを待つ必要はありません。測るだけでなく、左右の足を区別した成長の記録、家族に送れる足型カードと成長カード、EU・US・UKのサイズ換算とサイズ換算表、中敷きの計測で今のつま先のゆとりの確認、靴の合わせ方のヒントまで使えます。次の測定のリマインダーとたんじょうびのメッセージも無料です。",
+          "平らな床にA4用紙を置き、子どもにその上に立ってもらいます。ペンで足の輪郭をなぞり、足をどけて紙の四隅が入るように真上から撮ります。アプリが輪郭を読み取り、足の長さと幅、靴のサイズの目安を表示します。",
+          "左足と右足を別々に保存し、成長グラフで前回と今回の長さを比べてみましょう。足の形の変化は、実寸で残る足型を見比べると分かります。",
           "アカウント不要で、バナー広告はありません。写真も記録も端末内に保存され、iCloud同期（任意）を使うとあなたのiCloudに保存されます。開発者はデータを読めません。「靴を探す」（日本）のリンクには広告（アフィリエイト）を含みます。足はかる Pro は任意の月額・年額プランです（年額は1週間の無料体験つき）。結果はあくまで目安です。靴の合い方はブランドやモデル、足の形によって変わるため、購入時は店頭での試着をおすすめします。"
         ],
         "target_users": [
@@ -5341,8 +5372,8 @@
           }
         ],
         "why": [
-          "足はかるは、家にある紙とiPhoneで子どもの足を測り、成長の記録を残したい保護者のためのアプリです。A4かレターサイズの紙に足をなぞって撮ると、足長・足幅の点が自動で置かれ、必要なら手で直せます。",
-          "一度だけ測るなら定規や印刷した計測用紙も使えます。足はかるでは左右別の記録、実寸の形で残る足型、成長グラフ、測る時期のリマインダーがまとまり、前回との比較を続けやすくなります。",
+          "左足と右足を別々に保存し、成長グラフで前回と今回の長さを比べてみましょう。足の形の変化は、実寸で残る足型を見比べると分かります。",
+          "測り方は左右とも同じです。A4用紙のほか、レターサイズの紙も使えます。写真のかかとやつま先の点が線からずれたら、手で位置を直せます。",
           "計測と記録は無料で、アカウントやバナー広告はありません。写真の解析は端末内で行い、自分のiCloudへの同期は任意です。靴サイズは目安なので、購入時には試し履きで合い方を確かめてください。"
         ],
         "comparison": {
@@ -5398,7 +5429,9 @@
           "医療や競技用の靴のための精密な計測は、医療機関や専門店に相談してください。",
           "試し履きしてその場で決めたいなら、靴店での計測とフィッティングが合います。",
           "紙になぞる手順を省きたいなら、店頭の計測器を利用してください。"
-        ]
+        ],
+        "page_heading": "子どもの足のサイズの測り方｜足はかる",
+        "tagline": "平らな床にA4用紙を置き、子どもにその上に立ってもらいます。ペンで足の輪郭をなぞり、足をどけて紙の四隅が入るように真上から撮ります。アプリが輪郭を読み取り、足の長さと幅、靴のサイズの目安を表示します。"
       },
       "ko": {
         "guides": [
@@ -5406,6 +5439,15 @@
             "url": "/guides/child-foot-size/ko/",
             "title": "집에서 아이 발 사이즈 재는 법"
           }
+        ],
+        "page_title": "아이 발 사이즈 측정 어플 | Foot Size Check",
+        "page_heading": "Foot Size Check로 아이 발 사이즈 재기",
+        "tagline": "A4 용지에 아이의 발을 따라 그리고 발을 뗀 뒤 종이 전체를 찍어 보세요. 발 길이와 너비, 예상 신발 사이즈를 확인할 수 있어요.",
+        "meta_description": "Foot Size Check는 아이의 발 길이와 너비를 재는 iPhone 앱입니다. 이 사이트에서 측정 방법을 확인하고 앱에서 양발의 기록을 따로 저장하세요.",
+        "overview": [
+          "이 사이트에서는 측정 방법을 안내합니다. 실제 측정은 iPhone에서 Foot Size Check 앱을 열고 진행하세요.",
+          "평평한 바닥에 A4 용지를 놓고 아이가 그 위에 서면 펜을 세워 발 윤곽을 그리세요. 발을 뗀 뒤 종이의 네 모서리가 모두 보이게 찍으세요. 왼발과 오른발을 따로 저장하면 지난 기록과 비교할 수 있습니다.",
+          "발 윤곽을 정확히 그리고 평평한 종이를 바로 위에서 선명하게 찍었을 때 예상 오차는 약 ±3mm입니다. 실제 오차가 이 범위 안에 든다는 보장은 없습니다. 같은 그림에서 뒤꿈치 끝부터 가장 긴 발가락 끝까지 자로 재서 앱의 결과와 비교해 보세요."
         ]
       },
       "zh-hant": {
@@ -5414,12 +5456,17 @@
             "url": "/guides/child-foot-size/zh-hant/",
             "title": "在家量小孩腳長的方法"
           }
+        ],
+        "overview": [
+          "把 A4 紙平放在地上，請孩子站在紙上，用筆沿著腳描一圈。移開腳後，從正上方拍下整張紙，四個角都要入鏡。",
+          "只有在描線準確、紙張平整、從正上方拍得清楚時，預估誤差才約為 ±3 mm。實際誤差可能更大。可以用尺量同一張圖上從腳跟最後端到最長腳趾尖的距離，再和 App 的結果比對。",
+          "App 會自動標出腳跟、腳尖和最寬的位置。若標記偏離描線，可以手動微調。左右腳的測量結果和實際大小的腳型可以分開儲存，方便和上次比較。"
         ]
       }
     },
     "why": [
-      "Foot Size Check is for parents who want to measure a child’s feet at home with paper and an iPhone, then keep a record as they grow. Trace each foot on Letter or A4 paper, photograph the sheet, and the app places the length and width points automatically; you can adjust them if needed.",
-      "A ruler or printed measuring guide can help with a single measurement. Foot Size Check adds separate left and right records, saved foot outlines, growth graphs and reminders, so you can compare with earlier measurements without making your own chart.",
+      "Save each foot separately and compare the outlines with the last pair you traced. The growth graph shows how each foot’s measurements have changed over time.",
+      "For UK shoe sizes, choose UK in Settings or open a saved measurement to see the conversion. Check the length against the brand’s own size chart. The outline shows width across the foot, but it cannot tell you the girth or the height of the instep.",
       "Measuring and recording are free, with no account or banner ads. Photo analysis happens on your device; syncing records to your own iCloud is optional. Shoe sizes are estimates, so check the fit by trying shoes on before buying."
     ],
     "comparison": {
@@ -5475,7 +5522,10 @@
       "For medical or specialist sports footwear measurements, consult a qualified clinician or specialist fitter.",
       "To decide by trying shoes on immediately, use an in-store fitting service.",
       "If you do not want to trace on paper, use a shop’s measuring equipment instead."
-    ]
+    ],
+    "page_heading": "Measure your child’s feet at home with Foot Size Check",
+    "tagline": "Have your child stand on A4 or Letter paper and trace around one foot. Once they step off, photograph the whole sheet from above to estimate foot length, width and shoe size.",
+    "store_campaign": "foot"
   },
   "6789844298": {
     "slug": "foodsnapquest",
@@ -5652,7 +5702,8 @@
           }
         ]
       }
-    }
+    },
+    "store_campaign": "food"
   },
   "6789844338": {
     "slug": "korean-travel-phrase-card",
@@ -6609,9 +6660,9 @@
       "ja": {
         "name": "動画のスロー・倍速",
         "short_description": "動画をアップロードせずに、全体の速さを無料で0.25〜4倍に変えられます。無料の書き出しにはすべて小さな透かしが付きます。",
-        "meta_description": "動画のスロー・倍速は、動画全体や一部の速さを端末内で変えられます。無料の書き出しにはすべて小さな透かしが付きます。Proでは透かしが外れます。",
+        "meta_description": "動画のスロー・倍速なら、全体の速度を無料で0.25〜4倍に変更できます。速度カーブで一部だけスローにもできます。無料の書き出しにはすべて小さな透かしが付きます。",
         "overview": [
-          "ゴルフのスイングをゆっくり見たり、料理の手元を早送りで短くまとめたりできます。動画全体を同じ速さにするなら、無料で0.25〜4倍に変えられます。無料で書き出すと、どの動画にも小さな透かしが付きます。",
+          "動画全体を同じ速さにする場合は、0.25〜4倍まで無料です。説明の声の高さを保ったまま倍速にでき、保存前に音をプレビューで確かめられます。",
           "一瞬だけスローにしたいときは、速度カーブを使います。区間ごとに速さを決め、つなぎ目をなめらかにできます。プレビューで確かめてから写真に保存したり、共有したりできます。"
         ],
         "target_users": [
@@ -6641,6 +6692,10 @@
             "answer": "はい。動画全体を同じ速さにした場合も、区間ごとに変えた場合も、小さな透かしが付きます。Proではすべての書き出しで透かしが外れます。"
           },
           {
+            "question": "動画の一部だけスローにできますか？",
+            "answer": "はい。速度カーブで区間ごとに速さを変えられます。つなぎ目もなめらかにできます。"
+          },
+          {
             "question": "スローや倍速は何倍までできますか？",
             "answer": "動画全体を同じ速さにする場合、無料で0.25〜4倍にできます。Proでは0.1〜16倍まで選べます。"
           },
@@ -6655,14 +6710,14 @@
           {
             "question": "保存すると画質は変わりますか？",
             "answer": "書き出すときに動画を再エンコードします。一定速度と速度カーブでは、元の解像度・フレームレート・対応するHDRを保ちます。タイムラプスの初期設定は1080pです。元の解像度を選んでも、必ず30fps・SDRになります。"
-          },
-          {
-            "question": "動画の一部だけスローにできますか？",
-            "answer": "はい。速度カーブで区間ごとに速さを変えられます。つなぎ目もなめらかにできます。"
           }
-        ]
+        ],
+        "page_title": "動画を倍速にして保存できるアプリ｜動画のスロー・倍速",
+        "page_heading": "動画のスロー・倍速で、全体や一部の速さを変える",
+        "tagline": "料理の動画を短くするなら、全体を2倍速にして「写真」に保存。ボールを打つ瞬間だけスローにするなら、速度カーブでその区間の速さを変えます。無料で書き出す動画にはすべて小さな透かしが付きます。"
       }
-    }
+    },
+    "store_campaign": "speed"
   },
   "6829667946": {
     "slug": "station-alarm-gps-stop-alert",
@@ -6927,14 +6982,14 @@
   "6832801085": {
     "slug": "voicecopy-audio-to-text",
     "short_description": "Transcribe any 10 minutes of a long video free, 3 times a day. No sign-up.",
-    "meta_description": "VoiceCopy transcribes up to 10 minutes of video or audio on your iPhone for free, three times a day. No account or uploads. Pro exports SRT subtitles.",
+    "meta_description": "VoiceCopy transcribes audio and video on your iPhone. Get up to 10 minutes free per session, 3 times a day. Requires iOS 26 or later.",
     "categories": [
       "productivity"
     ],
     "why": [
       "Pick just the last question in an hour-long lecture without trimming the video. Select the part you want on the waveform and listen to it before you transcribe. You get up to 10 minutes at a time, three times a day for free.",
-      "You can also open an audio file someone sent you. Search the transcript for a word and tap a timestamp to play that part of the original file.",
-      "VoiceCopy transcribes existing files on your iPhone. It does not record audio, summarize conversations or write meeting notes."
+      "If your chat app lets you share a voice message as an audio file, send it to VoiceCopy. Search the transcript for a word and tap a timestamp to hear that part again.",
+      "VoiceCopy requires iOS 26 or later on iPhone. Some languages depend on your device and iOS settings. The app transcribes existing files. It does not record audio, summarise conversations or write meeting notes."
     ],
     "best_for": [
       "Anyone who needs a few lines from a long lecture.",
@@ -6972,7 +7027,7 @@
     "privacy": "Speech is recognized on the device. Audio and text are not sent to our servers. No account, no ads, no tracking and no data collection. The speech model for your language is downloaded once (Wi-Fi recommended), and after that it works offline.",
     "faq": [
       {
-        "question": "Can I transcribe just part of a long video?",
+        "question": "Can I transcribe just part of a recording or video?",
         "answer": "Yes. Select a range on the waveform and listen to it first. You don’t need to cut the video."
       },
       {
@@ -7012,11 +7067,11 @@
       "ja": {
         "name": "こえこぴ - 動画・音声を文字起こし",
         "short_description": "長い動画の好きな10分だけを、切り直さずに無料で文字起こしできます。1日3回まで。登録はいりません。",
-        "meta_description": "こえこぴは、長い動画や音声の必要な部分だけをiPhoneで文字起こしします。無料で1日3回、1回10分まで。登録不要。Proでは字幕ファイル（SRT）も作れます。",
+        "meta_description": "こえこぴは録音や動画を端末内で文字起こしするアプリです。無料で1日3回、1回10分まで。ボイスメモの録音も、波形で選んだ部分だけ文字にできます。iOS 26以降に対応。",
         "why": [
-          "1時間の講義の最後の質問だけを、動画を切り直さずに文字にできます。波形で範囲を選び、試聴してから文字起こしします。無料で1日3回、1回10分まで使えます。",
-          "届いた音声メッセージも文字にできます。話した言葉で検索して時刻を押すと、元の動画や音声をその場面から再生できます。",
-          "こえこぴは手元のファイルをiPhoneの中で文字にします。録音、要約、議事録の作成はしません。"
+          "1時間の講義の最後の質問だけなら、波形でその部分を選んで試聴します。元のファイルを切り直す必要はありません。1時間分を一度に文字起こしするにはProが必要です。",
+          "届いたボイスメッセージも、音声ファイルとして共有できれば文字起こしできます。文字にした部分を言葉で検索し、時刻を押すと、その場面から再生できます。",
+          "iPhoneではiOS 26以降が必要です。一部の言語は機種やiOSの設定によって使えません。こえこぴ自体には録音や要約、議事録の作成機能はありません。"
         ],
         "best_for": [
           "長い講義の一部だけを文字にしてコピーしたい方",
@@ -7094,12 +7149,48 @@
         "guides": [
           {
             "url": "/guides/voice-message-to-text/ja/",
-            "title": "届いた音声メッセージを文字で読む方法"
+            "title": "ボイスメッセージを文字起こしする方法"
           },
           {
             "url": "/guides/transcribe-long-video-on-device/ja/",
-            "title": "長い録画を外に出さずに文字にする方法"
+            "title": "長い動画や録音の一部だけを文字起こしする方法"
           }
+        ],
+        "page_title": "録音・ボイスメモ・動画の文字起こしアプリ｜こえこぴ",
+        "page_heading": "こえこぴで録音や動画を文字起こし",
+        "tagline": "iPhoneの中で、録音や動画の音声を1日3回、1回10分まで無料で文字起こしできます。ボイスメモからは「共有」でこえこぴに送ります。"
+      },
+      "ko": {
+        "page_title": "녹음 파일·음성 메모·동영상을 텍스트로 변환하는 앱 | VoiceCopy",
+        "page_heading": "녹음 파일·음성 메모·동영상을 텍스트로 변환하는 앱 | VoiceCopy",
+        "tagline": "녹음이나 동영상 속 말을 iPhone 기기 내에서 텍스트로 변환하고 바로 복사할 수 있습니다. 하루 3회, 한 번에 최대 10분까지 무료입니다.",
+        "meta_description": "녹음이나 동영상 속 말을 iPhone 기기 내에서 텍스트로 변환하고 바로 복사할 수 있습니다. 하루 3회, 한 번에 최대 10분까지 무료입니다.",
+        "overview": [
+          "음성 메모에서 녹음을 공유하거나 사진 앱에서 동영상을 선택하세요. 받은 음성 메시지도 오디오 파일로 공유할 수 있으면 VoiceCopy로 보낼 수 있습니다.",
+          "파형에서 필요한 구간을 골라 미리 들어 보세요. 변환한 글은 바로 수정하고 복사할 수 있습니다. 10분이 넘는 녹음을 한 번에 변환하려면 Pro가 필요합니다.",
+          "iPhone에서는 iOS 26 이상이 필요합니다. 처음에 해당 언어의 음성 모델을 내려받으면 오프라인에서도 기기 안에서 처리합니다. 일부 언어는 기종과 iOS 설정에 따라 사용할 수 없습니다."
+        ]
+      },
+      "zh-hans": {
+        "page_title": "录音、语音备忘录和视频转文字应用｜VoiceCopy",
+        "page_heading": "录音、语音备忘录和视频转文字应用｜VoiceCopy",
+        "tagline": "在 iPhone 本机上把录音或视频中的语音转成文字，转好就能复制。每天免费 3 次，每次最多 10 分钟。",
+        "meta_description": "在 iPhone 本机上把录音或视频中的语音转成文字，转好就能复制。每天免费 3 次，每次最多 10 分钟。",
+        "overview": [
+          "从“语音备忘录”分享录音，或从“照片”选择视频。收到的语音消息只要能以音频文件的形式分享，就可以发给 VoiceCopy。",
+          "在波形上选出需要的片段，先试听再转成文字。可以直接修改和复制结果。一次转写超过 10 分钟的录音需要 Pro。",
+          "iPhone 需运行 iOS 26 或更高版本。首次下载所选语言的语音模型后，可以在设备上离线转写。部分语言能否使用取决于机型和 iOS 设置。"
+        ]
+      },
+      "zh-hant": {
+        "page_title": "錄音、語音備忘錄和影片轉文字 App｜VoiceCopy",
+        "page_heading": "錄音、語音備忘錄和影片轉文字 App｜VoiceCopy",
+        "tagline": "在 iPhone 上就能將錄音或影片中的語音轉成文字，直接複製。全程在裝置內處理，每天免費 3 次，每次最多 10 分鐘。",
+        "meta_description": "在 iPhone 上就能將錄音或影片中的語音轉成文字，直接複製。全程在裝置內處理，每天免費 3 次，每次最多 10 分鐘。",
+        "overview": [
+          "從「語音備忘錄」分享錄音，或從「照片」選取影片。收到的語音訊息只要能以音訊檔分享，就可以傳給 VoiceCopy。",
+          "在波形上選取需要的片段，先試聽再轉成文字。轉好的文字可以直接修改和複製。一次轉錄超過 10 分鐘的錄音需要 Pro。",
+          "iPhone 需使用 iOS 26 或以上版本。首次下載所選語言的語音模型後，就能在裝置上離線轉錄。部分語言能否使用取決於機型和 iOS 設定。"
         ]
       }
     },
@@ -7112,7 +7203,11 @@
         "url": "/guides/transcribe-long-video-on-device/",
         "title": "Transcribe a long recording without uploading"
       }
-    ]
+    ],
+    "page_title": "VoiceCopy – Transcription app for recordings, voice memos and videos",
+    "page_heading": "Transcribe voice memos and videos with VoiceCopy",
+    "tagline": "VoiceCopy transcribes audio and video on your device. You get 3 free transcriptions a day, up to 10 minutes each. To use a recording from Voice Memos, tap Share and choose VoiceCopy.",
+    "store_campaign": "voice"
   },
   "6842010862": {
     "slug": "monitor-cam",

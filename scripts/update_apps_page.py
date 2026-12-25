@@ -228,6 +228,7 @@ UI_STRINGS.update({
         "apps_index_title": "ZEC 的 iPhone 应用",
         "apps_index_description": "ZEC Inc.（合同会社ゼク）开发的 iPhone 应用官方一览。这里列出已提供简体中文版的应用，都是专注于一件小事、简单好用的工具。",
         "store_note_heading": "价格与隐私",
+        "edited_store_note": "价格、App 内购买与最新的隐私信息，请以 App Store 页面为准。",
         "store_note": "价格、App 内购买与最新的隐私信息，请以 App Store 页面为准。本页介绍文字来自 App Store 的应用说明。",
         "icon_alt": "{name} 的应用图标",
         "screenshot_alt": "{name} 的截图",
@@ -249,6 +250,7 @@ UI_STRINGS.update({
         "apps_index_title": "ZEC 的 iPhone App",
         "apps_index_description": "ZEC Inc.（合同会社ゼク）開發的 iPhone App 官方一覽。這裡列出已提供繁體中文版的 App，每一款都專注於一件小事，簡單好用。",
         "store_note_heading": "價格與隱私",
+        "edited_store_note": "價格、App 內購買與最新的隱私權資訊，請以 App Store 頁面為準。",
         "store_note": "價格、App 內購買與最新的隱私權資訊，請以 App Store 頁面為準。本頁的介紹文字取自 App Store 的 App 說明。",
         "icon_alt": "{name} 的 App 圖示",
         "screenshot_alt": "{name} 的截圖",
@@ -270,6 +272,7 @@ UI_STRINGS.update({
         "apps_index_title": "ZEC의 iPhone 앱",
         "apps_index_description": "ZEC Inc.(合同会社ゼク)가 만든 iPhone 앱 공식 목록입니다. 한국어를 지원하는 앱만 모았으며, 모두 한 가지 일에 집중한 간단한 도구입니다.",
         "store_note_heading": "가격 및 개인정보",
+        "edited_store_note": "가격, 앱 내 구입, 최신 개인정보 처리 정보는 App Store 페이지에서 확인해 주세요.",
         "store_note": "가격, 앱 내 구입, 최신 개인정보 처리 정보는 App Store 페이지에서 확인해 주세요. 이 페이지의 소개 문구는 App Store의 앱 설명에서 가져왔습니다.",
         "icon_alt": "{name} 앱 아이콘",
         "screenshot_alt": "{name} 스크린샷",
@@ -531,6 +534,8 @@ APP_OVERRIDE_FIELDS = {
     "site_url",  # optional: the app's own site (adds a button next to the App Store link)
     "name",
     "page_title",  # SEO title without changing the App Store display name
+    "page_heading",
+    "store_campaign",  # Short key for English and Japanese detail buttons
     "tagline",
     "short_description",
     "meta_description",
@@ -555,7 +560,7 @@ APP_OVERRIDE_FIELDS = {
     "guides",  # 使い方のガイド [{"url","title"}] ロケール別。英語は直下、他言語は locales[locale]
     "showcase",  # 画像つきの見せ場 {"title","lead"?,"items":[{"image"?,"title","text"}]}。画像は英語側の items から番号で引き継ぐ
 }
-LOCALE_OVERRIDE_FIELDS = APP_OVERRIDE_FIELDS - {"slug", "categories", "locales"}
+LOCALE_OVERRIDE_FIELDS = APP_OVERRIDE_FIELDS - {"slug", "categories", "locales", "store_campaign"}
 OPTIONAL_DETAIL_FIELDS = {"why", "comparison", "best_for", "not_for"}
 
 
@@ -766,7 +771,10 @@ def validate_override_object(label: str, value: dict[str, Any], allowed: set[str
         if field_name not in allowed:
             ctx.warn(f"{label} has unknown field '{field_name}'.")
             continue
-        if field_name in {"slug", "name", "page_title", "tagline", "short_description", "meta_description", "pricing", "privacy"}:
+        if field_name == "store_campaign":
+            if not isinstance(field_value, str) or not re.fullmatch(r"[a-z0-9-]{1,35}", field_value):
+                ctx.warn(f"{label}.store_campaign must be a short lowercase campaign key (max 35).")
+        elif field_name in {"slug", "name", "page_title", "page_heading", "tagline", "short_description", "meta_description", "pricing", "privacy"}:
             if not isinstance(field_value, str):
                 ctx.warn(f"{label}.{field_name} must be a string.")
         elif field_name in {"overview", "audience", "target_users", "features", "usage", "how_to_use", "screenshots", "categories", "why", "best_for", "not_for"}:
@@ -1300,6 +1308,19 @@ def app_store_url(app: dict[str, Any], locale: str = DEFAULT_LOCALE) -> str:
     if storefront:
         url = re.sub(r"(apps\.apple\.com)/[a-z]{2}/", rf"\1/{storefront}/", url, count=1)
     return url
+
+
+def detail_store_url(app: dict[str, Any], base: dict[str, Any], locale: str) -> str:
+    """Attribute only the two detail buttons. Keep listing and structured URLs intact."""
+    url = app_store_url(app, locale)
+    key = base.get("store_campaign")
+    if not key or locale not in ("ja", "en"):
+        return url
+    parts = urllib.parse.urlsplit(url)
+    extra = [(k, v) for k, v in urllib.parse.parse_qsl(parts.query, keep_blank_values=True)
+             if k not in {"uo", "pt", "ct", "mt"}]
+    params = [("pt", "128728493"), ("ct", f"a-{key}-{locale}"), ("mt", "8")]
+    return parts._replace(query=urllib.parse.urlencode(params + extra)).geturl()
 
 
 def icon_url(app: dict[str, Any]) -> str:
@@ -1860,7 +1881,7 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
     ) if _site_url else ''
     # 任意: 会社HPのガイド(/guides/...)への導線。ヒーローのボタンは1本目、FAQ の下の欄には全部並べる(app_guides)。
     _base = app_override_for(app, overrides)
-    _guide = _base if locale == "en" else ((_base.get("locales") or {}).get(locale) or {})
+    copy = _base if locale == DEFAULT_LOCALE else ((_base.get("locales") or {}).get(locale) or {})
     guides = app_guides(app, overrides, locale)
     if guides:
         site_button += (
@@ -1871,7 +1892,9 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
     locales = app_locales(app, overrides)
     alternates = hreflang_alternates(locales, lambda loc: page_url(app, loc))
     lang_links = language_links(locales, locale, lambda loc: page_href(app, loc))
-    title = f"{override_string(_guide.get('page_title'), content['name'])} | ZEC Apps"
+    title = f"{override_string(copy.get('page_title'), content['name'])} | ZEC Apps"
+    heading = override_string(copy.get("page_heading"), content["name"])
+    tagline = override_string(copy.get("tagline"), content["tagline"])
     canonical = page_url(app, locale)
     img = icon_url(app)
     screenshot_alt = str(strings["screenshot_alt"]).format(name=content["name"])
@@ -1880,7 +1903,7 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
     if categories:
         crumbs.append((category_definition(categories[0], locale)["title"], category_href(categories[0], locale)))
     crumbs.append((content["name"], page_href(app, locale)))
-    store = html.escape(app_store_url(app, locale), quote=True)
+    store = html.escape(detail_store_url(app, _base, locale), quote=True)
     overview = content["overview"]
     overview_html = ""
     if overview:
@@ -1919,8 +1942,8 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
     <section class="hero">
       {f'<img class="app-icon" src="{html.escape(img, quote=True)}" alt="{html.escape(icon_alt, quote=True)}" width="96" height="96">' if img else ''}
       <div>
-        <h1>{html.escape(content['name'])}</h1>
-        <p class="tagline">{html.escape(content['tagline'])}</p>
+        <h1>{html.escape(heading)}</h1>
+        <p class="tagline">{html.escape(tagline)}</p>
         <div class="actions">
           <a class="button primary" href="{store}">{html.escape(str(strings['view_on_app_store']))}</a>
           {site_button}<a class="button" href="{html.escape(apps_index_href(locale), quote=True)}">{html.escape(str(strings['all_apps']))}</a>
@@ -1999,12 +2022,18 @@ def light_short_description(app: dict[str, Any], locale: str) -> str:
 
 
 def render_light_detail_page(app: dict[str, Any], overrides: dict[str, Any], locale: str) -> str:
-    """Detail page built only from the App Store's localized listing."""
+    """Use the local listing as fallback, never inheriting English editorial copy."""
     strings = ui_strings(locale)
     listing = app if locale == "ja" else app["l10n"][locale]
     name = display_name(app, overrides, locale)
-    tagline = light_short_description(app, locale)
-    overview = light_paragraphs(app, locale)
+    copy = app_override_for(app, overrides).get("locales", {}).get(locale, {})
+    title = override_string(copy.get("page_title"), name)
+    heading = override_string(copy.get("page_heading"), name)
+    tagline = override_string(copy.get("tagline"), light_short_description(app, locale))
+    overview = override_list(copy.get("overview"), light_paragraphs(app, locale))
+    store_note = strings["store_note"]
+    if copy.get("overview") or copy.get("tagline"):
+        store_note = strings.get("edited_store_note", store_note)
     screenshots = listing.get("screenshotUrls", [])[:5]
     locales = app_locales(app, overrides)
     alternates = hreflang_alternates(locales, lambda loc: page_url(app, loc))
@@ -2023,7 +2052,7 @@ def render_light_detail_page(app: dict[str, Any], overrides: dict[str, Any], loc
     <section class="hero">
       {f'<img class="app-icon" src="{html.escape(img, quote=True)}" alt="{html.escape(icon_alt, quote=True)}" width="96" height="96">' if img else ''}
       <div>
-        <h1>{html.escape(name)}</h1>
+        <h1>{html.escape(heading)}</h1>
         <p class="tagline">{html.escape(tagline)}</p>
         <div class="actions">
           <a class="button primary" href="{html.escape(store_url, quote=True)}">{html.escape(str(strings['view_on_app_store']))}</a>
@@ -2040,15 +2069,16 @@ def render_light_detail_page(app: dict[str, Any], overrides: dict[str, Any], loc
 {render_guides(app_guides(app, overrides, locale), strings)}
     <section class="cta">
       <h2>{html.escape(str(strings['store_note_heading']))}</h2>
-      <p>{html.escape(str(strings['store_note']))}</p>
+      <p>{html.escape(str(store_note))}</p>
       <a class="button primary big" href="{html.escape(store_url, quote=True)}">{html.escape(str(strings['open_on_app_store']).format(name=name))}</a>
       <p class="meta">{html.escape(str(strings['last_updated']))}: {html.escape(last_updated(app))}</p>
     </section>
   </main>
 """
-    content = {"name": name, "meta_description": truncate_text(tagline, 120), "faq": []}
+    description = override_string(copy.get("meta_description"), truncate_text(tagline, 120))
+    content = {"name": name, "meta_description": truncate_text(description, 155), "faq": []}
     return render_shell(
-        f"{name} | ZEC Apps",
+        f"{title} | ZEC Apps",
         content["meta_description"],
         page_url(app, locale),
         body,
@@ -2444,6 +2474,11 @@ def write_sitemap(urls: list[str]) -> None:
         relative = url[len(SITE_ORIGIN):].strip("/")
         page = ROOT_DIR / relative / "index.html" if relative else ROOT_DIR / "index.html"
         old = previous.get(html.escape(url)) or previous.get(url)
+        # Hand-edited guides bypass write_page. Use the article's revision date.
+        if relative.startswith("guides/") and page.is_file():
+            modified = re.search(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})"', page.read_text(encoding="utf-8"))
+            if modified:
+                return max(old or "", modified.group(1))
         if old and page not in CHANGED_PAGES:
             return old
         return today
