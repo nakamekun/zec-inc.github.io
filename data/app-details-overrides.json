@@ -1951,7 +1951,7 @@
         "title": "How to memorize: recall practice and spaced review"
       }
     ],
-    "short_description": "Turn what you need to remember into your own question sets: snap a page and tap the words to hide, paste a list, or type. Swipe \"got it\" or \"not yet\" and the app picks the next review day. The one-tap study timer and a gentle buddy are still here.",
+    "short_description": "Cover words on a photo, review flashcards and time your study sessions.",
     "meta_description": "Hide labels on a diagram and reveal them one at a time in Study Buddy. Practise with photos, listen to text questions and track study time.",
     "categories": [
       "productivity",
@@ -1959,8 +1959,8 @@
     ],
     "overview": [
       "Already made flashcards for a test? Bring your questions over from Anki or Quizlet and skip the retyping. If your notes are on paper, snap a photo and cover the words you want to recall.",
-      "To practise by ear, use text questions. Tap the speaker to hear a question, say your answer, then flip the card to hear the other side. Photo questions are silent.",
-      "Study Buddy uses your answers to plan the next review for each card. On busy days, try “Just one question”. Your buddy grows as you log time on the study timer and won’t scold you for a day off."
+      "Choose Listen along to hear a text question. Think of your answer, then flip the card to hear the other side. Words hidden on a photo are silent.",
+      "Make a card for a word you missed and try answering it. Study Buddy uses your answers and the time since your last review to choose the next review date."
     ],
     "target_users": [
       "Students who read their notes again and again but still forget them by test day",
@@ -1970,39 +1970,55 @@
       "Friends or family who want to study at the same time, or cheer someone on, without comparing"
     ],
     "features": [
+      "Tap words the app recognises on a photo to cover them. You can also paste rows from a spreadsheet or type a question.",
       "Read aloud detects the language and uses voices on your device for free, offline. Try English vocabulary, short questions and answers, history dates or full sentences in another language.",
       "Paste text exported from Anki or Quizlet for free, up to 50 questions at a time. Importing an Anki deck (.apkg) requires Premium.",
-      "Cover words on a photo of your notes, paste rows from a spreadsheet or type in a question.",
-      "FSRS schedules reviews for each card. Choose Light, Standard or Frequent under Review frequency.",
+      "FSRS schedules reviews for each card. For longer gaps, set Review frequency to Light in Settings. This takes effect the next time you rate each card.",
       "Mix new questions with reviews, shuffle the cards or keep them in the order you added them. Tricky questions lets you focus on difficult cards with Premium.",
-      "The study timer keeps running when you close the app. Check the Lock Screen or Dynamic Island, use a widget, Control Center or the Action button, or try Pomodoro.",
-      "Film while you study and get a time-lapse of your session. It plays once as soon as it’s ready, with your buddy at the beginning and end",
+      "The stopwatch keeps counting when you close the app. Enable Live Activities and the Lock Screen timer to see elapsed time on the Lock Screen or in the Dynamic Island. You can also use Pomodoro.",
+      "Use Film while you study to make a time-lapse. Locking the screen or switching apps pauses recording while the timer keeps counting.",
       "Study plans, subjects, exam countdowns, a daily goal, charts by subject, and CSV export, plus free iCloud sync and backup",
-      "A buddy that grows with every minute you study, talks when you tap it, and never shrinks or scolds",
-      "Study Pair: see when one friend is studying and grow one buddy together, with no rankings; creating and joining a pair are free"
+      "Your buddy grows as you study and talks when you tap it. Taking a day off won’t undo its growth.",
+      "Study Pair lets you see when a friend is studying, send cheers and raise a buddy together. There are no rankings. Creating and joining a pair are free."
     ],
     "how_to_use": [
-      "Open Learn. For your first set, choose Snap a page, Make one question or Create by pasting.",
-      "In a browser, open a Quizlet set you created, select “Export” and choose “Copy text”. For Anki, export as “Notes in Plain Text” and copy the file’s contents.",
-      "Choose “Create by pasting” or, in an existing set, “Paste many at once”. Study Buddy detects the separators when you paste. Tap “Review import” to check the cards before saving.",
-      "Tap Start in your set. To listen, tap the speaker at the top right. Think of your answer and tap the card to flip it and hear the answer.",
-      "Swipe right for Got it or left for Not yet. With Read aloud on, you’ll hear the next question as you move on.",
-      "Check the home screen for today’s count. If two or more questions are ready, you can start with Just one question."
+      "For your first set, open Learn. Choose Snap a page, Make one question, Create by pasting or Bring cards from another app.",
+      "If your own set already has cards, tap Add to take a photo, type, paste or transfer cards. In an empty set, choose an option directly.",
+      "On a photo, tap the words to cover. Tap any unwanted box to remove it before you tap Save.",
+      "Tap Start in the set. Reveal all the boxes, then tap Got it or Not yet once for the whole photo.",
+      "On text cards, you can also swipe after revealing the answer. Swipe right for Got it or left for Not yet.",
+      "When two or more questions are ready today, you can choose Just one question in Learn."
     ],
-    "pricing": "You can keep two sets for free, with unlimited typed and photo questions and up to 50 questions per paste. Regular practice, Read aloud, spaced review and text exports for Anki and Quizlet are free. Study Buddy Premium is an optional monthly or yearly subscription that renews automatically. It lifts the two-set and 50-question limits and includes Tricky questions, file imports (.apkg, text, CSV and TSV) and the Apple Watch timer. The timer, records, buddy, iCloud sync and Study Pair stay free. Existing Study Buddy Pro owners keep their benefits. Check the App Store for current pricing.",
-    "privacy": "There are no ads. Your study records and question sets are saved on your iPhone and are not sent to the developer's servers, and the app works without an account. Text recognition and Read aloud run on your device. Photos you use to hide words stay on that device. If you turn on iCloud sync, your records are also saved in your own iCloud, which the developer cannot see. Code-based Study Pairs save display names, buddy details, study status, and the last 14 days of study totals and cheers in Apple's storage for the app, where the developer and anyone with the room ID can read them; leaving a pair deletes your shared data. Link-based pairs keep their private iCloud sharing. The name your buddy calls you stays on your device. For the authoritative summary of data practices, see the privacy label on the app's App Store page.",
+    "pricing": "You can keep two sets for free, with unlimited typed and photo questions and up to 50 questions per paste. Regular practice, Read aloud, spaced review and text exports for Anki and Quizlet are free. Study Buddy Premium is an optional monthly or yearly subscription that renews automatically. It lifts the two-set and 50-question limits and includes Tricky questions, file imports (.apkg, text, CSV and TSV) and the Apple Watch timer. The timer, all records, buddy, iCloud sync and Study Pair stay free. This week’s and this month’s charts and this month’s calendar are free. Earlier charts and calendars require Premium. Existing Study Buddy Pro owners keep their benefits. Check the App Store for current pricing.",
+    "privacy": "There are no ads and no app account is required. Your device saves records and sets locally. The app doesn’t send them to the developer’s servers. Text recognition and Read aloud run on your device. Photos with hidden words and the name your buddy calls you stay on that device only. Optional sync also saves records in your private iCloud, which the developer can’t see. Existing link pairs use the creator’s private iCloud. Code pairs use the app’s storage on Apple’s servers for display names, roles, buddy details, study status, current session start times and 14 days of daily study totals and cheers. The developer and users who know the room ID can also read this data. Anyone with a valid code can join, so share it only with your partner. Older daily totals and cheers drop off on update and may remain longer if you stop using the app. Leaving a pair deletes your shared data. See the App Store privacy label for details.",
     "faq": [
       {
         "question": "Can I hide several labels on one diagram and reveal them one at a time?",
         "answer": "Yes. Choose Hide words on a photo, tap the labels and save. One photo makes one question. Tap each coloured box to reveal its label, or tap Show all."
       },
       {
-        "question": "Will my questions play out loud if I open a set in class?",
-        "answer": "Read aloud is off each time you open practice. Tap the speaker at the top right to turn it on."
+        "question": "Can I cover words in black ink too?",
+        "answer": "Yes. Tap any word the app detects, regardless of ink colour. Tap a box to remove it before you save."
       },
       {
-        "question": "Why can’t I hear a question?",
-        "answer": "Read aloud skips questions with words hidden on a photo. When VoiceOver is running, Study Buddy won’t automatically read a card when you flip it or move to the next one."
+        "question": "Will my questions play out loud in class?",
+        "answer": "Choose Start to practise with Read aloud off. Listen along and Review with audio both start with it on."
+      },
+      {
+        "question": "Can I listen to my flashcards hands-free?",
+        "answer": "You need to move to the next card yourself. Choose Listen along to hear the question and flip the card to hear the answer. Playback stops when you switch apps."
+      },
+      {
+        "question": "Why can’t I see the speaker?",
+        "answer": "The speaker appears only if this session has cards with text to read. Words hidden on a photo are silent. If an image card has text only on the back, flip it to hear it. With VoiceOver on, Study Buddy won’t read cards automatically."
+      },
+      {
+        "question": "Where do I enter my friend’s code?",
+        "answer": "Open Pair → Join with a code and enter the eight-character code and your display name. Copy only the code from the invitation. Both of you need to sign in to iCloud. Creating and joining are free. The code is valid for 24 hours and can be used once."
+      },
+      {
+        "question": "Can my friend see my subjects or notes?",
+        "answer": "Your subjects, notes and question sets stay private. Code pairs share display names, roles, buddy details, study status and the start time of the current session. They also share daily study totals and cheers for the last 14 days."
       },
       {
         "question": "Can I move my cards from Anki or Quizlet for free?",
@@ -2010,19 +2026,19 @@
       },
       {
         "question": "Do Anki images and review dates carry over?",
-        "answer": "Save an .apkg with media and “Support older Anki versions” turned on, then choose “Import a file” in Study Buddy (Premium). You can bring over one image per side, but audio and review dates stay behind."
+        "answer": "You can import one image per side. Audio and review dates stay behind. Save an .apkg with media and “Support older Anki versions” turned on, then choose Import a file (Premium)."
       },
       {
-        "question": "Can I review less often?",
-        "answer": "In Settings, set Review frequency to Light for longer gaps. The change applies as you answer each question and leaves existing dates in place."
+        "question": "Can I study for tomorrow’s test without changing review dates?",
+        "answer": "Yes. Tap the colour for Almost there or Sticking to review that group. After today’s cards, choose Look through all again. Tricky questions (Premium) records answers even when you practise early."
       },
       {
-        "question": "Can I time a study session too?",
-        "answer": "Yes. Tap “Start studying” on the home screen, then “Finish studying” when you’re done. You can see the elapsed time on the Lock Screen and in the Dynamic Island."
+        "question": "Why didn’t my session show up?",
+        "answer": "Sessions under one minute and Pomodoro breaks don’t count. If you forgot to start the timer, tap + in Stats to add a session up to 30 days back."
       },
       {
-        "question": "What is Study Pair?",
-        "answer": "Connect with one friend or family member and see when the other person is studying, with no rankings. Both making and joining a pair are free. Your partner sees study-time totals, not your subjects, notes, or question sets."
+        "question": "I forgot to stop the timer. Can I fix the end time?",
+        "answer": "Yes, if you see Adjust end time just after stopping. It appears if you set a reminder for three or five hours and at least that much time has passed since you started. Editing the duration in Stats keeps the end time fixed."
       }
     ],
     "locales": {
@@ -2043,12 +2059,12 @@
         ],
         "name": "暗記・勉強タイマー Study Buddy",
         "page_title": "暗記・勉強タイマー Study Buddy - 写真の赤シートと問題の読み上げ",
-        "short_description": "覚えたいことを、自分の問題集に。ページを撮って隠したい言葉をタップ、一覧を貼り付け、手で打つ。「覚えた」「まだ」をスワイプで選ぶと、次の復習日はアプリが決めます。ワンタップの勉強タイマーと、責めないバディはそのまま。",
+        "short_description": "ノートの写真で言葉を隠して暗記。写真1枚で1問です。勉強時間を測るとバディが育ちます。",
         "meta_description": "Study Buddyは、ノートの写真で言葉を隠して暗記できる勉強タイマーアプリです。文字で作った問題は読み上げにも対応。無料で問題集を2冊まで作れます。",
         "overview": [
           "テスト前に、作っておいた単語帳を打ち直す時間は惜しいもの。Study Buddy には、Anki や Quizlet から書き出した問題を移せます。授業のノートなら、写真の上で覚えたい言葉を隠して、そのまま問題にできます。",
-          "文字の問題なら、練習中に右上のスピーカーを押すと問題を聞けます。自分で答えを考えてからカードをめくると、答えも声で確かめられます。写真の問題は読み上げません。",
-          "次の復習日は、これまでの答え方に合わせて問題ごとに決まります。忙しい日は「1問だけ」から。勉強した時間に応じてバディが育ち、休んだ日があっても責めません。"
+          "文字の問題集で「聞きながら」を選ぶと、問題を読み上げます。答えを考えてからカードをめくると、答えも聞けます。写真の上で隠した言葉は読み上げません。",
+          "思い出せなかった言葉は、1問のカードにして解いてみましょう。次の復習日は、これまでの答え方と前回からの日数で決まります。"
         ],
         "target_users": [
           "ノートを何度読み返しても、テストの日には思い出せない学生の方",
@@ -2058,39 +2074,55 @@
           "友だちや家族と同じ時間に勉強したい、または応援したい方"
         ],
         "features": [
+          "教科書やノートの写真で、読み取れた言葉を赤シートのように隠せます。手入力や表計算からの貼り付けもできます。",
           "問題と答えの読み上げは無料。言語を自動で見分け、端末の声を使うので通信は不要です。英単語や外国語の文、歴史の年号の一問一答にも使えます。",
           "Anki・Quizlet から書き出したテキストは1回50問まで無料で貼り付けられます。Anki のデッキ（.apkg）の読み込みは Premium です。",
-          "教科書やノートを撮って、赤シートのように言葉を隠せます。手入力や表計算からの貼り付けもできます。",
-          "FSRS で問題ごとに次の復習日を決めます。「復習の多さ」は「やさしめ」「ふつう」「しっかり」の3段階です。",
+          "FSRS が問題ごとに次の復習日を決めます。「設定」で「復習の多さ」を「やさしめ」にすると、次に答えた問題から間隔が長めになります。",
           "新しい問題と復習を混ぜたり、入れた順で練習したりできます。苦戦した問題を集める「苦手だけ」は Premium です。",
-          "ワンタップで開始・停止できる勉強タイマー：アプリを閉じても計測が続き、ロック画面と Dynamic Island に表示。ウィジェット、コントロールセンター、アクションボタン、ポモドーロに対応",
-          "「撮りながら勉強」で、その日の勉強がタイムラプス動画に。できたらその場で1回流れ、始まりと終わりにバディが登場します",
+          "ストップウォッチはアプリを閉じても計測を続けます。ロック画面での表示をオンにし、ライブアクティビティを許可すると、ロック画面や Dynamic Island に経過時間が出ます。ポモドーロも使えます。",
+          "「撮りながら勉強」でタイムラプス動画を作れます。画面をロックしたり別のアプリに移ったりすると、撮影は一時停止し、計測は続きます。",
           "勉強予定、科目、試験までの日数、1日の目標、科目ごとのグラフ、CSV 書き出し、無料の iCloud 同期とバックアップ",
           "勉強した時間で育ち、さわるとしゃべるバディ。休んでも縮まず、責めません",
-          "スタディペア：友だちひとりが勉強中かどうかが見え、ひとつのバディをいっしょに育てる。ランキングなし。作るのも参加するのも無料"
+          "スタディペアでは友だちひとりとバディを育てます。相手が勉強中かどうかが分かり、応援も送れます。ランキングはなく、作成も参加も無料です。"
         ],
         "how_to_use": [
-          "「覚える」を開きます。初めてなら「ページを撮る」「手で1問つくる」のほか、一覧の貼り付けからも始められます。",
-          "Quizlet なら、ブラウザで自分の単語帳を開き、「エクスポート」から「テキストをコピー」を選びます。Anki なら「ノートをプレーンテキストで」を選んで書き出し、中身をコピーします。",
-          "「まとめて貼り付けてつくる」に貼ると、区切りを自動で見分けます。「取り込み内容の確認」で問題と答えを確認して取り込みます。",
-          "問題集で「はじめる」を押します。耳で練習したいときは、右上のスピーカーを押して問題を聞きます。答えが浮かんだら、カードをタップして答えを聞きます。",
-          "右へスワイプで「覚えた」、左で「まだ」。オンの間は、次の問題に進むとその問題も読み上げます。",
-          "ホームで今日の問題数を確認します。2問以上あれば、「1問だけ」からでも始められます。"
+          "初めてなら「覚える」を開きます。ノートなら「ページを撮る」、単語帳の移行なら「ほかのアプリから移す」を押します。手入力や貼り付けも選べます。",
+          "自分の問題集にすでに問題があれば、「追加」から写真・手入力・貼り付け・移行を選びます。空の問題集では直接選べます。",
+          "写真で隠したい言葉をタップします。余分な四角はタップして外し、「保存」を押します。",
+          "問題集で「はじめる」を押します。写真の四角を全部めくったら、「覚えた」か「まだ」を写真全体で1回だけ選びます。",
+          "文字のカードでは、答えを見たあとにスワイプもできます。右が「覚えた」、左が「まだ」です。",
+          "今日の問題が2問以上あれば、「覚える」の「1問だけ」から始められます。"
         ],
-        "pricing": "無料で問題集を2冊まで作れます。手入力と写真の問題は問数の制限がなく、貼り付けは1回につき先頭の50問まで。通常の練習、読み上げ、復習日の設定、Anki 用・Quizlet 用のテキストの書き出しも無料です。任意の「Study Buddy プレミアム」は月額または年額の自動更新サブスクリプションです。冊数と貼り付けの50問の制限がなくなり、「苦手だけ」の練習、.apkg・テキスト・CSV・TSV ファイルからの読み込み、Apple Watch のタイマーなどが使えます。タイマー・記録・バディ・iCloud 同期・スタディペアは無料のままです。以前「Study Buddy Pro」を購入した方は、登録なしで特典をずっと使えます。最新の価格・提供状況は App Store でご確認ください。",
-        "privacy": "広告は表示しません。勉強の記録と問題集はお使いの iPhone 内に保存し、開発者のサーバーには送りません。アカウント登録なしで利用できます。写真の文字の認識と問題の読み上げは端末内で行います。赤シートの写真はこの端末だけに保存します。iCloud 同期をオンにしたときは、あなた自身の iCloud にも保存され、開発者は見られません。コード方式のスタディペアは、表示名・バディの情報・勉強中の状態・直近14日分の勉強時間と応援を Apple のアプリ用領域に保存し、開発者や部屋の ID を知る利用者も読み取れます。ペアを抜けると自分の共有データは削除されます。リンク方式のペアは、これまでどおり自分の iCloud での共有です。バディの呼び名は端末内だけに保存されます。データの取り扱いの正式な内容は、App Store ページのプライバシーラベルをご確認ください。",
+        "pricing": "無料で問題集を2冊まで作れます。手入力と写真の問題は問数の制限がなく、貼り付けは1回につき先頭の50問まで。通常の練習、読み上げ、復習日の設定、Anki 用・Quizlet 用のテキストの書き出しも無料です。任意の「Study Buddy プレミアム」は月額または年額の自動更新サブスクリプションです。冊数と貼り付けの50問の制限がなくなり、「苦手だけ」の練習、.apkg・テキスト・CSV・TSV ファイルからの読み込み、Apple Watch のタイマーなどが使えます。タイマー・すべての記録・バディ・iCloud 同期・スタディペアは無料です。今週と今月のグラフ、今月のカレンダーも無料です。過去の週や月のグラフと過去の月のカレンダーにはプレミアムが必要です。以前「Study Buddy Pro」を購入した方は、登録なしで特典をずっと使えます。最新の価格・提供状況は App Store でご確認ください。",
+        "privacy": "広告はありません。アプリのアカウント登録は不要です。勉強の記録と問題集は端末内に保存し、開発者のサーバーには送りません。文字認識と読み上げは端末内で行います。言葉を隠した写真と、バディがあなたを呼ぶときの名前は、その端末だけに保存します。個人の同期をオンにすると、記録は自分の iCloud にも保存され、開発者は見られません。従来のリンク方式のペアは作成者の iCloud で共有します。コード方式では、表示名・役割・バディの情報・勉強中かどうかとその開始時刻を Apple のアプリ用領域に保存します。直近14日分の日ごとの勉強時間と応援もここに保存します。開発者や部屋の ID を知る利用者も読めます。有効なコードを持つ人は参加できるので、相手にだけ渡してください。古い日別の合計と応援は更新時に外れます。使わない間に14日で自動削除されるわけではありません。ペアを抜けると自分の共有データは削除されます。詳しくは App Store のプライバシーラベルをご確認ください。",
         "faq": [
           {
-            "question": "ノートの写真でどうやって練習しますか？",
-            "answer": "問題集の「写真で隠してつくる」から写真を用意し、覚えたい言葉をタップして「保存」を押します。練習では色の四角をタップして答えを確かめます。"
+            "question": "赤シートで消えない黒い文字も隠せますか？",
+            "answer": "はい。写真から読み取れた言葉なら、色を問わずタップして隠せます。余分な四角は保存前にタップして外します。"
+          },
+          {
+            "question": "写真で1か所だけ間違えたら、そこだけ「まだ」にできますか？",
+            "answer": "いいえ。四角はひとつずつめくれますが、採点と復習日は写真1枚につきひとつです。別々に復習したい言葉は、1問ずつ文字のカードにします。"
           },
           {
             "question": "授業中に練習を開いたら音が出ますか？",
-            "answer": "「読み上げ」は練習を開くたびにオフです。右上のスピーカーを押したときだけオンになります。"
+            "answer": "「はじめる」なら読み上げはオフです。「聞きながら」と「聞きながら見直す」では最初からオンです。"
           },
           {
-            "question": "読み上げが始まらないのはなぜですか？",
-            "answer": "写真のまま隠す赤シートの問題は読みません。VoiceOver の使用中は、カードをめくったときや次の問題に進んだときに自動では読みません。"
+            "question": "単語帳を操作せずに聞き流せますか？",
+            "answer": "自動では次の問題に進みません。「聞きながら」で問題を聞き、めくって答えを聞きます。別のアプリに移ると止まります。"
+          },
+          {
+            "question": "スピーカーが見当たらないのはなぜですか？",
+            "answer": "今回の練習に読める文字のあるカードがないと、スピーカーは出ません。写真で隠した言葉は読みません。画像付きカードで裏だけに文字があれば、めくると聞けます。VoiceOver の使用中は自動で読みません。"
+          },
+          {
+            "question": "友だちから届いたコードはどこに入れますか？",
+            "answer": "「ペア」の「コードで参加」に、コード8文字と自分の表示名を入力します。招待文からはコードだけをコピーします。2人とも iCloud にサインインしてください。作成も参加も無料です。コードは24時間有効で、1回限りです。"
+          },
+          {
+            "question": "友だちに科目やメモも見えますか？",
+            "answer": "科目・メモ・問題集は送りません。コードで組むと、表示名・役割・バディの情報・勉強中かどうかとその開始時刻を共有します。直近14日分の日ごとの勉強時間と応援も共有します。"
           },
           {
             "question": "Anki や Quizlet の単語帳を無料で移せますか？",
@@ -2098,19 +2130,19 @@
           },
           {
             "question": "Anki の画像や復習予定も移せますか？",
-            "answer": "画像を含めて .apkg を保存するときに「古いバージョンの Anki をサポート」をオンにし、「ファイルから読み込む」（Premium）で開きます。画像は表と裏に各1枚まで取り込めますが、音声と復習予定は引き継ぎません。"
+            "answer": "画像は表と裏に各1枚まで移せますが、音声と復習予定は移せません。「古いバージョンの Anki をサポート」をオンにして画像を含む .apkg を保存し、「ファイルから読み込む」（Premium）で開きます。"
           },
           {
-            "question": "復習の回数を減らせますか？",
-            "answer": "「設定」の「復習の多さ」を「やさしめ」にすると、次に答えた問題から復習の間隔が長めになります。決まっている日は変わりません。"
+            "question": "明日のテスト前に、復習日を変えずに見直せますか？",
+            "answer": "はい。「もう少し」か「覚えてきた」の色を押すと、その組だけ見直せます。今日の分が終わると「ぜんぶ見直す」も使えます。「苦手だけ」（Premium）は復習日前でも答えを記録します。"
           },
           {
-            "question": "勉強時間も測れますか？",
-            "answer": "はい。ホームの「勉強を始める」を押し、終わったら「勉強を終える」を押します。ロック画面や Dynamic Island でも経過時間を確認できます。"
+            "question": "タイマーを止めたのに記録がないのはなぜですか？",
+            "answer": "1分未満の勉強とポモドーロの休憩は記録されません。測り忘れたら「記録」の＋から30日前までさかのぼって追加できます。"
           },
           {
-            "question": "スタディペアとは何ですか？",
-            "answer": "友だちや家族ひとりとつながり、相手がいま勉強中かどうかを、ランキングなしで見られる機能です。作るのも参加するのも無料です。相手に見えるのは勉強時間などの集計だけで、科目・メモ・問題集は見えません。"
+            "question": "タイマーを止め忘れたら、終了時刻を直せますか？",
+            "answer": "止めた直後に「終わりの時刻を直す」が出たら、そこで直せます。止め忘れのお知らせを3時間か5時間に設定し、開始からその時間以上たつと表示されます。「記録」で長さを変えても終了時刻は変わりません。"
           }
         ],
         "showcase": {
@@ -2118,20 +2150,20 @@
           "lead": "単語帳も授業のノートも、打ち直さずに使えます。今日はどこから始めますか？",
           "items": [
             {
+              "title": "ノートの写真に赤シート",
+              "text": "写真で読み取れた言葉をタップして隠します。四角をひとつずつめくって、写真1枚ごとに「覚えた」か「まだ」を選びます。"
+            },
+            {
               "title": "作った単語帳をそのまま使う",
               "text": "Anki や Quizlet から書き出したテキストを貼り付けます。1回50問まで無料です。"
             },
             {
               "title": "問題を聞いて、答えてみる",
-              "text": "練習中にスピーカーを押して問題を聞き、カードをめくって答えを聞きます。読み上げは無料です。"
+              "text": "「聞きながら」で問題を聞き、カードをめくって答えを聞きます。読み上げは無料です。"
             },
             {
               "title": "ちょうどいい日に復習",
-              "text": "右へスワイプで「覚えた」、左で「まだ」。次の復習日はアプリが決めるので、今日やる分だけが並びます。"
-            },
-            {
-              "title": "ノートの写真に赤シート",
-              "text": "写真の上で言葉をタップして隠します。練習では色の四角をひとつずつめくれます。"
+              "text": "今日の問題には、初めての問題と復習日が来た問題が入ります。「聞きながら」で答えると復習日が変わり、「聞きながら見直す」では変わりません。"
             },
             {
               "title": "一緒に育つバディ",
@@ -2144,6 +2176,27 @@
           ]
         },
         "tagline": "ノートの写真で暗記したい言葉をタップすると、赤シートのように隠せます。答えはひとつずつめくれます。問題と答えを耳で聞いて練習するなら、文字で問題を作ります。"
+      },
+      "ko": {
+        "overview": [
+          "기억하고 싶은 내용을 나만의 문제집으로 만들어요. Study Buddy는 사진 속 빈칸 문제, 간격을 둔 복습, 답을 떠올리는 연습을 책상 위 작은 버디와 함께할 수 있는 앱이에요.",
+          "사진에서 앱이 인식한 단어를 눌러 가려 보세요. 여러 곳을 가려도 사진 한 장이 한 문제예요. 가린 곳을 모두 열고 사진 한 장에 대해 ‘외웠어요’나 ‘아직’을 한 번만 선택해요.",
+          "‘외우기’에는 새 문제와 복습할 때가 된 문제가 함께 나와요. FSRS가 지금까지의 답과 지난 복습 이후 며칠이 지났는지를 바탕으로 다음 복습일을 정해요."
+        ]
+      },
+      "zh-hans": {
+        "overview": [
+          "把想记住的内容，变成自己的题库。Study Buddy 帮你从照片制作填空题，安排间隔复习，练习回想答案。桌边的小伙伴陪你慢慢学。",
+          "轻点照片中识别出的词语就能遮住它们。无论遮住几处，一张照片都算一道题。揭开所有方框后，为整张照片选一次“记住了”或“还没”。",
+          "打开“记忆”，今天的题目里有新题，也有该复习的题。FSRS 会根据你以往的答题情况和距上次复习的天数，安排下次复习日期。"
+        ]
+      },
+      "zh-hant": {
+        "overview": [
+          "把想記住的內容，變成自己的題庫。Study Buddy 幫你從照片製作填空題，安排間隔複習，練習回想答案。桌邊的小夥伴陪你慢慢學。",
+          "點一下照片中辨識出的字詞就能遮住它們。不論遮住幾處，一張照片都算一題。揭開所有方框後，為整張照片選一次「記住了」或「還沒」。",
+          "打開「記憶」，今天的題目包含新題和該複習的題目。FSRS 會根據你過去的作答情形和距離上次複習的天數，安排下次複習日期。"
+        ]
       }
     },
     "showcase": {
@@ -2151,20 +2204,20 @@
       "lead": "Start with a favorite deck or a page of class notes. Try recalling the answer before you look.",
       "items": [
         {
+          "title": "Cover words on a photo",
+          "text": "Tap the words you want to cover. Reveal the boxes one at a time, then choose Got it or Not yet once for the whole photo."
+        },
+        {
           "title": "Keep your flashcards",
           "text": "Paste text you exported from Anki or Quizlet. Up to 50 questions per paste are free."
         },
         {
           "title": "Listen and answer out loud",
-          "text": "Tap the speaker to hear the question. Flip the card when you’re ready to hear the answer. Read aloud is free."
+          "text": "Choose Listen along to hear the question. Flip the card to hear the answer. Read aloud is free."
         },
         {
           "title": "Review on the right day",
-          "text": "Swipe right for Got it or left for Not yet. Study Buddy uses your answers to schedule each card."
-        },
-        {
-          "title": "Cover words on a photo",
-          "text": "Tap the words to hide them on the page. During practice, uncover them one at a time."
+          "text": "Today’s cards include new questions and reviews that are due. Rating cards in Listen along updates review dates. Review with audio leaves them unchanged."
         },
         {
           "title": "A buddy that grows with you",

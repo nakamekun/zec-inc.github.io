@@ -55,18 +55,50 @@
         },
         {
           "@type": "Question",
-          "name": "Will my questions play out loud if I open a set in class?",
+          "name": "Can I cover words in black ink too?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Read aloud is off each time you open practice. Tap the speaker at the top right to turn it on."
+            "text": "Yes. Tap any word the app detects, regardless of ink colour. Tap a box to remove it before you save."
           }
         },
         {
           "@type": "Question",
-          "name": "Why can’t I hear a question?",
+          "name": "Will my questions play out loud in class?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Read aloud skips questions with words hidden on a photo. When VoiceOver is running, Study Buddy won’t automatically read a card when you flip it or move to the next one."
+            "text": "Choose Start to practise with Read aloud off. Listen along and Review with audio both start with it on."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I listen to my flashcards hands-free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You need to move to the next card yourself. Choose Listen along to hear the question and flip the card to hear the answer. Playback stops when you switch apps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why can’t I see the speaker?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The speaker appears only if this session has cards with text to read. Words hidden on a photo are silent. If an image card has text only on the back, flip it to hear it. With VoiceOver on, Study Buddy won’t read cards automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do I enter my friend’s code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open Pair → Join with a code and enter the eight-character code and your display name. Copy only the code from the invitation. Both of you need to sign in to iCloud. Creating and joining are free. The code is valid for 24 hours and can be used once."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can my friend see my subjects or notes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your subjects, notes and question sets stay private. Code pairs share display names, roles, buddy details, study status and the start time of the current session. They also share daily study totals and cheers for the last 14 days."
           }
         },
         {
@@ -82,31 +114,31 @@
           "name": "Do Anki images and review dates carry over?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Save an .apkg with media and “Support older Anki versions” turned on, then choose “Import a file” in Study Buddy (Premium). You can bring over one image per side, but audio and review dates stay behind."
+            "text": "You can import one image per side. Audio and review dates stay behind. Save an .apkg with media and “Support older Anki versions” turned on, then choose Import a file (Premium)."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I review less often?",
+          "name": "Can I study for tomorrow’s test without changing review dates?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "In Settings, set Review frequency to Light for longer gaps. The change applies as you answer each question and leaves existing dates in place."
+            "text": "Yes. Tap the colour for Almost there or Sticking to review that group. After today’s cards, choose Look through all again. Tricky questions (Premium) records answers even when you practise early."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I time a study session too?",
+          "name": "Why didn’t my session show up?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Tap “Start studying” on the home screen, then “Finish studying” when you’re done. You can see the elapsed time on the Lock Screen and in the Dynamic Island."
+            "text": "Sessions under one minute and Pomodoro breaks don’t count. If you forgot to start the timer, tap + in Stats to add a session up to 30 days back."
           }
         },
         {
           "@type": "Question",
-          "name": "What is Study Pair?",
+          "name": "I forgot to stop the timer. Can I fix the end time?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Connect with one friend or family member and see when the other person is studying, with no rankings. Both making and joining a pair are free. Your partner sees study-time totals, not your subjects, notes, or question sets."
+            "text": "Yes, if you see Adjust end time just after stopping. It appears if you set a reminder for three or five hours and at least that much time has passed since you started. Editing the duration in Stats keeps the end time fixed."
           }
         }
       ]
@@ -206,10 +238,10 @@
       <h2 id="showcase-heading">Practice with the material you already have</h2>
       <p class="lead">Start with a favorite deck or a page of class notes. Try recalling the answer before you look.</p>
       <ul class="show-grid">
+        <li class="show-card"><h3>Cover words on a photo</h3><p>Tap the words you want to cover. Reveal the boxes one at a time, then choose Got it or Not yet once for the whole photo.</p></li>
         <li class="show-card"><h3>Keep your flashcards</h3><p>Paste text you exported from Anki or Quizlet. Up to 50 questions per paste are free.</p></li>
-        <li class="show-card"><h3>Listen and answer out loud</h3><p>Tap the speaker to hear the question. Flip the card when you’re ready to hear the answer. Read aloud is free.</p></li>
-        <li class="show-card"><h3>Review on the right day</h3><p>Swipe right for Got it or left for Not yet. Study Buddy uses your answers to schedule each card.</p></li>
-        <li class="show-card"><h3>Cover words on a photo</h3><p>Tap the words to hide them on the page. During practice, uncover them one at a time.</p></li>
+        <li class="show-card"><h3>Listen and answer out loud</h3><p>Choose Listen along to hear the question. Flip the card to hear the answer. Read aloud is free.</p></li>
+        <li class="show-card"><h3>Review on the right day</h3><p>Today’s cards include new questions and reviews that are due. Rating cards in Listen along updates review dates. Review with audio leaves them unchanged.</p></li>
         <li class="show-card"><h3>A buddy that grows with you</h3><p>Time you study becomes your buddy&#x27;s growth. It cheers you on, and never scolds you for taking a break.</p></li>
         <li class="show-card"><h3>The timer is still one tap</h3><p>Start and stop from widgets, Control Center or the Action button, with Pomodoro, plans and ambient sound when you want them.</p></li>
       </ul>
@@ -217,23 +249,23 @@
     <section class="block prose">
       <h2>Overview</h2>
       <p class="lead-para">Already made flashcards for a test? Bring your questions over from Anki or Quizlet and skip the retyping. If your notes are on paper, snap a photo and cover the words you want to recall.</p>
-      <p>To practise by ear, use text questions. Tap the speaker to hear a question, say your answer, then flip the card to hear the other side. Photo questions are silent.</p>
-      <p>Study Buddy uses your answers to plan the next review for each card. On busy days, try “Just one question”. Your buddy grows as you log time on the study timer and won’t scold you for a day off.</p>
+      <p>Choose Listen along to hear a text question. Think of your answer, then flip the card to hear the other side. Words hidden on a photo are silent.</p>
+      <p>Make a card for a word you missed and try answering it. Study Buddy uses your answers and the time since your last review to choose the next review date.</p>
     </section>
 
     <section class="block">
       <h2>Main Features</h2>
       <ul class="feature-grid">
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tap words the app recognises on a photo to cover them. You can also paste rows from a spreadsheet or type a question.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Read aloud detects the language and uses voices on your device for free</strong>, offline. Try English vocabulary, short questions and answers, history dates or full sentences in another language.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Paste text exported from Anki or Quizlet for free</strong>, up to 50 questions at a time. Importing an Anki deck (.apkg) requires Premium.</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Cover words on a photo of your notes</strong>, paste rows from a spreadsheet or type in a question.</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>FSRS schedules reviews for each card. Choose Light, Standard or Frequent under Review frequency.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>FSRS schedules reviews for each card. For longer gaps</strong>, set Review frequency to Light in Settings. This takes effect the next time you rate each card.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Mix new questions with reviews</strong>, shuffle the cards or keep them in the order you added them. Tricky questions lets you focus on difficult cards with Premium.</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>The study timer keeps running when you close the app. Check the Lock Screen or Dynamic Island, use a widget, Control Center or the Action button, or try Pomodoro.</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Film while you study and get a time-lapse of your session. It plays once as soon as it’s ready, with your buddy at the beginning and end</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>The stopwatch keeps counting when you close the app. Enable Live Activities and the Lock Screen timer to see elapsed time on the Lock Screen or in the Dynamic Island. You can also use Pomodoro.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Use Film while you study to make a time-lapse. Locking the screen or switching apps pauses recording while the timer keeps counting.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Study plans</strong>, subjects, exam countdowns, a daily goal, charts by subject, and CSV export, plus free iCloud sync and backup</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A buddy that grows with every minute you study, talks when you tap it, and never shrinks or scolds</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Study Pair</strong>: see when one friend is studying and grow one buddy together, with no rankings; creating and joining a pair are free</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Your buddy grows as you study and talks when you tap it. Taking a day off won’t undo its growth.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Study Pair lets you see when a friend is studying</strong>, send cheers and raise a buddy together. There are no rankings. Creating and joining a pair are free.</span></li>
       </ul>
     </section>
 
@@ -251,24 +283,24 @@
     <section class="block">
       <h2>How to Use</h2>
       <ol class="steps">
-        <li><span>Open Learn. For your first set, choose Snap a page, Make one question or Create by pasting.</span></li>
-        <li><span>In a browser, open a Quizlet set you created, select “Export” and choose “Copy text”. For Anki, export as “Notes in Plain Text” and copy the file’s contents.</span></li>
-        <li><span>Choose “Create by pasting” or, in an existing set, “Paste many at once”. Study Buddy detects the separators when you paste. Tap “Review import” to check the cards before saving.</span></li>
-        <li><span>Tap Start in your set. To listen, tap the speaker at the top right. Think of your answer and tap the card to flip it and hear the answer.</span></li>
-        <li><span>Swipe right for Got it or left for Not yet. With Read aloud on, you’ll hear the next question as you move on.</span></li>
-        <li><span>Check the home screen for today’s count. If two or more questions are ready, you can start with Just one question.</span></li>
+        <li><span>For your first set, open Learn. Choose Snap a page, Make one question, Create by pasting or Bring cards from another app.</span></li>
+        <li><span>If your own set already has cards, tap Add to take a photo, type, paste or transfer cards. In an empty set, choose an option directly.</span></li>
+        <li><span>On a photo, tap the words to cover. Tap any unwanted box to remove it before you tap Save.</span></li>
+        <li><span>Tap Start in the set. Reveal all the boxes, then tap Got it or Not yet once for the whole photo.</span></li>
+        <li><span>On text cards, you can also swipe after revealing the answer. Swipe right for Got it or left for Not yet.</span></li>
+        <li><span>When two or more questions are ready today, you can choose Just one question in Learn.</span></li>
       </ol>
     </section>
 
     <div class="info-pair">
       <section class="info-card">
         <h2>Pricing</h2>
-        <p>You can keep two sets for free, with unlimited typed and photo questions and up to 50 questions per paste. Regular practice, Read aloud, spaced review and text exports for Anki and Quizlet are free. Study Buddy Premium is an optional monthly or yearly subscription that renews automatically. It lifts the two-set and 50-question limits and includes Tricky questions, file imports (.apkg, text, CSV and TSV) and the Apple Watch timer. The timer, records, buddy, iCloud sync and Study Pair stay free. Existing Study Buddy Pro owners keep their benefits. Check the App Store for current pricing.</p>
+        <p>You can keep two sets for free, with unlimited typed and photo questions and up to 50 questions per paste. Regular practice, Read aloud, spaced review and text exports for Anki and Quizlet are free. Study Buddy Premium is an optional monthly or yearly subscription that renews automatically. It lifts the two-set and 50-question limits and includes Tricky questions, file imports (.apkg, text, CSV and TSV) and the Apple Watch timer. The timer, all records, buddy, iCloud sync and Study Pair stay free. This week’s and this month’s charts and this month’s calendar are free. Earlier charts and calendars require Premium. Existing Study Buddy Pro owners keep their benefits. Check the App Store for current pricing.</p>
         <p class="meta">Pricing and availability can vary by country and may change on the App Store.</p>
       </section>
       <section class="info-card">
         <h2>Privacy</h2>
-        <p>There are no ads. Your study records and question sets are saved on your iPhone and are not sent to the developer&#x27;s servers, and the app works without an account. Text recognition and Read aloud run on your device. Photos you use to hide words stay on that device. If you turn on iCloud sync, your records are also saved in your own iCloud, which the developer cannot see. Code-based Study Pairs save display names, buddy details, study status, and the last 14 days of study totals and cheers in Apple&#x27;s storage for the app, where the developer and anyone with the room ID can read them; leaving a pair deletes your shared data. Link-based pairs keep their private iCloud sharing. The name your buddy calls you stays on your device. For the authoritative summary of data practices, see the privacy label on the app&#x27;s App Store page.</p>
+        <p>There are no ads and no app account is required. Your device saves records and sets locally. The app doesn’t send them to the developer’s servers. Text recognition and Read aloud run on your device. Photos with hidden words and the name your buddy calls you stay on that device only. Optional sync also saves records in your private iCloud, which the developer can’t see. Existing link pairs use the creator’s private iCloud. Code pairs use the app’s storage on Apple’s servers for display names, roles, buddy details, study status, current session start times and 14 days of daily study totals and cheers. The developer and users who know the room ID can also read this data. Anyone with a valid code can join, so share it only with your partner. Older daily totals and cheers drop off on update and may remain longer if you stop using the app. Leaving a pair deletes your shared data. See the App Store privacy label for details.</p>
       </section>
     </div>
 
@@ -279,12 +311,28 @@
           <p>Yes. Choose Hide words on a photo, tap the labels and save. One photo makes one question. Tap each coloured box to reveal its label, or tap Show all.</p>
         </details>
         <details>
-          <summary>Will my questions play out loud if I open a set in class?</summary>
-          <p>Read aloud is off each time you open practice. Tap the speaker at the top right to turn it on.</p>
+          <summary>Can I cover words in black ink too?</summary>
+          <p>Yes. Tap any word the app detects, regardless of ink colour. Tap a box to remove it before you save.</p>
         </details>
         <details>
-          <summary>Why can’t I hear a question?</summary>
-          <p>Read aloud skips questions with words hidden on a photo. When VoiceOver is running, Study Buddy won’t automatically read a card when you flip it or move to the next one.</p>
+          <summary>Will my questions play out loud in class?</summary>
+          <p>Choose Start to practise with Read aloud off. Listen along and Review with audio both start with it on.</p>
+        </details>
+        <details>
+          <summary>Can I listen to my flashcards hands-free?</summary>
+          <p>You need to move to the next card yourself. Choose Listen along to hear the question and flip the card to hear the answer. Playback stops when you switch apps.</p>
+        </details>
+        <details>
+          <summary>Why can’t I see the speaker?</summary>
+          <p>The speaker appears only if this session has cards with text to read. Words hidden on a photo are silent. If an image card has text only on the back, flip it to hear it. With VoiceOver on, Study Buddy won’t read cards automatically.</p>
+        </details>
+        <details>
+          <summary>Where do I enter my friend’s code?</summary>
+          <p>Open Pair → Join with a code and enter the eight-character code and your display name. Copy only the code from the invitation. Both of you need to sign in to iCloud. Creating and joining are free. The code is valid for 24 hours and can be used once.</p>
+        </details>
+        <details>
+          <summary>Can my friend see my subjects or notes?</summary>
+          <p>Your subjects, notes and question sets stay private. Code pairs share display names, roles, buddy details, study status and the start time of the current session. They also share daily study totals and cheers for the last 14 days.</p>
         </details>
         <details>
           <summary>Can I move my cards from Anki or Quizlet for free?</summary>
@@ -292,19 +340,19 @@
         </details>
         <details>
           <summary>Do Anki images and review dates carry over?</summary>
-          <p>Save an .apkg with media and “Support older Anki versions” turned on, then choose “Import a file” in Study Buddy (Premium). You can bring over one image per side, but audio and review dates stay behind.</p>
+          <p>You can import one image per side. Audio and review dates stay behind. Save an .apkg with media and “Support older Anki versions” turned on, then choose Import a file (Premium).</p>
         </details>
         <details>
-          <summary>Can I review less often?</summary>
-          <p>In Settings, set Review frequency to Light for longer gaps. The change applies as you answer each question and leaves existing dates in place.</p>
+          <summary>Can I study for tomorrow’s test without changing review dates?</summary>
+          <p>Yes. Tap the colour for Almost there or Sticking to review that group. After today’s cards, choose Look through all again. Tricky questions (Premium) records answers even when you practise early.</p>
         </details>
         <details>
-          <summary>Can I time a study session too?</summary>
-          <p>Yes. Tap “Start studying” on the home screen, then “Finish studying” when you’re done. You can see the elapsed time on the Lock Screen and in the Dynamic Island.</p>
+          <summary>Why didn’t my session show up?</summary>
+          <p>Sessions under one minute and Pomodoro breaks don’t count. If you forgot to start the timer, tap + in Stats to add a session up to 30 days back.</p>
         </details>
         <details>
-          <summary>What is Study Pair?</summary>
-          <p>Connect with one friend or family member and see when the other person is studying, with no rankings. Both making and joining a pair are free. Your partner sees study-time totals, not your subjects, notes, or question sets.</p>
+          <summary>I forgot to stop the timer. Can I fix the end time?</summary>
+          <p>Yes, if you see Adjust end time just after stopping. It appears if you set a reminder for three or five hours and at least that much time has passed since you started. Editing the duration in Stats keeps the end time fixed.</p>
         </details>
     </section>
     <section class="block app-guide" aria-labelledby="guide-heading">

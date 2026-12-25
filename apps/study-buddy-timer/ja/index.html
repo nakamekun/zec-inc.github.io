@@ -47,10 +47,18 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "ノートの写真でどうやって練習しますか？",
+          "name": "赤シートで消えない黒い文字も隠せますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "問題集の「写真で隠してつくる」から写真を用意し、覚えたい言葉をタップして「保存」を押します。練習では色の四角をタップして答えを確かめます。"
+            "text": "はい。写真から読み取れた言葉なら、色を問わずタップして隠せます。余分な四角は保存前にタップして外します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "写真で1か所だけ間違えたら、そこだけ「まだ」にできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。四角はひとつずつめくれますが、採点と復習日は写真1枚につきひとつです。別々に復習したい言葉は、1問ずつ文字のカードにします。"
           }
         },
         {
@@ -58,15 +66,39 @@
           "name": "授業中に練習を開いたら音が出ますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "「読み上げ」は練習を開くたびにオフです。右上のスピーカーを押したときだけオンになります。"
+            "text": "「はじめる」なら読み上げはオフです。「聞きながら」と「聞きながら見直す」では最初からオンです。"
           }
         },
         {
           "@type": "Question",
-          "name": "読み上げが始まらないのはなぜですか？",
+          "name": "単語帳を操作せずに聞き流せますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "写真のまま隠す赤シートの問題は読みません。VoiceOver の使用中は、カードをめくったときや次の問題に進んだときに自動では読みません。"
+            "text": "自動では次の問題に進みません。「聞きながら」で問題を聞き、めくって答えを聞きます。別のアプリに移ると止まります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "スピーカーが見当たらないのはなぜですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "今回の練習に読める文字のあるカードがないと、スピーカーは出ません。写真で隠した言葉は読みません。画像付きカードで裏だけに文字があれば、めくると聞けます。VoiceOver の使用中は自動で読みません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "友だちから届いたコードはどこに入れますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "「ペア」の「コードで参加」に、コード8文字と自分の表示名を入力します。招待文からはコードだけをコピーします。2人とも iCloud にサインインしてください。作成も参加も無料です。コードは24時間有効で、1回限りです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "友だちに科目やメモも見えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "科目・メモ・問題集は送りません。コードで組むと、表示名・役割・バディの情報・勉強中かどうかとその開始時刻を共有します。直近14日分の日ごとの勉強時間と応援も共有します。"
           }
         },
         {
@@ -82,31 +114,31 @@
           "name": "Anki の画像や復習予定も移せますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "画像を含めて .apkg を保存するときに「古いバージョンの Anki をサポート」をオンにし、「ファイルから読み込む」（Premium）で開きます。画像は表と裏に各1枚まで取り込めますが、音声と復習予定は引き継ぎません。"
+            "text": "画像は表と裏に各1枚まで移せますが、音声と復習予定は移せません。「古いバージョンの Anki をサポート」をオンにして画像を含む .apkg を保存し、「ファイルから読み込む」（Premium）で開きます。"
           }
         },
         {
           "@type": "Question",
-          "name": "復習の回数を減らせますか？",
+          "name": "明日のテスト前に、復習日を変えずに見直せますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "「設定」の「復習の多さ」を「やさしめ」にすると、次に答えた問題から復習の間隔が長めになります。決まっている日は変わりません。"
+            "text": "はい。「もう少し」か「覚えてきた」の色を押すと、その組だけ見直せます。今日の分が終わると「ぜんぶ見直す」も使えます。「苦手だけ」（Premium）は復習日前でも答えを記録します。"
           }
         },
         {
           "@type": "Question",
-          "name": "勉強時間も測れますか？",
+          "name": "タイマーを止めたのに記録がないのはなぜですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。ホームの「勉強を始める」を押し、終わったら「勉強を終える」を押します。ロック画面や Dynamic Island でも経過時間を確認できます。"
+            "text": "1分未満の勉強とポモドーロの休憩は記録されません。測り忘れたら「記録」の＋から30日前までさかのぼって追加できます。"
           }
         },
         {
           "@type": "Question",
-          "name": "スタディペアとは何ですか？",
+          "name": "タイマーを止め忘れたら、終了時刻を直せますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "友だちや家族ひとりとつながり、相手がいま勉強中かどうかを、ランキングなしで見られる機能です。作るのも参加するのも無料です。相手に見えるのは勉強時間などの集計だけで、科目・メモ・問題集は見えません。"
+            "text": "止めた直後に「終わりの時刻を直す」が出たら、そこで直せます。止め忘れのお知らせを3時間か5時間に設定し、開始からその時間以上たつと表示されます。「記録」で長さを変えても終了時刻は変わりません。"
           }
         }
       ]
@@ -206,10 +238,10 @@
       <h2 id="showcase-heading">今ある教材で、思い出す練習を</h2>
       <p class="lead">単語帳も授業のノートも、打ち直さずに使えます。今日はどこから始めますか？</p>
       <ul class="show-grid">
+        <li class="show-card"><h3>ノートの写真に赤シート</h3><p>写真で読み取れた言葉をタップして隠します。四角をひとつずつめくって、写真1枚ごとに「覚えた」か「まだ」を選びます。</p></li>
         <li class="show-card"><h3>作った単語帳をそのまま使う</h3><p>Anki や Quizlet から書き出したテキストを貼り付けます。1回50問まで無料です。</p></li>
-        <li class="show-card"><h3>問題を聞いて、答えてみる</h3><p>練習中にスピーカーを押して問題を聞き、カードをめくって答えを聞きます。読み上げは無料です。</p></li>
-        <li class="show-card"><h3>ちょうどいい日に復習</h3><p>右へスワイプで「覚えた」、左で「まだ」。次の復習日はアプリが決めるので、今日やる分だけが並びます。</p></li>
-        <li class="show-card"><h3>ノートの写真に赤シート</h3><p>写真の上で言葉をタップして隠します。練習では色の四角をひとつずつめくれます。</p></li>
+        <li class="show-card"><h3>問題を聞いて、答えてみる</h3><p>「聞きながら」で問題を聞き、カードをめくって答えを聞きます。読み上げは無料です。</p></li>
+        <li class="show-card"><h3>ちょうどいい日に復習</h3><p>今日の問題には、初めての問題と復習日が来た問題が入ります。「聞きながら」で答えると復習日が変わり、「聞きながら見直す」では変わりません。</p></li>
         <li class="show-card"><h3>一緒に育つバディ</h3><p>勉強した時間がバディの成長になります。応援はしても、休んだことを責めたりはしません。</p></li>
         <li class="show-card"><h3>タイマーはワンタップのまま</h3><p>ウィジェット・コントロールセンター・アクションボタンから開始・停止。ポモドーロ、予定、環境音も使いたいときだけ。</p></li>
       </ul>
@@ -217,23 +249,23 @@
     <section class="block prose">
       <h2>概要</h2>
       <p class="lead-para">テスト前に、作っておいた単語帳を打ち直す時間は惜しいもの。Study Buddy には、Anki や Quizlet から書き出した問題を移せます。授業のノートなら、写真の上で覚えたい言葉を隠して、そのまま問題にできます。</p>
-      <p>文字の問題なら、練習中に右上のスピーカーを押すと問題を聞けます。自分で答えを考えてからカードをめくると、答えも声で確かめられます。写真の問題は読み上げません。</p>
-      <p>次の復習日は、これまでの答え方に合わせて問題ごとに決まります。忙しい日は「1問だけ」から。勉強した時間に応じてバディが育ち、休んだ日があっても責めません。</p>
+      <p>文字の問題集で「聞きながら」を選ぶと、問題を読み上げます。答えを考えてからカードをめくると、答えも聞けます。写真の上で隠した言葉は読み上げません。</p>
+      <p>思い出せなかった言葉は、1問のカードにして解いてみましょう。次の復習日は、これまでの答え方と前回からの日数で決まります。</p>
     </section>
 
     <section class="block">
       <h2>主な機能</h2>
       <ul class="feature-grid">
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>教科書やノートの写真で</strong>、読み取れた言葉を赤シートのように隠せます。手入力や表計算からの貼り付けもできます。</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>問題と答えの読み上げは無料</strong>。言語を自動で見分け、端末の声を使うので通信は不要です。英単語や外国語の文、歴史の年号の一問一答にも使えます。</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Anki・Quizlet から書き出したテキストは1回50問まで無料で貼り付けられます。Anki のデッキ（.apkg）の読み込みは Premium です。</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>教科書やノートを撮って</strong>、赤シートのように言葉を隠せます。手入力や表計算からの貼り付けもできます。</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>FSRS で問題ごとに次の復習日を決めます</strong>。「復習の多さ」は「やさしめ」「ふつう」「しっかり」の3段階です。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>FSRS が問題ごとに次の復習日を決めます</strong>。「設定」で「復習の多さ」を「やさしめ」にすると、次に答えた問題から間隔が長めになります。</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>新しい問題と復習を混ぜたり</strong>、入れた順で練習したりできます。苦戦した問題を集める「苦手だけ」は Premium です。</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>ワンタップで開始・停止できる勉強タイマー</strong>：アプリを閉じても計測が続き、ロック画面と Dynamic Island に表示。ウィジェット、コントロールセンター、アクションボタン、ポモドーロに対応</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>「撮りながら勉強」で</strong>、その日の勉強がタイムラプス動画に。できたらその場で1回流れ、始まりと終わりにバディが登場します</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>ストップウォッチはアプリを閉じても計測を続けます</strong>。ロック画面での表示をオンにし、ライブアクティビティを許可すると、ロック画面や Dynamic Island に経過時間が出ます。ポモドーロも使えます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>「撮りながら勉強」でタイムラプス動画を作れます</strong>。画面をロックしたり別のアプリに移ったりすると、撮影は一時停止し、計測は続きます。</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>勉強予定</strong>、科目、試験までの日数、1日の目標、科目ごとのグラフ、CSV 書き出し、無料の iCloud 同期とバックアップ</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>勉強した時間で育ち</strong>、さわるとしゃべるバディ。休んでも縮まず、責めません</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>スタディペア</strong>：友だちひとりが勉強中かどうかが見え、ひとつのバディをいっしょに育てる。ランキングなし。作るのも参加するのも無料</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>スタディペアでは友だちひとりとバディを育てます</strong>。相手が勉強中かどうかが分かり、応援も送れます。ランキングはなく、作成も参加も無料です。</span></li>
       </ul>
     </section>
 
@@ -251,40 +283,56 @@
     <section class="block">
       <h2>使い方</h2>
       <ol class="steps">
-        <li><span>「覚える」を開きます。初めてなら「ページを撮る」「手で1問つくる」のほか、一覧の貼り付けからも始められます。</span></li>
-        <li><span>Quizlet なら、ブラウザで自分の単語帳を開き、「エクスポート」から「テキストをコピー」を選びます。Anki なら「ノートをプレーンテキストで」を選んで書き出し、中身をコピーします。</span></li>
-        <li><span>「まとめて貼り付けてつくる」に貼ると、区切りを自動で見分けます。「取り込み内容の確認」で問題と答えを確認して取り込みます。</span></li>
-        <li><span>問題集で「はじめる」を押します。耳で練習したいときは、右上のスピーカーを押して問題を聞きます。答えが浮かんだら、カードをタップして答えを聞きます。</span></li>
-        <li><span>右へスワイプで「覚えた」、左で「まだ」。オンの間は、次の問題に進むとその問題も読み上げます。</span></li>
-        <li><span>ホームで今日の問題数を確認します。2問以上あれば、「1問だけ」からでも始められます。</span></li>
+        <li><span>初めてなら「覚える」を開きます。ノートなら「ページを撮る」、単語帳の移行なら「ほかのアプリから移す」を押します。手入力や貼り付けも選べます。</span></li>
+        <li><span>自分の問題集にすでに問題があれば、「追加」から写真・手入力・貼り付け・移行を選びます。空の問題集では直接選べます。</span></li>
+        <li><span>写真で隠したい言葉をタップします。余分な四角はタップして外し、「保存」を押します。</span></li>
+        <li><span>問題集で「はじめる」を押します。写真の四角を全部めくったら、「覚えた」か「まだ」を写真全体で1回だけ選びます。</span></li>
+        <li><span>文字のカードでは、答えを見たあとにスワイプもできます。右が「覚えた」、左が「まだ」です。</span></li>
+        <li><span>今日の問題が2問以上あれば、「覚える」の「1問だけ」から始められます。</span></li>
       </ol>
     </section>
 
     <div class="info-pair">
       <section class="info-card">
         <h2>価格</h2>
-        <p>無料で問題集を2冊まで作れます。手入力と写真の問題は問数の制限がなく、貼り付けは1回につき先頭の50問まで。通常の練習、読み上げ、復習日の設定、Anki 用・Quizlet 用のテキストの書き出しも無料です。任意の「Study Buddy プレミアム」は月額または年額の自動更新サブスクリプションです。冊数と貼り付けの50問の制限がなくなり、「苦手だけ」の練習、.apkg・テキスト・CSV・TSV ファイルからの読み込み、Apple Watch のタイマーなどが使えます。タイマー・記録・バディ・iCloud 同期・スタディペアは無料のままです。以前「Study Buddy Pro」を購入した方は、登録なしで特典をずっと使えます。最新の価格・提供状況は App Store でご確認ください。</p>
+        <p>無料で問題集を2冊まで作れます。手入力と写真の問題は問数の制限がなく、貼り付けは1回につき先頭の50問まで。通常の練習、読み上げ、復習日の設定、Anki 用・Quizlet 用のテキストの書き出しも無料です。任意の「Study Buddy プレミアム」は月額または年額の自動更新サブスクリプションです。冊数と貼り付けの50問の制限がなくなり、「苦手だけ」の練習、.apkg・テキスト・CSV・TSV ファイルからの読み込み、Apple Watch のタイマーなどが使えます。タイマー・すべての記録・バディ・iCloud 同期・スタディペアは無料です。今週と今月のグラフ、今月のカレンダーも無料です。過去の週や月のグラフと過去の月のカレンダーにはプレミアムが必要です。以前「Study Buddy Pro」を購入した方は、登録なしで特典をずっと使えます。最新の価格・提供状況は App Store でご確認ください。</p>
         <p class="meta">価格・提供状況は国や地域によって異なり、App Store上で変更される場合があります。</p>
       </section>
       <section class="info-card">
         <h2>プライバシー</h2>
-        <p>広告は表示しません。勉強の記録と問題集はお使いの iPhone 内に保存し、開発者のサーバーには送りません。アカウント登録なしで利用できます。写真の文字の認識と問題の読み上げは端末内で行います。赤シートの写真はこの端末だけに保存します。iCloud 同期をオンにしたときは、あなた自身の iCloud にも保存され、開発者は見られません。コード方式のスタディペアは、表示名・バディの情報・勉強中の状態・直近14日分の勉強時間と応援を Apple のアプリ用領域に保存し、開発者や部屋の ID を知る利用者も読み取れます。ペアを抜けると自分の共有データは削除されます。リンク方式のペアは、これまでどおり自分の iCloud での共有です。バディの呼び名は端末内だけに保存されます。データの取り扱いの正式な内容は、App Store ページのプライバシーラベルをご確認ください。</p>
+        <p>広告はありません。アプリのアカウント登録は不要です。勉強の記録と問題集は端末内に保存し、開発者のサーバーには送りません。文字認識と読み上げは端末内で行います。言葉を隠した写真と、バディがあなたを呼ぶときの名前は、その端末だけに保存します。個人の同期をオンにすると、記録は自分の iCloud にも保存され、開発者は見られません。従来のリンク方式のペアは作成者の iCloud で共有します。コード方式では、表示名・役割・バディの情報・勉強中かどうかとその開始時刻を Apple のアプリ用領域に保存します。直近14日分の日ごとの勉強時間と応援もここに保存します。開発者や部屋の ID を知る利用者も読めます。有効なコードを持つ人は参加できるので、相手にだけ渡してください。古い日別の合計と応援は更新時に外れます。使わない間に14日で自動削除されるわけではありません。ペアを抜けると自分の共有データは削除されます。詳しくは App Store のプライバシーラベルをご確認ください。</p>
       </section>
     </div>
 
     <section class="block faq">
       <h2>よくある質問</h2>
         <details>
-          <summary>ノートの写真でどうやって練習しますか？</summary>
-          <p>問題集の「写真で隠してつくる」から写真を用意し、覚えたい言葉をタップして「保存」を押します。練習では色の四角をタップして答えを確かめます。</p>
+          <summary>赤シートで消えない黒い文字も隠せますか？</summary>
+          <p>はい。写真から読み取れた言葉なら、色を問わずタップして隠せます。余分な四角は保存前にタップして外します。</p>
+        </details>
+        <details>
+          <summary>写真で1か所だけ間違えたら、そこだけ「まだ」にできますか？</summary>
+          <p>いいえ。四角はひとつずつめくれますが、採点と復習日は写真1枚につきひとつです。別々に復習したい言葉は、1問ずつ文字のカードにします。</p>
         </details>
         <details>
           <summary>授業中に練習を開いたら音が出ますか？</summary>
-          <p>「読み上げ」は練習を開くたびにオフです。右上のスピーカーを押したときだけオンになります。</p>
+          <p>「はじめる」なら読み上げはオフです。「聞きながら」と「聞きながら見直す」では最初からオンです。</p>
         </details>
         <details>
-          <summary>読み上げが始まらないのはなぜですか？</summary>
-          <p>写真のまま隠す赤シートの問題は読みません。VoiceOver の使用中は、カードをめくったときや次の問題に進んだときに自動では読みません。</p>
+          <summary>単語帳を操作せずに聞き流せますか？</summary>
+          <p>自動では次の問題に進みません。「聞きながら」で問題を聞き、めくって答えを聞きます。別のアプリに移ると止まります。</p>
+        </details>
+        <details>
+          <summary>スピーカーが見当たらないのはなぜですか？</summary>
+          <p>今回の練習に読める文字のあるカードがないと、スピーカーは出ません。写真で隠した言葉は読みません。画像付きカードで裏だけに文字があれば、めくると聞けます。VoiceOver の使用中は自動で読みません。</p>
+        </details>
+        <details>
+          <summary>友だちから届いたコードはどこに入れますか？</summary>
+          <p>「ペア」の「コードで参加」に、コード8文字と自分の表示名を入力します。招待文からはコードだけをコピーします。2人とも iCloud にサインインしてください。作成も参加も無料です。コードは24時間有効で、1回限りです。</p>
+        </details>
+        <details>
+          <summary>友だちに科目やメモも見えますか？</summary>
+          <p>科目・メモ・問題集は送りません。コードで組むと、表示名・役割・バディの情報・勉強中かどうかとその開始時刻を共有します。直近14日分の日ごとの勉強時間と応援も共有します。</p>
         </details>
         <details>
           <summary>Anki や Quizlet の単語帳を無料で移せますか？</summary>
@@ -292,19 +340,19 @@
         </details>
         <details>
           <summary>Anki の画像や復習予定も移せますか？</summary>
-          <p>画像を含めて .apkg を保存するときに「古いバージョンの Anki をサポート」をオンにし、「ファイルから読み込む」（Premium）で開きます。画像は表と裏に各1枚まで取り込めますが、音声と復習予定は引き継ぎません。</p>
+          <p>画像は表と裏に各1枚まで移せますが、音声と復習予定は移せません。「古いバージョンの Anki をサポート」をオンにして画像を含む .apkg を保存し、「ファイルから読み込む」（Premium）で開きます。</p>
         </details>
         <details>
-          <summary>復習の回数を減らせますか？</summary>
-          <p>「設定」の「復習の多さ」を「やさしめ」にすると、次に答えた問題から復習の間隔が長めになります。決まっている日は変わりません。</p>
+          <summary>明日のテスト前に、復習日を変えずに見直せますか？</summary>
+          <p>はい。「もう少し」か「覚えてきた」の色を押すと、その組だけ見直せます。今日の分が終わると「ぜんぶ見直す」も使えます。「苦手だけ」（Premium）は復習日前でも答えを記録します。</p>
         </details>
         <details>
-          <summary>勉強時間も測れますか？</summary>
-          <p>はい。ホームの「勉強を始める」を押し、終わったら「勉強を終える」を押します。ロック画面や Dynamic Island でも経過時間を確認できます。</p>
+          <summary>タイマーを止めたのに記録がないのはなぜですか？</summary>
+          <p>1分未満の勉強とポモドーロの休憩は記録されません。測り忘れたら「記録」の＋から30日前までさかのぼって追加できます。</p>
         </details>
         <details>
-          <summary>スタディペアとは何ですか？</summary>
-          <p>友だちや家族ひとりとつながり、相手がいま勉強中かどうかを、ランキングなしで見られる機能です。作るのも参加するのも無料です。相手に見えるのは勉強時間などの集計だけで、科目・メモ・問題集は見えません。</p>
+          <summary>タイマーを止め忘れたら、終了時刻を直せますか？</summary>
+          <p>止めた直後に「終わりの時刻を直す」が出たら、そこで直せます。止め忘れのお知らせを3時間か5時間に設定し、開始からその時間以上たつと表示されます。「記録」で長さを変えても終了時刻は変わりません。</p>
         </details>
     </section>
     <section class="block app-guide" aria-labelledby="guide-heading">
