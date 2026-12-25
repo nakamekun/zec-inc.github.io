@@ -895,9 +895,10 @@
       "family"
     ],
     "overview": [
-      "Big Text Note shows one note in large, easy-to-read text so you can hold it up to the person in front of you. It works as a simple communication board: for talking with someone who is deaf or hard of hearing, for days when your own voice is not available, for noisy places like stations and event halls, or for a quick word at a counter or reception desk.",
-      "Type it, show it, and if needed, let the device say it. Read Aloud speaks the note with the voices built into your iPhone or iPad, and voice input turns what the other person says into text on the device. Audio is never saved; only the text you keep is stored.",
-      "Show mode makes the note a clear message board with adjustable size and colors, an upside-down flip for the person across the table, and landscape for one long line. Quick Phrases keeps four ready-made lines and up to 20 of your own, one tap away. Across a table, the face-to-face view shows the note to both sides. There are no ads and no account. Optional Pro adds on-device translation."
+      "Big Text Note turns your iPhone or iPad into a communication board. You can show a message in large text to someone who’s deaf or hard of hearing. If you’ve lost your voice, tap Show, then Speak to have your device read the message aloud.",
+      "Type a question and tap Show. Tap Layout until Listen appears, then tap Listen. The person across from you sees the question while you read their reply on your side. Tap Stop when they finish.",
+      "To keep a reply, tap Voice in the editor before the other person speaks. Their words appear on a new line below your note. Both Voice and Listen turn speech into text on your device. Neither saves the audio.",
+      "There are no ads and you don’t need an account. Pro adds themes and, on iOS 18 or later, on-device translation."
     ],
     "target_users": [
       "People who talk with someone who is deaf or hard of hearing and want a communication board",
@@ -906,75 +907,74 @@
       "People who want a quick word at a counter or reception desk, or a note to show while traveling"
     ],
     "features": [
-      "One note shown in large, easy-to-read text",
-      "Choose Standard, Rounded, Serif, or Bold from the Aa button, with a live preview in the note",
-      "Show mode with Normal, Large, and Huge sizes, fine size adjustment, and text and background colors including high-contrast pairs",
-      "Face to face: the note faces both people across a table. Tap Listen to see their spoken reply in large text on your side",
-      "Flip the note upside down for the person across the table, or turn the iPhone sideways for one long line; the screen stays on in Show mode",
-      "Read Aloud with the voices built into your iPhone or iPad; the language is detected from the text and nothing is sent to a server",
-      "Voice input that turns the other person's speech into text on the device, appended to or replacing the note; audio is never saved",
-      "Quick Phrases: four ready-made lines plus up to 20 of your own, which you can reorder",
-      "Home Screen widget, and quick opening from the Lock Screen and Control Center",
-      "Pro (optional): translate the note on the device with iOS 18 or later; face to face shows the translation on the other side",
-      "No ads and no account; available in many languages"
+      "Tap Show to display one note in large text. You can change the text and background colors.",
+      "After tapping Show, open Aa and choose Fill Screen to fit the text to the available space. For a fixed size, choose Small, Medium or Large, or use the slider.",
+      "Set Themes to None to choose a font under Aa. The options are Default, Rounded, Serif and Bold.",
+      "Face to face shows the note to both people. The two views are stacked on a tall screen and side by side on a wide one.",
+      "Auto-lock pauses while you’re showing a message or reply in the foreground.",
+      "When you tap Speak, the app usually chooses a voice to match your note’s language. For translations, the target language takes priority.",
+      "With Voice, you can edit the text after you tap Stop. You can’t edit a reply in Face to face. Tap Listen again and ask the person to repeat it.",
+      "Quick Phrases includes four examples. Save up to 20 of your own and tap Edit to reorder them.",
+      "Add a button to open your note from the Lock Screen. On iOS 18 or later, you can also open it from Control Center.",
+      "Pro includes themes. On iOS 18 or later, it can translate your note on the device and show the translation on the other person’s side in Face to face."
     ],
     "how_to_use": [
-      "Open Big Text Note and type the note you want to show, or use voice input to turn the other person's words into text.",
-      "Open Show mode to display the note in large text. Pick Normal, Large, or Huge, then fine-tune the size and choose colors.",
-      "Flip the note upside down for the person across the table, or turn your iPhone sideways for one long line.",
-      "Use Read Aloud if you want the device to say the note, or tap a Quick Phrase for a ready-made line.",
-      "Add your own Quick Phrases (up to 20) and reorder them so the ones you use most are on top."
+      "At a café, type your order and tap Done to close the keyboard.",
+      "Tap Phrases, then “Please write it down” to show that request first.",
+      "Tap Write to return to your order, then tap Show.",
+      "Tap Layout until Flipped appears. Your order now faces the person across the counter. Tap Speak to have your device read the order aloud.",
+      "To read their reply, tap Layout until Listen appears. Tap Listen, then tap Stop when they finish."
     ],
-    "pricing": "Writing, showing notes, Read Aloud, Quick Phrases and widgets are free. Optional Pro adds translation on iOS 18 or later. Monthly and yearly plans renew automatically. Eligible new yearly subscribers get a one-week free trial. Monthly plans have no free trial.",
-    "privacy": "Your note stays on your device. Read Aloud sends no text to a server. There is no account, advertising, tracking or server sync. The first time you translate, iOS may need an internet connection to download language data.",
+    "pricing": "Writing, showing notes, reading aloud, phrases, widgets and basic colors are free. Pro includes themes and, on iOS 18 or later, on-device translation. Monthly and yearly plans renew automatically. Eligible new yearly subscribers get a one-week free trial. Monthly plans have no free trial.",
+    "privacy": "Your note and saved phrases stay on this device. The app may also keep the original and its translation here. Reading aloud sends no text to a server. The app has no ads and doesn’t track you or sync your note to a server. You need an internet connection to download language data for translation.",
     "faq": [
       {
-        "question": "How do I show text in big letters on my iPhone?",
-        "answer": "Type a note and tap Show. The note fills the screen in Normal, Large, or Huge text, in the Text and Background colors you pick, and the screen stays on while it is shown. Turn the iPhone sideways to show one long line."
+        "question": "How do I show big letters on my iPhone for free?",
+        "answer": "Tap Show, then Aa and Fill Screen to enlarge your message for free. Try a short name for an airport pickup sign. If you see Listen, tap Layout to return to Normal. If Aa is still missing, go to Settings, open Show buttons and turn on Text size."
       },
       {
-        "question": "How do I use my iPhone as a communication board with someone who is deaf or hard of hearing?",
-        "answer": "Write what you want to say and tap Show so they can read it; tap the up-and-down arrows to flip the note toward them. To get their side, tap the microphone and their speech is turned into text on your device. Ready-made Quick Phrases such as \"I'm hard of hearing\" and \"Please write it down\" are one tap away."
+        "question": "How do I turn the text toward someone across the table?",
+        "answer": "Tap Show, then tap Layout until you see Flipped. Each tap cycles through Normal, Landscape, Flipped and Face to face. To read from both sides, stop at Face to face when Listen appears."
       },
       {
-        "question": "How do I see what someone is saying as text, like captions?",
-        "answer": "Tap the microphone, and the words heard so far appear in the note as they speak; tap the stop button when they finish. In Face to face, tap Listen to see their reply in large text on your side while your question stays on theirs. Speech is recognized on the device and the audio is not saved. It is start-and-stop, not an always-on caption."
+        "question": "Can I keep someone’s reply to read later?",
+        "answer": "Tap Voice in the editor before they speak to save their reply below your note. A reply captured with Listen stays visible after you tap Stop. It disappears when you listen again, tap Write, change layouts or switch to another app."
       },
       {
-        "question": "Can my iPhone speak what I typed when I cannot use my voice?",
-        "answer": "Yes. Tap Read note aloud on the show screen. It uses the voices built into your iPhone or iPad, reads in the language of the note, and sends nothing to a server. If you have set up a Personal Voice, turn on Use a voice close to my own in Settings."
+        "question": "I’ve lost my voice. Can my iPhone say my order for me?",
+        "answer": "Type your order, tap Show, then tap Speak. If Speak is missing, turn it on under Show buttons in Settings. To use Personal Voice, allow access in Settings. If a voice is available, turn on “Use a voice close to my own”."
       },
       {
-        "question": "How do I flip the text so the person across the table can read it?",
-        "answer": "On the show screen, tap the button with the up and down arrows. The note turns upside down for the person facing you; tap again for Face to face, which shows the note on both halves of the screen, and once more to turn it back."
+        "question": "Will the name scroll if I use my phone as an airport pickup sign?",
+        "answer": "No, the name stays still. There’s no automatic scrolling. If the screen is too bright, turn off “Maximum brightness while showing” in Settings."
       },
       {
-        "question": "Can I use it as a cue card or a sign to hold up?",
-        "answer": "Yes. Show the note in Huge text, or turn the iPhone sideways for one long line, and the screen will not dim or lock while it is shown. Maximum brightness while showing is on by default and can be turned off in Settings. The text does not scroll like a ticker."
+        "question": "Will I lose my draft if I show a phrase?",
+        "answer": "Your draft stays intact. Tap a phrase to show it right away, then tap Write to return to your draft. If you started with a blank note, you can edit the phrase there."
       },
       {
-        "question": "How do I keep phrases I use often?",
-        "answer": "Open Quick Phrases. Four Recommended phrases are included, and Save current note keeps up to 20 of your own under My Phrases, with their colors and text size. Choosing one replaces the note and shows it right away; tap Edit to reorder or delete."
+        "question": "Can I open a saved phrase directly at reception?",
+        "answer": "On iOS 18 or later, you can open it from Control Center. Type your message and tap Done. Open Phrases and tap Save current note. Add Show saved phrase to Control Center and select that phrase."
       },
       {
-        "question": "How do I open it quickly from the Lock Screen or Home Screen?",
-        "answer": "Add the Home Screen widget to see your latest note, or the Lock Screen widget and the Control Center control to jump straight into showing. On an iPhone with an Action button, assign the app's Show in large text control. If the widget looks out of date, tap Reload Widget in Settings."
+        "question": "Can I show an address without a signal?",
+        "answer": "A saved phrase works offline. Check the address and save it as a phrase before you leave. In-app translation requires Pro and iOS 18 or later. Try translating between the two languages while online and download any requested language data."
       },
       {
-        "question": "Can I show the other person a translation?",
-        "answer": "Yes. With Pro on iOS 18 or later, the face-to-face view can show the translation on the other person’s side."
+        "question": "What’s free?",
+        "answer": "Writing, showing notes, reading aloud, phrases, widgets and basic colors are free. Pro includes themes and, on iOS 18 or later, on-device translation."
       },
       {
-        "question": "Do I need an internet connection to translate?",
-        "answer": "Translation runs on your device. If iOS asks to download language data the first time, you need a connection for that download."
+        "question": "Where is my note stored?",
+        "answer": "Your current note and saved phrases stay on this device. The Home Screen widget shows your current note. If you translate a note, the app may keep both the original and the translation on this device."
       },
       {
-        "question": "Is Big Text Note free, and where is my note stored?",
-        "answer": "Writing, showing, Read Aloud, Quick Phrases and widgets are free, with no ads and no account. Only translation needs the optional Pro subscription (monthly or yearly). The note stays on your device and nothing is sent to the developer. Turn on Open with a blank note in Settings if you want each session to start empty."
+        "question": "Why is my note still there with “Open with a blank note” turned on?",
+        "answer": "This setting clears your note only when the app starts up. Switching back from another app keeps the note. It also stays if the app starts with a request to show the current note. Saved phrases are kept separately."
       },
       {
-        "question": "Is it a full notes app replacement?",
-        "answer": "No. Big Text Note keeps one note and is built around showing it in large text, not managing many notes or notebooks."
+        "question": "How do I keep the next person at the counter from seeing my message?",
+        "answer": "Tap Write and use the trash can before handing over the device. There’s one current note. Saved phrases stay separate. If you cleared the note by mistake, tap Undo before typing anything else."
       }
     ],
     "locales": {
@@ -983,9 +983,9 @@
         "short_description": "ひとつのメモを大きな文字で目の前の相手に見せるアプリ。読み上げや音声入力にも対応し、筆談の補助や窓口でのやりとりに使えます。",
         "meta_description": "大きい文字メモは、iPhoneに書いた言葉を大きく見せて筆談できるアプリです。入力・表示・読み上げは無料。耳が遠い家族との会話や声が出ないときに使えます。",
         "overview": [
-          "上下の矢印をもう一度押すと「向かい合わせ」になります。「聞く」を押すと、質問は相手の側に残り、「お昼のあと」のような返事が自分の側に文字で出ます。話し終わったら停止ボタンを押します。",
-          "書いて、見せて、必要なら端末に話してもらえます。読み上げはiPhoneやiPadに内蔵された音声でメモを読み上げ、音声入力は相手が話した言葉を端末内で文字にします。音声は保存されず、メモに残した文字だけが保存されます。",
-          "表示モードではメモが伝言板のように大きく表示され、サイズや色を調整できます。向かいの相手のための上下反転や、iPhoneを横向きにして1行を長く見せることも可能です。定型文には4件の例文と自分の文を20件まで登録でき、1タップで表示できます。テーブルを挟むときは、向かい合わせの2面表示で両側から読めます。広告なし・アカウント不要。任意の Pro では、書いた文を端末内で翻訳できます。"
+          "返事も読みたいときは、「聞く」が出るまで「表示」を押します。「聞く」を押すと、相手の側には質問が残り、自分の側に「お昼のあと」のような返事が文字で出ます。話し終わったら「停止」を押します。",
+          "返事を残すには、書く画面で「音声」を押してから話してもらいます。今のメモの下に、聞き取った言葉が入ります。「音声」も「聞く」も端末内で文字にし、音声は保存しません。",
+          "文字の大きさや配色を変えたり、よく使う言葉を定型文にしたりできます。広告はなく、アカウントも不要です。Proではテーマが使えます。iOS 18以降なら端末内での翻訳もできます。"
         ],
         "target_users": [
           "聞こえにくい方との筆談・会話の補助に使いたい方",
@@ -994,80 +994,103 @@
           "窓口や受付での短いやりとりや、旅行先で見せるメモが欲しい方"
         ],
         "features": [
-          "ひとつのメモを大きく読みやすい文字で表示",
-          "右下の「Aa」から標準・丸ゴシック・明朝・太字を選択。メモで実際の見た目を確認しながら切り替え",
-          "表示モード：標準・大・特大の文字サイズと細かな調整、高コントラストの組み合わせを含む文字色・背景色",
-          "向かい合わせの2面表示：自分と相手の両方に文字が向きます。「聞く」を押すと、相手の返事が自分の側に大きな文字で出ます",
-          "向かいの相手のための上下反転、iPhoneを横向きにして1行を長く表示。表示モード中は画面が消えません",
-          "iPhoneやiPadに内蔵された音声での読み上げ。言語はメモの文字から自動で判定し、外部には送りません",
-          "相手の話を端末内で文字にする音声入力。メモへの追記・置き換えを選べ、音声は保存されません",
-          "定型文：4件の例文と自分の文を20件まで登録でき、並べ替えもできます",
-          "ホーム画面ウィジェット、ロック画面やコントロールセンターからのすぐ開ける起動",
-          "Pro（任意）：書いた文を端末内で翻訳（iOS 18以降）。向かい合わせでは相手側に訳文を出せます",
-          "広告なし・アカウント不要。多くの言語に対応"
+          "「見せる」でひとつのメモを大きく表示。文字色と背景色の組み合わせも選べます。",
+          "「見せる」を押し、「Aa」で「画面いっぱい」を選ぶと、文に合わせて文字の大きさが変わります。自分で調整するには「小」「中」「大」かスライダーを使います。",
+          "「テーマ」を「なし」にすると、「Aa」で標準・丸ゴシック・明朝・太字から書体を選べます。",
+          "「向かい合わせ」では二人で同じメモを読めます。縦長の画面では上下に、横長の画面では左右に分かれます。",
+          "メモや返事を前面に表示している間は、自動ロックを防ぎます。",
+          "「読み上げ」は通常、メモの言語に合う声を使います。訳文では翻訳先の言語を優先します。",
+          "「音声」で入力した文字は、停止後にメモで直せます。「聞く」の返事は編集できません。もう一度「聞く」を押して話してもらいます。",
+          "定型文には4件の例文があります。自分の文は20件まで保存でき、「編集」で並べ替えられます。",
+          "ロック画面にメモを開くボタンを置けます。iOS 18以降ではコントロールセンターからも開けます。",
+          "Proではテーマを選べます。iOS 18以降ではメモを端末内で翻訳し、「向かい合わせ」で相手の側に訳文を出せます。"
         ],
         "how_to_use": [
-          "アプリを開いて、見せたい文字を入力するか、音声入力で相手の言葉を文字にします。",
-          "表示モードに切り替えて、大きな文字で表示します。標準・大・特大から選び、サイズを細かく調整して色も選びます。",
-          "向かいの相手には上下反転で、1行を長く見せたいときはiPhoneを横向きにします。",
-          "端末に話してもらいたいときは読み上げを、決まった言葉は定型文をタップします。",
-          "自分の定型文を20件まで登録し、よく使うものが上にくるよう並べ替えます。"
+          "お店で注文を書いたら、「完了」でキーボードを閉じます。",
+          "「定型文」を開き、「筆談でお願いします」を押して先に見せます。",
+          "「書く」に戻ると、先ほどの注文が残っています。「見せる」を押します。",
+          "「表示」で「相手向き」に切り替えます。注文を声で伝えるなら「読み上げ」を押します。",
+          "店員さんの返事を読むには、「聞く」が出るまで「表示」を押します。「聞く」を押し、返事が終わったら「停止」を押します。"
         ],
-        "pricing": "メモの入力・表示・読み上げ、定型文、ウィジェットは無料です。任意の「大きい文字メモ Pro」では翻訳が使えます（iOS 18以降）。月額・年額ともに自動更新です。対象の方は年額プランの新規登録時に1週間無料で試せます。月額プランに無料体験はありません。",
-        "privacy": "メモは端末内だけに保存します。読み上げのために文字を外部に送ることはありません。登録は不要で、広告・トラッキング・サーバー同期はありません。初めて翻訳するときに言語データのダウンロードが必要な場合は、通信が発生します。",
+        "pricing": "入力・表示・読み上げ・定型文・ウィジェットと基本の配色は無料です。Proではテーマが使えます。iOS 18以降なら、Proでメモを端末内で翻訳できます。月額・年額ともに自動更新です。対象の方は年額プランの新規登録時に1週間無料で試せます。月額プランに無料体験はありません。",
+        "privacy": "メモと保存した定型文はこの端末に残ります。翻訳すると、原文と訳文が端末に残ることがあります。読み上げのために文字を外部に送ることはありません。広告・トラッキング・サーバー同期はありません。翻訳用の言語データをダウンロードするときは通信が必要です。",
         "faq": [
           {
-            "question": "iPhoneで文字を大きく表示して相手に見せるには？",
-            "answer": "メモを書いて「見せる」をタップするだけです。文字の大きさは「標準」「大」「特大」から選べ、「文字」と「背景」の色も変えられます。見せている間は画面が消えません。iPhoneを横向きにすると1行を長く表示できます。"
+            "question": "iPhoneにデカ文字を無料で表示できますか？",
+            "answer": "無料で表示できます。短い文や空港で見せる名前を書き、「見せる」→「Aa」→「画面いっぱい」を押します。「聞く」が出ていたら「表示」で「ふつう」に戻します。それでも「Aa」がなければ、設定の「ボタンの表示」で「文字の大きさ」をオンにします。"
           },
           {
-            "question": "耳が聞こえにくい人や声が出ないときにiPhoneで筆談するには？",
-            "answer": "伝えたいことを書いて「見せる」で相手に読んでもらい、上下の矢印のボタンで相手の向きに反転できます。相手の話はマイクのボタンを押すと端末内で文字になります。「筆談でお願いします」「耳が聞こえにくいです」などの定型文も1タップで出せます。"
+            "question": "向かいの人に文字を向けるには？",
+            "answer": "「見せる」を押し、「相手向き」が出るまで「表示」を押します。「表示」を押すたびに「ふつう」→「横向き」→「相手向き」→「向かい合わせ」の順に切り替わります。二人で読むなら「聞く」が出る「向かい合わせ」で止めます。"
           },
           {
-            "question": "相手が話した言葉を字幕のように文字で見るには？",
-            "answer": "マイクのボタンを押すと、聞き取った言葉がその場でメモに入っていきます。話し終わったら停止ボタンを押してください。「向かい合わせ」では、「聞く」を押すと、自分の質問を相手側に出したまま、返事を自分の側に大きな文字で出せます。音声認識は端末内で行い、音声は保存しません。始めてから止めるまで聞き取る方式で、常時字幕ではありません。"
+            "question": "家族の返事をあとで読むには？",
+            "answer": "話してもらう前に、書く画面で「音声」を押すと、返事がメモの下に残ります。「聞く」の返事は停止後も読めますが、もう一度「聞く」を押すと消えます。「書く」に戻ったり、表示方法を変えたり、別のアプリに移ったりしても消えます。"
           },
           {
-            "question": "声が出ないとき、書いた文字をiPhoneに読み上げてもらうには？",
-            "answer": "表示の画面で「メモを読み上げ」のボタンを押します。iPhoneやiPadに入っている音声でメモの言語に合わせて読み上げ、外部には何も送りません。パーソナルボイスを作ってあれば、設定の「自分の声に近い音声を使う」で自分の声に近い読み上げもできます。"
+            "question": "声が出ないとき、iPhoneに注文を読み上げてもらえますか？",
+            "answer": "注文を書いて「見せる」→「読み上げ」を押します。ボタンがなければ、設定の「ボタンの表示」で「読み上げ」をオンにします。パーソナルボイスを使うには、設定で利用を許可し、使える声があれば「自分の声に近い音声を使う」をオンにします。"
           },
           {
-            "question": "向かいの人に文字を向ける（上下反転する）には？",
-            "answer": "表示の画面で上下の矢印のボタンを押すと、メモが上下反転して向かいの人が読める向きになります。もう一度押すと「向かい合わせ」になり、画面の上下両方に表示します。さらに押すと元に戻ります。"
+            "question": "電光掲示板のように文字を流せますか？",
+            "answer": "文字は自動で横に流れません。空港では、名前を大きく表示したまま掲げられます。まぶしいときは設定の「表示中は明るさを最大にする」をオフにします。"
           },
           {
-            "question": "カンペや掲示板のように掲げて使えますか？",
-            "answer": "使えます。「特大」で表示するか、iPhoneを横向きにして1行を長く見せられ、表示中は画面が暗くなったりロックされたりしません。「表示中は明るさを最大にする」は設定でオフにできます。電光掲示板のように文字が流れる機能はありません。"
+            "question": "定型文を見せたら、書きかけのメモは消えますか？",
+            "answer": "消えません。「定型文」から文を選ぶとすぐに表示され、「書く」に戻ると元のメモが残っています。もとが白紙なら、選んだ文をそのまま編集できます。"
           },
           {
-            "question": "よく使う言葉を1タップで出すには？",
-            "answer": "「定型文」を開きます。「おすすめ」が4件入っていて、「今のメモを保存」で自分の文を「マイ定型文」に色と文字サイズごと20件まで保存できます。選ぶと今のメモが置き換わってすぐ表示され、「編集」で並べ替えや削除ができます。"
+            "question": "受付でいつもの一言をすぐに見せるには？",
+            "answer": "iOS 18以降なら、コントロールセンターから直接開けます。文を書いて「完了」を押し、「定型文」で「今のメモを保存」を押します。コントロールセンターに「定型文を大きく表示」を追加し、その文を指定します。"
           },
           {
-            "question": "ロック画面やホーム画面からすぐ開くには？",
-            "answer": "ホーム画面ウィジェットで最新のメモを表示でき、ロック画面ウィジェットやコントロールセンターから表示モードをすぐ開けます。アクションボタンのあるiPhoneでは、このアプリの「大きく見せる」を割り当てられます。ウィジェットの表示が古いときは設定の「ウィジェットを更新」を押してください。"
+            "question": "旅行先で圏外でも行き先を見せられますか？",
+            "answer": "出発前に住所を確認して定型文に保存すれば、圏外でも見せられます。アプリで訳すにはProとiOS 18以降が必要です。通信できるうちに使う言語で試し、求められた言語データをダウンロードしてください。"
           },
           {
-            "question": "向かいの人に翻訳した文を見せられますか？",
-            "answer": "はい。iOS 18以降でProを使うと、向かい合わせの表示で相手側に訳文を出せます。"
+            "question": "どこまで無料ですか？",
+            "answer": "入力・表示・読み上げ・定型文・ウィジェットと基本の配色は無料です。Proではテーマが使えます。iOS 18以降なら、Proでメモを端末内で翻訳できます。"
           },
           {
-            "question": "翻訳にはインターネット接続が必要ですか？",
-            "answer": "翻訳は端末内で行います。初回にiOSが言語データのダウンロードを求めた場合は、そのための通信が必要です。"
+            "question": "メモはどこに残りますか？",
+            "answer": "今のメモと保存した定型文は、この端末に残ります。ホーム画面のウィジェットには今のメモが出ます。翻訳した場合は、原文と訳文が端末に残ることもあります。"
           },
           {
-            "question": "大きい文字メモは無料ですか？メモはどこに保存されますか？",
-            "answer": "書く・見せる・読み上げ・定型文・ウィジェットは無料で、広告もアカウントもありません。翻訳を使うときだけ、任意の Pro（月額・年額）が必要です。メモは端末の中だけに保存され、開発者には何も送られません。毎回まっさらから始めたいときは設定の「開いたら白紙にする」をオンにしてください。"
+            "question": "「開いたら白紙にする」をオンにしてもメモが残るのはなぜ？",
+            "answer": "今のメモを消すのは、アプリを新しく起動したときだけです。別のアプリから戻ったときや、起動時に今のメモを表示する指示が届いているときは消えません。保存した定型文は残ります。"
           },
           {
-            "question": "普段のメモアプリの代わりになりますか？",
-            "answer": "なりません。メモはひとつだけで、多数のメモやノートの管理ではなく、ひとつのメモを大きく見せることに絞ったアプリです。"
+            "question": "窓口で次の人に前のメモを見せないようにするには？",
+            "answer": "交代する前に「書く」に戻り、ごみ箱を押します。メモはひとつで、保存した定型文は別に残ります。間違って消したら、新しく書く前に「元に戻す」を押してください。"
           }
         ],
         "page_title": "無料で筆談できるデカ文字アプリ｜大きい文字メモ",
         "page_heading": "大きい文字メモで、向かいの人と筆談",
-        "tagline": "耳が遠い家族に「何時に出かける？」と聞くなら、入力して「見せる」をタップ。上下の矢印で相手の方に文字を向けられます。声が出ないときは「メモを読み上げ」で伝えられます。"
+        "tagline": "耳が遠い家族に「何時に出かける？」と聞くなら、入力して「見せる」をタップ。向かいに座っていたら、「相手向き」が出るまで「表示」を押します。声が出ないときは「読み上げ」で伝えられます。"
+      },
+      "ko": {
+        "overview": [
+          "큰 글자 메모는 메모 하나를 크고 읽기 쉬운 글자로 표시해, 앞에 있는 사람에게 바로 보여 줄 수 있는 앱입니다.",
+          "귀가 잘 들리지 않는 가족에게 질문을 보여 주려면 질문을 쓰고 ‘보여주기’를 누르세요. ‘듣기’가 나올 때까지 ‘배치’를 누른 다음 ‘듣기’를 누르세요. 상대방 쪽에는 질문이 그대로 보이고 내 쪽에는 대답이 글자로 나타납니다.",
+          "‘듣기’로 본 대답은 메모에 남지 않습니다. 대답을 남기려면 쓰기 화면에서 ‘음성’을 누른 뒤 상대방에게 말해 달라고 하세요. 기존 메모 아래에 말한 내용이 추가됩니다. 두 기능 모두 기기에서 음성을 글자로 바꾸며 음성은 저장하지 않습니다.",
+          "목소리가 나오지 않을 때는 ‘보여주기’를 누른 뒤 ‘읽기’를 누르세요. 보통 메모의 언어에 맞는 기기 내 음성으로 읽어 줍니다. 번역문을 읽을 때는 번역된 언어를 우선합니다. 메모를 읽기 위해 서버로 글을 보내지 않습니다."
+        ]
+      },
+      "zh-hans": {
+        "overview": [
+          "大字备忘用大而易读的文字显示一条备忘，让你直接举给面前的人看。",
+          "和听力不好的家人交流时，写下问题，轻点“展示”。轻点“布局”切换到“面对面”，再轻点“听对方说”。对方那边仍能看到问题，你这边会显示对方回答的文字。",
+          "用“听对方说”看到的回答不会存入备忘。想留着以后看，可以先在书写界面轻点“语音”，再请对方说话。回答会另起一行，加在原有内容下方。两种方式都在设备上将语音转成文字，不保存录音。",
+          "发不出声音时，轻点“展示”，再轻点“朗读”。应用通常会根据备忘的语言选择设备内置的语音。朗读译文时，优先使用目标语言。朗读时不会将文字发送到服务器。"
+        ]
+      },
+      "zh-hant": {
+        "overview": [
+          "大字備忘用大而易讀的文字顯示一則備忘，讓你直接拿給面前的人看。",
+          "和聽力不好的家人交談時，寫下問題，點一下「顯示」。接著按「版面」切換到「面對面」，再點一下「聆聽」。對方那一側仍看得到問題，你這一側則會以文字顯示對方的回答。",
+          "用「聆聽」看到的回答不會存入備忘。想留著以後看，可以先在書寫畫面點一下「語音」，再請對方說話。回答會另起一行，加在原有內容下方。兩種方式都在裝置上將語音轉成文字，不儲存錄音。",
+          "發不出聲音時，點一下「顯示」，再點「朗讀」。App 通常會依備忘的語言選擇裝置內建的語音。朗讀譯文時，會優先使用翻譯後的語言。朗讀時不會將文字傳送到伺服器。"
+        ]
       }
     },
     "store_campaign": "bigtext"
