@@ -5226,6 +5226,10 @@
         "answer": "Choose the paper size in Foot Size Check, place the paper on a flat floor and trace the foot. Photograph the whole sheet so the app can detect its corners. Save each foot separately to keep a history."
       },
       {
+        "question": "How accurate is measuring foot size with paper and an iPhone?",
+        "answer": "When the tracing and the photo go well, expect a difference of about ±3 mm. This is an estimate for good conditions, not accuracy verified in everyday use, and results are not guaranteed to stay within 3 mm. A tilted pen, a blurry photo or paper that is not flat changes the numbers. To check for yourself, measure the same foot twice and compare, or measure the traced outline with a ruler. Treat the result as a guide and try shoes on."
+      },
+      {
         "question": "What shoe size should my toddler wear for a 14 cm foot length?",
         "answer": "Foot Size Check uses foot length plus 0.5–1.0 cm as a label-size guide and provides EU, US and UK conversions. There is no single size that fits every brand or foot shape. Use the guide as a starting point and try the shoes on."
       },
@@ -5306,6 +5310,10 @@
           {
             "question": "紙とiPhoneのカメラで足長を測るには？",
             "answer": "アプリで用紙サイズを選び、平らな床に紙を置いて足をなぞります。紙の四隅が入るように撮影し、左右を分けて保存します。測定結果は目安です。"
+          },
+          {
+            "question": "紙とiPhoneで測って、どのくらい正確ですか？",
+            "answer": "うまくなぞって撮れた時で、±3mm程度の誤差を見込んでいます。これは条件がよい時の見込みで、実際の利用で確かめた精度ではなく、3mm以内に収まる保証はありません。ペンの傾き、写真のぼけ、紙の浮きで数値は変わります。同じ足を2回測って数値を比べるか、なぞった線を定規で測って比べると、自分で確かめられます。結果は目安として使い、靴は試し履きで確かめてください。"
           },
           {
             "question": "足長14cmの子どもには何cmの靴を選べばいいですか？",
@@ -5517,36 +5525,44 @@
     "privacy": "Optional iCloud sync saves photos, notes and previous meal suggestions to your own iCloud. Calorie fields, mood and Health data stay on your device. Sharing uses separate copies in your iCloud. It excludes calories, mood, Health data, places, previous meal suggestions, item IDs and takeout tags. Your current location goes to Apple Maps only when you choose “Pick from nearby places”.",
     "faq": [
       {
-        "question": "Can I add several old meal photos at once?",
+        "question": "Is there a food diary app that doesn’t make me count calories?",
+        "answer": "Food Photo Diary keeps a calendar of your meals from photos alone. Calories are optional: nothing is estimated from the photo, and the daily total only adds numbers you type in yourself."
+      },
+      {
+        "question": "Can I keep a photo food journal for free?",
+        "answer": "Yes. Logging meal photos, the calendar, search, importing several past photos at once, saving the restaurant name and the monthly summary are free. Pro (an auto-renewing subscription) adds look-backs, photo PDF reports, extra monthly card templates, the dining map and color themes."
+      },
+      {
+        "question": "I forgot to log my meals. Can I add old meal photos later, all at once?",
         "answer": "Yes. Use Import Several to find meal photos on your device and choose the ones to add. Each entry uses the photo’s original time."
       },
       {
-        "question": "How far back can I import photos?",
+        "question": "How far back can I add meal photos from my camera roll?",
         "answer": "Up to one year. You can search the last two weeks, one month, three months or a year."
       },
       {
-        "question": "Can I save a restaurant name for free?",
-        "answer": "Yes. Open the photo and add the restaurant or place. The dining map requires Pro."
+        "question": "Can I keep track of which restaurants I ate at, for free?",
+        "answer": "Yes. Open the photo and add the restaurant or place. Seeing them on the dining map requires Pro."
       },
       {
-        "question": "What can I see in the free monthly summary?",
-        "answer": "You can see when you ate breakfast, lunch and dinner and how often you cooked at home or ate out."
+        "question": "Can I see when I usually eat and how often I eat out?",
+        "answer": "Yes. The free monthly summary shows when you ate breakfast, lunch and dinner and how often you cooked at home or ate out."
       },
       {
-        "question": "Does it estimate calories from a photo?",
+        "question": "Does it calculate calories from a photo of my meal?",
         "answer": "No. The daily total adds up only calories you enter. Dish name suggestions do not estimate calories."
       },
       {
-        "question": "Can I log a meal without a photo?",
+        "question": "Can I log a meal if I forgot to take a photo?",
         "answer": "Yes. You can enter a dish name or a note on its own."
       },
       {
-        "question": "Can other people edit meals I share?",
-        "answer": "No. Only people you invite can view shared meals. They can see past and future meal photos, dates, times, dish names, notes and home cooking or eating out tags."
+        "question": "Can I show my meals to family, and can they change them?",
+        "answer": "You can share with people you invite, and they can only view. They can see past and future meal photos, dates, times, dish names, notes and home cooking or eating out tags. Sharing is free."
       },
       {
-        "question": "Does it read my Apple Health data?",
-        "answer": "No. If you turn on Apple Health integration, it writes only the calories you enter as dietary energy. It is off by default."
+        "question": "Does it work with Apple Health, and does it read my health data?",
+        "answer": "It never reads your Apple Health data. If you turn on Apple Health integration, it writes only the calories you enter as dietary energy. It is off by default."
       }
     ],
     "locales": {
@@ -5595,36 +5611,44 @@
         "privacy": "iCloud同期をオンにすると、写真・メモ・以前の食事の候補データを自分のiCloudに保存します。カロリー欄・食後の気分・ヘルスケア連携の情報は端末内だけに残ります。共有用のコピーは自分のiCloud容量を使います。カロリー、気分、ヘルスケア、場所、候補データ、品目ID、テイクアウトのタグは共有しません。「近くのお店から選ぶ」を使うときだけ現在地をAppleマップに送ります。",
         "faq": [
           {
-            "question": "前に撮った食事の写真をまとめて登録できますか？",
+            "question": "カロリー計算をしない食事記録アプリはありますか？",
+            "answer": "ごはんスナップは、写真だけでごはんのカレンダーができます。カロリーは入れたい時だけ。写真からカロリーを推定することはなく、1日の合計は自分で入れた数字だけを足します。"
+          },
+          {
+            "question": "写真だけの食事記録は無料でできますか？",
+            "answer": "はい。写真での記録、カレンダー、検索、過去の写真のまとめ取り込み、お店の名前の保存、月のまとめは無料です。Pro(自動更新のサブスク)では、ふりかえり、写真つきPDFレポート、月カードの追加テンプレート、外食マップ、色のテーマが使えます。"
+          },
+          {
+            "question": "記録し忘れた食事の写真を、あとからまとめて登録できますか？",
             "answer": "はい。「写真からまとめて記録」で、端末内のごはん写真を探して選べます。時刻はそれぞれの写真を撮った時刻になります。"
           },
           {
-            "question": "何年前の写真まで取り込めますか？",
+            "question": "どのくらい前の写真まで取り込めますか？",
             "answer": "最長で1年前までさかのぼって探せます。期間は2週間・1か月・3か月・1年から選べます。"
           },
           {
-            "question": "お店の名前を無料で残せますか？",
-            "answer": "はい。写真を開いて、お店や場所を書き足せます。外食マップにはProが必要です。"
+            "question": "行ったお店の名前も無料で残せますか？",
+            "answer": "はい。写真を開いて、お店や場所を書き足せます。地図で見る外食マップにはProが必要です。"
           },
           {
-            "question": "無料の「月のまとめ」では何が分かりますか？",
-            "answer": "朝昼夜に食べた時間帯と、自炊や外食の割合が分かります。"
+            "question": "いつ食べているか、外食がどのくらいかを見られますか？",
+            "answer": "はい。無料の「月のまとめ」で、朝昼夜に食べた時間帯と、自炊や外食の割合が分かります。"
           },
           {
-            "question": "写真からカロリーを計算してくれますか？",
+            "question": "食事の写真からカロリーを計算してくれますか？",
             "answer": "いいえ。料理名の候補が出ても、カロリーは推定しません。自分で入力した分だけを日ごとに合計します。"
           },
           {
-            "question": "写真を撮り忘れても記録できますか？",
+            "question": "写真を撮り忘れた食事も記録できますか？",
             "answer": "はい。料理名やメモだけでも記録できます。"
           },
           {
-            "question": "共有した相手は記録を編集できますか？",
-            "answer": "いいえ。招待した人だけが閲覧できます。過去と今後の食事の写真・日時・料理名・メモ・自炊や外食のタグが見えます。"
+            "question": "家族に食事の記録を見せられますか？相手は編集できますか？",
+            "answer": "招待した人だけに見せられます。相手は見るだけで、編集はできません。過去と今後の食事の写真・日時・料理名・メモ・自炊や外食のタグが見えます。共有は無料です。"
           },
           {
-            "question": "ヘルスケアのデータを読み取りますか？",
-            "answer": "いいえ。連携をオンにすると、入力したカロリーだけを「食事エネルギー」に書き込みます。初期設定はオフです。"
+            "question": "ヘルスケアと連携できますか？データを読み取りますか？",
+            "answer": "ヘルスケアのデータを読み取ることはありません。連携をオンにすると、入力したカロリーだけを「食事エネルギー」に書き込みます。初期設定はオフです。"
           }
         ]
       }
@@ -6974,6 +6998,14 @@
       {
         "question": "How do I resume a transcription that stopped?",
         "answer": "For Japanese, English and other European languages, reopen the app and tap Continue. Only these languages support resuming and showing text as it is recognized."
+      },
+      {
+        "question": "Can I turn a voice message from a chat app into text?",
+        "answer": "Yes, if the chat app can share the message as an audio file. Send it to VoiceCopy from the share menu, choose the spoken language, and read it instead of listening. Nothing is uploaded. If VoiceCopy does not appear in the share menu, that message cannot be sent this way."
+      },
+      {
+        "question": "Can I transcribe an MP4 or MOV video on my iPhone without uploading it?",
+        "answer": "Yes. Choose the video from Photos or Files. VoiceCopy turns the speech into text on your iPhone, with no account. After you download the speech model for your language once, it works offline. Free: up to 10 minutes at a time, three times a day."
       }
     ],
     "locales": {
@@ -7049,10 +7081,38 @@
           {
             "question": "途中で止まったらどうやって再開しますか？",
             "answer": "日本語と、英語などヨーロッパの言語なら再開できます。アプリをもう一度開き「続ける」を押してください。"
+          },
+          {
+            "question": "LINE などで届いた音声メッセージを文字にできますか？",
+            "answer": "はい。音声をファイルとして共有できれば、共有メニューから「こえこぴ」に送って文字にできます。聞かずに読めます。音声は外に送りません。共有メニューに「こえこぴ」が出ない時は、この方法では送れません。"
+          },
+          {
+            "question": "MP4 や MOV の動画を、アップロードせずに文字起こしできますか？",
+            "answer": "はい。写真やファイルから動画を選ぶと、iPhone の中で文字にします。登録はいりません。使う言語の音声モデルを最初に1度ダウンロードすれば、オフラインで動きます。無料で1日3回、1回10分まで。"
+          }
+        ],
+        "guides": [
+          {
+            "url": "/guides/voice-message-to-text/ja/",
+            "title": "届いた音声メッセージを文字で読む方法"
+          },
+          {
+            "url": "/guides/transcribe-long-video-on-device/ja/",
+            "title": "長い録画を外に出さずに文字にする方法"
           }
         ]
       }
-    }
+    },
+    "guides": [
+      {
+        "url": "/guides/voice-message-to-text/",
+        "title": "Read a voice message as text"
+      },
+      {
+        "url": "/guides/transcribe-long-video-on-device/",
+        "title": "Transcribe a long recording without uploading"
+      }
+    ]
   },
   "6842010862": {
     "slug": "monitor-cam",

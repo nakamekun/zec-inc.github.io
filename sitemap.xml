@@ -18,11 +18,11 @@
   </url>
   <url>
     <loc>https://zec-inc.jp/apps/foot-size-check/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://zec-inc.jp/apps/foot-size-check/ja/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://zec-inc.jp/apps/foot-size-check/zh-hans/</loc>
@@ -58,11 +58,11 @@
   </url>
   <url>
     <loc>https://zec-inc.jp/apps/foodsnapquest/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://zec-inc.jp/apps/foodsnapquest/ja/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://zec-inc.jp/apps/foodsnapquest/zh-hans/</loc>
@@ -126,11 +126,11 @@
   </url>
   <url>
     <loc>https://zec-inc.jp/apps/voicecopy-audio-to-text/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://zec-inc.jp/apps/voicecopy-audio-to-text/ja/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://zec-inc.jp/apps/voicecopy-audio-to-text/zh-hans/</loc>
@@ -961,7 +961,23 @@
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
+    <loc>https://zec-inc.jp/guides/transcribe-long-video-on-device/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://zec-inc.jp/guides/transcribe-long-video-on-device/ja/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
     <loc>https://zec-inc.jp/guides/uwabaki-size/ja/</loc>
     <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://zec-inc.jp/guides/voice-message-to-text/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://zec-inc.jp/guides/voice-message-to-text/ja/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
 </urlset>
