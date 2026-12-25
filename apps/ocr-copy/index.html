@@ -49,58 +49,58 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How do I copy all the text from a screenshot on iPhone without selecting it?",
+          "name": "I can’t select text in a screenshot. What should I check?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Share the screenshot to OCR Copy to recognise and copy its text. You can also open the image in the app. Review the result before using it."
+            "text": "Check Live Text in Settings → General → Language & Region on your iPhone. For a short selection, touch and hold the text in Photos. To copy the recognised text without selecting it, share the screenshot to OCR Copy."
           }
         },
         {
           "@type": "Question",
-          "name": "How can I extract text from multiple images at once on iPhone?",
+          "name": "How do I avoid repeated lines when combining screenshots?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Select several images and choose to combine them or keep each page separate. The share sheet and Shortcuts accept up to 20 images per run; free reading is subject to the daily limit."
+            "text": "Leave at least two consecutive matching lines at the bottom of one screenshot and the top of the next. Select the screenshots in order, choose Combine into One and tap Continue. A timestamp or heading between the lines can prevent a match."
           }
         },
         {
           "@type": "Question",
-          "name": "How do I turn a photo of a table into a CSV or spreadsheet on iPhone?",
+          "name": "Why don’t I see Export Table as Excel?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "When a table is recognised, use Export Table as CSV. Rows and columns are preserved for opening in Numbers or Excel. This feature requires iOS 26 or later."
+            "text": "The app shows Excel and CSV under Export when it detects a table on iOS 26 or later. Open the image in the app. The table needs at least two nonempty rows and two nonempty columns. Choose Excel to keep leading zeros in codes like 0012."
           }
         },
         {
           "@type": "Question",
-          "name": "Is there an OCR app for iPhone that works offline without uploading my photos?",
+          "name": "Does the app keep my photo if I only copy the text?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "OCR Copy recognises text on your iPhone and stores images and text locally. It has no account, ads or tracking. Suggested corrections also run on-device on supported iPhones."
+            "text": "It can save document images in the Library when automatic saving is on. New installs have it on by default. To avoid saving a result, turn off Automatically save reads to Library in Settings before reading and close without saving. Delete earlier results separately in the Library."
           }
         },
         {
           "@type": "Question",
-          "name": "How do I remove unwanted line breaks when copying text from a book page?",
+          "name": "How can I leave out page numbers when I paste text from a book?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Turn on the option to join broken lines in OCR Copy; it is off by default. It joins wrapped lines into a paragraph. Check the result, especially with complex layouts or vertical text."
+            "text": "Turn on Join lines in the result. It connects wrapped lines and may skip page numbers or repeated headings. If a line you need disappears, turn it off. Copy again after changing the setting. Tables and PDF text stay the same."
           }
         },
         {
           "@type": "Question",
-          "name": "How do I make a scanned PDF searchable on iPhone?",
+          "name": "I can’t select text in a PDF. How do I make it searchable?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Import the PDF in OCR Copy. Existing text is extracted directly and scanned pages are read with OCR, up to 50 pages per import. Export a searchable PDF from the result."
+            "text": "Choose Files & PDF on the OCR tab and open the PDF. The app takes the first 50 pages. When all page images are available, choose Export → Save to Files in the result to save a searchable PDF."
           }
         },
         {
           "@type": "Question",
-          "name": "Is OCR Copy free, and how much is unlimited OCR?",
+          "name": "Does every PDF page use a read?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Five reads a day are free and reset at midnight, with up to three Library groups. Text PDFs, copying, the Library and exports do not count. Pro removes the read and group limits and allows up to 300 selected images; eligible annual subscribers may receive a trial. Current terms appear in the App Store."
+            "text": "No. Pages with text the app can extract directly don’t count. Scanned pages use your remaining reads. Each page processed counts once, even if blank. You get five free reads daily, resetting at midnight. Pro removes the daily limit. See the App Store for current prices."
           }
         }
       ]
@@ -200,37 +200,36 @@
 
     <section class="block showcase" aria-labelledby="showcase-heading">
       <h2 id="showcase-heading">Copy all the text without selecting it first</h2>
-      <p class="lead">OCR Copy is not just a scanner. Everything you read is kept, organised and searchable, so you can always tell what was written where.</p>
+      <p class="lead">Paste a conversation into a note or save a document in the Library to find it again later.</p>
       <ul class="show-grid">
-        <li class="show-card"><h3>Read many images at once</h3><p>Pick several photos or screenshots and read them in order, as one combined text or one text per image.</p></li>
-        <li class="show-card"><h3>Copy everything, no tracing</h3><p>No dragging selection handles. Broken line breaks are joined into paragraphs, and tables come out as CSV with rows and columns intact.</p></li>
-        <li class="show-card"><h3>Everything is kept</h3><p>Each result is saved to an on-device library, where titles and groups keep things in order.</p></li>
-        <li class="show-card"><h3>Search it later</h3><p>Full-text search finds that thing you photographed weeks ago, even with spelling variations. You can also let iPhone search find it.</p></li>
-        <li class="show-card"><h3>Documents become PDFs</h3><p>The document camera captures and straightens pages and saves them as searchable PDFs. Text PDFs are read directly.</p></li>
-        <li class="show-card"><h3>Never leaves your iPhone</h3><p>Images and text are processed and stored on your device. No account, no ads, no tracking.</p></li>
+        <li class="show-card"><h3>Read many images at once</h3><p>Choose Combine into One for screenshots. When at least two lines match at the end of one image and the start of the next, the shared lines appear once.</p></li>
+        <li class="show-card"><h3>Copy without selecting</h3><p>Copy text without dragging selection handles. To connect wrapped lines, turn on Join lines and copy again.</p></li>
+        <li class="show-card"><h3>Choose what to keep</h3><p>Automatic saving is on for new installs. Organise saved results in the Library with titles and groups.</p></li>
+        <li class="show-card"><h3>Find saved text</h3><p>Library search ignores differences in letter case, character width and line breaks. You can also enable iPhone Search.</p></li>
+        <li class="show-card"><h3>Documents become PDFs</h3><p>The document camera captures and straightens pages. You can save them as a searchable PDF.</p></li>
+        <li class="show-card"><h3>Read offline</h3><p>Your iPhone recognises the text on the device. No account, ads or tracking.</p></li>
       </ul>
     </section>
     <section class="block prose" aria-labelledby="why-heading">
       <h2 id="why-heading">Why This App</h2>
-          <p>If a long conversation spans several screenshots, select them in order and combine the results. You can paste the conversation into a note in one go.</p>
-          <p>For a short passage in one photo, iPhone Live Text can be enough. OCR Copy brings together batch reading, table export to CSV, optional joining of broken lines, and a searchable library when you want to reuse more than a snippet.</p>
-          <p>Images and text are processed and stored on your device, with no account, ads or tracking. Five reads a day are free; Pro removes the reading limit.</p>
+          <p>Select screenshots of a long conversation in order and choose Combine into One. Check for missing or misplaced screenshots before pasting into a note. Copy again after making changes.</p>
+          <p>If you can copy an image but can’t share it, use Paste and Read. For saved screenshots, choose Screenshots in the app.</p>
+          <p>If you need a spreadsheet, export detected tables as Excel or CSV files on iOS 26 or later.</p>
     </section>
 
     <section class="block">
       <h2>Main Features</h2>
       <ul class="feature-grid">
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Select up to 300 images in the app with Pro or share up to 20 at a time. On the free plan, you can read only as many images as you have daily reads left.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Select up to 300 images at once in the app with Pro. The share sheet and Shortcuts accept up to 20 per run. Free selection is limited to your remaining reads for the day.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Document camera with automatic capture and skew correction, saved as a searchable PDF</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Read text PDFs directly and scanned PDFs page by page, up to 50 pages at a time</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Export detected tables as CSV on iOS 26 or later. You can also join broken lines into paragraphs.</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Highlight uncertain lines and</strong>, on supported iPhones, review corrections suggested by on-device AI</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Import the first 50 pages of a PDF. The app extracts available text directly and scans other pages up to your remaining reads.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Export detected tables as Excel or CSV files on iOS 26 or later.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Highlighting is off by default. Turn on Show Confidence in Settings under Advanced to highlight lines worth checking. On supported iPhones you can review corrections suggested by on-device AI.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Scan Live and direct reading from the share sheet and Shortcuts</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>On-device Library with titles</strong>, groups, normalized full-text search, and optional iPhone Search</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Export the whole Library as text</strong>, searchable PDF, or ZIP; lock it with Face ID</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Images and text are processed and stored on device, with no account, ads, or tracking</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Free</strong>: 5 reads a day and 3 groups. OCR Copy Pro removes both limits; earlier users who had unlimited reading keep it</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>App available in 25 languages</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Search the Library by title or text</strong>, organise results in groups and optionally include them in iPhone Search.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lock the Library with Face ID. Export the whole Library as text, a searchable PDF or a ZIP.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Recognise text on your device without an account, ads or tracking.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>You get five free reads a day and three groups. Pro removes both limits.</span></li>
       </ul>
     </section>
 
@@ -239,11 +238,11 @@
       <h2>How to Use</h2>
       <ol class="steps">
         <li><span>Open OCR Copy and choose photos or screenshots, live scan, or camera capture. You can also tap Share in Photos or right after a screenshot and choose OCR Copy.</span></li>
-        <li><span>Let the app read the text on your device. The text is copied to your clipboard as soon as it is read.</span></li>
-        <li><span>Paste it into notes, messages, or search with one tap.</span></li>
-        <li><span>If needed, tap a line to fix or delete it before copying.</span></li>
-        <li><span>Save the text to review and copy again later from the Home screen, or export a table as CSV.</span></li>
-        <li><span>If text isn&#x27;t reading well, change the OCR language or accuracy in Settings.</span></li>
+        <li><span>Text from a single photo or a combined result is copied automatically.</span></li>
+        <li><span>If you choose Separate Each Page, tap Copy in each result. In Live, tap Copy when the text appears.</span></li>
+        <li><span>To fix or delete a line, tap it under Show details. After editing or using Join lines, copy again.</span></li>
+        <li><span>Paste the text into a note or message.</span></li>
+        <li><span>If words look wrong, choose the language of the original in Settings under OCR Language.</span></li>
       </ol>
     </section>
 
@@ -280,7 +279,7 @@
         </tr>
         </tbody>
       </table>
-      <p>Use Live Text for a short selection, QuickScan for document scanning and signatures, or a translation app for language help. Choose OCR Copy to copy several images, reuse tables and keep recognised text searchable on your iPhone.</p>
+      <p>Live Text works well for a short selection. OCR Copy lets you combine text from several images, reuse tables and search saved text on your iPhone. QuickScan also handles signatures.</p>
       <p class="meta"><time datetime="2026-11-18">Information as of 2026-11-18</time></p>
     </section>
 
@@ -295,53 +294,53 @@
       <h3>Not for</h3>
       <ul class="audience-grid">
             <li>If you only need one line from a photo, use iPhone Live Text.</li>
-            <li>If translation or reading aloud is the goal, use Google Lens for translation or Copy Text On Screen for read-aloud tools.</li>
+            <li>With Pro on iOS 18 or later, tap Translate on a single camera photo to see translations over the lines. Combined results and PDFs use text translation. For dedicated translation, consider Google Lens. For reading aloud, try Copy Text On Screen.</li>
             <li>If signatures and automatic cloud export matter most, consider QuickScan or Adobe Scan.</li>
-            <li>For vertical text or complex layouts that OCR Copy may misread, use a specialist OCR tool and check the result.</li>
+            <li>For vertical Japanese or Traditional Chinese on iOS 26 or later, set Recognition Level to Accurate in Settings and try one column first. Check the order on pages with mixed text directions. For complex layouts, consider a specialist OCR tool.</li>
       </ul>
     </section>
 
     <div class="info-pair">
       <section class="info-card">
         <h2>Pricing</h2>
-        <p>OCR Copy is free to download with 5 reads a day and up to 3 Library groups. Text PDFs, copying, the Library, and exports do not count as reads. OCR Copy Pro is an optional monthly or yearly auto-renewing subscription that removes the read limit in the app, share sheet, and Shortcuts, allows up to 300 selected images, and removes the group limit; eligible yearly subscribers may receive a one-week trial. People who used OCR Copy before version 1.5 keep unlimited reading. See the App Store for current terms.</p>
+        <p>OCR Copy is free to download with 5 reads a day and up to 3 Library groups. Photos, document scans and shared images count once per image when text is found. In Live, copying new text counts as one read. Copying a result again, saving and exporting don’t count. OCR Copy Pro renews monthly or yearly. It removes the group and daily read limits, including the daily limit for sharing and Shortcuts. You can select up to 300 images at once in the app. Eligible yearly subscribers may receive a one-week trial. People who used OCR Copy before version 1.5 keep unlimited reading. See the App Store for current terms.</p>
         <p class="meta">Pricing and availability can vary by country and may change on the App Store.</p>
       </section>
       <section class="info-card">
         <h2>Privacy</h2>
-        <p>OCR runs entirely on your iPhone with Apple Vision, works offline, and photos and text are never sent to a server. From version 1.8, images you are working on (including straightened document images) are kept temporarily on your device and deleted when they are no longer needed: when a read fails or is redone, when you close the result, or when you delete it from history; anything left over is removed the next time the app starts. Suggested fixes for misread text are made by Apple&#x27;s on-device AI on supported iPhones, and neither photos nor text leave your device. Saved history keeps recognized text, line corrections, confidence values, and thumbnails locally in the app. There is no account, no ads, and no tracking. Sharing text is always user-initiated through the iOS share sheet. Subscription purchases are handled by the App Store and your Apple Account.</p>
+        <p>Apple Vision recognises text on your iPhone, even offline. On supported devices, AI suggestions are also generated locally. Automatic saving is on for new installs. The Library can keep document images as well as text. Results from the share sheet may lack some images. A ZIP export of the Library can include saved originals. There’s no account, advertising or tracking. The App Store handles subscriptions through your Apple Account.</p>
       </section>
     </div>
 
     <section class="block faq">
       <h2>FAQ</h2>
         <details>
-          <summary>How do I copy all the text from a screenshot on iPhone without selecting it?</summary>
-          <p>Share the screenshot to OCR Copy to recognise and copy its text. You can also open the image in the app. Review the result before using it.</p>
+          <summary>I can’t select text in a screenshot. What should I check?</summary>
+          <p>Check Live Text in Settings → General → Language &amp; Region on your iPhone. For a short selection, touch and hold the text in Photos. To copy the recognised text without selecting it, share the screenshot to OCR Copy.</p>
         </details>
         <details>
-          <summary>How can I extract text from multiple images at once on iPhone?</summary>
-          <p>Select several images and choose to combine them or keep each page separate. The share sheet and Shortcuts accept up to 20 images per run; free reading is subject to the daily limit.</p>
+          <summary>How do I avoid repeated lines when combining screenshots?</summary>
+          <p>Leave at least two consecutive matching lines at the bottom of one screenshot and the top of the next. Select the screenshots in order, choose Combine into One and tap Continue. A timestamp or heading between the lines can prevent a match.</p>
         </details>
         <details>
-          <summary>How do I turn a photo of a table into a CSV or spreadsheet on iPhone?</summary>
-          <p>When a table is recognised, use Export Table as CSV. Rows and columns are preserved for opening in Numbers or Excel. This feature requires iOS 26 or later.</p>
+          <summary>Why don’t I see Export Table as Excel?</summary>
+          <p>The app shows Excel and CSV under Export when it detects a table on iOS 26 or later. Open the image in the app. The table needs at least two nonempty rows and two nonempty columns. Choose Excel to keep leading zeros in codes like 0012.</p>
         </details>
         <details>
-          <summary>Is there an OCR app for iPhone that works offline without uploading my photos?</summary>
-          <p>OCR Copy recognises text on your iPhone and stores images and text locally. It has no account, ads or tracking. Suggested corrections also run on-device on supported iPhones.</p>
+          <summary>Does the app keep my photo if I only copy the text?</summary>
+          <p>It can save document images in the Library when automatic saving is on. New installs have it on by default. To avoid saving a result, turn off Automatically save reads to Library in Settings before reading and close without saving. Delete earlier results separately in the Library.</p>
         </details>
         <details>
-          <summary>How do I remove unwanted line breaks when copying text from a book page?</summary>
-          <p>Turn on the option to join broken lines in OCR Copy; it is off by default. It joins wrapped lines into a paragraph. Check the result, especially with complex layouts or vertical text.</p>
+          <summary>How can I leave out page numbers when I paste text from a book?</summary>
+          <p>Turn on Join lines in the result. It connects wrapped lines and may skip page numbers or repeated headings. If a line you need disappears, turn it off. Copy again after changing the setting. Tables and PDF text stay the same.</p>
         </details>
         <details>
-          <summary>How do I make a scanned PDF searchable on iPhone?</summary>
-          <p>Import the PDF in OCR Copy. Existing text is extracted directly and scanned pages are read with OCR, up to 50 pages per import. Export a searchable PDF from the result.</p>
+          <summary>I can’t select text in a PDF. How do I make it searchable?</summary>
+          <p>Choose Files &amp; PDF on the OCR tab and open the PDF. The app takes the first 50 pages. When all page images are available, choose Export → Save to Files in the result to save a searchable PDF.</p>
         </details>
         <details>
-          <summary>Is OCR Copy free, and how much is unlimited OCR?</summary>
-          <p>Five reads a day are free and reset at midnight, with up to three Library groups. Text PDFs, copying, the Library and exports do not count. Pro removes the read and group limits and allows up to 300 selected images; eligible annual subscribers may receive a trial. Current terms appear in the App Store.</p>
+          <summary>Does every PDF page use a read?</summary>
+          <p>No. Pages with text the app can extract directly don’t count. Scanned pages use your remaining reads. Each page processed counts once, even if blank. You get five free reads daily, resetting at midnight. Pro removes the daily limit. See the App Store for current prices.</p>
         </details>
     </section>
     <section class="block app-guide" aria-labelledby="guide-heading">

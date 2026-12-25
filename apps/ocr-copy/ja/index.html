@@ -49,58 +49,58 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "iPhoneでスクショの文字を選ばず全部コピーするには？",
+          "name": "スクショの文字を長押ししてもコピーできないときは？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "スクショの共有からOCRコピーに送ると、文字を読み取ってコピーできます。アプリで画像を開く方法もあります。使う前に読み取り結果を確認してください。"
+            "text": "iPhoneの「設定」→「一般」→「言語と地域」で「テキスト認識表示」を確認してください。一部だけなら「写真」で文字を長押しして選びます。選ばずにまとめてコピーするには、スクショの共有からOCRコピーを選びます。"
           }
         },
         {
           "@type": "Question",
-          "name": "複数の画像をiPhoneでまとめて文字起こしするには？",
+          "name": "スクショをつなぐと同じ文が二度入ります。どう撮ればいいですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "写真を複数選び、1つにまとめるか1枚ずつ分けるかを選びます。共有シートとショートカットは1回20枚までで、無料利用は1日の読み取り回数の範囲です。"
+            "text": "前の画像の最後と次の画像の最初に、同じ行が2行以上続けて入るように撮ります。撮影順に選び、「1つにまとめる」→「続ける」を押すと、一致した行は一度だけ残ります。時刻や見出しが間に入ると重複することがあります。"
           }
         },
         {
           "@type": "Question",
-          "name": "写真の表をExcelやNumbersで使えるCSVにするには？",
+          "name": "表を読んだのにExcelが出ないのはなぜですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "表が認識されると、結果の書き出しからCSVを選べます。行と列を保って出力する機能で、iOS 26以降が必要です。"
+            "text": "iOS 26以降でアプリから画像を読み、表として認識されると「書き出す」にExcelとCSVが出ます。空の行と列を除いて2行・2列以上が必要です。品番「0012」の先頭のゼロを残すならExcelを選びます。"
           }
         },
         {
           "@type": "Question",
-          "name": "写真をアップロードせずオフラインで文字起こしできるアプリは？",
+          "name": "文字をコピーしただけでも写真は残りますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "OCRコピーは端末内で文字を認識し、画像と文字を保存します。アカウント・広告・トラッキングはなく、対応機種でのAI修正案も端末内で処理します。"
+            "text": "はい。自動保存がオンだと、書類の画像も保管庫に残ることがあります。新規インストール時はオンです。残したくないときは、読む前に設定の「読み取ったら自動で保管庫に保存」をオフにし、保存せずに閉じます。保存済みの分は保管庫から削除してください。"
           }
         },
         {
           "@type": "Question",
-          "name": "本の写真をコピーしたときの余分な改行をつなぐには？",
+          "name": "本のページ番号まで貼り付いてしまいます。外せますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "OCRコピーの改行をつなぐ設定をオンにします。初期状態ではオフです。折り返された行を段落につなげられますが、縦書きや複雑な紙面では結果を確認してください。"
+            "text": "結果の「改行をつなげる」を試してください。折り返しがつながり、ページ番号や繰り返す見出しが省かれることがあります。必要な行が消えたらオフに戻します。切り替えたら、もう一度コピーしてください。表やPDFの文字は変わりません。"
           }
         },
         {
           "@type": "Question",
-          "name": "スキャンしたPDFをiPhoneで文字検索できるようにするには？",
+          "name": "PDFの文字が選べません。検索できるようにするには？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "PDFを読み込むと、文字付きのページはそのまま抽出し、スキャンしたページはOCRで読み取ります。1回の読み込みは50ページまでで、結果から検索できるPDFを書き出せます。"
+            "text": "OCRタブの「ファイル・PDF」から読み込みます。対象は先頭50ページです。全ページの画像がそろったら、結果の「書き出す」→「ファイルに保存」で検索できるPDFを保存します。"
           }
         },
         {
           "@type": "Question",
-          "name": "OCRコピーは無料で何回使えますか？Proの料金は？",
+          "name": "PDFを開くと全ページ分の回数を使いますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "読み取りは1日5回まで無料で0時に戻り、グループは3件までです。文字入りPDF・コピー・保管庫・書き出しは回数に含みません。Proは回数とグループの上限を外し、選択画像を300枚までにします。対象者には年額の無料体験があります。現在の条件はApp Storeに表示されます。"
+            "text": "いいえ。文字を直接取り出せるページは数えません。スキャンしたページは残り回数まで読み取り、処理が終わると白紙でも1ページで1回です。無料は1日5回で、0時に回数が戻ります。Proは回数無制限です。現在の料金はApp Storeで確認できます。"
           }
         }
       ]
@@ -200,37 +200,36 @@
 
     <section class="block showcase" aria-labelledby="showcase-heading">
       <h2 id="showcase-heading">読んで、残して、あとで見つかる</h2>
-      <p class="lead">OCRコピーは、文字を読むだけのスキャナーではありません。読んだものが全部たまって整理され、あとで「どこに何が書いてあったか」がすぐ分かる状態を目指しています。</p>
+      <p class="lead">読み取った文章をメモに貼ったり、保管庫に保存した書類をあとから探したりできます。</p>
       <ul class="show-grid">
-        <li class="show-card"><h3>何枚でもまとめて読む</h3><p>写真やスクショを複数選ぶと順に読み取り、1つの文章にまとめるか、1枚ずつ分けるかを選べます。</p></li>
-        <li class="show-card"><h3>なぞらず全部コピー</h3><p>指で範囲を選ぶ必要はありません。途中で切れた改行は段落につなげ、表は行と列のままCSVで取り出せます。</p></li>
-        <li class="show-card"><h3>読んだものは全部残る</h3><p>読み取った文字は端末内の保管庫に残り、タイトルやグループで整理できます。</p></li>
-        <li class="show-card"><h3>あとで検索して見返せる</h3><p>「前に撮ったあれ」も、表記揺れに強い全文検索ですぐ見つかります。iPhoneの検索から探すこともできます。</p></li>
-        <li class="show-card"><h3>書類は検索できるPDFに</h3><p>書類カメラで自動撮影・傾き補正し、検索できるPDFとして保存。文字入りのPDFはそのまま読み取ります。</p></li>
-        <li class="show-card"><h3>iPhoneの外に出さない</h3><p>画像と文字の処理・保存は端末内で。アカウント・広告・トラッキングはありません。</p></li>
+        <li class="show-card"><h3>複数枚をまとめて読む</h3><p>スクショを順に選び、「1つにまとめる」を使います。前の画像の末尾と次の画像の先頭で2行以上続けて一致すると、重なった行は一度だけ残ります。</p></li>
+        <li class="show-card"><h3>なぞらずにコピー</h3><p>文字を指で選ばずにコピーできます。本の折り返しをつなげるには「改行をつなげる」をオンにして、もう一度コピーします。</p></li>
+        <li class="show-card"><h3>保存するか選べる</h3><p>新しく使い始めると自動保存はオンです。保管庫に保存した結果はタイトルやグループで整理できます。</p></li>
+        <li class="show-card"><h3>あとで検索して見返せる</h3><p>保管庫の検索では、全角・半角や改行の違いを気にせずに探せます。</p></li>
+        <li class="show-card"><h3>書類は検索できるPDFに</h3><p>書類カメラで自動撮影し、傾きを補正した書類を検索できるPDFにできます。</p></li>
+        <li class="show-card"><h3>オフラインで読み取れる</h3><p>画像の文字はiPhone内で認識します。アカウント登録・広告・トラッキングはありません。</p></li>
       </ul>
     </section>
     <section class="block prose" aria-labelledby="why-heading">
       <h2 id="why-heading">なぜ要るか</h2>
-          <p>何枚にも分かれたスクショをメモに貼りたいときは、順番に選んで「1つにまとめる」を使います。本のページを撮った写真なら、行の途中に入った改行をつなげてコピーできます。</p>
-          <p>表をExcelで使いたいときは、iOS 26以降のiPhoneで写真を読み取ります。表として認識されると、行と列を保ったままCSVに書き出せます。</p>
-          <p>画像と文字の処理・保存は端末内で、アカウント・広告・トラッキングはありません。読み取りは1日5回まで無料で、Proでは回数制限がなくなります。</p>
+          <p>何枚にも分かれた会話をメモに貼る前に、スクショの抜けや順番を確認できます。追加や並べ直しが終わったら、もう一度コピーします。</p>
+          <p>画像を共有できなくても、画像自体をコピーできれば「貼り付けて読む」が使えます。保存済みのスクショはアプリの「スクショ」から選べます。</p>
+          <p>表計算で使うなら、iOS 26以降で認識した表をExcelやCSVに書き出せます。</p>
     </section>
 
     <section class="block">
       <h2>主な機能</h2>
       <ul class="feature-grid">
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>複数の写真・スクショを1つにまとめるか1枚ずつ分けて読み取り</strong>。アプリ内の選択はProで300枚まで、共有からは20枚まで。無料で読み取れるのはその日の残り回数までです。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>アプリで複数の写真を選ぶと</strong>、まとめて読むか1枚ずつ分けるかを選べます。Proは一度に300枚まで、共有とショートカットは各20枚までです。無料で選べる枚数はその日の残り回数までです。</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>書類カメラで自動撮影・傾き補正し、検索できるPDFとして保存</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>文字入りPDFはそのまま抽出し</strong>、スキャンPDFは1回50ページまでページごとに読み取り</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>iOS 26以降では</strong>、認識した表を行と列のままCSVに書き出せます。文章の途中の改行をつなげてコピーすることもできます。</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>不安定な行を色で表示し</strong>、対応iPhoneでは端末内AIの直し案を確認して反映</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>ライブスキャン</strong>、共有メニュー、ショートカットから直接読み取り</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>タイトル・グループ・表記揺れに強い全文検索と、任意のiPhone検索に対応した端末内保管庫</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>保管庫全体をテキスト・検索できるPDF・ZIPで書き出し、Face IDでロック</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>画像と文字は端末内で処理・保存。アカウント・広告・トラッキングなし</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>無料は1日5回・グループ3件まで</strong>。Proで両方の上限なし。以前から無制限だった利用者は継続</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>アプリの表示は25言語に対応</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>PDFは先頭50ページまで</strong>。文字を取り出せないページは残り回数の範囲で読み取ります。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>iOS 26以降では</strong>、検出した表をExcelまたはCSVで書き出せます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>確認したい行の色分けは初期設定ではオフです</strong>。「設定」→「詳細設定」→「信頼度を表示」でオンにできます。対応するiPhoneでは端末内AIの修正案も確認できます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>ライブ、共有メニュー、ショートカットの「画像の文字を読む」からも読み取れます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>保管庫では全角・半角や改行の違いを気にせず検索できます。iPhoneの検索からも探せるように設定できます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>保管庫はFace IDでロックできます</strong>。保管庫全体をテキスト・検索できるPDF・ZIPで書き出せます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>文字の読み取りは端末内で行います</strong>。アカウント登録・広告・トラッキングはありません。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>無料は1日5回</strong>、グループ3件までです。Proで両方の上限がなくなります。</span></li>
       </ul>
     </section>
 
@@ -239,11 +238,11 @@
       <h2>使い方</h2>
       <ol class="steps">
         <li><span>アプリを開き、写真・スクショ、ライブスキャン、カメラ撮影のいずれかを選びます。写真アプリや撮ったスクショの「共有」からOCRコピーを選ぶこともできます。</span></li>
-        <li><span>端末内で文字認識が実行されるのを待ちます。読み取った文字はすぐクリップボードに入ります。</span></li>
-        <li><span>メモやメッセージ、検索にそのまま貼り付けます。</span></li>
-        <li><span>必要ならコピーする前に行をタップして修正・削除します。</span></li>
-        <li><span>テキストを保存しておくと、ホーム画面から後で開いて再コピーできます。表はCSVとして書き出せます。</span></li>
-        <li><span>うまく読み取れないときは、設定で読み取り言語や認識精度を変更します。</span></li>
+        <li><span>写真を1枚読むか「1つにまとめる」を選ぶと、読み取った文字を自動でコピーします。</span></li>
+        <li><span>「1枚ずつ分ける」では各結果で、「ライブ」では文字が出たら「コピー」を押します。</span></li>
+        <li><span>直すときは「詳細を表示」で行を選びます。行を修正・削除したり、「改行をつなげる」を使ったりしたら、もう一度コピーします。</span></li>
+        <li><span>メモやメッセージに貼り付けます。</span></li>
+        <li><span>読み間違いが多いときは、設定の「OCR言語」で原文の言語を選んでください。</span></li>
       </ol>
     </section>
 
@@ -280,7 +279,7 @@
         </tr>
         </tbody>
       </table>
-      <p>1枚の短い文ならテキスト認識表示、署名や書類整理ならQuickScan、翻訳なら翻訳機能のあるアプリが合います。複数枚の文字や表をまとめて使い、端末内で保存・検索したい人にはOCRコピーが向いています。</p>
+      <p>1枚の短い文ならテキスト認識表示でコピーできます。複数の画像や表をまとめて使い、保存した文字をiPhoneで探すならOCRコピーが向いています。署名も必要ならQuickScanが候補です。</p>
       <p class="meta"><time datetime="2026-11-18">2026年11月18日時点の情報</time></p>
     </section>
 
@@ -295,53 +294,53 @@
       <h3>向いていない人</h3>
       <ul class="audience-grid">
             <li>1枚の写真から1行だけ写すなら、iPhoneのテキスト認識表示で足ります。</li>
-            <li>翻訳が中心ならGoogle Lens、読み上げが中心ならCopy Text On Screenなどが合います。</li>
+            <li>iOS 18以降のProでは、撮った写真1枚の結果で「訳す」を押すと、読み取った行に訳が重なります。複数枚をまとめた結果やPDFは文章で訳します。翻訳が中心ならGoogle Lens、読み上げならCopy Text On Screenも候補です。</li>
             <li>署名やクラウドへの自動保存が中心なら、QuickScanやAdobe Scanを検討してください。</li>
-            <li>縦書きや複雑な紙面は正しく読めないことがあるため、縦書きに対応した専用OCRと読み取り結果の確認が向いています。</li>
+            <li>日本語や繁体字中国語の縦書きは、iOS 26以降で設定の「認識精度」を「高精度」にして、まず1段だけ試してください。横書きが混じるときは順番を確認し、必要なら縦書き専用のOCRも試してください。</li>
       </ul>
     </section>
 
     <div class="info-pair">
       <section class="info-card">
         <h2>価格</h2>
-        <p>無料で1日5回の読み取りと保管庫のグループ3件まで使えます。文字入りPDF・コピー・保管庫・書き出しは回数に数えません。任意のOCRコピー Proは月額・年額の自動更新サブスクリプションで、読み取り回数とグループ数の制限がなくなり、アプリ内で一度に300枚まで選べます。対象者には年額の1週間無料体験があります。1.5より前から無制限の方はそのままです。最新条件はApp Storeでご確認ください。</p>
+        <p>無料で1日5回の読み取りと保管庫のグループ3件まで使えます。写真・書類カメラ・共有画像は、文字が見つかった1枚で1回です。ライブでは新しい内容をコピーすると1回です。結果の再コピー・保存・書き出しは数えません。OCRコピー Proは月額・年額の自動更新で、読み取り回数とグループ数の上限がなくなります。アプリ内で一度に300枚まで選べます。対象者には年額の1週間無料体験があります。1.5より前から無制限の方はそのままです。最新条件はApp Storeでご確認ください。</p>
         <p class="meta">価格・提供状況は国や地域によって異なり、App Store上で変更される場合があります。</p>
       </section>
       <section class="info-card">
         <h2>プライバシー</h2>
-        <p>文字の読み取りはApple Visionを使ってすべて iPhone の中で実行され、オフラインで使えます。写真やテキストを外部サーバーへ送信することはありません。1.8 からは、作業中の画像（まっすぐに整えた書類の画像を含む）を端末内に一時的に置き、読み取りの失敗や読み直しで不要になったとき、結果を閉じたとき、履歴を削除したときに消します。残ったものは次にアプリを開いたときに消します。読み間違いの直し案は、対応する iPhone で Apple の端末内 AI が作り、写真もテキストも端末の外へは出ません。保存した履歴には、認識テキスト、行の修正内容、信頼度、サムネイルだけがアプリ内に残ります。アカウント登録・広告・トラッキングもなく、テキストの共有はiOSの共有シートから自分で操作したときだけ行われます。購読のお支払いはApp StoreとApple アカウントで処理されます。</p>
+        <p>Apple Visionによる読み取りはiPhone内で行い、オフラインでも使えます。対応機種でのAIの修正案も端末内で作ります。新規インストール時は自動保存がオンです。保管庫には文字のほか、書類の画像も残ることがあります。共有から読んだ結果には画像がそろわない場合があります。保管庫をZIPで書き出すと、保存済みの元画像も入ることがあります。アカウント登録・広告・トラッキングはありません。購読の支払いはApp StoreとApple Accountで処理されます。</p>
       </section>
     </div>
 
     <section class="block faq">
       <h2>よくある質問</h2>
         <details>
-          <summary>iPhoneでスクショの文字を選ばず全部コピーするには？</summary>
-          <p>スクショの共有からOCRコピーに送ると、文字を読み取ってコピーできます。アプリで画像を開く方法もあります。使う前に読み取り結果を確認してください。</p>
+          <summary>スクショの文字を長押ししてもコピーできないときは？</summary>
+          <p>iPhoneの「設定」→「一般」→「言語と地域」で「テキスト認識表示」を確認してください。一部だけなら「写真」で文字を長押しして選びます。選ばずにまとめてコピーするには、スクショの共有からOCRコピーを選びます。</p>
         </details>
         <details>
-          <summary>複数の画像をiPhoneでまとめて文字起こしするには？</summary>
-          <p>写真を複数選び、1つにまとめるか1枚ずつ分けるかを選びます。共有シートとショートカットは1回20枚までで、無料利用は1日の読み取り回数の範囲です。</p>
+          <summary>スクショをつなぐと同じ文が二度入ります。どう撮ればいいですか？</summary>
+          <p>前の画像の最後と次の画像の最初に、同じ行が2行以上続けて入るように撮ります。撮影順に選び、「1つにまとめる」→「続ける」を押すと、一致した行は一度だけ残ります。時刻や見出しが間に入ると重複することがあります。</p>
         </details>
         <details>
-          <summary>写真の表をExcelやNumbersで使えるCSVにするには？</summary>
-          <p>表が認識されると、結果の書き出しからCSVを選べます。行と列を保って出力する機能で、iOS 26以降が必要です。</p>
+          <summary>表を読んだのにExcelが出ないのはなぜですか？</summary>
+          <p>iOS 26以降でアプリから画像を読み、表として認識されると「書き出す」にExcelとCSVが出ます。空の行と列を除いて2行・2列以上が必要です。品番「0012」の先頭のゼロを残すならExcelを選びます。</p>
         </details>
         <details>
-          <summary>写真をアップロードせずオフラインで文字起こしできるアプリは？</summary>
-          <p>OCRコピーは端末内で文字を認識し、画像と文字を保存します。アカウント・広告・トラッキングはなく、対応機種でのAI修正案も端末内で処理します。</p>
+          <summary>文字をコピーしただけでも写真は残りますか？</summary>
+          <p>はい。自動保存がオンだと、書類の画像も保管庫に残ることがあります。新規インストール時はオンです。残したくないときは、読む前に設定の「読み取ったら自動で保管庫に保存」をオフにし、保存せずに閉じます。保存済みの分は保管庫から削除してください。</p>
         </details>
         <details>
-          <summary>本の写真をコピーしたときの余分な改行をつなぐには？</summary>
-          <p>OCRコピーの改行をつなぐ設定をオンにします。初期状態ではオフです。折り返された行を段落につなげられますが、縦書きや複雑な紙面では結果を確認してください。</p>
+          <summary>本のページ番号まで貼り付いてしまいます。外せますか？</summary>
+          <p>結果の「改行をつなげる」を試してください。折り返しがつながり、ページ番号や繰り返す見出しが省かれることがあります。必要な行が消えたらオフに戻します。切り替えたら、もう一度コピーしてください。表やPDFの文字は変わりません。</p>
         </details>
         <details>
-          <summary>スキャンしたPDFをiPhoneで文字検索できるようにするには？</summary>
-          <p>PDFを読み込むと、文字付きのページはそのまま抽出し、スキャンしたページはOCRで読み取ります。1回の読み込みは50ページまでで、結果から検索できるPDFを書き出せます。</p>
+          <summary>PDFの文字が選べません。検索できるようにするには？</summary>
+          <p>OCRタブの「ファイル・PDF」から読み込みます。対象は先頭50ページです。全ページの画像がそろったら、結果の「書き出す」→「ファイルに保存」で検索できるPDFを保存します。</p>
         </details>
         <details>
-          <summary>OCRコピーは無料で何回使えますか？Proの料金は？</summary>
-          <p>読み取りは1日5回まで無料で0時に戻り、グループは3件までです。文字入りPDF・コピー・保管庫・書き出しは回数に含みません。Proは回数とグループの上限を外し、選択画像を300枚までにします。対象者には年額の無料体験があります。現在の条件はApp Storeに表示されます。</p>
+          <summary>PDFを開くと全ページ分の回数を使いますか？</summary>
+          <p>いいえ。文字を直接取り出せるページは数えません。スキャンしたページは残り回数まで読み取り、処理が終わると白紙でも1ページで1回です。無料は1日5回で、0時に回数が戻ります。Proは回数無制限です。現在の料金はApp Storeで確認できます。</p>
         </details>
     </section>
     <section class="block app-guide" aria-labelledby="guide-heading">

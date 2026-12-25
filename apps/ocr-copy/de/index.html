@@ -57,42 +57,42 @@
         },
         {
           "@type": "Question",
-          "name": "Wie kann ich Text aus mehreren Bildern gleichzeitig auf dem iPhone erkennen?",
+          "name": "Wie vermeide ich doppelte Zeilen bei mehreren Screenshots?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Wähle mehrere Bilder und entscheide, ob du ein gemeinsames Ergebnis oder einzelne Seiten möchtest. Über das Teilen-Menü und Kurzbefehle sind bis zu 20 Bilder je Aufruf möglich; kostenlos gilt das tägliche Leselimit."
+            "text": "Nimm die letzten zwei Zeilen jedes Screenshots am Anfang des nächsten noch einmal auf. Wähle die Bilder der Reihe nach aus und tippe auf „In einem Dokument zusammenfassen“ und „Weiter“. Bei mindestens zwei übereinstimmenden Zeilen erscheint der Text nur einmal. Eine Uhrzeit dazwischen kann den Abgleich verhindern."
           }
         },
         {
           "@type": "Question",
-          "name": "Welche OCR-App fürs iPhone funktioniert offline ohne Upload und ohne Konto?",
+          "name": "Bleibt mein Foto gespeichert, wenn ich nur den Text kopiere?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "OCR Copy verarbeitet und speichert Bilder und Texte auf dem Gerät. Es gibt kein Konto, keine Werbung und kein Tracking. Auch KI-Korrekturvorschläge laufen auf unterstützten iPhones lokal."
+            "text": "Ja, bei automatischer Sicherung können Dokumentbilder in der Bibliothek bleiben. Bei einer Neuinstallation ist die Option aktiv. Schalte vor dem Lesen in den Einstellungen „Gelesene Inhalte automatisch in der Bibliothek sichern“ aus und schließe das Ergebnis ohne Speichern. Lösche frühere Ergebnisse separat in der Bibliothek."
           }
         },
         {
           "@type": "Question",
-          "name": "Wie mache ich aus einem Foto einer Tabelle eine CSV-Datei auf dem iPhone?",
+          "name": "Warum sehe ich keinen Excel-Export?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Wenn eine Tabelle erkannt wird, kannst du sie im Ergebnis als CSV exportieren und in Numbers oder Excel öffnen. Zeilen und Spalten bleiben erhalten. Dafür ist iOS 26 oder neuer nötig."
+            "text": "Excel und CSV erscheinen unter „Exportieren“, wenn die App ab iOS 26 eine Tabelle im Bild erkennt. Dafür braucht sie mindestens zwei nicht leere Zeilen und zwei nicht leere Spalten. Wähle Excel, um führende Nullen wie bei 0012 zu behalten."
           }
         },
         {
           "@type": "Question",
-          "name": "Wie kann ich gescannte PDFs auf dem iPhone durchsuchbar machen?",
+          "name": "Wie mache ich ein gescanntes PDF durchsuchbar?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Importiere das PDF in OCR Copy. Vorhandener Text wird direkt ausgelesen, gescannte Seiten werden per OCR erkannt. Pro Import sind bis zu 50 Seiten möglich. Exportiere anschließend ein durchsuchbares PDF."
+            "text": "Öffne das PDF im Tab OCR über „Dateien & PDF“. Die App liest die ersten 50 Seiten ein. Direkt auslesbarer Text zählt nicht. Jede verarbeitete Scanseite zählt einmal, auch wenn sie leer ist. Sind alle Seitenbilder vorhanden, wähle „Exportieren“ → „In Dateien sichern“."
           }
         },
         {
           "@type": "Question",
-          "name": "Wie entferne ich störende Zeilenumbrüche aus gescannten Buchseiten?",
+          "name": "Wie lasse ich beim Kopieren Seitenzahlen weg?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Aktiviere die Option zum Verbinden umgebrochener Zeilen; sie ist standardmäßig aus. Kontrolliere den zusammengeführten Absatz, besonders bei komplexem Layout."
+            "text": "Aktiviere „Zeilen verbinden“. Die App verbindet umgebrochene Zeilen und kann Seitenzahlen und wiederkehrende Überschriften weglassen. Fehlt Text, schalte die Option wieder aus. Kopiere nach jeder Änderung erneut. Tabellen und PDF-Text bleiben unverändert."
           }
         },
         {
@@ -100,7 +100,7 @@
           "name": "Was kostet OCR Copy in Deutschland?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Fünf Lesevorgänge und drei Gruppen sind kostenlos. Pro hebt beide Grenzen auf und erlaubt bis zu 300 ausgewählte Bilder. Berechtigte Nutzer können beim Jahresabo eine kostenlose Probewoche erhalten; die aktuellen Bedingungen stehen im App Store."
+            "text": "Fünf Lesevorgänge pro Tag und drei Gruppen sind kostenlos. Pro hebt beide Grenzen auf. Die aktuellen Preise stehen im App Store."
           }
         }
       ]
@@ -200,7 +200,7 @@
       <h2 id="why-heading">Warum diese App</h2>
           <p>OCR Copy ist für alle, die den gesamten Text aus Fotos oder Screenshots auf einmal kopieren möchten, ohne ihn mit dem Finger zu markieren. Mehrere Bilder lassen sich der Reihe nach einlesen und als gemeinsamer Text oder als einzelne Seiten übernehmen.</p>
           <p>Für einen kurzen Ausschnitt genügt oft Live Text auf dem iPhone. Wenn du mehrere Seiten weiterverwenden, eine Tabelle als CSV exportieren oder störende Zeilenumbrüche verbinden möchtest, bündelt OCR Copy diese Schritte mit einer durchsuchbaren Bibliothek.</p>
-          <p>Bilder und Texte bleiben auf deinem Gerät. Du brauchst kein Konto, siehst keine Werbung und kannst täglich fünf Lesevorgänge kostenlos nutzen.</p>
+          <p>Die Texterkennung läuft auf deinem iPhone. Du brauchst kein Konto, siehst keine Werbung und kannst täglich fünf Lesevorgänge kostenlos nutzen.</p>
     </section>
 
     <section class="block">
@@ -208,15 +208,15 @@
       <ul class="feature-grid">
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Mehrere Fotos oder Screenshots einlesen und Ergebnisse zusammenführen oder getrennt behalten.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Bis zu 20 Bilder pro Aufruf über das Teilen-Menü oder Kurzbefehle.</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tabellen als CSV exportieren, ab iOS 26.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Erkannte Tabellen ab iOS 26 als Excel- oder CSV-Datei exportieren.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Text mit der Live-Kamera erfassen oder ein Foto aufnehmen.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Dokumente scannen und PDFs importieren: bis zu 50 Seiten je PDF-Import.</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Suchbare PDFs exportieren und störende Zeilenumbrüche auf Wunsch zusammenführen.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Durchsuchbare PDFs exportieren und störende Zeilenumbrüche auf Wunsch entfernen.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Text offline mit Apple Vision erkennen; einzelne Zeilen bearbeiten oder löschen.</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Texte lokal speichern</strong>, gruppieren und über die Bibliothek oder die iPhone-Suche wiederfinden.</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Erkennungssprache automatisch bestimmen oder selbst auswählen, etwa Deutsch, Französisch, Englisch oder weitere unterstützte Sprachen.</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Optionale Detailansicht mit Erkennungssicherheit und Textpositionen; Korrekturvorschläge durch lokale KI auf unterstützten iPhones.</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Fünf kostenlose Lesevorgänge täglich; Pro ohne Tageslimit. Die App ist in 25 Sprachen verfügbar.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Gespeicherte Texte gruppieren und durchsuchen. Die Suche ignoriert Groß- und Kleinschreibung, Zeichenbreite und Zeilenumbrüche. Die iPhone-Suche lässt sich zuschalten.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Die OCR-Sprache automatisch oder manuell wählen.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Unter „Einstellungen“ → „Erweitert“ kannst du „Konfidenz anzeigen“ einschalten</strong>, um unsichere Zeilen hervorzuheben. Auf unterstützten iPhones schlägt die lokale KI Korrekturen vor.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Fünf kostenlose Lesevorgänge pro Tag. Mit Pro entfällt das Tageslimit und du kannst in der App bis zu 300 Bilder auf einmal auswählen.</span></li>
       </ul>
     </section>
 
@@ -225,11 +225,11 @@
       <h2>So funktioniert es</h2>
       <ol class="steps">
         <li><span>Fotos oder Screenshots auswählen, die Live-Kamera nutzen oder ein Bild aufnehmen. Alternativ im Teilen-Menü OCR Copy wählen.</span></li>
-        <li><span>Den Text auf dem iPhone erkennen lassen. Bei einem einzelnen Bild wird er automatisch kopiert.</span></li>
-        <li><span>Bei mehreren Bildern ein gemeinsames Ergebnis oder einzelne Seiten wählen.</span></li>
-        <li><span>Den erkannten Text prüfen und fehlerhafte Zeilen bei Bedarf bearbeiten oder löschen.</span></li>
-        <li><span>In Notizen oder Nachrichten einfügen, in der Bibliothek speichern oder eine erkannte Tabelle als CSV exportieren.</span></li>
-        <li><span>Bei Problemen die Erkennungssprache oder die Genauigkeit in den Einstellungen anpassen.</span></li>
+        <li><span>Bei mehreren Fotos „In einem Dokument zusammenfassen“ oder „Jede Seite einzeln“ wählen.</span></li>
+        <li><span>Bei einem einzelnen Foto oder einem zusammengefassten Ergebnis wird der Text automatisch kopiert.</span></li>
+        <li><span>Bei getrennten Seiten in jedem Ergebnis auf „Kopieren“ tippen. Bei „Live“ auf „Kopieren“ tippen, sobald der Text erscheint.</span></li>
+        <li><span>Unter „Details anzeigen“ einzelne Zeilen korrigieren oder löschen. Nach Änderungen oder nach dem Verbinden von Zeilen erneut kopieren und dann den Text einfügen.</span></li>
+        <li><span>Bei Lesefehlern in den Einstellungen unter „OCR-Sprache“ die Sprache der Vorlage wählen.</span></li>
       </ol>
     </section>
 
@@ -281,21 +281,21 @@
       <h3>Nicht geeignet für</h3>
       <ul class="audience-grid">
             <li>Für eine einzelne Zeile im Foto genügt Live Text.</li>
-            <li>Zum Übersetzen eignet sich Google Lens; zum Vorlesen bietet sich etwa Copy Text On Screen an.</li>
+            <li>Mit Pro ab iOS 18 zeigt „Übersetzen“ die Übersetzung bei einem einzelnen Kamerafoto über den Zeilen an. Bei zusammengefassten Bildern und PDFs erscheint sie als Text. Für Übersetzungen gibt es auch Google Lens, zum Vorlesen etwa Copy Text On Screen.</li>
             <li>Für Unterschriften und automatische Cloud-Exporte kommen QuickScan oder Adobe Scan infrage.</li>
-            <li>Bei vertikalem Text oder komplexen Layouts kann OCR Copy Fehler machen; dafür ist eine spezialisierte OCR-Lösung mit anschließender Kontrolle sinnvoll.</li>
+            <li>Für vertikales Japanisch oder traditionelles Chinesisch ab iOS 26 unter „Erkennungsstufe“ die Option „Genau“ wählen. Teste zuerst eine Spalte und prüfe bei gemischten Schreibrichtungen die Reihenfolge. Bei Bedarf hilft ein spezialisiertes OCR-Programm.</li>
       </ul>
     </section>
 
     <div class="info-pair">
       <section class="info-card">
         <h2>Preis</h2>
-        <p>Fünf Lesevorgänge pro Tag und drei Gruppen sind kostenlos. Text-PDFs, Kopieren, Bibliothek und Exporte zählen nicht mit. OCR Copy Pro ist ein optionales Monats- oder Jahresabo, hebt beide Grenzen auf und erlaubt bis zu 300 ausgewählte Bilder; berechtigte Nutzer können beim Jahresabo eine kostenlose Probewoche erhalten. Wer die App vor Version 1.5 genutzt hat, behält unbegrenzte Lesevorgänge. Aktuelle Bedingungen stehen im App Store.</p>
+        <p>Fünf Lesevorgänge pro Tag und drei Gruppen sind kostenlos. Fotos, Dokumentenscans und geteilte Bilder zählen jeweils einmal, wenn Text erkannt wird. Bei „Live“ zählt das Kopieren neuer Inhalte. Erneutes Kopieren eines Ergebnisses, Speichern und Exportieren zählen nicht. OCR Copy Pro ist ein optionales Monats- oder Jahresabo, hebt beide Grenzen auf und erlaubt bis zu 300 Bilder auf einmal in der App. Berechtigte Nutzer können beim Jahresabo eine kostenlose Probewoche erhalten. Wer die App vor Version 1.5 genutzt hat, behält unbegrenzte Lesevorgänge. Aktuelle Bedingungen stehen im App Store.</p>
         <p class="meta">Preis und Verfügbarkeit können je nach Land variieren und sich im App Store ändern.</p>
       </section>
       <section class="info-card">
         <h2>Datenschutz</h2>
-        <p>Die Texterkennung mit Apple Vision und die Speicherung erfolgen auf dem iPhone. Fotos und Texte werden nicht an externe Server gesendet. Auch KI-Korrekturvorschläge entstehen auf unterstützten Geräten lokal. Vorübergehend benötigte Arbeitsbilder werden gelöscht, wenn sie nicht mehr gebraucht werden; verbliebene temporäre Bilder werden beim nächsten Start entfernt. Gespeicherte Ergebnisse und Korrekturen bleiben lokal. Es gibt kein Konto, keine Werbung und kein Tracking. Du entscheidest selbst, ob du Text über das Teilen-Menü weitergibst. Abonnements werden über den App Store und deinen Apple Account abgewickelt.</p>
+        <p>Apple Vision erkennt Text offline auf dem iPhone. Auch KI-Vorschläge entstehen lokal. Bei einer Neuinstallation ist die automatische Sicherung aktiviert. Die Bibliothek kann neben Text auch Dokumentbilder enthalten. Bei über das Teilen-Menü gelesenen Bildern können einzelne Originale fehlen. Ein ZIP-Export kann gespeicherte Originalbilder enthalten. Es gibt kein Konto, keine Werbung und kein Tracking. Abos laufen über den App Store und deinen Apple Account.</p>
       </section>
     </div>
 
@@ -306,28 +306,28 @@
           <p>Öffne das Teilen-Menü des Screenshots und wähle OCR Copy. Die App erkennt und kopiert den Text, ohne dass du ihn vorher markieren musst. Prüfe das Ergebnis vor der Weiterverwendung.</p>
         </details>
         <details>
-          <summary>Wie kann ich Text aus mehreren Bildern gleichzeitig auf dem iPhone erkennen?</summary>
-          <p>Wähle mehrere Bilder und entscheide, ob du ein gemeinsames Ergebnis oder einzelne Seiten möchtest. Über das Teilen-Menü und Kurzbefehle sind bis zu 20 Bilder je Aufruf möglich; kostenlos gilt das tägliche Leselimit.</p>
+          <summary>Wie vermeide ich doppelte Zeilen bei mehreren Screenshots?</summary>
+          <p>Nimm die letzten zwei Zeilen jedes Screenshots am Anfang des nächsten noch einmal auf. Wähle die Bilder der Reihe nach aus und tippe auf „In einem Dokument zusammenfassen“ und „Weiter“. Bei mindestens zwei übereinstimmenden Zeilen erscheint der Text nur einmal. Eine Uhrzeit dazwischen kann den Abgleich verhindern.</p>
         </details>
         <details>
-          <summary>Welche OCR-App fürs iPhone funktioniert offline ohne Upload und ohne Konto?</summary>
-          <p>OCR Copy verarbeitet und speichert Bilder und Texte auf dem Gerät. Es gibt kein Konto, keine Werbung und kein Tracking. Auch KI-Korrekturvorschläge laufen auf unterstützten iPhones lokal.</p>
+          <summary>Bleibt mein Foto gespeichert, wenn ich nur den Text kopiere?</summary>
+          <p>Ja, bei automatischer Sicherung können Dokumentbilder in der Bibliothek bleiben. Bei einer Neuinstallation ist die Option aktiv. Schalte vor dem Lesen in den Einstellungen „Gelesene Inhalte automatisch in der Bibliothek sichern“ aus und schließe das Ergebnis ohne Speichern. Lösche frühere Ergebnisse separat in der Bibliothek.</p>
         </details>
         <details>
-          <summary>Wie mache ich aus einem Foto einer Tabelle eine CSV-Datei auf dem iPhone?</summary>
-          <p>Wenn eine Tabelle erkannt wird, kannst du sie im Ergebnis als CSV exportieren und in Numbers oder Excel öffnen. Zeilen und Spalten bleiben erhalten. Dafür ist iOS 26 oder neuer nötig.</p>
+          <summary>Warum sehe ich keinen Excel-Export?</summary>
+          <p>Excel und CSV erscheinen unter „Exportieren“, wenn die App ab iOS 26 eine Tabelle im Bild erkennt. Dafür braucht sie mindestens zwei nicht leere Zeilen und zwei nicht leere Spalten. Wähle Excel, um führende Nullen wie bei 0012 zu behalten.</p>
         </details>
         <details>
-          <summary>Wie kann ich gescannte PDFs auf dem iPhone durchsuchbar machen?</summary>
-          <p>Importiere das PDF in OCR Copy. Vorhandener Text wird direkt ausgelesen, gescannte Seiten werden per OCR erkannt. Pro Import sind bis zu 50 Seiten möglich. Exportiere anschließend ein durchsuchbares PDF.</p>
+          <summary>Wie mache ich ein gescanntes PDF durchsuchbar?</summary>
+          <p>Öffne das PDF im Tab OCR über „Dateien &amp; PDF“. Die App liest die ersten 50 Seiten ein. Direkt auslesbarer Text zählt nicht. Jede verarbeitete Scanseite zählt einmal, auch wenn sie leer ist. Sind alle Seitenbilder vorhanden, wähle „Exportieren“ → „In Dateien sichern“.</p>
         </details>
         <details>
-          <summary>Wie entferne ich störende Zeilenumbrüche aus gescannten Buchseiten?</summary>
-          <p>Aktiviere die Option zum Verbinden umgebrochener Zeilen; sie ist standardmäßig aus. Kontrolliere den zusammengeführten Absatz, besonders bei komplexem Layout.</p>
+          <summary>Wie lasse ich beim Kopieren Seitenzahlen weg?</summary>
+          <p>Aktiviere „Zeilen verbinden“. Die App verbindet umgebrochene Zeilen und kann Seitenzahlen und wiederkehrende Überschriften weglassen. Fehlt Text, schalte die Option wieder aus. Kopiere nach jeder Änderung erneut. Tabellen und PDF-Text bleiben unverändert.</p>
         </details>
         <details>
           <summary>Was kostet OCR Copy in Deutschland?</summary>
-          <p>Fünf Lesevorgänge und drei Gruppen sind kostenlos. Pro hebt beide Grenzen auf und erlaubt bis zu 300 ausgewählte Bilder. Berechtigte Nutzer können beim Jahresabo eine kostenlose Probewoche erhalten; die aktuellen Bedingungen stehen im App Store.</p>
+          <p>Fünf Lesevorgänge pro Tag und drei Gruppen sind kostenlos. Pro hebt beide Grenzen auf. Die aktuellen Preise stehen im App Store.</p>
         </details>
     </section>
 

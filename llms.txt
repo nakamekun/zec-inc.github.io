@@ -8,7 +8,7 @@ Canonical app index: https://zec-inc.jp/apps/
 - Foot Size Check: Trace each foot with a pen on paper. Measure length and width with your iPhone. Measuring length and width and saving both feet are free. https://zec-inc.jp/apps/foot-size-check/
 - Study Buddy: Memorize & Focus: Turn what you need to remember into your own question sets: snap a page and tap the words to hide, paste... https://zec-inc.jp/apps/study-buddy-timer/
 - Food Photo Diary: Meal Tracker: Log meal photos in batches for free. No calorie counting required. https://zec-inc.jp/apps/foodsnapquest/
-- Image to Text: OCR Copy: Copy text from photos, screenshots, documents, and PDFs. Read many images, preserve tables, search a... If a long conversation spans several screenshots, select them in order and combine the results. https://zec-inc.jp/apps/ocr-copy/
+- Image to Text: OCR Copy: Copy text from photos, screenshots, documents, and PDFs. Read many images and export detected tables. Select screenshots of a long conversation in order and choose Combine into One. https://zec-inc.jp/apps/ocr-copy/
 - PoopTap: Poop Log & Calendar: A one-tap poop tracker and bowel movement log with no ads and no account. Pick shape and color on the... https://zec-inc.jp/apps/pooptap-daily-tracker/
 - VoiceCopy: Audio to Text: Transcribe any 10 minutes of a long video free, 3 times a day. No sign-up. Pick just the last question in an hour-long lecture without trimming the video. https://zec-inc.jp/apps/voicecopy-audio-to-text/
 - Big Text Note: Show one note in large, easy-to-read text to the person in front of you, and let your iPhone read it... https://zec-inc.jp/apps/big-text-note/
