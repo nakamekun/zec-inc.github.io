@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>海外の靴サイズの見方（UK・US・EU と足の長さ） | ZEC</title>
-  <meta name="description" content="大人の足長を選び、ブランドごとにUK・US・EUを比べられます。中古ブーツのUK、登山靴の男女別US、サンダルの幅を実例で解説します。">
+  <meta name="description" content="足長25cmに対応する靴の番号を3つの公式表で紹介。中古ブーツや登山靴のUK・US・EUの見方、靴の表示と実際の足の長さの違いを解説します。">
   <link rel="canonical" href="https://zec-inc.jp/guides/international-shoe-sizes/ja/">
   <link rel="alternate" hreflang="en" href="https://zec-inc.jp/guides/international-shoe-sizes/">
   <link rel="alternate" hreflang="ja" href="https://zec-inc.jp/guides/international-shoe-sizes/ja/">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="ZEC">
   <meta property="og:title" content="海外の靴サイズの見方（UK・US・EU と足の長さ）">
-  <meta property="og:description" content="大人の足長を選び、ブランドごとにUK・US・EUを比べられます。中古ブーツのUK、登山靴の男女別US、サンダルの幅を実例で解説します。">
+  <meta property="og:description" content="足長25cmに対応する靴の番号を3つの公式表で紹介。中古ブーツや登山靴のUK・US・EUの見方、靴の表示と実際の足の長さの違いを解説します。">
   <meta property="og:url" content="https://zec-inc.jp/guides/international-shoe-sizes/ja/">
   <meta property="og:image" content="https://zec-inc.jp/favicon.svg">
   <script type="application/ld+json">
@@ -33,8 +33,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="/assets/site.css?v=20261226y">
   <script src="/assets/theme.js?v=20261226c"></script>
-  <link rel="stylesheet" href="/assets/shoe-length.css?v=20261226">
-  <script defer src="/assets/shoe-length.js?v=20261226"></script>
+  <link rel="stylesheet" href="/assets/shoe-length.css?v=20261226b">
 </head>
 <body>
   <header class="site">
@@ -47,131 +46,42 @@
     <nav class="crumbs"><ol><li><a href="/apps/foot-size-check/ja/">足はかる</a></li><li aria-current="page">海外の靴サイズ</li></ol></nav>
     <section>
       <h1><span class="phrase">海外の靴サイズの見方</span><small><span class="phrase">UK・US・EU と</span><span class="phrase">足の長さ</span></small></h1>
-      <p class="ja-body">中古ブーツの<wbr><span class="unit">UK（英国）</span>や<wbr>登山靴の<wbr><span class="unit">US（米国）</span>は、<a href="#labels">靴の<wbr>表示から<wbr>調べられます</a>。<span class="unit">EU（欧州）</span>で<wbr>選ぶサンダルや<wbr>革靴は<wbr><a href="#measure">両足を<wbr>測り</a>、<wbr>長いほうの<wbr>足長で<wbr>比べましょう。</p>
-      <p class="ja-body">たとえば<wbr>足長<span class="unit">25cm</span>なら、<wbr>女性用の<wbr>コールハーンは<wbr><strong><span class="unit">UK5.5</span></strong>、<wbr>トリッカーズの<wbr><span class="unit">Fit 4</span>は<wbr><strong><span class="unit">UK7</span></strong>です。</p>
-      <div class="length-picker" hidden>
-        <label for="length">足長</label>
-        <select id="length"><option value="">すべての足長</option></select>
-        <output for="length"></output>
-      </div>
-      <p class="ja-body chart-key">各社の<wbr>表にある<wbr>足長だけを<wbr>掲載しています。<wbr>「—」は<wbr>番号が<wbr>未確認の<wbr>欄です。</p>
-      <div class="size-scroll" tabindex="0" role="region" aria-label="大人の靴のサイズ（足長はmm）">
+      <p class="ja-body">足の<wbr>長さが<wbr>同じ<span class="unit">25cm</span>でも、<wbr>女性用の<wbr>コールハーンは<wbr><strong><span class="unit">EU38.5</span></strong>、<wbr>サロモンは<wbr><strong><span class="unit">EU40 2/3</span></strong>です。<wbr>靴の<wbr>番号は、<wbr>買いたい<wbr>ブランドの<wbr>表で<wbr>確かめましょう。</p>
+      <div class="size-scroll" tabindex="0" role="region" aria-label="足長25cmの例（表の足長はmm）">
         <table class="comparison-table size-chart compare">
-          <caption>大人の靴のサイズ（足長はmm）</caption>
+          <caption>足長25cmの例（表の足長はmm）</caption>
           <thead><tr><th scope="col">ブランド</th><th scope="col">足長</th><th scope="col">UK</th><th scope="col">US</th><th scope="col">EU</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Birkenstock<small>兼用</small></th><td>221–225</td><td>2.5</td><td>—</td><td>35</td></tr>
-            <tr><th scope="row">Birkenstock<small>兼用</small></th><td>226–230</td><td>3.5</td><td>—</td><td>36</td></tr>
-            <tr><th scope="row">Birkenstock<small>兼用</small></th><td>231–240</td><td>4.5</td><td>—</td><td>37</td></tr>
-            <tr><th scope="row">Birkenstock<small>兼用</small></th><td>241–245</td><td>5</td><td>—</td><td>38</td></tr>
             <tr><th scope="row">Birkenstock<small>兼用</small></th><td>246–250</td><td>5.5</td><td>—</td><td>39</td></tr>
-            <tr><th scope="row">Birkenstock<small>兼用</small></th><td>251–260</td><td>7</td><td>—</td><td>40</td></tr>
-            <tr><th scope="row">Birkenstock<small>兼用</small></th><td>261–265</td><td>7.5</td><td>—</td><td>41</td></tr>
-            <tr><th scope="row">Birkenstock<small>兼用</small></th><td>266–270</td><td>8</td><td>—</td><td>42</td></tr>
-            <tr><th scope="row">Birkenstock<small>兼用</small></th><td>271–280</td><td>9</td><td>—</td><td>43</td></tr>
-            <tr><th scope="row">Birkenstock<small>兼用</small></th><td>281–285</td><td>9.5</td><td>—</td><td>44</td></tr>
-            <tr><th scope="row">Birkenstock<small>兼用</small></th><td>286–290</td><td>10.5</td><td>—</td><td>45</td></tr>
-            <tr><th scope="row">Birkenstock<small>兼用</small></th><td>291–300</td><td>11.5</td><td>—</td><td>46</td></tr>
-            <tr><th scope="row">Birkenstock<small>兼用</small></th><td>301–305</td><td>12</td><td>—</td><td>47</td></tr>
-            <tr><th scope="row">Birkenstock<small>兼用</small></th><td>306–310</td><td>13</td><td>—</td><td>48</td></tr>
-            <tr><th scope="row">Birkenstock<small>兼用</small></th><td>311–320</td><td>14</td><td>—</td><td>49</td></tr>
-            <tr><th scope="row">Birkenstock<small>兼用</small></th><td>321–325</td><td>14.5</td><td>—</td><td>50</td></tr>
-            <tr><th scope="row">Tricker’s<small>女性 Fit 4</small></th><td>216</td><td>3</td><td>4.5</td><td>36</td></tr>
-            <tr><th scope="row">Tricker’s<small>女性 Fit 4</small></th><td>220</td><td>3.5</td><td>5</td><td>36.5</td></tr>
-            <tr><th scope="row">Tricker’s<small>女性 Fit 4</small></th><td>224</td><td>4</td><td>5.5</td><td>37</td></tr>
-            <tr><th scope="row">Tricker’s<small>女性 Fit 4</small></th><td>229</td><td>4.5</td><td>6</td><td>37.5</td></tr>
-            <tr><th scope="row">Tricker’s<small>女性 Fit 4</small></th><td>233</td><td>5</td><td>6.5</td><td>38</td></tr>
-            <tr><th scope="row">Tricker’s<small>女性 Fit 4</small></th><td>237</td><td>5.5</td><td>7</td><td>38.5</td></tr>
-            <tr><th scope="row">Tricker’s<small>女性 Fit 4</small></th><td>241</td><td>6</td><td>7.5</td><td>39</td></tr>
-            <tr><th scope="row">Tricker’s<small>女性 Fit 4</small></th><td>246</td><td>6.5</td><td>8</td><td>40</td></tr>
-            <tr><th scope="row">Tricker’s<small>女性 Fit 4</small></th><td>250</td><td>7</td><td>8.5</td><td>41</td></tr>
-            <tr><th scope="row">Tricker’s<small>女性 Fit 4</small></th><td>254</td><td>7.5</td><td>9</td><td>41.5</td></tr>
-            <tr><th scope="row">Tricker’s<small>女性 Fit 4</small></th><td>259</td><td>8</td><td>9.5</td><td>42</td></tr>
-            <tr><th scope="row">Cole Haan<small>女性</small></th><td>210</td><td>1.5</td><td>4</td><td>34</td></tr>
-            <tr><th scope="row">Cole Haan<small>女性</small></th><td>215</td><td>2</td><td>4.5</td><td>34.5</td></tr>
-            <tr><th scope="row">Cole Haan<small>女性</small></th><td>220</td><td>2.5</td><td>5</td><td>35</td></tr>
-            <tr><th scope="row">Cole Haan<small>女性</small></th><td>225</td><td>3</td><td>5.5</td><td>35.5</td></tr>
-            <tr><th scope="row">Cole Haan<small>女性</small></th><td>230</td><td>3.5</td><td>6</td><td>36</td></tr>
-            <tr><th scope="row">Cole Haan<small>女性</small></th><td>235</td><td>4</td><td>6.5</td><td>37</td></tr>
-            <tr><th scope="row">Cole Haan<small>女性</small></th><td>240</td><td>4.5</td><td>7</td><td>37.5</td></tr>
-            <tr><th scope="row">Cole Haan<small>女性</small></th><td>245</td><td>5</td><td>7.5</td><td>38</td></tr>
+            <tr><th scope="row">Salomon<small>女性</small></th><td>250</td><td>7</td><td>8.5</td><td>40 2/3</td></tr>
             <tr><th scope="row">Cole Haan<small>女性</small></th><td>250</td><td>5.5</td><td>8</td><td>38.5</td></tr>
-            <tr><th scope="row">Cole Haan<small>女性</small></th><td>255</td><td>6</td><td>8.5</td><td>39</td></tr>
-            <tr><th scope="row">Cole Haan<small>女性</small></th><td>260</td><td>6.5</td><td>9</td><td>39.5</td></tr>
-            <tr><th scope="row">Cole Haan<small>女性</small></th><td>265</td><td>7</td><td>9.5</td><td>40</td></tr>
-            <tr><th scope="row">Cole Haan<small>女性</small></th><td>270</td><td>7.5</td><td>10</td><td>40.5</td></tr>
-            <tr><th scope="row">Cole Haan<small>女性</small></th><td>275</td><td>8</td><td>10.5</td><td>41</td></tr>
-            <tr><th scope="row">Cole Haan<small>女性</small></th><td>280</td><td>8.5</td><td>11</td><td>42</td></tr>
-            <tr><th scope="row">Cole Haan<small>女性</small></th><td>285</td><td>9</td><td>11.5</td><td>42.5</td></tr>
-            <tr><th scope="row">Cole Haan<small>女性</small></th><td>290</td><td>9.5</td><td>12</td><td>43</td></tr>
-            <tr><th scope="row">Cole Haan<small>男性</small></th><td>235</td><td>5</td><td>6</td><td>39</td></tr>
-            <tr><th scope="row">Cole Haan<small>男性</small></th><td>240</td><td>5.5</td><td>6.5</td><td>39.5</td></tr>
-            <tr><th scope="row">Cole Haan<small>男性</small></th><td>245</td><td>6</td><td>7</td><td>40</td></tr>
-            <tr><th scope="row">Cole Haan<small>男性</small></th><td>250</td><td>6.5</td><td>7.5</td><td>40.5</td></tr>
-            <tr><th scope="row">Cole Haan<small>男性</small></th><td>255</td><td>7</td><td>8</td><td>41</td></tr>
-            <tr><th scope="row">Cole Haan<small>男性</small></th><td>260</td><td>7.5</td><td>8.5</td><td>41.5</td></tr>
-            <tr><th scope="row">Cole Haan<small>男性</small></th><td>265</td><td>8</td><td>9</td><td>42</td></tr>
-            <tr><th scope="row">Cole Haan<small>男性</small></th><td>270</td><td>8.5</td><td>9.5</td><td>42.5</td></tr>
-            <tr><th scope="row">Cole Haan<small>男性</small></th><td>275</td><td>9</td><td>10</td><td>43</td></tr>
-            <tr><th scope="row">Cole Haan<small>男性</small></th><td>280</td><td>9.5</td><td>10.5</td><td>43.5</td></tr>
-            <tr><th scope="row">Cole Haan<small>男性</small></th><td>285</td><td>10</td><td>11</td><td>44</td></tr>
-            <tr><th scope="row">Cole Haan<small>男性</small></th><td>290</td><td>10.5</td><td>11.5</td><td>44.5</td></tr>
-            <tr><th scope="row">Cole Haan<small>男性</small></th><td>295</td><td>11</td><td>12</td><td>45</td></tr>
-            <tr><th scope="row">Cole Haan<small>男性</small></th><td>300</td><td>11.5</td><td>12.5</td><td>45.5</td></tr>
-            <tr><th scope="row">Cole Haan<small>男性</small></th><td>305</td><td>12</td><td>13</td><td>46</td></tr>
-            <tr><th scope="row">Cole Haan<small>男性</small></th><td>310</td><td>13</td><td>14</td><td>47</td></tr>
-            <tr><th scope="row">Cole Haan<small>男性</small></th><td>315</td><td>—</td><td>15</td><td>48</td></tr>
-            <tr><th scope="row">Cole Haan<small>男性</small></th><td>320</td><td>15</td><td>16</td><td>49</td></tr>
-            <tr><th scope="row">Loake<small>男性</small></th><td>240</td><td>5</td><td>—</td><td>39</td></tr>
-            <tr><th scope="row">Loake<small>男性</small></th><td>245</td><td>5.5</td><td>—</td><td>39.5</td></tr>
-            <tr><th scope="row">Loake<small>男性</small></th><td>250</td><td>6</td><td>—</td><td>40</td></tr>
-            <tr><th scope="row">Loake<small>男性</small></th><td>254</td><td>6.5</td><td>—</td><td>40.5</td></tr>
-            <tr><th scope="row">Loake<small>男性</small></th><td>258</td><td>7</td><td>—</td><td>41</td></tr>
-            <tr><th scope="row">Loake<small>男性</small></th><td>263</td><td>7.5</td><td>—</td><td>41.5</td></tr>
-            <tr><th scope="row">Loake<small>男性</small></th><td>267</td><td>8</td><td>—</td><td>42</td></tr>
-            <tr><th scope="row">Loake<small>男性</small></th><td>271</td><td>8.5</td><td>—</td><td>42.5</td></tr>
-            <tr><th scope="row">Loake<small>男性</small></th><td>275</td><td>9</td><td>—</td><td>43</td></tr>
-            <tr><th scope="row">Loake<small>男性</small></th><td>280</td><td>9.5</td><td>—</td><td>43.5</td></tr>
-            <tr><th scope="row">Loake<small>男性</small></th><td>285</td><td>10</td><td>—</td><td>44</td></tr>
-            <tr><th scope="row">Loake<small>男性</small></th><td>290</td><td>10.5</td><td>—</td><td>44.5</td></tr>
-            <tr><th scope="row">Loake<small>男性</small></th><td>295</td><td>11</td><td>—</td><td>45</td></tr>
-            <tr><th scope="row">Loake<small>男性</small></th><td>298</td><td>11.5</td><td>—</td><td>45.5</td></tr>
-            <tr><th scope="row">Loake<small>男性</small></th><td>302</td><td>12</td><td>—</td><td>46</td></tr>
-            <tr><th scope="row">Loake<small>男性</small></th><td>308</td><td>13</td><td>—</td><td>47</td></tr>
           </tbody>
         </table>
       </div>
-    </section>
-    <section>
-      <h2>表に足長がないとき</h2>
-      <p class="ja-body">足長の<wbr>刻みは<wbr>ブランドによって<wbr>違います。<wbr>前後の<wbr>行を<wbr>見比べ、<wbr>買う国と<wbr>靴の<wbr>型に<wbr>合った<wbr>サイズ表を<wbr>確かめましょう。<wbr>ロークの<wbr>男性用は、<wbr>足長が<wbr>表の<wbr>中間なら<wbr>上の<wbr>サイズを<wbr>選ぶよう案内しています。<wbr>たとえば<wbr><span class="unit">252mm</span>なら<wbr><span class="unit">250mm</span>と<wbr><span class="unit">254mm</span>の<wbr>間なので<wbr><span class="unit">UK6.5</span>が<wbr>候補です。</p>
-    </section>
-    <section>
-      <h2><span class="phrase">サンダルと革靴は</span><span class="phrase">幅も確認</span></h2>
-      <p class="ja-body"><a href="/guides/birkenstock-size/ja/">ビルケンシュトックの<wbr>サンダル</a>で<wbr>足幅が<wbr><span class="unit">95mm</span>の<wbr>場合、<wbr>足長<span class="unit">250mm</span>なら<wbr><span class="unit">EU39</span>の<wbr>標準幅、<span class="unit">251mm</span>なら<wbr><span class="unit">EU40</span>の<wbr>細幅が<wbr>目安です。</p>
-      <p class="ja-body"><a href="/guides/trickers-size/ja/">トリッカーズの<wbr>女性用<span class="unit">Fit 4</span></a>では、<wbr>同じ<span class="unit">JP25</span>でも<wbr>足幅の<wbr>目安は<wbr><span class="unit">UK6.5</span>で<wbr><span class="unit">91mm</span>、<span class="unit">UK7</span>で<wbr><span class="unit">93mm</span>です。</p>
+      <p class="ja-body chart-key">「—」は<wbr>米国の<wbr>番号を<wbr>確認できなかった<wbr>欄です。</p>
     </section>
     <section id="labels">
       <h2>靴の表示から調べる</h2>
-      <p class="ja-body"><strong>中古ブーツに<wbr>UK6とあるとき。</strong> <a href="/guides/dr-martens-size/ja/">ドクターマーチンの<wbr>日本表</a>では<wbr>男女とも<wbr>靴の<wbr>表示は<wbr><span class="unit">25cm</span>。<wbr>足長が<wbr><span class="unit">25cm</span>の<wbr>人に<wbr>合うかは、<wbr>この<wbr>表示だけでは<wbr>分かりません。</p>
-      <p class="ja-body"><strong>登山靴を<wbr>EUで<wbr>注文するとき。</strong> スポルティバの<wbr>米国表では、<wbr>男性用の<wbr><span class="unit">US8.5</span>と<wbr>女性用の<wbr><span class="unit">US9.5</span>は<wbr><span class="unit">EU41</span>です。<span class="unit">EU41.5</span>には<wbr>「+」が<wbr>付いて、<wbr>男性用は<wbr><span class="unit">US8.5+</span>、<wbr>女性用は<wbr><span class="unit">US9.5+</span>とあります。<a href="/guides/la-sportiva-size/" hreflang="en">登山靴の<wbr>試着と<wbr>換算の<wbr>違い<wbr>（英語）</a>も<wbr>確認できます。</p>
+      <p class="ja-body">靴の<wbr>内側や<wbr>箱で、<wbr>数字の<wbr>前にある<wbr>UK（英国）、<wbr>US（米国）、<wbr>EU（欧州）<wbr>を<wbr>探します。<wbr>中古の<wbr>出品に<wbr>「6」としか書かれていないときは、<wbr>表示全体の<wbr>写真を<wbr>見せてもらいましょう。</p>
+      <p class="ja-body"><a href="/guides/dr-martens-size/ja/">ドクターマーチンの<wbr>日本表</a>では、<span class="unit">UK6</span>は<wbr>男女とも<wbr><span class="unit">25cm</span>です。<wbr>靴の<wbr>表示だけでは、<wbr>履く<wbr>人の<wbr>足の<wbr>長さは<wbr>分かりません。</p>
+      <p class="ja-body">USは<wbr>男性用と<wbr>女性用で<wbr>数字が<wbr>変わります。<a href="/guides/la-sportiva-size/" hreflang="en">スポルティバの<wbr>登山靴の<wbr>表（英語）</a>では、<wbr>男性用の<wbr><span class="unit">US8.5</span>と<wbr>女性用の<wbr><span class="unit">US9.5</span>が<wbr>同じ<span class="unit">EU41</span>です。</p>
     </section>
     <section id="measure">
-      <h2><span class="phrase">足長を測って</span><span class="phrase">記録する</span></h2>
-      <p class="ja-body">紙の<wbr>上に<wbr>立ち、<wbr>左右の<wbr>足を<wbr>別々になぞります。<wbr>かかとから<wbr>一番長い<wbr>指先までを<wbr>定規で<wbr>測り、<wbr>左右の<wbr>長さを<wbr>書き留めます。<a href="/guides/child-foot-size/ja/">紙と<wbr>定規で<wbr>測る<wbr>手順</a>は<wbr>大人も<wbr>同じです。</p>
-      <p class="ja-body">足はかるで<wbr>紙を<wbr>真上から<wbr>撮ると、<wbr>足長と<wbr>足幅の<wbr>目安を<wbr>残せます。<wbr>この<wbr>表では、<wbr>つま先のゆとりを<wbr>含む靴の<wbr>候補と<wbr>区別して、<wbr>測った<wbr>足長を<wbr>使ってください。</p>
-      <p class="ja-body"><a class="button primary" href="/apps/foot-size-check/ja/">足はかる</a></p>
+      <h2>自分の足は何cm？</h2>
+      <p class="ja-body">紙に<wbr>左右の<wbr>足を<wbr>別々になぞり、<wbr>足はかるで<wbr>真上から<wbr>撮ると、<wbr>足の<wbr>長さと<wbr>幅を<wbr>記録できます。<wbr>今履いている<wbr>靴の<wbr>表示を<wbr>見て、<wbr>つま先の<wbr>余り具合や<wbr>横幅が<wbr>気になるところも<wbr>確かめましょう。</p>
+      <p class="ja-body"><a class="button primary" href="https://apps.apple.com/jp/app/foot-size-check/id6789844290?pt=128728493&amp;ct=g-international-shoe-sizes-ja&amp;mt=8"><span class="phrase">足はかるを</span><span class="phrase">App Storeで<wbr>見る</span></a></p>
     </section>
-
+    <section>
+      <h2>足幅も載っている表</h2>
+      <p class="ja-body"><a href="/guides/birkenstock-size/ja/">ビルケンシュトックの<wbr>サンダル</a>は、<wbr>サイズが<wbr>変わると<wbr>細幅と<wbr>標準幅の<wbr>境目も<wbr>変わります。<wbr>足長に<wbr>合う行で、<wbr>左右の<wbr>足幅を<wbr>確認してください。</p>
+    </section>
     <section>
       <h2>出典</h2>
       <ul class="sources">
         <li><a href="https://www.birkenstock.com/de-en/fit-guide-size-chart.html">ビルケンシュトック（欧州・EUと幅）</a></li>
         <li><a href="https://www.birkenstock.com/gb/fit-guide-size-chart.html">ビルケンシュトック（英国・UK）</a></li>
-        <li><a href="https://trickersfactoryshop.com/pages/womens-size-guide">トリッカーズ（英国・女性用 Fit 4）</a></li>
+        <li><a href="https://salomon.jp/pages/sizing-charts">サロモン（日本・女性用）</a></li>
         <li><a href="https://www.colehaan.com/pages/wshoe">コールハーン（米国・女性用）</a></li>
-        <li><a href="https://www.colehaan.com/pages/mshoe">コールハーン（米国・男性用）</a></li>
-        <li><a href="https://de.loake.com/pages/size-fit">ローク（ドイツ・男性用）</a></li>
         <li><a href="https://jp.drmartens.com/guide/sizeguide.html">ドクターマーチン（日本・靴の表示）</a></li>
         <li><a href="https://www.lasportivausa.com/pages/sizing-technology">スポルティバ（米国・男女別のUSとEU）</a></li>
       </ul>

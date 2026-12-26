@@ -1,4 +1,4 @@
-"""Keep the adult length lookup usable without scripts and consistent across languages."""
+"""Check the short examples, official charts and links to the measurement app."""
 from pathlib import Path
 import re
 import unittest
@@ -8,8 +8,12 @@ import xml.etree.ElementTree as ET
 GUIDES = Path(__file__).resolve().parents[1] / "guides"
 
 
+def guide(path):
+    return (GUIDES / path / "index.html").read_text(encoding="utf-8")
+
+
 def chart(path):
-    page = (GUIDES / path / "index.html").read_text(encoding="utf-8")
+    page = guide(path)
     table = ET.fromstring(re.search(r"<table .*?</table>", page, re.S)[0])
     return [(row[0].text, *(cell.text.replace(",", ".") for cell in row[1:]))
             for row in table.findall("tbody/tr")]
@@ -19,15 +23,11 @@ class AdultShoeGuidesTest(unittest.TestCase):
     def test_comparison_uses_measured_lengths(self):
         rows = chart("international-shoe-sizes")
         self.assertEqual(rows, chart("international-shoe-sizes/ja"))
-        self.assertEqual(len(rows), 78)
-        self.assertEqual([row for row in rows if row[1] in ("250", "246–250")], [
+        self.assertEqual(rows, [
             ("Birkenstock", "246–250", "5.5", "—", "39"),
-            ("Tricker’s", "250", "7", "8.5", "41"),
+            ("Salomon", "250", "7", "8.5", "40 2/3"),
             ("Cole Haan", "250", "5.5", "8", "38.5"),
-            ("Cole Haan", "250", "6.5", "7.5", "40.5"),
-            ("Loake", "250", "6", "—", "40"),
         ])
-        self.assertIn(("Cole Haan", "315", "—", "15", "48"), rows)
 
     def test_sandal_ranges_and_widths(self):
         rows = chart("birkenstock-size")
@@ -43,24 +43,13 @@ class AdultShoeGuidesTest(unittest.TestCase):
             lengths.extend(range(low, high + 1))
             self.assertEqual(int(narrow.split("–")[1]) + 1, int(regular.split("–")[0]))
         self.assertEqual(lengths, list(range(221, 326)))
-        self.assertEqual([(length, uk, eu) for length, eu, uk, _, _ in rows],
-                         [(length, uk, eu) for name, length, uk, _, eu
-                          in chart("international-shoe-sizes") if name == "Birkenstock"])
-
-    def test_fit_four_preserves_both_jp_25_rows(self):
-        rows = chart("trickers-size/ja")
-        self.assertEqual([row for row in rows if row[2] == "25"], [
-            ("246", "6.5", "25", "91", "40"),
-            ("250", "7", "25", "93", "41"),
-        ])
-        self.assertEqual([(length, uk, eu) for length, uk, _, _, eu in rows],
-                         [(length, uk, eu) for name, length, uk, _, eu
-                          in chart("international-shoe-sizes") if name == "Tricker’s"])
+        length, eu, uk, _, _ = rows[4]
+        self.assertIn(("Birkenstock", length, uk, "—", eu), chart("international-shoe-sizes"))
 
 
 class ShoeLabelGuidesTest(unittest.TestCase):
     def tables(self, path):
-        page = (GUIDES / path / "index.html").read_text(encoding="utf-8")
+        page = guide(path)
         return [
             [tuple(" ".join(cell.itertext()) for cell in row)
              for row in ET.fromstring(table).findall("tbody/tr")]
@@ -93,24 +82,69 @@ class ShoeLabelGuidesTest(unittest.TestCase):
             ("12.5+", "13.5+", "46.5"),
         ])
 
-    def test_jp_labels_keep_separate_charts_and_duplicate_sizes(self):
+    def test_jp_labels_use_selected_salomon_orders(self):
         rows, = self.tables("japanese-shoe-size")
-        self.assertEqual(len(rows), 85)
-        self.assertEqual(sorted({float(r[0]) for r in rows}), [n / 2 for n in range(44, 63)])
-        self.assertEqual([r[1:] for r in rows if r[0] == "24.5"], [
-            ("Salomon Women’s", "7.5", "39 1/3", "6"),
-            ("Merrell Women’s", "7.5", "38", "5"),
-            ("Nike Women’s", "7.5", "38.5", "5"),
-            ("Salomon Men’s", "6.5", "39 1/3", "6"),
-            ("Nike Men’s", "6.5", "39", "6"),
+        self.assertEqual(rows, [
+            ("23", "Women’s", "6", "37 1/3", "4.5"),
+            ("24", "Women’s", "7", "38 2/3", "5.5"),
+            ("24.5", "Women’s", "7.5", "39 1/3", "6"),
+            ("24.5", "Men’s", "6.5", "39 1/3", "6"),
+            ("26", "Men’s", "8", "41 1/3", "7.5"),
+            ("27", "Men’s", "9", "42 2/3", "8.5"),
+            ("28", "Men’s", "10", "44", "9.5"),
         ])
-        self.assertEqual([r[2] for r in rows if r[:2] == ("24", "Nike Men’s")],
-                         ["5.5", "6"])
+        article = guide("japanese-shoe-size")
+        self.assertIn('href="https://salomon.jp/pages/sizing-charts"', article)
+        self.assertIn("足長実寸", article)
+        self.assertIn("注文サイズ", article)
+
+    def test_overviews_keep_one_static_table(self):
+        for path in ("international-shoe-sizes", "international-shoe-sizes/ja",
+                     "japanese-shoe-size"):
+            with self.subTest(path=path):
+                article = guide(path)
+                self.assertEqual(article.count("<table "), 1)
+                self.assertNotRegex(article, r"<select|length-picker|shoe-(length|label)\.js")
+                self.assertIn('id="measure"', article)
+                self.assertIn('href="https://apps.apple.com/', article)
+
+    def test_measurement_follows_first_brand_table(self):
+        sitemap = (GUIDES.parent / "sitemap.xml").read_text(encoding="utf-8")
+        markets = {"en": "us", "ja": "jp", "es": "es", "pl": "pl",
+                   "pt-br": "br", "zh-hant": "tw"}
+        for slug, languages in [
+            ("birkenstock-size", markets),
+            ("dr-martens-size", ("en", "ja")),
+            ("la-sportiva-size", ("en",)),
+        ]:
+            for lang in languages:
+                suffix = "" if lang == "en" else lang + "/"
+                path = slug + "/" + suffix
+                with self.subTest(path=path):
+                    article = guide(path)
+                    self.assertIn(f"/guides/{path}</loc>", sitemap)
+                    self.assertIn(f'href="/apps/foot-size-check/{suffix}"', article)
+                    after = article.split("</table>", 1)[1]
+                    self.assertRegex(after, r'^\s*</div>\s*</section>\s*<section [^>]*id="measure">')
+                    block = after.split("</section>", 2)[1]
+                    self.assertIn("<h2>", block)
+                    if lang == "ja":
+                        for word in ("自分の足は何cm？", "紙", "真上", "長さ", "幅"):
+                            self.assertIn(word, block)
+                    self.assertEqual(article.count('class="button primary"'), 1)
+                    self.assertEqual(article.count("https://apps.apple.com/"), 1)
+                    self.assertIn(f'<a class="button primary" href="https://apps.apple.com/'
+                                  f'{markets[lang]}/app/foot-size-check/id6789844290?'
+                                  f'pt=128728493&amp;ct=g-{slug}-{lang}&amp;mt=8"', block)
+                    self.assertEqual(article.count("<img "), 1)
+                    src = re.search(r'<img src="([^"]+)"', block)[1]
+                    app = GUIDES.parent / "apps/foot-size-check" / suffix / "index.html"
+                    self.assertIn(f'<img src="{src}"', app.read_text(encoding="utf-8"))
 
     def test_label_guides_are_reachable_with_static_tables(self):
         sitemap = (GUIDES.parent / "sitemap.xml").read_text(encoding="utf-8")
         for path in ("dr-martens-size", "dr-martens-size/ja", "la-sportiva-size",
-                     "japanese-shoe-size"):
+                     "japanese-shoe-size", "birkenstock-size", "birkenstock-size/ja"):
             with self.subTest(path=path):
                 ja = path.endswith("/ja")
                 suffix = "ja/" if ja else ""
@@ -120,9 +154,8 @@ class ShoeLabelGuidesTest(unittest.TestCase):
                 for source in (app, index, hub):
                     self.assertIn(f'href="/guides/{path}/"', source.read_text(encoding="utf-8"))
                 self.assertIn(f"/guides/{path}/</loc>", sitemap)
-                article = (GUIDES / path / "index.html").read_text(encoding="utf-8")
+                article = guide(path)
                 self.assertIn("<tbody>", article.split("</section>", 1)[0])
                 self.assertIn(f'href="/apps/foot-size-check/{suffix}"', article)
                 self.assertIn(f'href="/guides/international-shoe-sizes/{suffix}"', article)
                 self.assertIn('<ul class="sources">', article)
-                self.assertNotIn("<img", article)

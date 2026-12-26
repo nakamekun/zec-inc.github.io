@@ -6108,7 +6108,7 @@
       },
       {
         "url": "/guides/international-shoe-sizes/",
-        "title": "UK, US and EU shoe sizes by foot length"
+        "title": "How to read UK, US and EU shoe sizes"
       },
       {
         "url": "/guides/japanese-shoe-size/",
@@ -6121,6 +6121,10 @@
       {
         "url": "/guides/la-sportiva-size/",
         "title": "La Sportiva hiking boot sizes"
+      },
+      {
+        "url": "/guides/birkenstock-size/",
+        "title": "Birkenstock sandal sizes and widths"
       }
     ],
     "short_description": "Trace each foot with a pen on paper. Measure length and width with your iPhone.",
@@ -6237,6 +6241,10 @@
           {
             "url": "/guides/dr-martens-size/ja/",
             "title": "ドクターマーチンのサイズ選び"
+          },
+          {
+            "url": "/guides/birkenstock-size/ja/",
+            "title": "ビルケンシュトックの幅"
           }
         ],
         "name": "足はかる",
