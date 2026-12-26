@@ -47,10 +47,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is ClipMD free?",
+          "name": "Can I convert several URLs at once for free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. ClipMD is free on the App Store with no ads. Pricing can change, so check the listing for current details."
+            "text": "Batch conversion requires ClipMD Pro and handles up to 20 URLs at a time. You can convert one URL at a time for free."
           }
         },
         {
@@ -58,15 +58,15 @@
           "name": "Where are my clips stored?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Only on your device (including App Group storage shared with the share extension). Nothing is uploaded to the developer or any third party, and uninstalling the app removes all stored data. If you choose to save .md files to a folder, those files are saved where you pick."
+            "text": "Clips stay on this device. Deleting ClipMD removes them. Any .md files you exported separately stay in the folder you chose."
           }
         },
         {
           "@type": "Question",
-          "name": "Does ClipMD connect to the internet?",
+          "name": "When does ClipMD go online?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Only when you ask it to convert a URL - it fetches that page directly from the site you specified. It makes no other network requests and has no telemetry."
+            "text": "When you convert a URL, ClipMD fetches the page from that site. It converts pasted text on your device. It also contacts the App Store for prices and purchase information."
           }
         },
         {
@@ -87,10 +87,10 @@
         },
         {
           "@type": "Question",
-          "name": "Does it sync between devices?",
+          "name": "How can I keep my clips when I switch devices?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. There is no cloud sync or account; clips live on the device where you saved them. You can copy or share a clip, or save it as a .md file, to move it elsewhere."
+            "text": "Export the clips you want to keep as .md files to a folder you can access on the new device. The clip list doesn’t sync automatically."
           }
         },
         {
@@ -203,7 +203,7 @@
     <section class="block prose">
       <h2>Overview</h2>
       <p class="lead-para">ClipMD turns web pages and copied text into clean Markdown clips you keep on your device. Paste a URL or share a page to ClipMD, and it extracts the article body and converts it to Markdown - headings, lists, and links preserved - ready to paste into your notes app or keep as a reading archive.</p>
-      <p>It is a focused clipping tool, not a read-it-later service or a browser replacement. You can save .md files to a folder you choose (such as an Obsidian vault), copy an AI-ready version with summary and body sections, search your clips, and convert URLs or clipboard text from Apple Shortcuts. There is no account, no cloud sync, and no telemetry; the only network requests it makes are fetching the exact pages you ask it to convert.</p>
+      <p>Save a .md file to a folder or Obsidian vault, copy the summary and body together for an AI tool, or search your clips. You can also convert URLs and clipboard text with Shortcuts. ClipMD fetches web pages from the sites you choose and checks prices and purchases with the App Store.</p>
       <p>Made for note-takers who live in Markdown: clip it now, paste it anywhere later.</p>
     </section>
 
@@ -219,7 +219,7 @@
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Save .md files to a chosen folder or Obsidian vault</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Copy an AI-ready version with clear summary and body sections</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Convert URLs or clipboard text from Apple Shortcuts</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>All clips stored locally on your device; network used only to fetch pages you request</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Local clip storage and free conversion of one URL at a time. Batch conversion requires Pro.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>App interface available in 25 languages</span></li>
       </ul>
     </section>
@@ -249,28 +249,28 @@
     <div class="info-pair">
       <section class="info-card">
         <h2>Pricing</h2>
-        <p>ClipMD is free on the App Store, with no ads. App Store pricing and availability can change, so check the store listing for current details.</p>
+        <p>Convert one URL at a time or paste text for free. There are no ads. Batch conversion requires ClipMD Pro, a monthly or yearly subscription. Check the purchase screen for current prices. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.</p>
         <p class="meta">Pricing and availability can vary by country and may change on the App Store.</p>
       </section>
       <section class="info-card">
         <h2>Privacy</h2>
-        <p>Clips, titles, and settings are stored locally on your device and are never uploaded to the developer or any third party. There is no account, no analytics, no tracking, no ads, no crash reporting, and no third-party SDKs. Network access is user-initiated only: when you give ClipMD a URL, it fetches that page directly from the site you specified and makes no other requests. Uninstalling the app removes all stored data.</p>
+        <p>Clips, titles and settings stay on your device. ClipMD fetches pages directly from the sites you specify and checks product prices and purchases with the App Store. There’s no app account, cloud sync, analytics, tracking, advertising or crash reporting. Deleting the app removes its local clips. Files exported separately stay where you saved them.</p>
       </section>
     </div>
 
     <section class="block faq">
       <h2>FAQ</h2>
         <details>
-          <summary>Is ClipMD free?</summary>
-          <p>Yes. ClipMD is free on the App Store with no ads. Pricing can change, so check the listing for current details.</p>
+          <summary>Can I convert several URLs at once for free?</summary>
+          <p>Batch conversion requires ClipMD Pro and handles up to 20 URLs at a time. You can convert one URL at a time for free.</p>
         </details>
         <details>
           <summary>Where are my clips stored?</summary>
-          <p>Only on your device (including App Group storage shared with the share extension). Nothing is uploaded to the developer or any third party, and uninstalling the app removes all stored data. If you choose to save .md files to a folder, those files are saved where you pick.</p>
+          <p>Clips stay on this device. Deleting ClipMD removes them. Any .md files you exported separately stay in the folder you chose.</p>
         </details>
         <details>
-          <summary>Does ClipMD connect to the internet?</summary>
-          <p>Only when you ask it to convert a URL - it fetches that page directly from the site you specified. It makes no other network requests and has no telemetry.</p>
+          <summary>When does ClipMD go online?</summary>
+          <p>When you convert a URL, ClipMD fetches the page from that site. It converts pasted text on your device. It also contacts the App Store for prices and purchase information.</p>
         </details>
         <details>
           <summary>Can I clip from Safari?</summary>
@@ -281,8 +281,8 @@
           <p>ClipMD extracts the article body and preserves structure - headings, lists, and links - so the clip pastes cleanly into any Markdown notes app.</p>
         </details>
         <details>
-          <summary>Does it sync between devices?</summary>
-          <p>No. There is no cloud sync or account; clips live on the device where you saved them. You can copy or share a clip, or save it as a .md file, to move it elsewhere.</p>
+          <summary>How can I keep my clips when I switch devices?</summary>
+          <p>Export the clips you want to keep as .md files to a folder you can access on the new device. The clip list doesn’t sync automatically.</p>
         </details>
         <details>
           <summary>Can I edit a clip after saving it?</summary>

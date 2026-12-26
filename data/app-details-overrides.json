@@ -33,13 +33,13 @@
     ],
     "how_to_use": [
       "Install DailyAlbum from the App Store.",
-      "Open a date and choose one photo that captures the day.",
+      "Open a date and choose one photo that captures the day. A photo can take longer to appear if it has to download from iCloud.",
       "Add a short note if you want (up to 300 characters per day).",
       "Turn on “Sync choices & notes” for free iCloud sync. Transfer your photo library too when switching phones.",
       "Use a widget to see photos without opening the app. For a full-screen frame, open Frame Mode on your iPhone or iPad. Connect it to a TV for a larger display.",
       "Share a favorite day as a card - photo, date, and note - or a month as a recap video, whenever you choose to."
     ],
-    "pricing": "The calendar, photo selection, notes, note search, ZIP exports and monthly recap videos are free. Free iCloud sync covers choices, notes and tags for matched photos. Premium is an optional monthly or yearly subscription that renews automatically. It adds Archive, unlimited framing and album replays, photo copy sync, year images, extra designs and family invitations. Viewing is free for invited family. Plus is no longer sold. Existing owners keep their Plus benefits. See the App Store for current prices.",
+    "pricing": "The calendar, photo selection, notes, note search, ZIP exports and monthly recap videos are free. Free iCloud sync covers choices, notes and tags for matched photos. Premium is an optional monthly or yearly subscription that renews automatically. It adds Archive, unlimited framing and album replays, photo copy sync, year images, extra designs and family invitations. Viewing is free for invited family. Plus is no longer sold. Existing owners keep their Plus benefits. See the App Store for current prices. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "No app account is required. DailyAlbum normally reads your photo library. Free iCloud sync saves your choices and notes, plus tags for photos it can match in iCloud. Photo copy sync and family sharing also save copies of the relevant photos in your iCloud. Photos do not go to the developer’s servers. See https://dailyalbum.app/privacy/",
     "faq": [
       {
@@ -48,11 +48,11 @@
       },
       {
         "question": "Why did the app skip a day?",
-        "answer": "A day stays blank if there’s no suitable photo. Auto-pick skips videos, screenshots and document shots. Sparkles mark suggestions or automatic picks. A star marks your choice."
+        "answer": "A day stays blank if there’s no suitable photo. Auto-pick favors people and pets and skips videos, screenshots and document shots. Sparkles mark suggestions or automatic picks. A star marks your choice."
       },
       {
         "question": "What comes back on a new iPhone?",
-        "answer": "Free iCloud sync restores your choices and notes. Tags sync when iCloud can match the photos. Turn on “Sync choices & notes” on both phones and transfer your photo library too."
+        "answer": "Free iCloud sync restores your choices and notes, plus tags for matched photos. Turn on “Sync choices & notes” on your old phone. Let it finish, then enable it on your new phone with the same iCloud account. Transfer your photo library too."
       },
       {
         "question": "Can I keep copies of the photos in iCloud too?",
@@ -64,7 +64,7 @@
       },
       {
         "question": "Can my family see my notes?",
-        "answer": "Notes are included by default. For just the photo and date, turn off “Include your notes” before inviting family. Share all days or only days with tags you choose. Invited family can view the album for free."
+        "answer": "Notes are included by default. For just the photo and date, turn off “Include your notes” before inviting family. Share all days or only days with tags you choose. Sending invitations requires Premium. Invited family can view the album for free."
       },
       {
         "question": "Will my family still see earlier photos if I stop sharing?",
@@ -80,7 +80,7 @@
       },
       {
         "question": "How are tags different from notes?",
-        "answer": "Tags help you search or filter days for the frame or family sharing without appearing on the photo. Notes appear with the photo and are searchable."
+        "answer": "A note appears with the photo, while a tag helps you filter days without appearing on the photo. You can search both. Use tags to choose which days to show in the frame or share with family."
       },
       {
         "question": "Will my cards or videos appear on social media?",
@@ -122,13 +122,13 @@
         ],
         "how_to_use": [
           "App Storeから1枚かざるをインストールします。",
-          "日付を開いて、その日を代表する1枚を選びます。",
+          "日付を開いて、その日を代表する1枚を選びます。元の写真をiCloudから読み込むときは、表示まで時間がかかることがあります。",
           "必要に応じてメモを添えます（1日300字まで）。",
           "設定で「選んだ記録とメモを同期」をオンにすると、無料でiCloudに保存できます。機種変更の際は写真ライブラリも引き継ぎます。",
           "アプリを開かずに見るにはウィジェットを使います。大きく飾るにはiPhoneかiPadでフレームモードを開き、テレビに映すときは端末をつなぎます。",
           "気に入った日はカードに、ひと月は縦型動画にして、好きなときに共有します。"
         ],
-        "pricing": "カレンダー、写真選び、メモと検索、ZIPの書き出し、月のふりかえり動画の保存は無料です。選んだ記録、メモ、照合できた写真のタグも無料でiCloudに同期できます。プレミアムは月額または年額の自動更新です。Archive、時間制限のないフレーム、月間アルバムの再生、写真コピー同期、年の画像、追加デザイン、家族の招待が使えます。招待された家族の閲覧は無料です。Plusの新規販売は終了しましたが、購入済みの特典は引き続き使えます。最新の価格はApp Storeでご確認ください。",
+        "pricing": "カレンダー、写真選び、メモと検索、ZIPの書き出し、月のふりかえり動画の保存は無料です。選んだ記録、メモ、照合できた写真のタグも無料でiCloudに同期できます。プレミアムは月額または年額の自動更新です。Archive、時間制限のないフレーム、月間アルバムの再生、写真コピー同期、年の画像、追加デザイン、家族の招待が使えます。招待された家族の閲覧は無料です。Plusの新規販売は終了しましたが、購入済みの特典は引き続き使えます。最新の価格はApp Storeでご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "アカウント登録は不要です。通常は端末の写真ライブラリから表示します。無料のiCloud同期では選んだ記録とメモを保存します。iCloudで写真を照合できた場合はタグも同期します。写真コピー同期や家族共有を使うと、対象の写真も自分のiCloudに保存されます。開発者のサーバーには送りません。詳細は https://dailyalbum.app/ja/privacy/ をご覧ください。",
         "faq": [
           {
@@ -137,11 +137,11 @@
           },
           {
             "question": "自動で選ばれない日があるのはなぜ？",
-            "answer": "候補がない日は空欄になります。動画やスクリーンショット、書類に見える写真は自動選択から外れます。キラキラはおすすめや自動選択、星は自分で選んだ印です。"
+            "answer": "候補がない日は空欄になります。人やペットが写った写真を優先し、動画やスクリーンショット、書類に見える写真は除きます。キラキラはおすすめや自動選択、星は自分で選んだ印です。"
           },
           {
             "question": "機種変更で何が戻りますか？",
-            "answer": "無料のiCloud同期で選んだ記録とメモが戻ります。iCloudで照合できた写真はタグも同期します。新旧の端末で「選んだ記録とメモを同期」をオンにし、写真ライブラリも引き継いでください。"
+            "answer": "無料のiCloud同期で、選んだ日の記録とメモが戻ります。照合できた写真はタグも同期します。前の端末で「選んだ記録とメモを同期」をオンにし、同期が終わったら同じiCloudを使う新しい端末でもオンにします。写真ライブラリも引き継いでください。"
           },
           {
             "question": "写真のコピーもiCloudに保存できますか？",
@@ -153,7 +153,7 @@
           },
           {
             "question": "家族にはメモも見えますか？",
-            "answer": "初期設定では写真と日付に加えてメモも見えます。写真と日付だけにするには招待前に「メモも共有する」をオフにします。すべての日か、選んだタグが付いた日だけを共有できます。家族は招待リンクから無料で閲覧できます。"
+            "answer": "初期設定では写真と日付に加えてメモも見えます。写真と日付だけにするには招待前に「メモも共有する」をオフにします。すべての日か、選んだタグが付いた日だけを共有できます。招待にはプレミアムが必要です。家族は招待リンクから無料で閲覧できます。"
           },
           {
             "question": "家族への共有をやめると、前の写真はどうなりますか？",
@@ -169,7 +169,7 @@
           },
           {
             "question": "メモとタグはどう使い分けますか？",
-            "answer": "メモは写真と一緒に表示され、あとから言葉で検索できます。タグは写真に表示されず、検索やフレーム、家族に見せる日の絞り込みに使えます。"
+            "answer": "メモは写真と一緒に読む文で、タグは日を絞り込む目印です。どちらも検索に使えます。タグは写真には表示されず、フレームに映す日や家族に見せる日を選ぶときにも使えます。"
           },
           {
             "question": "カードや動画を作るとSNSに投稿されますか？",
@@ -281,12 +281,12 @@
         "answer": "Yes. Set a reminder per group on the days and time you choose, such as weekdays for work or Mon/Wed/Fri for the gym."
       },
       {
-        "question": "Does it need an account, and is my data sent anywhere?",
-        "answer": "No account is needed, and your lists are stored on your device and are not sent to any server."
+        "question": "Where does Packed save my lists?",
+        "answer": "Packed saves your lists on your device without an account. It doesn’t send them to a server."
       },
       {
-        "question": "Where is the official download link?",
-        "answer": "Use the App Store link on this page to open the official Packed product page."
+        "question": "Where can I download Packed?",
+        "answer": "Use the App Store link on this page."
       }
     ],
     "locales": {
@@ -350,12 +350,12 @@
             "answer": "はい。グループごとに曜日と時刻を決めて通知できます（平日は通勤、月水金はジムなど）。"
           },
           {
-            "question": "アカウントは必要ですか？データは外部に送られますか？",
-            "answer": "アカウント登録は不要です。リストは端末の中に保存され、外部のサーバーには送りません。"
+            "question": "持ち物のリストはどこに保存されますか？",
+            "answer": "登録なしで端末に保存でき、リストを外部のサーバーに送ることはありません。"
           },
           {
-            "question": "公式のダウンロードリンクはどこですか？",
-            "answer": "このページのApp Storeリンクから、Packedの公式ページを開けます。"
+            "question": "Packedはどこからダウンロードできますか？",
+            "answer": "このページのリンクからApp Storeを開いてください。"
           }
         ]
       }
@@ -398,7 +398,7 @@
       "In Settings, choose Export as CSV for a spreadsheet. Choose Backup on the same screen to move to a new phone.",
       "Open Dress up to see the different looks and how to unlock them."
     ],
-    "pricing": "Free to download and use, with no ads. Backup is free. PoopTap Plus is optional: a monthly or yearly subscription for new customers. If you bought Plus earlier as a one-time purchase, you keep every Plus feature. See the App Store for current pricing and availability.",
+    "pricing": "Free to download and use, with no ads. Backup is free. PoopTap Plus is optional: a monthly or yearly subscription for new customers. If you bought Plus earlier as a one-time purchase, you keep every Plus feature. See the App Store for current pricing and availability. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "Your logs stay on your device. PoopTap has no accounts, no ads, and no analytics. If you turn on Apple Health linking, PoopTap writes only the constipation, diarrhea, and bloating marks you choose; it does not infer symptoms or read Health data. A backup is created only when you export one, and you choose where to save it with the share sheet. Check the App Store product page for Apple's current privacy label.",
     "faq": [
       {
@@ -485,7 +485,7 @@
           "表で見るには、設定で「CSVで書き出す」を選びます。機種変更には同じ設定画面の「バックアップ」を使います。",
           "「着替え」でキャラクターの姿と解放条件を確認できます。"
         ],
-        "pricing": "無料でダウンロード・利用でき、広告はありません。バックアップは無料です。追加の姿などが使える「PoopTap Plus」は任意で、月額または年額です。以前に買い切りで購入した方は、これまでどおり全部使えます。最新の価格・提供状況はApp Storeでご確認ください。",
+        "pricing": "無料でダウンロード・利用でき、広告はありません。バックアップは無料です。追加の姿などが使える「PoopTap Plus」は任意で、月額または年額です。以前に買い切りで購入した方は、これまでどおり全部使えます。最新の価格・提供状況はApp Storeでご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "記録は端末の中に保存されます。アカウント登録も広告も解析もありません。Appleヘルスケア連携をオンにした場合は、自分で選んだ便秘・下痢・おなかの張りの印だけを書き込み、症状の推定やヘルスケアデータの読み込みはしません。バックアップは自分で書き出したときだけ作られ、保存先は共有画面から自分で選びます。最新のプライバシーラベルはApp Storeでご確認ください。",
         "faq": [
           {
@@ -610,7 +610,7 @@
       "To stop reminders, edit the medication and turn off the relevant times. This hides those rows on Home and keeps your records. Deleting the medication also deletes its dose records and any photos attached to it.",
       "At an appointment, open Settings → My Medications to show your list or share it as a PDF. You can also save prescription photos here."
     ],
-    "pricing": "The download, tablet tracking and medication list PDF are free. Exporting a date range of dose records as PDF or CSV requires Pro. Check the App Store for current prices.",
+    "pricing": "The download, tablet tracking and medication list PDF are free. Exporting a date range of dose records as PDF or CSV requires Pro. Check the App Store for current prices. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "PillTap needs no account and has no cloud. According to the App Store listing, your medications and records stay on your device. Reminders are notifications on your device. PillTap is a reminder and personal record aid, not a substitute for medical records kept by a healthcare provider. See the App Store page for Apple's current privacy label.",
     "faq": [
       {
@@ -647,7 +647,7 @@
       },
       {
         "question": "Where is my data stored?",
-        "answer": "There is no account and no cloud. According to the App Store listing, your medications and records stay on your device."
+        "answer": "Your medication list and logs stay on your device. PillTap requires no account and doesn’t upload them to the cloud."
       },
       {
         "question": "What if I can’t remember taking a dose?",
@@ -690,7 +690,7 @@
           "通知だけ止めるには、薬の編集で該当する時間帯をオフにします。ホームからその行が消えても記録は残ります。薬を削除すると、その薬の記録と薬に付けた写真も消えます。",
           "受診時は設定の「飲んでいる薬」で一覧を見せたり、PDFで渡したりできます。処方箋の写真もここから保存できます。"
         ],
-        "pricing": "ダウンロード、錠数管理、薬の一覧のPDFは無料です。期間を選んで服用記録をPDF・CSVに書き出すにはProが必要です。最新の価格はApp Storeでご確認ください。",
+        "pricing": "ダウンロード、錠数管理、薬の一覧のPDFは無料です。期間を選んで服用記録をPDF・CSVに書き出すにはProが必要です。最新の価格はApp Storeでご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "アカウント登録なし、クラウド送信なし。App Storeの説明のとおり、薬の情報と記録は端末の中だけに保存されます。通知は端末内で行われます。リマインダーと個人の記録のためのアプリで、医療機関が管理する正式な服薬記録の代わりにはなりません。最新のプライバシーラベルはApp Storeでご確認ください。",
         "faq": [
           {
@@ -727,7 +727,7 @@
           },
           {
             "question": "データはどこに保存されますか？",
-            "answer": "アカウント登録もクラウド送信もなく、App Storeの説明のとおり、薬の情報と記録は端末の中だけに保存されます。"
+            "answer": "薬の一覧と記録は端末内に保存します。アカウント登録は不要で、クラウドには送りません。"
           },
           {
             "question": "飲んだかどうかわからないときは？",
@@ -810,8 +810,8 @@
         "answer": "It reminds you when the wash is done with a timer and notification, and keeps track of when you last did the laundry so you can see at a glance whether it is about time again."
       },
       {
-        "question": "Is Laundry Tap a chore management app?",
-        "answer": "No. It is intentionally small and focused on laundry timers and a laundry log rather than managing every household task."
+        "question": "Can I track other chores too?",
+        "answer": "No. Laundry Tap tracks laundry and has timers for washing and drying."
       },
       {
         "question": "Does it connect to my washing machine?",
@@ -876,8 +876,8 @@
             "answer": "洗濯・乾燥のタイマーと通知で終わりを知らせ、最後にいつ洗濯したかを記録して、そろそろ洗濯の時期かをひと目で確認するためのアプリです。"
           },
           {
-            "question": "家事管理アプリですか？",
-            "answer": "いいえ。家中のタスクを管理するのではなく、あえて洗濯のタイマーと記録だけに絞った小さなアプリです。"
+            "question": "洗濯以外の家事も記録できますか？",
+            "answer": "記録できるのは洗濯だけです。洗濯と乾燥のタイマーも使えます。"
           },
           {
             "question": "洗濯機とつながりますか？",
@@ -972,7 +972,7 @@
       "Tap Layout until Flipped appears. Your order now faces the person across the counter. Tap Speak to have your device read the order aloud.",
       "To read their reply, tap Layout until Listen appears. Tap Listen, then tap Stop when they finish."
     ],
-    "pricing": "Writing, showing notes, reading aloud, phrases, widgets and basic colors are free. Pro includes themes and, on iOS 18 or later, on-device translation. Monthly and yearly plans renew automatically. Eligible new yearly subscribers get a one-week free trial. Monthly plans have no free trial.",
+    "pricing": "Writing, showing notes, reading aloud, phrases, widgets and basic colors are free. Pro includes themes and, on iOS 18 or later, on-device translation. Monthly and yearly plans renew automatically. Eligible new yearly subscribers get a one-week free trial. Monthly plans have no free trial. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "Your note and saved phrases stay on this device. The app may also keep the original and its translation here. Reading aloud sends no text to a server. The app has no ads and doesn’t track you or sync your note to a server. You need an internet connection to download language data for translation.",
     "faq": [
       {
@@ -1059,7 +1059,7 @@
           "「表示」で「相手向き」に切り替えます。注文を声で伝えるなら「読み上げ」を押します。",
           "店員さんの返事を読むには、「聞く」が出るまで「表示」を押します。「聞く」を押し、返事が終わったら「停止」を押します。"
         ],
-        "pricing": "入力・表示・読み上げ・定型文・ウィジェットと基本の配色は無料です。Proではテーマが使えます。iOS 18以降なら、Proでメモを端末内で翻訳できます。月額・年額ともに自動更新です。対象の方は年額プランの新規登録時に1週間無料で試せます。月額プランに無料体験はありません。",
+        "pricing": "入力・表示・読み上げ・定型文・ウィジェットと基本の配色は無料です。Proではテーマが使えます。iOS 18以降なら、Proでメモを端末内で翻訳できます。月額・年額ともに自動更新です。対象の方は年額プランの新規登録時に1週間無料で試せます。月額プランに無料体験はありません。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "メモと保存した定型文はこの端末に残ります。翻訳すると、原文と訳文が端末に残ることがあります。読み上げのために文字を外部に送ることはありません。広告・トラッキング・サーバー同期はありません。翻訳用の言語データをダウンロードするときは通信が必要です。",
         "faq": [
           {
@@ -1294,8 +1294,8 @@
   },
   "6761447413": {
     "slug": "donetoday-daily-log",
-    "short_description": "Mark your one daily habit done with a single tap - from the Home Screen, Lock Screen, Control Center, or Apple Watch - and watch your streak and calendar fill up.",
-    "meta_description": "DoneToday: Daily Log is a one-tap habit tracker for iPhone. Mark one daily habit done from widgets, Control Center or Apple Watch and build your streak.",
+    "short_description": "Mark one habit done from the Home Screen, Lock Screen or Control Center. See your streak on the calendar.",
+    "meta_description": "DoneToday: Daily Log is a one-tap habit tracker for iPhone. Mark one daily habit done from a widget or Control Center and build your streak.",
     "categories": [
       "tap-tools",
       "widgets",
@@ -1304,19 +1304,19 @@
     "overview": [
       "DoneToday: Daily Log is a one-tap habit tracker for a single daily task. No task lists, no planning overload: name your one thing, tap Done once a day, and see your current streak, best streak, and a monthly calendar fill up. You don't even need to open the app.",
       "It is deliberately not a task manager. There are no multiple tasks, no social features, and no detailed statistics - the whole app is built around the one action that matters: did you do your thing today? That focus keeps it fast enough to actually use every day.",
-      "You can mark today done from Home Screen widgets (with a Done button and your last 7 days), Lock Screen widgets, a Control Center toggle (iOS 18), Apple Watch, or Siri and Shortcuts. An optional daily reminder stays quiet once today is done. Forgot yesterday? Mark it later from the calendar. There is no account and no cloud: your history stays on your device unless you export a backup yourself."
+      "You can mark today done from Home Screen widgets (with a Done button and your recent history), Lock Screen widgets, a Control Center toggle (iOS 18), or Siri and Shortcuts. An optional daily reminder stays quiet once today is done. Forgot yesterday? Mark it later from the calendar. Your history stays on this device unless you export a backup. You don’t need an account."
     ],
     "target_users": [
       "People trying to build one daily habit, like exercise, journaling, or language practice",
       "Anyone who abandons full-featured habit apps because they take too long to log",
-      "Users who want to log from the Home Screen, Lock Screen, Control Center, or Apple Watch without opening the app",
+      "Users who want to log from the Home Screen, Lock Screen or Control Center without opening the app",
       "People who want a reminder that knows to stay quiet once the task is done"
     ],
     "features": [
       "One task at a time, one tap to mark it done",
       "Current streak, best streak, and a monthly calendar",
-      "Home Screen widgets with a Done button and your last 7 days",
-      "Lock Screen widgets, a Control Center toggle (iOS 18), and Apple Watch",
+      "Home Screen widgets with a Done button and your recent history",
+      "Lock Screen widgets and a Control Center toggle (iOS 18)",
       "Siri and Shortcuts: mark done, or check today's status and your streak in automations",
       "Optional daily reminder (with a Done action) that stays quiet once today is done",
       "Forgot yesterday? Mark it later from the calendar or the one-line prompt, and add an optional one-line note",
@@ -1326,7 +1326,7 @@
     ],
     "how_to_use": [
       "Open DoneToday and name the one daily task you want to track.",
-      "Tap once to mark today as done - in the app, or from a widget, Control Center, Apple Watch, or Siri.",
+      "Tap once to mark today as done - in the app, or from a widget, Control Center, or Siri.",
       "Open the calendar to review which days you completed, and fill in a day you forgot.",
       "Add a Home Screen or Lock Screen widget to see and mark today's status without opening the app.",
       "Optionally turn on a daily reminder - it stays quiet once you have finished for the day."
@@ -1344,7 +1344,7 @@
       },
       {
         "question": "Does DoneToday have a widget?",
-        "answer": "Yes. Home Screen widgets have a Done button and show your last 7 days, and there are also Lock Screen widgets and a Control Center toggle (iOS 18). You can mark today done without opening the app."
+        "answer": "Yes. Home Screen widgets have a Done button and show your recent history, and there are also Lock Screen widgets and a Control Center toggle (iOS 18). You can mark today done without opening the app."
       },
       {
         "question": "Can it remind me every day?",
@@ -1355,31 +1355,35 @@
         "answer": "The app focuses on a single daily task by design, which keeps logging down to one tap. When you start a new task, the old one is kept in Past Tasks. It is intentionally not a multi-list task manager."
       },
       {
-        "question": "Does it work offline? Can I use Apple Watch or Siri?",
-        "answer": "Yes. Everything is stored on the device, so no internet connection is needed to log or review your history. You can also mark today done from Apple Watch, or with Siri and Shortcuts."
+        "question": "Can I log a task offline?",
+        "answer": "Yes. You can mark a task done and review your history offline."
+      },
+      {
+        "question": "How do I move my history to a new phone?",
+        "answer": "Save a backup file in DoneToday’s settings on your old phone. Open the app’s settings on your new phone and restore that file. This replaces the history on the new phone."
       }
     ],
     "locales": {
       "ja": {
         "name": "きょうのひとつ - 1日1つの習慣を続ける記録",
-        "short_description": "1日1つの習慣を、ワンタップで「できた」と記録。ホーム画面・ロック画面・コントロールセンター・Apple Watchから、連続日数とカレンダーが埋まっていく習慣化アプリです。",
-        "meta_description": "きょうのひとつは、1日1つの習慣をワンタップで記録するiPhoneアプリ。ウィジェットやApple Watchからアプリを開かずに完了でき、連続日数とカレンダーで習慣化を支えます。",
+        "short_description": "1日1つの習慣を、ホーム画面やロック画面からワンタップで記録。続けた日数をカレンダーで振り返れます。",
+        "meta_description": "きょうのひとつは、1日1つの習慣をワンタップで記録するiPhoneアプリ。ウィジェットからアプリを開かずに完了でき、連続日数とカレンダーで習慣化を支えます。",
         "overview": [
           "きょうのひとつ（DoneToday）は、「1日1つのタスク」に絞ったワンタップの習慣記録アプリです。やることリストも計画も要りません。「今日のひとつ」を決めて、できた日に「完了」を押すだけで、連続日数・最高記録・月カレンダーが少しずつ埋まっていきます。アプリを開かなくても記録できます。",
           "あえてタスク管理アプリにはしていません。複数タスクの管理もSNS機能も詳細な統計もなく、「今日やることをやったか？」というひとつの行動だけに集中しています。だからこそ記録が一瞬で終わり、毎日続けられます。",
-          "ホーム画面ウィジェット（「完了」ボタンと直近7日の記録つき）、ロック画面ウィジェット、コントロールセンター（iOS 18）、Apple Watch、Siriとショートカットから、今日の分を完了にできます。毎日のリマインダー（任意）は、完了した日は鳴りません。昨日の記録を忘れても、カレンダーからあとで記録できます。アカウント登録もクラウド送信もなく、記録は、ご自身でバックアップを書き出したとき以外、端末の中だけに保存されます。"
+          "ホーム画面ウィジェット（「完了」ボタンと最近の記録つき）、ロック画面ウィジェット、コントロールセンター（iOS 18）、Siriとショートカットから、今日の分を完了にできます。毎日のリマインダー（任意）は、完了した日は鳴りません。昨日の記録を忘れても、カレンダーからあとで記録できます。アカウント登録もクラウド送信もなく、記録は、ご自身でバックアップを書き出したとき以外、端末の中だけに保存されます。"
         ],
         "target_users": [
           "運動・日記・語学など、まず1つの習慣を身につけたい方",
           "多機能な習慣アプリは記録が面倒で続かなかった方",
-          "ホーム画面・ロック画面・コントロールセンター・Apple Watchから、アプリを開かずに記録したい方",
+          "ホーム画面・ロック画面・コントロールセンターから、アプリを開かずに記録したい方",
           "「終わった日には鳴らない」気の利いたリマインダーがほしい方"
         ],
         "features": [
           "タスクは1つだけ。タップ1回で完了",
           "連続日数・最高記録・月カレンダー",
-          "「完了」ボタンと直近7日の記録つきのホーム画面ウィジェット",
-          "ロック画面ウィジェット、コントロールセンター（iOS 18）、Apple Watch",
+          "「完了」ボタンと最近の記録つきのホーム画面ウィジェット",
+          "ロック画面ウィジェット、コントロールセンター（iOS 18）",
           "Siriとショートカット：完了にする、オートメーションで今日の完了状況や連続日数を取得",
           "毎日のリマインダー通知（任意・「完了」アクションつき）。完了した日は鳴りません",
           "昨日の記録を忘れても、カレンダーやひとことの案内からあとで記録。完了後のひとことメモ（任意）にも対応",
@@ -1389,7 +1393,7 @@
         ],
         "how_to_use": [
           "DoneTodayを開き、続けたい「1日1つのタスク」に名前をつけます。",
-          "できた日はワンタップで完了にします。アプリのほか、ウィジェット・コントロールセンター・Apple Watch・Siriからも記録できます。",
+          "できた日はワンタップで完了にします。アプリのほか、ウィジェット・コントロールセンター・Siriからも記録できます。",
           "カレンダーで、どの日にできたかを振り返ります。記録し忘れた日もあとから記録できます。",
           "ホーム画面やロック画面にウィジェットを追加すると、開かずに今日の状態を確認・記録できます。",
           "必要なら毎日のリマインダーをオンにします。完了した日は鳴りません。"
@@ -1407,7 +1411,7 @@
           },
           {
             "question": "ウィジェットはありますか？",
-            "answer": "はい。ホーム画面ウィジェットには「完了」ボタンと直近7日の記録が出ます。ロック画面ウィジェットとコントロールセンター（iOS 18）にも対応していて、アプリを開かずに今日の分を完了にできます。"
+            "answer": "はい。ホーム画面ウィジェットには「完了」ボタンと最近の記録が出ます。ロック画面ウィジェットとコントロールセンター（iOS 18）にも対応していて、アプリを開かずに今日の分を完了にできます。"
           },
           {
             "question": "毎日リマインドしてもらえますか？",
@@ -1418,9 +1422,43 @@
             "answer": "1日1つのタスクに絞る設計です。だからこそ記録がワンタップで済みます。新しいタスクを始めても、前のタスクの記録は「過去のタスク」に残ります。複数リストを管理するタスク管理アプリではありません。"
           },
           {
-            "question": "オフラインでも使えますか？ Apple WatchやSiriは使えますか？",
-            "answer": "はい。すべて端末内に保存されるため、記録にも振り返りにもインターネット接続は不要です。Apple Watchや、Siri・ショートカットからも今日の分を完了にできます。"
+            "question": "圏外でも記録できますか？",
+            "answer": "はい。記録も履歴の確認もオフラインでできます。"
+          },
+          {
+            "question": "機種変更で記録を移すには？",
+            "answer": "前の端末でアプリの設定を開き、バックアップをファイルに保存します。新しい端末でもアプリの設定を開き、そのファイルを選んで復元します。復元先の記録は入れ替わります。"
           }
+        ]
+      },
+      "ko": {
+        "short_description": "DoneToday는 홈 화면, 잠금 화면, 제어 센터에서 앱을 열지 않고 매일 한 가지를 탭 한 번으로 완료하는 기록 앱이에요.",
+        "tagline": "DoneToday는 홈 화면, 잠금 화면, 제어 센터에서 앱을 열지 않고 매일 한 가지를 탭 한 번으로 완료하는 기록 앱이에요.",
+        "overview": [
+          "DoneToday는 홈 화면, 잠금 화면, 제어 센터에서 앱을 열지 않고 매일 한 가지를 탭 한 번으로 완료하는 기록 앱이에요.",
+          "하루에 할 일 하나를 정하고 완료한 날에 표시하세요. 연속 일수와 최고 기록을 확인하고 달력에서 완료한 날을 볼 수 있어요. 어제 깜빡했다면 달력에서 어제 날짜에 표시하세요.",
+          "Siri나 단축어로도 완료할 수 있어요. 매일 알림을 켜도 이미 완료한 날에는 울리지 않아요. 새 일을 시작해도 이전 기록은 남아요.",
+          "인터넷 없이도 기록하고 내역을 볼 수 있어요. 기기를 바꿀 때는 이전 기기의 앱 설정에서 백업 파일을 저장하세요. 새 기기에서 복원하면 기존 기록이 백업 내용으로 바뀝니다."
+        ]
+      },
+      "zh-hans": {
+        "short_description": "无需打开 App，即可从主屏幕、锁定屏幕或控制中心轻点一下，完成每天的一件事。",
+        "tagline": "无需打开 App，即可从主屏幕、锁定屏幕或控制中心轻点一下，完成每天的一件事。",
+        "overview": [
+          "无需打开 App，即可从主屏幕、锁定屏幕或控制中心轻点一下，完成每天的一件事。",
+          "选定一件事，每天做完就打卡。你可以在日历上查看连续天数和最长纪录。昨天忘了打卡，也可以在日历上补记。",
+          "也可以用 Siri 或快捷指令打卡。打开每日提醒后，当天已打卡就不会再提醒。开始新任务后，以前的记录也会保留。",
+          "离线也能打卡和查看记录。换机前，先在旧设备的 App 设置中保存备份文件。在新设备上恢复备份会替换已有记录。"
+        ]
+      },
+      "zh-hant": {
+        "short_description": "無需打開 App，即可從主畫面、鎖定畫面或控制中心輕點一下，完成每天的一件事。",
+        "tagline": "無需打開 App，即可從主畫面、鎖定畫面或控制中心輕點一下，完成每天的一件事。",
+        "overview": [
+          "無需打開 App，即可從主畫面、鎖定畫面或控制中心輕點一下，完成每天的一件事。",
+          "選定一件事，每天做完就打卡。你可以在月曆上查看連續天數和最長紀錄。昨天忘了打卡，也可以在月曆上補記。",
+          "也可以用 Siri 或捷徑打卡。開啟每日提醒後，當天已打卡就不會再提醒。開始新任務後，以前的紀錄也會保留。",
+          "離線也能打卡和查看紀錄。換機前，先在舊裝置的 App 設定中儲存備份檔案。在新裝置上回復備份會取代原有紀錄。"
         ]
       }
     }
@@ -1465,7 +1503,7 @@
       "Revisit each day's painting in your calendar and Recent.",
       "Optionally set a reminder, add a widget, or turn on the Face ID lock in Settings."
     ],
-    "pricing": "Moodwash is free to download. Feeling entries and paintings, notes, reminders, widgets, Siri and Shortcuts, the Face ID lock and CSV export are free. Moodwash Pro is an optional auto-renewing subscription (monthly and yearly plans, with a 1-week trial on the yearly plan for eligible subscribers) for weather, temperatures, pressure and day length beside your moods. Check the App Store listing for current prices and details.",
+    "pricing": "Moodwash is free to download. Feeling entries and paintings, notes, reminders, widgets, Siri and Shortcuts, the Face ID lock and CSV export are free. Moodwash Pro is an optional auto-renewing subscription (monthly and yearly plans, with a 1-week trial on the yearly plan for eligible subscribers) for weather, temperatures, pressure and day length beside your moods. Check the App Store listing for current prices and details. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "Moodwash needs no account, and your entries are stored on your device. Apple Health integration is optional: it saves daily moods and supported momentary feelings to State of Mind and shows sleep, steps, daylight and cycle marks alongside your days. Weather (Moodwash Pro only) uses a town you choose or, optionally, your approximate location. For the authoritative summary of data practices, see the privacy label on the app's App Store page.",
     "faq": [
       {
@@ -1498,7 +1536,7 @@
       },
       {
         "question": "What is Moodwash Pro?",
-        "answer": "Moodwash Pro is an optional subscription that shows weather, temperatures, pressure and day length beside your moods. Weather uses your chosen town or, optionally, your approximate location. Monthly and yearly plans are available, and you can cancel in App Store subscription settings."
+        "answer": "Moodwash Pro is an optional subscription that shows weather, temperatures, pressure and day length beside your moods. Weather uses your chosen town or, optionally, your approximate location. Choose a monthly or yearly plan. See Pricing for cancellation steps."
       },
       {
         "question": "Does it analyze my mental health?",
@@ -1542,7 +1580,7 @@
           "気持ちの絵をカレンダーや「最近」で見返します。",
           "必要なら、設定でリマインダー、ウィジェット、Face IDロックを使えます。"
         ],
-        "pricing": "無料でダウンロードできます。気持ちの記録と絵、ひとこと、リマインダー、ウィジェット、Siri・ショートカット、Face IDロック、CSV書き出しは無料です。「にじみ日記 Pro」は、気分の横に天気・気温・気圧・日の長さを並べる任意の自動更新サブスクリプションです（月額・年額プラン。対象の方は年額に1週間の無料体験）。最新の価格・内容はApp Storeでご確認ください。",
+        "pricing": "無料でダウンロードできます。気持ちの記録と絵、ひとこと、リマインダー、ウィジェット、Siri・ショートカット、Face IDロック、CSV書き出しは無料です。「にじみ日記 Pro」は、気分の横に天気・気温・気圧・日の長さを並べる任意の自動更新サブスクリプションです（月額・年額プラン。対象の方は年額に1週間の無料体験）。最新の価格・内容はApp Storeでご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "登録不要で、記録は端末に保存されます。ヘルスケア連携は任意で、その日の気分と対応する気持ちを「心の状態」に記録し、睡眠・歩数・日なたの時間・周期の印を並べて表示します。天気（Proのみ）は、選んだ街、または任意のおおよその現在地で取得します。正式なデータの取り扱いは、App Storeのプライバシーラベルをご確認ください。",
         "faq": [
           {
@@ -1575,7 +1613,7 @@
           },
           {
             "question": "「にじみ日記 Pro」とは何ですか？",
-            "answer": "気分の横に天気・気温・気圧・日の長さを並べて表示する任意のサブスクリプションです。天気は選んだ街、または任意のおおよその現在地で取得します。月額・年額プランがあり、App Storeのサブスクリプション設定から解約できます。"
+            "answer": "気分の横に天気・気温・気圧・日の長さを並べて表示する任意のサブスクリプションです。天気は選んだ街、または任意のおおよその現在地で取得します。月額と年額を選べます。解約手順は「価格」にあります。"
           },
           {
             "question": "メンタルヘルスの分析をしてくれますか？",
@@ -1753,7 +1791,7 @@
       "Choose your reminder interval (2–4 hours), the hours it can reach you, and the daily cap in settings, or leave notifications off.",
       "Optionally turn on logging to Apple Health."
     ],
-    "pricing": "WaterDone is free to download. WaterDone Pro is an optional monthly or yearly auto-renewing subscription for Apple Watch features and Hot Days reminder adjustments. The App Store may offer a free trial if you’re eligible. Existing records remain visible if Pro ends. Check the App Store for current terms.",
+    "pricing": "WaterDone is free to download. WaterDone Pro is an optional monthly or yearly auto-renewing subscription for Apple Watch features and Hot Days reminder adjustments. The App Store may offer a free trial if you’re eligible. Existing records remain visible if Pro ends. Check the App Store for current terms. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "WaterDone saves logs and settings on your iPhone. No account is needed. It sends your approximate location to Apple Weather for a forecast only if you turn on Hot Days. Notifications and Apple Health integration are optional.",
     "faq": [
       {
@@ -1830,7 +1868,7 @@
           "設定でお知らせの間隔（2〜4時間）、時間帯、1日の通知回数の上限を決めます。通知なしでも使えます。",
           "必要なら、Appleヘルスケアへの記録をオンにします。"
         ],
-        "pricing": "無料でダウンロードでき、記録・リズムのお知らせ・食事の記録・ウィジェット・ヘルスケアへの書き込みは無料です。任意のProは月額または年額の自動更新サブスクリプションで、Apple Watch機能と暑い日の通知調整を追加します。対象者にはApp Storeが無料体験を表示する場合があります。Pro終了後も既存の記録は表示できます。最新条件はApp Storeでご確認ください。",
+        "pricing": "無料でダウンロードでき、記録・リズムのお知らせ・食事の記録・ウィジェット・ヘルスケアへの書き込みは無料です。任意のProは月額または年額の自動更新サブスクリプションで、Apple Watch機能と暑い日の通知調整を追加します。対象者にはApp Storeが無料体験を表示する場合があります。Pro終了後も既存の記録は表示できます。最新条件はApp Storeでご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "記録と設定はiPhoneに保存します。アカウントは不要です。「暑い日」をオンにした場合だけ、天気予報のためにおおよその位置をApple Weatherに送ります。通知とヘルスケア連携は任意です。",
         "faq": [
           {
@@ -1951,8 +1989,8 @@
         "answer": "Yes. PinLog is free to download and use, and there are no ads. Check the App Store listing for current pricing details."
       },
       {
-        "question": "Where are my notes stored? Do I need an account?",
-        "answer": "No account is needed. Pins are stored only on your iPhone, and the app uses no analytics, ads, or tracking."
+        "question": "Where does PinLog save my pins?",
+        "answer": "Pins stay on this device and you don’t need an account. PinLog uses no analytics, ads or tracking."
       },
       {
         "question": "Can I save links from Safari or other apps?",
@@ -1975,8 +2013,8 @@
         "answer": "Yes. Use a pin's bell to set a reminder for Tonight, Tomorrow morning, the Weekend, or a date and time you choose. You can also turn on a daily notification that brings back one pin at your chosen time."
       },
       {
-        "question": "Is PinLog a full notes app with folders and sync?",
-        "answer": "No, and that is by design. PinLog is a small capture tool — no tags, no folders, and no sync. It is built for saving something quickly and coming back to it later."
+        "question": "Can I organize pins in folders or sync them across devices?",
+        "answer": "No. PinLog doesn’t support folders, tags or sync between devices."
       },
       {
         "question": "Does PinLog read my clipboard automatically?",
@@ -2029,8 +2067,8 @@
             "answer": "はい。無料でダウンロード・利用でき、広告もありません。最新の情報はApp Storeでご確認ください。"
           },
           {
-            "question": "メモはどこに保存されますか？アカウントは必要ですか？",
-            "answer": "アカウントは不要です。ピンはこのiPhoneの中だけに保存され、解析・広告・トラッキングも使用していません。"
+            "question": "ピンはどこに保存されますか？",
+            "answer": "登録なしで、この端末だけに保存できます。利用状況の解析や広告、トラッキングはありません。"
           },
           {
             "question": "Safariや他のアプリからリンクを保存できますか？",
@@ -2053,8 +2091,8 @@
             "answer": "はい。ピンのベルから「今夜」「明日の朝」「週末」「日時を選ぶ」で通知を設定できます。設定でオンにすると、毎日決めた時刻にピンを1つ届けます。"
           },
           {
-            "question": "フォルダや同期のある本格的なメモアプリですか？",
-            "answer": "いいえ、あえてそうしていません。PinLogは小さな保存ツールで、タグもフォルダも同期もありません。すばやく保存して、あとで戻ることに集中しています。"
+            "question": "ピンをフォルダに分けたり、ほかの端末と同期したりできますか？",
+            "answer": "フォルダ分けや端末間の同期はできません。タグもありません。"
           },
           {
             "question": "クリップボードを勝手に読み取りますか？",
@@ -2119,7 +2157,7 @@
       "On text cards, you can also swipe after revealing the answer. Swipe right for Got it or left for Not yet.",
       "When two or more questions are ready today, you can choose Just one question in Learn."
     ],
-    "pricing": "You can keep two sets for free, with unlimited typed and photo questions and up to 50 questions per paste. Regular practice, Read aloud, spaced review and text exports for Anki and Quizlet are free. Study Buddy Premium is an optional monthly or yearly subscription that renews automatically. It lifts the two-set and 50-question limits and includes Tricky questions, file imports (.apkg, text, CSV and TSV) and the Apple Watch timer. The timer, all records, buddy, iCloud sync and Study Pair stay free. This week’s and this month’s charts and this month’s calendar are free. Earlier charts and calendars require Premium. Existing Study Buddy Pro owners keep their benefits. Check the App Store for current pricing.",
+    "pricing": "You can keep two sets for free, with unlimited typed and photo questions and up to 50 questions per paste. Regular practice, Read aloud, spaced review and text exports for Anki and Quizlet are free. Study Buddy Premium is an optional monthly or yearly subscription that renews automatically. It lifts the two-set and 50-question limits and includes Tricky questions, file imports (.apkg, text, CSV and TSV) and the Apple Watch timer. The timer, all records, buddy, iCloud sync and Study Pair stay free. This week’s and this month’s charts and this month’s calendar are free. Earlier charts and calendars require Premium. Existing Study Buddy Pro owners keep their benefits. Check the App Store for current pricing. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "There are no ads and no app account is required. Your device saves records and sets locally. The app doesn’t send them to the developer’s servers. Text recognition and Read aloud run on your device. Photos with hidden words and the name your buddy calls you stay on that device only. Optional sync also saves records in your private iCloud, which the developer can’t see. Existing link pairs use the creator’s private iCloud. Code pairs use the app’s storage on Apple’s servers for display names, roles, buddy details, study status, current session start times and 14 days of daily study totals and cheers. The developer and users who know the room ID can also read this data. Anyone with a valid code can join, so share it only with your partner. Older daily totals and cheers drop off on update and may remain longer if you stop using the app. Leaving a pair deletes your shared data. See the App Store privacy label for details.",
     "faq": [
       {
@@ -2156,7 +2194,7 @@
       },
       {
         "question": "Do Anki images and review dates carry over?",
-        "answer": "You can import one image per side. Audio and review dates stay behind. Save an .apkg with media and “Support older Anki versions” turned on, then choose Import a file (Premium)."
+        "answer": "Premium imports up to one image per side, but audio and review dates stay in Anki. Save an .apkg with media and “Support older Anki versions” turned on, then choose Import a file in Study Buddy."
       },
       {
         "question": "Can I study for tomorrow’s test without changing review dates?",
@@ -2223,7 +2261,7 @@
           "文字のカードでは、答えを見たあとにスワイプもできます。右が「覚えた」、左が「まだ」です。",
           "今日の問題が2問以上あれば、「覚える」の「1問だけ」から始められます。"
         ],
-        "pricing": "無料で問題集を2冊まで作れます。手入力と写真の問題は問数の制限がなく、貼り付けは1回につき先頭の50問まで。通常の練習、読み上げ、復習日の設定、Anki 用・Quizlet 用のテキストの書き出しも無料です。任意の「Study Buddy プレミアム」は月額または年額の自動更新サブスクリプションです。冊数と貼り付けの50問の制限がなくなり、「苦手だけ」の練習、.apkg・テキスト・CSV・TSV ファイルからの読み込み、Apple Watch のタイマーなどが使えます。タイマー・すべての記録・バディ・iCloud 同期・スタディペアは無料です。今週と今月のグラフ、今月のカレンダーも無料です。過去の週や月のグラフと過去の月のカレンダーにはプレミアムが必要です。以前「Study Buddy Pro」を購入した方は、登録なしで特典をずっと使えます。最新の価格・提供状況は App Store でご確認ください。",
+        "pricing": "無料で問題集を2冊まで作れます。手入力と写真の問題は問数の制限がなく、貼り付けは1回につき先頭の50問まで。通常の練習、読み上げ、復習日の設定、Anki 用・Quizlet 用のテキストの書き出しも無料です。任意の「Study Buddy プレミアム」は月額または年額の自動更新サブスクリプションです。冊数と貼り付けの50問の制限がなくなり、「苦手だけ」の練習、.apkg・テキスト・CSV・TSV ファイルからの読み込み、Apple Watch のタイマーなどが使えます。タイマー・すべての記録・バディ・iCloud 同期・スタディペアは無料です。今週と今月のグラフ、今月のカレンダーも無料です。過去の週や月のグラフと過去の月のカレンダーにはプレミアムが必要です。以前「Study Buddy Pro」を購入した方は、登録なしで特典をずっと使えます。最新の価格・提供状況は App Store でご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "広告はありません。アプリのアカウント登録は不要です。勉強の記録と問題集は端末内に保存し、開発者のサーバーには送りません。文字認識と読み上げは端末内で行います。言葉を隠した写真と、バディがあなたを呼ぶときの名前は、その端末だけに保存します。個人の同期をオンにすると、記録は自分の iCloud にも保存され、開発者は見られません。従来のリンク方式のペアは作成者の iCloud で共有します。コード方式では、表示名・役割・バディの情報・勉強中かどうかとその開始時刻を Apple のアプリ用領域に保存します。直近14日分の日ごとの勉強時間と応援もここに保存します。開発者や部屋の ID を知る利用者も読めます。有効なコードを持つ人は参加できるので、相手にだけ渡してください。古い日別の合計と応援は更新時に外れます。使わない間に14日で自動削除されるわけではありません。ペアを抜けると自分の共有データは削除されます。詳しくは App Store のプライバシーラベルをご確認ください。",
         "faq": [
           {
@@ -2408,8 +2446,8 @@
         "answer": "Yes. It is free to download and use, with no ads and no account. Check the App Store listing for current pricing details."
       },
       {
-        "question": "Does the app collect any data?",
-        "answer": "There is no account. Apple Health is optional and off by default; sleep records are only read for display and Health data stays on your device. Please also see the privacy policy linked on the App Store page."
+        "question": "How does the app use my sleep data?",
+        "answer": "With your permission, the app reads sleep data from Apple Health for display on your device. You’ll see it on the morning card and in This week’s sleep. It doesn’t change them. Access is off by default."
       },
       {
         "question": "Can I listen with the screen locked without following numbers?",
@@ -2420,16 +2458,16 @@
         "answer": "Choose a timer of 5, 10, 15 or 20 minutes. Counting ends at 100 sheep or the timer, whichever comes first. Shuffle also stops if it runs out of words. The app doesn’t detect when you fall asleep."
       },
       {
-        "question": "What does it write to Apple Health?",
-        "answer": "Only if you turn it on, it saves breathing sessions you finished as Mindful Minutes. Sleep records are only read for display on the morning card and in This week's sleep."
+        "question": "Does the app save breathing sessions to Apple Health?",
+        "answer": "Only if you turn this on. Completed breathing sessions are saved as Mindful Minutes."
       },
       {
         "question": "What do the dashes and sheep mean in my sleep history?",
-        "answer": "A dash means there’s no reading to display. Check the sleep display setting and permission to read sleep in Health. A sheep marks a night when you started counting or Shuffle."
+        "answer": "A dash means there’s no sleep data to display, and a sheep marks a night when you started counting or Shuffle. If you see only dashes, check the sleep display setting and permission to read sleep in Health."
       },
       {
-        "question": "Is this a medical sleep treatment?",
-        "answer": "No. Sheep to Sleep is a relaxation and bedtime aid only. It is not a medical device and does not promise any effect. If trouble sleeping continues, please talk to a doctor."
+        "question": "Can I use it to treat sleep problems?",
+        "answer": "No. Sheep to Sleep helps you wind down before bed. It’s not a medical device. If sleep problems persist, talk to a doctor."
       }
     ],
     "locales": {
@@ -2475,8 +2513,8 @@
             "answer": "はい、無料でダウンロード・利用でき、広告やアカウント登録はありません。最新の価格はApp Storeでご確認ください。"
           },
           {
-            "question": "データは収集されますか？",
-            "answer": "アカウントはありません。ヘルスケア連携は任意で最初はオフです。睡眠の記録は表示のために読むだけで、データは端末の中だけで扱います。詳しくはApp Storeページのプライバシーポリシーをご覧ください。"
+            "question": "睡眠の記録は何に使いますか？",
+            "answer": "許可した場合だけ、端末で表示するためにヘルスケアの睡眠記録を読み取ります。朝のカードと「この1週間の眠り」で見られます。睡眠の記録は変更しません。初期設定はオフです。"
           },
           {
             "question": "数字を追わずに、画面を消して聞けますか？",
@@ -2487,16 +2525,16 @@
             "answer": "タイマーは5・10・15・20分から選べます。数え上げは100匹か設定時間の早いほうで終わります。シャッフルは言葉が尽きても止まります。眠ったかどうかは判定しません。"
           },
           {
-            "question": "ヘルスケアには何が書き込まれますか？",
-            "answer": "オンにした場合のみ、最後までやった呼吸ガイドがマインドフルネスに記録されます。睡眠の記録は、朝のカードと「この1週間の眠り」に表示するために読むだけです。"
+            "question": "呼吸ガイドを使うとヘルスケアに記録されますか？",
+            "answer": "記録をオンにした場合だけ、最後まで行った呼吸ガイドをマインドフルネスに保存します。"
           },
           {
             "question": "眠りの記録にある「–」と羊の印は何ですか？",
-            "answer": "「–」は読み取れた睡眠の記録がないところです。設定の睡眠表示とヘルスケアの読み取り許可を確認してください。羊の印は数え上げかシャッフルを始めた夜に付きます。"
+            "answer": "「–」は表示できる睡眠記録がない夜、羊は数え上げかシャッフルを始めた夜です。「–」が続くときは、アプリの睡眠表示とヘルスケアの読み取り許可を確認してください。"
           },
           {
-            "question": "これは睡眠の治療用アプリですか？",
-            "answer": "いいえ。Sheep to Sleepはリラックスと就寝前のための道具で、医療機器ではなく、効果を約束するものでもありません。眠れない状態が続く場合は、医師にご相談ください。"
+            "question": "眠れないときの治療に使えますか？",
+            "answer": "治療には使えません。寝る前にくつろぐためのアプリで、医療機器ではありません。眠れない状態が続く場合は医師にご相談ください。"
           }
         ]
       }
@@ -2546,16 +2584,16 @@
         "answer": "Yes, it is free to download and use. Check the App Store listing for current pricing details."
       },
       {
-        "question": "Is it safe for kids? Does it collect any data?",
-        "answer": "The app is local-only, with no accounts, no ads, and no tracking. The data it stores stays on your device: a counter of created combos and your saved favorite combos."
+        "question": "Where are my child’s combinations saved?",
+        "answer": "Only favorites and the number of combinations created are saved on your device. There are no accounts, ads or tracking."
       },
       {
         "question": "Does it work offline?",
         "answer": "Yes. The app works completely offline, so everything works without an internet connection."
       },
       {
-        "question": "How does the voice reading work?",
-        "answer": "The app uses the iPhone's built-in speech synthesizer, generated on your device. Each line of the generated script is spoken separately with pauses, at Normal or Slow speed, and the line being read is highlighted on screen."
+        "question": "Can I slow down the voice?",
+        "answer": "Yes. Choose Normal or Slow. Your iPhone reads one line at a time with a pause between lines. The current line is highlighted."
       },
       {
         "question": "What are the sound groups?",
@@ -2608,16 +2646,16 @@
             "answer": "はい、無料でダウンロード・利用できます。最新の価格はApp Storeでご確認ください。"
           },
           {
-            "question": "子どもに使わせても安全ですか？データは収集されますか？",
-            "answer": "アカウント登録・広告・トラッキングのない、端末内で完結するアプリです。保存されるのは、作ったコンボの回数と保存したお気に入りのコンボだけで、端末の中に残ります。"
+            "question": "子どもが作った組み合わせはどこに残りますか？",
+            "answer": "お気に入りに保存した組み合わせと、作った回数だけが端末に残ります。登録は不要で、広告やトラッキングもありません。"
           },
           {
             "question": "オフラインでも使えますか？",
             "answer": "はい。完全にオフラインで動くので、インターネット接続がなくてもすべての機能が使えます。"
           },
           {
-            "question": "読み上げはどういう仕組みですか？",
-            "answer": "iPhoneに内蔵された音声合成を使い、端末の中で読み上げます。生成された台本を1行ずつ間をあけて、「ふつう」または「ゆっくり」の速さで読み上げ、いま読んでいる行が画面上でハイライトされます。"
+            "question": "読み上げをゆっくりにできますか？",
+            "answer": "はい。「ふつう」と「ゆっくり」から選べます。iPhoneの音声で1行ずつ間をあけて読み、読んでいる行に色が付きます。"
           },
           {
             "question": "音のグループにはどんなものがありますか？",
@@ -2667,12 +2705,12 @@
       "Tap Reverse or Make Boomerang, then preview the finished clip.",
       "Save to Photos or share. You can usually share it again from Created Videos. If the app can’t keep it there, save or share before closing the result."
     ],
-    "pricing": "New users can reverse a selection of up to 15 seconds at 1× for free with a small logo at the bottom right. The optional Pro subscription removes the logo and adds speed controls, Boomerang and selections up to 60 seconds. If you used UndoCam before 1.4, you keep speed controls, Boomerang and logo-free exports for free. Selecting more than 15 seconds still requires Pro.",
+    "pricing": "New users can reverse a selection of up to 15 seconds at 1× for free with a small logo at the bottom right. The optional Pro subscription removes the logo and adds speed controls, Boomerang and selections up to 60 seconds. If the app confirms you used UndoCam before 1.4, you keep speed controls, Boomerang and logo-free exports for free. Selecting more than 15 seconds still requires Pro. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "Videos are processed entirely on your iPhone. UndoCam does not require an account, does not upload your videos, and has no ads. Your original video stays untouched. See the App Store privacy label for the current declaration.",
     "faq": [
       {
         "question": "Can I save a reversed video for free without a logo?",
-        "answer": "Only if you used UndoCam before 1.4. You also keep speed controls and Boomerang. New users can reverse up to 15 seconds at 1× for free with a small logo at the bottom right. Pro removes the logo and adds speed controls and Boomerang. Everyone needs Pro for selections over 15 seconds, up to 60 seconds."
+        "answer": "Only if the app confirms you used UndoCam before 1.4. You also keep speed controls and Boomerang. New users can reverse up to 15 seconds at 1× for free with a small logo at the bottom right. Pro removes the logo and adds speed controls and Boomerang. Everyone needs Pro for selections over 15 seconds, up to 60 seconds."
       },
       {
         "question": "Can I reverse a part in the middle of a long video?",
@@ -2732,12 +2770,12 @@
           "「逆再生にする」か「ブーメランを作る」を押して、仕上がりを確認します。",
           "「写真」に保存するか、共有します。通常は「作った動画」から再び共有できます。保管に失敗したら、結果を閉じる前に保存か共有をしてください。"
         ],
-        "pricing": "初めて使う方は、15秒までの区間を等速で無料で逆再生できます。右下に小さなロゴが入ります。任意の定額プラン「Pro」ならロゴが消え、最長60秒の区間選択、速度変更、ブーメランが使えます。1.4より前からお使いの方は、引き続きロゴなしで、速度変更とブーメランも無料です。15秒を超える区間を選ぶにはProが必要です。",
+        "pricing": "初めて使う方は、15秒までの区間を等速で無料で逆再生できます。右下に小さなロゴが入ります。任意の定額プラン「Pro」ならロゴが消え、最長60秒の区間選択、速度変更、ブーメランが使えます。1.4より前からの利用が確認できた方は、引き続きロゴなしで、速度変更とブーメランも無料です。15秒を超える区間を選ぶにはProが必要です。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "動画の処理はすべてiPhoneの中で行われます。アカウント不要で、動画のアップロードも広告もありません。元の動画はそのまま残ります。最新の取り扱い内容はApp Storeのプライバシーラベルをご確認ください。",
         "faq": [
           {
             "question": "無料で逆再生して保存するとロゴは付きますか？",
-            "answer": "初めて使う方は右下に小さなロゴが付きます。無料で逆再生できるのは15秒までの区間で、速さは等速です。Proならロゴが消え、速度変更とブーメランも使えます。1.4より前からお使いの方はこの3つが引き続き無料です。15秒を超える区間を選ぶにはProが必要です。上限は60秒です。"
+            "answer": "初めて使う方は右下に小さなロゴが付きます。無料で逆再生できるのは15秒までの区間で、速さは等速です。Proならロゴが消え、速度変更とブーメランも使えます。1.4より前からの利用が確認できた方はこの3つが引き続き無料です。15秒を超える区間を選ぶにはProが必要です。上限は60秒です。"
           },
           {
             "question": "長い動画の途中だけ逆再生できますか？",
@@ -2770,7 +2808,7 @@
           "쏟아진 물이 컵 안으로 되돌아갑니다. 수영장에 뛰어든 사람이 물 밖으로 솟아오릅니다. 어질러진 방이 저절로 정리됩니다. 늘 보던 장면도 거꾸로 돌리면 조금 더 재미있어집니다.",
           "사진 앱에서 동영상을 고른 뒤 거꾸로 재생할 구간을 선택하세요. 소리도 거꾸로 재생하거나 끌 수 있습니다. 결과를 미리 보고 사진 앱에 저장하거나 공유하세요.",
           "처음 사용하는 분은 최대 15초 구간을 원래 속도로 무료로 거꾸로 재생할 수 있습니다. 오른쪽 아래에 작은 로고가 표시됩니다. Pro를 구독하면 로고가 사라지고 최대 60초까지 선택할 수 있습니다. 속도 조절과 부메랑도 사용할 수 있습니다.",
-          "1.4 버전 이전부터 사용한 분은 로고 없이 속도 조절과 부메랑을 계속 무료로 사용할 수 있습니다. 15초를 넘는 구간을 선택하려면 Pro가 필요합니다. 부메랑은 최대 10초까지 선택할 수 있습니다."
+          "1.4 버전 이전부터 사용한 것으로 확인되면 로고 없이 속도 조절과 부메랑을 계속 무료로 사용할 수 있습니다. 15초를 넘는 구간을 선택하려면 Pro가 필요합니다. 부메랑은 최대 10초까지 선택할 수 있습니다."
         ]
       },
       "zh-hans": {
@@ -2778,7 +2816,7 @@
           "洒出去的水飞回杯子里。 跳进泳池的人从水里倒飞起来。 凌乱的房间自己收拾整齐。平常的小片段倒过来看，就多了一点乐趣。",
           "从“照片”中选择视频，选好要倒放的片段。声音可以一起倒放，也可以静音。预览后，存储到“照片”或分享。",
           "新用户可以免费按原速倒放最长 15 秒的片段，右下角会有一个小标志。订阅 Pro 可去掉标志，选择最长 60 秒的片段，还能调速和使用“回旋”。",
-          "从 1.4 版之前就开始使用的用户仍可免费调速、使用“回旋”并导出无标志的视频。选择超过 15 秒的片段仍需订阅 Pro。“回旋”最多可选 10 秒。"
+          "如果应用确认你在 1.4 版之前就已使用，你仍可免费调速、使用“回旋”并导出无标志的视频。选择超过 15 秒的片段仍需订阅 Pro。“回旋”最多可选 10 秒。"
         ]
       },
       "zh-hant": {
@@ -2786,7 +2824,7 @@
           "灑出來的水飛回杯子裡。 跳進泳池的人從水面倒飛起來。 凌亂的房間自己收拾整齊。日常的小片段倒過來看，就多了一點樂趣。",
           "從「照片」選擇影片，選好要倒放的片段。聲音可以一起倒放，也可以靜音。預覽後，儲存到「照片」或分享。",
           "新使用者可以免費以原速倒放最長 15 秒的片段，右下角會有一個小標誌。訂閱 Pro 可移除標誌，選取最長 60 秒的片段，還能調整速度和使用「迴旋」。",
-          "從 1.4 版之前就開始使用的使用者仍可免費調整速度、使用「迴旋」並輸出沒有標誌的影片。選取超過 15 秒的片段仍需訂閱 Pro。「迴旋」最多可選 10 秒。"
+          "如果 App 確認你在 1.4 版之前就已使用，你仍可免費調整速度、使用「迴旋」並輸出沒有標誌的影片。選取超過 15 秒的片段仍需訂閱 Pro。「迴旋」最多可選 10 秒。"
         ]
       }
     }
@@ -2830,7 +2868,7 @@
       "Add a Home Screen or Lock Screen widget. When you change locations, open the app to check the forecast.",
       "Optional: with Today Ready Pro, set up a Shortcuts automation to be notified when you leave home, or add your family."
     ],
-    "pricing": "Today Ready is free to download. Today's answer, the morning notification, the runs-cold and runs-hot adjustment, and the widgets are free. Today Ready Pro is an optional auto-renewable subscription, billed monthly or yearly, with a 1-week free trial for eligible new subscribers, and it supports Family Sharing. Your saved places, family and settings are not deleted when a subscription ends, and current-location weather and all free features remain available. Check the App Store listing for current prices and details.",
+    "pricing": "Today Ready is free to download. Today's answer, the morning notification, the runs-cold and runs-hot adjustment, and the widgets are free. Today Ready Pro is an optional auto-renewable subscription, billed monthly or yearly, with a 1-week free trial for eligible new subscribers, and it supports Family Sharing. Your saved places, family and settings are not deleted when a subscription ends, and current-location weather and all free features remain available. Check the App Store listing for current prices and details. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "Today Ready requests weather from Apple Weather for your location or chosen city. If the forecast gets old, the widget may also request weather using the coordinates of the last place used. Saved places and family settings stay on your device. No account, ads or tracking. Apple handles payments.",
     "faq": [
       {
@@ -2902,7 +2940,7 @@
           "ホーム画面やロック画面にウィジェットを追加します。場所を変えたらアプリを開いて確認してください。",
           "任意：Proに登録すると、家を出るときの通知をショートカットで設定したり、家族を追加したりできます。"
         ],
-        "pricing": "無料でダウンロードできます。今日の答え、朝の通知、寒がり・暑がりの調整、ウィジェットは無料です。「Today Ready Pro」は月額・年額の任意の自動更新サブスクリプションで、初めての方（対象の方のみ）は1週間無料で試せ、ファミリー共有にも対応しています。サブスクリプションが終了しても、保存した地点・家族・設定は削除されず、現在地の天気と無料機能は引き続き使えます。最新の価格・内容はApp Storeでご確認ください。",
+        "pricing": "無料でダウンロードできます。今日の答え、朝の通知、寒がり・暑がりの調整、ウィジェットは無料です。「Today Ready Pro」は月額・年額の任意の自動更新サブスクリプションで、初めての方（対象の方のみ）は1週間無料で試せ、ファミリー共有にも対応しています。サブスクリプションが終了しても、保存した地点・家族・設定は削除されず、現在地の天気と無料機能は引き続き使えます。最新の価格・内容はApp Storeでご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "現在地か選んだ都市の天気をApple Weatherから取得します。ウィジェットも前回の場所の予報が古くなると、その場所の緯度・経度を使って天気の取得を試みることがあります。保存地点や家族の設定は端末に保存します。アカウント不要・広告なし・追跡なしです。決済はAppleが扱います。",
         "faq": [
           {
@@ -3150,8 +3188,8 @@
         "answer": "Your records stay on this device. BaroNote has no account, no cloud sync, no server upload, and no tracking. You can delete all local data from Settings."
       },
       {
-        "question": "Does BaroNote work on every iPhone?",
-        "answer": "The pressure reading uses the iPhone's built-in barometric sensor. On devices without a pressure sensor, the app shows an unavailable state. BaroNote requires iOS 17 or later."
+        "question": "Which iPhones can measure air pressure?",
+        "answer": "You need an iPhone with a barometer running iOS 17 or later. If there’s no sensor, the app shows that the reading is unavailable."
       },
       {
         "question": "How recent is the pressure on the widget?",
@@ -3222,8 +3260,8 @@
             "answer": "記録は端末内に保存されます。アカウント・クラウド同期・サーバーへのアップロード・トラッキングはなく、設定からすべてのデータを削除することもできます。"
           },
           {
-            "question": "どのiPhoneでも使えますか？",
-            "answer": "気圧の表示にはiPhone内蔵の気圧センサーを使用します。センサーを搭載していない端末では、測定できない旨が表示されます。iOS 17以降が必要です。"
+            "question": "どのiPhoneで気圧を測れますか？",
+            "answer": "気圧センサーを搭載したiOS 17以降のiPhoneが必要です。センサーがない場合は測定できないと表示されます。"
           },
           {
             "question": "ウィジェットの気圧はいつの値？",
@@ -3319,12 +3357,12 @@
         "answer": "Yes. It is free to download and use, with no ads and no account. Check the App Store listing for current pricing details."
       },
       {
-        "question": "Does the app see my financial data?",
-        "answer": "No. AssetCurve has no network connection and no account. Everything is calculated on your device, and your inputs are not sent anywhere."
+        "question": "Are the amounts I enter sent anywhere?",
+        "answer": "No. AssetCurve uses the amounts to calculate results on your device. It needs no connection or account."
       },
       {
-        "question": "Is this investment advice?",
-        "answer": "No. AssetCurve does not recommend any investment. Results are rough simulations with monthly compounding that do not guarantee future outcomes. Taxes, fees, currency changes, and market volatility are not included."
+        "question": "Will it recommend an investment?",
+        "answer": "No. AssetCurve estimates growth with monthly compounding. It doesn’t guarantee returns or account for taxes, fees, exchange rates or market swings."
       },
       {
         "question": "How are the calculations done?",
@@ -3383,12 +3421,12 @@
             "answer": "はい、無料でダウンロード・利用でき、広告もアカウント登録もありません。最新の価格はApp Storeでご確認ください。"
           },
           {
-            "question": "入力した金額のデータはどう扱われますか？",
-            "answer": "通信機能もアカウントもなく、計算はすべて端末の中で行います。入力した金額がどこかに送信されることはありません。"
+            "question": "入力した金額はどこかに送られますか？",
+            "answer": "送られません。計算はすべて端末内で行い、通信も登録も不要です。"
           },
           {
-            "question": "これは投資助言ですか？",
-            "answer": "いいえ。AssetCurveは特定の投資を推奨するものではありません。結果は毎月複利で計算したおおまかな目安で、将来の成果を保証するものではなく、税金・手数料・為替・相場の変動は含みません。"
+            "question": "どの商品に投資すればよいか教えてくれますか？",
+            "answer": "特定の商品は勧めません。毎月の複利で計算した目安で、将来の結果は保証しません。税金、手数料、為替や相場の変動は含みません。"
           },
           {
             "question": "計算はどのように行われますか？",
@@ -3609,16 +3647,16 @@
         "answer": "Yes. Choose Oshi and then a person or a group. For a person, you can save the birthday with only the month and day. For a group, the app counts down to the next anniversary of its formation or debut. The app does not include any celebrity information, so you enter it yourself."
       },
       {
-        "question": "Can I keep family members who have passed away?",
+        "question": "Can I save details for a relative who has passed away?",
         "answer": "Yes. The app shows their age at death (full and kazoedoshi), how old they would be today, the next memorial day, and memorial-service years such as the first and third anniversaries. How these years are counted can differ by religious tradition and region, so treat them as general guidance."
       },
       {
-        "question": "What is wareki and which eras does the app support?",
-        "answer": "Wareki is the Japanese era calendar used on official documents. The app converts dates across the five modern eras — Meiji, Taisho, Showa, Heisei, and Reiwa — correctly handles the dates where eras change, and can read non-existent notations such as Heisei 32 or Showa 100 as the right Western year and era."
+        "question": "Which Japanese eras can I convert?",
+        "answer": "You can convert dates in five eras of the Japanese calendar (wareki) — Meiji, Taisho, Showa, Heisei and Reiwa. The app accounts for the exact dates when eras changed. It can also convert labels like Heisei 32 or Showa 100 to the corresponding Western year and actual era."
       },
       {
-        "question": "What are yakudoshi and kazoedoshi?",
-        "answer": "Yakudoshi are years traditionally considered inauspicious in Japan, which differ for men and women. Kazoedoshi is the traditional age counting where you are 1 at birth. The app shows both as common cultural guidance, without any claims about fortune or misfortune."
+        "question": "How does the app count age for yakudoshi?",
+        "answer": "In the traditional Japanese count (kazoedoshi), you start at one at birth and add a year each New Year’s Day. The app shows yakudoshi, years traditionally considered unlucky, as cultural references. The customary ages differ for men and women."
       },
       {
         "question": "Can it remind me about birthdays and anniversaries?",
@@ -3631,6 +3669,10 @@
       {
         "question": "Is this a fortune-telling app?",
         "answer": "No. Yakudoshi, longevity, and memorial years are shown as widely used reference points, and rokuyo and zodiac compatibility are explained as traditional calendar lore without scores. The app makes no statements about luck, misfortune, health, or religious effect."
+      },
+      {
+        "question": "How do I move family profiles to a new device?",
+        "answer": "Save a JSON backup from Settings on your old device. Import it on the new one. Choose to add the profiles if you want to keep the ones already there."
       }
     ],
     "locales": {
@@ -3714,6 +3756,10 @@
           {
             "question": "占いのアプリですか？",
             "answer": "いいえ。厄年・長寿祝い・年忌は広く知られた目安として、六曜や干支の相性は暦の言い伝えとして表示するだけで、点数での判定もしません。運勢・吉凶・健康・宗教的な効果について何かを述べるものではありません。"
+          },
+          {
+            "question": "機種変更で家族のプロフィールを移すには？",
+            "answer": "前の端末で設定のバックアップからJSONファイルを保存します。新しい端末でそのファイルを読み込みます。今のプロフィールも残すなら、追加を選んでください。"
           }
         ]
       }
@@ -3878,7 +3924,7 @@
       }
     ],
     "short_description": "Copy text from photos, screenshots, documents, and PDFs. Read many images and export detected tables.",
-    "meta_description": "Use OCR Copy to copy text from multiple images on your iPhone without selecting each line. Recognition runs on your device, with 5 free reads a day.",
+    "meta_description": "Copy text from multiple images on your iPhone without selecting each line. OCR Copy reads text on your device. The usual free limit is five reads a day.",
     "categories": [
       "productivity",
       "tap-tools"
@@ -3886,7 +3932,7 @@
     "overview": [
       "OCR Copy turns photos, screenshots, paper documents and PDFs into text you can copy. Select several photos to get one combined result or a separate result for each image.",
       "For a long conversation, select the screenshots in order and choose Combine into One. When at least two lines match at the end of one screenshot and the start of the next, the overlapping text appears once.",
-      "Recognition works offline on your iPhone. You can search saved results in the Library and copy them again. You get five free reads a day. Pro removes the daily limit."
+      "Recognition works offline on your iPhone. You can search saved results in the Library and copy them again. The free plan normally includes five reads a day. Pro removes the daily limit."
     ],
     "target_users": [
       "People who frequently retype text from receipts, packages, books, or paper documents",
@@ -3905,7 +3951,7 @@
       "Search the Library by title or text, organise results in groups and optionally include them in iPhone Search.",
       "Lock the Library with Face ID. Export the whole Library as text, a searchable PDF or a ZIP.",
       "Recognise text on your device without an account, ads or tracking.",
-      "You get five free reads a day and three groups. Pro removes both limits."
+      "The free plan normally includes five reads a day and up to three groups. Pro removes both limits."
     ],
     "how_to_use": [
       "Open OCR Copy and choose photos or screenshots, live scan, or camera capture. You can also tap Share in Photos or right after a screenshot and choose OCR Copy.",
@@ -3915,7 +3961,7 @@
       "Paste the text into a note or message.",
       "If words look wrong, choose the language of the original in Settings under OCR Language."
     ],
-    "pricing": "OCR Copy is free to download with 5 reads a day and up to 3 Library groups. Photos, document scans and shared images count once per image when text is found. In Live, copying new text counts as one read. Copying a result again, saving and exporting don’t count. OCR Copy Pro renews monthly or yearly. It removes the group and daily read limits, including the daily limit for sharing and Shortcuts. You can select up to 300 images at once in the app. Eligible yearly subscribers may receive a one-week trial. People who used OCR Copy before version 1.5 keep unlimited reading. See the App Store for current terms.",
+    "pricing": "OCR Copy is free to download with 5 reads a day and up to 3 Library groups. Photos, document scans and shared images count once per image when text is found. In Live, copying new text counts as one read. Copying a result again, saving and exporting don’t count. OCR Copy Pro renews monthly or yearly. It removes the group and daily read limits, including the daily limit for sharing and Shortcuts. You can select up to 300 images at once in the app. Eligible yearly subscribers may receive a one-week trial. People who used OCR Copy before version 1.5 keep unlimited reading. See the App Store for current terms. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "Apple Vision recognises text on your iPhone, even offline. On supported devices, AI suggestions are also generated locally. Automatic saving is on for new installs. The Library can keep document images as well as text. Results from the share sheet may lack some images. A ZIP export of the Library can include saved originals. There’s no account, advertising or tracking. The App Store handles subscriptions through your Apple Account.",
     "faq": [
       {
@@ -3940,11 +3986,11 @@
       },
       {
         "question": "I can’t select text in a PDF. How do I make it searchable?",
-        "answer": "Choose Files & PDF on the OCR tab and open the PDF. The app takes the first 50 pages. When all page images are available, choose Export → Save to Files in the result to save a searchable PDF."
+        "answer": "Open the scan in Files & PDF on the OCR tab and export a searchable PDF from the results. OCR Copy takes the first 50 pages. Once all page images are available, choose Export → Save to Files."
       },
       {
         "question": "Does every PDF page use a read?",
-        "answer": "No. Pages with text the app can extract directly don’t count. Scanned pages use your remaining reads. Each page processed counts once, even if blank. You get five free reads daily, resetting at midnight. Pro removes the daily limit. See the App Store for current prices."
+        "answer": "Pages with text the app can extract directly don’t count. Scanned pages use your remaining reads. Each page processed counts once, even if blank. The standard free limit is five reads a day and resets at midnight. Pro subscribers and people who used the app before version 1.5 have unlimited reads. See the App Store for current prices."
       }
     ],
     "locales": {
@@ -3965,11 +4011,11 @@
         ],
         "name": "OCRコピー - 画像を文字起こし",
         "short_description": "写真やスクショをiPhoneの中で文字起こし。複数の画像の文字をまとめてコピーできます。",
-        "meta_description": "OCRコピーでスクショや写真を文字起こし。画像の文字を指で選ばずにまとめてコピーできます。読み取りはiPhone内で行い、1日5回まで無料です。",
+        "meta_description": "OCRコピーでスクショや写真を文字起こし。画像の文字を指で選ばずにまとめてコピーできます。読み取りはiPhone内で行い、通常は1日5回まで無料です。",
         "overview": [
           "スクショや写真を選ぶだけで、画像の文字をコピーできます。複数枚を文字起こしするときは、1つの文章にまとめるか、1枚ずつ分けるかを選べます。",
           "長い会話のスクショは順に選び、「1つにまとめる」を押します。前の画像の末尾と次の画像の先頭で読み取った文字が2行以上続けて一致すると、重なった行は一度だけ残ります。",
-          "読み取りはiPhone内で行います。保存した結果は保管庫から開いて、もう一度コピーできます。無料は1日5回までで、Proなら回数制限はありません。"
+          "読み取りはiPhone内で行います。保存した結果は保管庫から開いて、もう一度コピーできます。通常は1日5回まで無料です。Proなら回数制限はありません。"
         ],
         "target_users": [
           "レシートや荷物、本、紙の書類の文字を打ち直すことが多い方",
@@ -3988,7 +4034,7 @@
           "保管庫では全角・半角や改行の違いを気にせず検索できます。iPhoneの検索からも探せるように設定できます。",
           "保管庫はFace IDでロックできます。保管庫全体をテキスト・検索できるPDF・ZIPで書き出せます。",
           "文字の読み取りは端末内で行います。アカウント登録・広告・トラッキングはありません。",
-          "無料は1日5回、グループ3件までです。Proで両方の上限がなくなります。"
+          "無料で読み取れるのは通常1日5回です。グループは3件まで作れます。Proで両方の上限がなくなります。"
         ],
         "how_to_use": [
           "アプリを開き、写真・スクショ、ライブスキャン、カメラ撮影のいずれかを選びます。写真アプリや撮ったスクショの「共有」からOCRコピーを選ぶこともできます。",
@@ -3998,7 +4044,7 @@
           "メモやメッセージに貼り付けます。",
           "読み間違いが多いときは、設定の「OCR言語」で原文の言語を選んでください。"
         ],
-        "pricing": "無料で1日5回の読み取りと保管庫のグループ3件まで使えます。写真・書類カメラ・共有画像は、文字が見つかった1枚で1回です。ライブでは新しい内容をコピーすると1回です。結果の再コピー・保存・書き出しは数えません。OCRコピー Proは月額・年額の自動更新で、読み取り回数とグループ数の上限がなくなります。アプリ内で一度に300枚まで選べます。対象者には年額の1週間無料体験があります。1.5より前から無制限の方はそのままです。最新条件はApp Storeでご確認ください。",
+        "pricing": "無料で1日5回の読み取りと保管庫のグループ3件まで使えます。写真・書類カメラ・共有画像は、文字が見つかった1枚で1回です。ライブでは新しい内容をコピーすると1回です。結果の再コピー・保存・書き出しは数えません。OCRコピー Proは月額・年額の自動更新で、読み取り回数とグループ数の上限がなくなります。アプリ内で一度に300枚まで選べます。対象者には年額の1週間無料体験があります。1.5より前からお使いの方は、読み取り回数が引き続き無制限です。最新条件はApp Storeでご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "Apple Visionによる読み取りはiPhone内で行い、オフラインでも使えます。対応機種でのAIの修正案も端末内で作ります。新規インストール時は自動保存がオンです。保管庫には文字のほか、書類の画像も残ることがあります。共有から読んだ結果には画像がそろわない場合があります。保管庫をZIPで書き出すと、保存済みの元画像も入ることがあります。アカウント登録・広告・トラッキングはありません。購読の支払いはApp StoreとApple Accountで処理されます。",
         "faq": [
           {
@@ -4015,7 +4061,7 @@
           },
           {
             "question": "文字をコピーしただけでも写真は残りますか？",
-            "answer": "はい。自動保存がオンだと、書類の画像も保管庫に残ることがあります。新規インストール時はオンです。残したくないときは、読む前に設定の「読み取ったら自動で保管庫に保存」をオフにし、保存せずに閉じます。保存済みの分は保管庫から削除してください。"
+            "answer": "自動保存がオンだと、書類の画像も保管庫に残ることがあります。新規インストール時はオンです。残したくないときは、読む前に設定の「読み取ったら自動で保管庫に保存」をオフにし、保存せずに閉じます。保存済みの分は保管庫から削除してください。"
           },
           {
             "question": "本のページ番号まで貼り付いてしまいます。外せますか？",
@@ -4023,11 +4069,11 @@
           },
           {
             "question": "PDFの文字が選べません。検索できるようにするには？",
-            "answer": "OCRタブの「ファイル・PDF」から読み込みます。対象は先頭50ページです。全ページの画像がそろったら、結果の「書き出す」→「ファイルに保存」で検索できるPDFを保存します。"
+            "answer": "OCRタブの「ファイル・PDF」で読み込み、結果から検索できるPDFを書き出します。対象は先頭50ページです。全ページの画像がそろったら「書き出す」→「ファイルに保存」を選びます。"
           },
           {
             "question": "PDFを開くと全ページ分の回数を使いますか？",
-            "answer": "いいえ。文字を直接取り出せるページは数えません。スキャンしたページは残り回数まで読み取り、処理が終わると白紙でも1ページで1回です。無料は1日5回で、0時に回数が戻ります。Proは回数無制限です。現在の料金はApp Storeで確認できます。"
+            "answer": "文字を直接取り出せるページは数えません。スキャンしたページは残り回数まで読み取り、処理が終わると白紙でも1ページで1回です。通常は1日5回まで無料で、0時に回数が戻ります。Proの方と1.5より前からお使いの方は回数無制限です。料金はApp Storeで確認できます。"
           }
         ],
         "why": [
@@ -4124,7 +4170,7 @@
         "overview": [
           "OCR Copy macht Text aus Fotos, Screenshots und der Kamera kopierbar. Du kannst mehrere Bilder in der gewählten Reihenfolge einlesen und die Ergebnisse zusammenführen oder je Seite behalten. Über das Teilen-Menü lässt sich ein Screenshot direkt an OCR Copy senden.",
           "Apple Vision erkennt Text offline auf deinem iPhone. Du kannst einzelne Zeilen korrigieren oder löschen und den Text danach erneut kopieren. Ab iOS 26 kannst du erkannte Tabellen als Excel- oder CSV-Datei exportieren.",
-          "Gespeicherte Texte findest du in der Bibliothek. Bei Lesefehlern wähle in den Einstellungen unter „OCR-Sprache“ die Sprache der Vorlage. Fünf Lesevorgänge pro Tag sind kostenlos. Pro hebt diese Grenze auf."
+          "Gespeicherte Texte findest du in der Bibliothek. Bei Lesefehlern wähle in den Einstellungen unter „OCR-Sprache“ die Sprache der Vorlage. In der Regel sind fünf Lesevorgänge pro Tag kostenlos. Pro hebt diese Grenze auf."
         ],
         "target_users": [
           "Menschen, die Text aus Screenshots, Belegen oder Buchseiten übernehmen möchten.",
@@ -4142,7 +4188,7 @@
           "Gespeicherte Texte gruppieren und durchsuchen. Die Suche ignoriert Groß- und Kleinschreibung, Zeichenbreite und Zeilenumbrüche. Die iPhone-Suche lässt sich zuschalten.",
           "Die OCR-Sprache automatisch oder manuell wählen.",
           "Unter „Einstellungen“ → „Erweitert“ kannst du „Konfidenz anzeigen“ einschalten, um unsichere Zeilen hervorzuheben. Auf unterstützten iPhones schlägt die lokale KI Korrekturen vor.",
-          "Fünf kostenlose Lesevorgänge pro Tag. Mit Pro entfällt das Tageslimit und du kannst in der App bis zu 300 Bilder auf einmal auswählen."
+          "Normalerweise sind fünf Lesevorgänge pro Tag kostenlos. Mit Pro entfällt das Tageslimit und du kannst in der App bis zu 300 Bilder auf einmal auswählen."
         ],
         "how_to_use": [
           "Fotos oder Screenshots auswählen, die Live-Kamera nutzen oder ein Bild aufnehmen. Alternativ im Teilen-Menü OCR Copy wählen.",
@@ -4152,12 +4198,12 @@
           "Unter „Details anzeigen“ einzelne Zeilen korrigieren oder löschen. Nach Änderungen oder nach dem Verbinden von Zeilen erneut kopieren und dann den Text einfügen.",
           "Bei Lesefehlern in den Einstellungen unter „OCR-Sprache“ die Sprache der Vorlage wählen."
         ],
-        "pricing": "Fünf Lesevorgänge pro Tag und drei Gruppen sind kostenlos. Fotos, Dokumentenscans und geteilte Bilder zählen jeweils einmal, wenn Text erkannt wird. Bei „Live“ zählt das Kopieren neuer Inhalte. Erneutes Kopieren eines Ergebnisses, Speichern und Exportieren zählen nicht. OCR Copy Pro ist ein optionales Monats- oder Jahresabo, hebt beide Grenzen auf und erlaubt bis zu 300 Bilder auf einmal in der App. Berechtigte Nutzer können beim Jahresabo eine kostenlose Probewoche erhalten. Wer die App vor Version 1.5 genutzt hat, behält unbegrenzte Lesevorgänge. Aktuelle Bedingungen stehen im App Store.",
+        "pricing": "Fünf Lesevorgänge pro Tag und drei Gruppen sind kostenlos. Fotos, Dokumentenscans und geteilte Bilder zählen jeweils einmal, wenn Text erkannt wird. Bei „Live“ zählt das Kopieren neuer Inhalte. Erneutes Kopieren eines Ergebnisses, Speichern und Exportieren zählen nicht. OCR Copy Pro ist ein optionales Monats- oder Jahresabo, hebt beide Grenzen auf und erlaubt bis zu 300 Bilder auf einmal in der App. Berechtigte Nutzer können beim Jahresabo eine kostenlose Probewoche erhalten. Wer die App vor Version 1.5 genutzt hat, behält unbegrenzte Lesevorgänge. Aktuelle Bedingungen stehen im App Store. Zum Kündigen öffne die Einstellungen, tippe auf deinen Namen und dann auf „Abonnements“. Wähle die App und kündige das Abo. Eine Rückerstattung kannst du separat bei Apple beantragen.",
         "privacy": "Apple Vision erkennt Text offline auf dem iPhone. Auch KI-Vorschläge entstehen lokal. Bei einer Neuinstallation ist die automatische Sicherung aktiviert. Die Bibliothek kann neben Text auch Dokumentbilder enthalten. Bei über das Teilen-Menü gelesenen Bildern können einzelne Originale fehlen. Ein ZIP-Export kann gespeicherte Originalbilder enthalten. Es gibt kein Konto, keine Werbung und kein Tracking. Abos laufen über den App Store und deinen Apple Account.",
         "why": [
           "OCR Copy ist für alle, die den gesamten Text aus Fotos oder Screenshots auf einmal kopieren möchten, ohne ihn mit dem Finger zu markieren. Mehrere Bilder lassen sich der Reihe nach einlesen und als gemeinsamer Text oder als einzelne Seiten übernehmen.",
           "Für einen kurzen Ausschnitt genügt oft Live Text auf dem iPhone. Wenn du mehrere Seiten weiterverwenden, eine Tabelle als CSV exportieren oder störende Zeilenumbrüche verbinden möchtest, bündelt OCR Copy diese Schritte mit einer durchsuchbaren Bibliothek.",
-          "Die Texterkennung läuft auf deinem iPhone. Du brauchst kein Konto, siehst keine Werbung und kannst täglich fünf Lesevorgänge kostenlos nutzen."
+          "Die Texterkennung läuft auf deinem iPhone. Du brauchst kein Konto, siehst keine Werbung und kannst in der Regel täglich fünf Lesevorgänge kostenlos nutzen."
         ],
         "comparison": {
           "intro": "Entscheidend ist, ob du einzelne Wörter kopieren, ganze Seiten weiterverarbeiten oder Dokumente als PDF ablegen möchtest.",
@@ -4234,7 +4280,7 @@
           },
           {
             "question": "Was kostet OCR Copy in Deutschland?",
-            "answer": "Fünf Lesevorgänge pro Tag und drei Gruppen sind kostenlos. Pro hebt beide Grenzen auf. Die aktuellen Preise stehen im App Store."
+            "answer": "Die aktuellen Pro-Preise stehen im App Store. Kostenlos sind in der Regel fünf Lesevorgänge pro Tag und drei Gruppen. Wer die App schon vor Version 1.5 genutzt hat, behält unbegrenzte Lesevorgänge. Pro hebt beide Grenzen auf."
           }
         ],
         "page_title": "Text aus Fotos und Screenshots kopieren – OCR Copy",
@@ -4248,7 +4294,7 @@
         "overview": [
           "OCR Copy permet de récupérer le texte de photos, de captures d’écran ou de la caméra. Sélectionnez plusieurs images pour les lire dans l’ordre choisi, puis regroupez le texte ou gardez un résultat par page. Vous pouvez aussi envoyer une capture directement depuis le menu de partage.",
           "Apple Vision reconnaît le texte hors ligne sur votre iPhone. Vous pouvez corriger ou supprimer une ligne, puis recopier le texte. À partir d’iOS 26, vous pouvez exporter les tableaux détectés au format Excel ou CSV.",
-          "Retrouvez vos textes enregistrés dans la bibliothèque. En cas d’erreur, choisissez la langue du document sous « Langue OCR » dans les réglages. Vous avez droit à cinq lectures gratuites par jour. Pro supprime cette limite."
+          "Retrouvez vos textes enregistrés dans la bibliothèque. En cas d’erreur, choisissez la langue du document sous « Langue OCR » dans les réglages. La limite habituelle est de cinq lectures gratuites par jour. Pro supprime cette limite."
         ],
         "target_users": [
           "Les personnes qui récupèrent du texte dans des captures d’écran, des reçus ou des pages de livre.",
@@ -4266,7 +4312,7 @@
           "La recherche dans la bibliothèque ignore la casse, la largeur des caractères et les sauts de ligne. Vous pouvez aussi activer la recherche de l’iPhone.",
           "Choix automatique ou manuel de la langue, dont le français, l’anglais, l’allemand et d’autres langues prises en charge.",
           "Dans « Réglages » → « Avancé », activez « Afficher la fiabilité » pour surligner les lignes à vérifier. Sur les iPhone compatibles, l’IA locale suggère des corrections.",
-          "Cinq lectures gratuites par jour. Avec Pro, la limite quotidienne disparaît et vous pouvez sélectionner jusqu’à 300 images à la fois dans l’app."
+          "En général, cinq lectures par jour sont gratuites. Avec Pro, la limite quotidienne disparaît et vous pouvez sélectionner jusqu’à 300 images à la fois dans l’app."
         ],
         "how_to_use": [
           "Choisissez des photos ou des captures, utilisez la caméra en direct ou prenez une photo. Vous pouvez aussi sélectionner OCR Copy dans le menu de partage.",
@@ -4276,12 +4322,12 @@
           "Pour corriger ou supprimer une ligne, touchez « Afficher les détails ». Après une correction ou après avoir joint des lignes, copiez de nouveau le texte avant de le coller.",
           "En cas d’erreur, choisissez la langue du document dans « Réglages » → « Langue OCR »."
         ],
-        "pricing": "Cinq lectures par jour et trois groupes sont gratuits. Chaque photo, page photographiée ou image partagée compte pour une lecture si du texte est détecté. En mode « En direct », la copie d’un nouveau texte compte pour une lecture. Recopier un résultat, l’enregistrer ou l’exporter ne coûte aucune lecture. OCR Copy Pro est un abonnement mensuel ou annuel facultatif qui supprime ces limites et permet de sélectionner jusqu’à 300 images à la fois dans l’app. Les personnes éligibles peuvent obtenir une semaine d’essai sur l’offre annuelle. Les utilisateurs antérieurs à la version 1.5 conservent les lectures illimitées. Les conditions en vigueur figurent dans l’App Store.",
+        "pricing": "Cinq lectures par jour et trois groupes sont gratuits. Chaque photo, page photographiée ou image partagée compte pour une lecture si du texte est détecté. En mode « En direct », la copie d’un nouveau texte compte pour une lecture. Recopier un résultat, l’enregistrer ou l’exporter ne coûte aucune lecture. OCR Copy Pro est un abonnement mensuel ou annuel facultatif qui supprime ces limites et permet de sélectionner jusqu’à 300 images à la fois dans l’app. Les personnes éligibles peuvent obtenir une semaine d’essai sur l’offre annuelle. Les utilisateurs antérieurs à la version 1.5 conservent les lectures illimitées. Les conditions en vigueur figurent dans l’App Store. Pour résilier, ouvrez Réglages, touchez votre nom, puis « Abonnements ». Sélectionnez l’app et résiliez l’abonnement. Toute demande de remboursement se fait séparément auprès d’Apple.",
         "privacy": "Apple Vision reconnaît le texte hors ligne sur votre iPhone. Les suggestions de l’IA sont aussi produites sur l’appareil. L’enregistrement automatique est activé à la première installation. La bibliothèque peut conserver des images de documents en plus du texte. Certaines images peuvent manquer dans les résultats du menu de partage. Une archive ZIP peut contenir les originaux enregistrés. Aucun compte, aucune publicité et aucun suivi publicitaire. Les abonnements sont gérés par l’App Store et votre compte Apple.",
         "why": [
           "OCR Copy s’adresse aux personnes qui veulent copier tout le texte de photos ou de captures d’écran sans le sélectionner au doigt. Plusieurs images peuvent être lues dans l’ordre, avec un texte regroupé ou un résultat par page.",
           "Pour quelques mots dans une photo, Texte en direct sur iPhone peut suffire. OCR Copy rassemble la lecture de plusieurs images, l’export des tableaux en CSV, la suppression facultative des coupures de ligne et une bibliothèque avec recherche pour réutiliser des textes plus longs.",
-          "La reconnaissance se fait sur votre iPhone, sans compte, publicité ni suivi publicitaire. Cinq lectures par jour sont gratuites. Pro supprime cette limite."
+          "La reconnaissance se fait sur votre iPhone, sans compte, publicité ni suivi publicitaire. En général, cinq lectures par jour sont gratuites. Pro supprime cette limite."
         ],
         "comparison": {
           "intro": "Le choix dépend du résultat recherché : quelques mots à copier, plusieurs pages à réutiliser ou des documents à classer en PDF.",
@@ -4358,7 +4404,7 @@
           },
           {
             "question": "Combien coûte OCR Copy en France ?",
-            "answer": "Cinq lectures par jour et trois groupes sont gratuits. Pro supprime ces limites. L’App Store indique les tarifs en vigueur."
+            "answer": "Consultez l’App Store pour connaître les tarifs de Pro. L’offre gratuite comprend en général cinq lectures par jour et trois groupes. Si vous utilisiez déjà l’app avant la version 1.5, vos lectures restent illimitées. Pro supprime les deux limites."
           }
         ],
         "page_title": "Extraire le texte de plusieurs images sur iPhone – OCR Copy",
@@ -4370,7 +4416,7 @@
         "tagline": "스크린샷이나 사진 속 글자를 손으로 선택하지 않고 전부 복사하세요.",
         "overview": [
           "스크린샷이나 사진 속 글자를 손으로 선택하지 않고 전부 복사하세요. 사진 한 장이나 여러 장을 하나로 합친 결과는 자동으로 복사됩니다. 결과를 나누면 각 결과에서, ‘실시간’에서는 글자가 보일 때 ‘복사’를 누르세요. 줄을 수정하거나 ‘줄 연결’을 켠 뒤에는 다시 복사하세요.",
-          "앱에서 Pro는 한 번에 최대 300장, 무료는 오늘 남은 읽기 횟수만큼 선택할 수 있습니다. 공유 메뉴에서는 한 번에 최대 20장까지 보낼 수 있습니다.",
+          "앱에서는 Pro로 한 번에 최대 300장을 선택할 수 있습니다. 하루 읽기 횟수에 제한이 있는 경우 오늘 남은 횟수만큼 선택할 수 있습니다. 공유 메뉴에서는 한 번에 최대 20장까지 보낼 수 있습니다. 1.5 버전 이전부터 사용한 경우에는 읽기 횟수 제한이 없습니다.",
           "iOS 26 이상에서 표를 인식하면 Excel이나 CSV로 내보낼 수 있습니다. ‘설정’ → ‘고급’에서 ‘신뢰도 표시’를 켜면 확인할 줄에 색이 표시됩니다. 색이 없는 숫자도 원본과 비교하세요.",
           "문서를 촬영해 검색 가능한 PDF로 저장할 수 있습니다. 기존 PDF는 처음 50페이지까지 불러옵니다. 글자를 바로 추출할 수 있는 페이지는 횟수에 포함되지 않습니다. 스캔한 페이지는 남은 횟수만큼 읽으며, 처리가 끝나면 빈 페이지도 1회로 계산합니다.",
           "문자 인식은 iPhone에서 이루어집니다. 처음 설치하면 자동 저장이 켜져 있어 글자와 함께 문서 이미지도 보관함에 남을 수 있습니다. 저장하지 않으려면 읽기 전에 설정에서 ‘읽은 내용을 보관함에 자동 저장’을 끄고 저장하지 않은 채 닫으세요. 이미 저장된 결과는 보관함에서 따로 삭제하세요."
@@ -4381,7 +4427,7 @@
         "tagline": "截屏或照片里的文字，无需拖动框选即可全部拷贝。",
         "overview": [
           "截屏或照片里的文字，无需拖动框选即可全部拷贝。识别单张照片或将多张照片合并为一份时，文字会自动拷贝。选择逐张分开时，请在每份结果中轻点“拷贝”。使用“实时”时，等文字出现后再轻点“拷贝”。修改文字或开启“合并行”后，请重新拷贝。",
-          "在 App 中，Pro 用户一次最多可选 300 张，免费用户可选的张数取决于当天剩余的读取次数。通过共享菜单一次最多可发送 20 张。",
+          "在 App 中，Pro 用户一次最多可选 300 张。如果有每日读取上限，可选的张数取决于当天剩余的次数。通过共享菜单一次最多可发送 20 张。在 1.5 版之前就开始使用的用户仍可不限次数读取。",
           "在 iOS 26 或更高版本中，识别到表格后可导出为 Excel 或 CSV。在“设置”→“高级”中开启“显示置信度”，需要检查的行才会高亮显示。没有高亮的数字也请对照原图核实。",
           "拍摄文稿后可存为可搜索的 PDF。导入已有的 PDF 时，仅读取前 50 页。能直接提取文字的页面不计次数。扫描页按剩余次数读取，每处理完一页计一次，空白页也算。",
           "文字识别在 iPhone 上完成。首次安装时默认开启自动保存，文稿库中除了文字还可能保留文稿图像。如果不想保留，请在读取前到设置中关闭“读取后自动存入文稿库”，然后直接关闭结果，不要保存。已保存的结果需在文稿库中另行删除。"
@@ -4392,7 +4438,7 @@
         "tagline": "截圖或照片裡的文字，不用拖曳框選就能全部拷貝。",
         "overview": [
           "截圖或照片裡的文字，不用拖曳框選就能全部拷貝。辨識單張照片或將多張照片合併為一份時，文字會自動拷貝。選擇逐張分開時，請在每份結果中點一下「拷貝」。使用「即時」時，等文字出現再點「拷貝」。修改文字或開啟「合併行」後，請重新拷貝。",
-          "在 App 內，Pro 使用者一次最多可選 300 張，免費版可選的張數取決於當天剩餘的讀取次數。透過分享選單一次最多可傳送 20 張。",
+          "在 App 內，Pro 使用者一次最多可選 300 張。如果有每日讀取上限，可選的張數取決於當天剩餘的次數。透過分享選單一次最多可傳送 20 張。在 1.5 版之前就開始使用的使用者仍可不限次數讀取。",
           "在 iOS 26 或以上版本，辨識出表格後可輸出為 Excel 或 CSV。讀取直排日文或繁體中文時，請在設定中將「辨識等級」設為「精確」。直排與橫排混合時，請核對順序。",
           "在 App 的辨識結果中，點一下有底線的電話號碼即可拷貝該號碼。在「設定」→「進階」開啟「顯示信賴度」後，需要檢查的行才會以顏色標示。未標示的數字也請對照原圖核實。",
           "拍攝文件後可存成可搜尋的 PDF。匯入現有的 PDF 時，只讀取前 50 頁。能直接擷取文字的頁面不計次數。掃描頁依剩餘次數讀取，每處理完一頁計一次，空白頁也算。",
@@ -4523,7 +4569,7 @@
       "For video, tap Cover a Video and select a clip. To track a moving face, select its cover and tap Follow Face.",
       "Check the edges of the photo. For video, watch the whole clip, check the audio settings and tap Make Video. Save or share the copy."
     ],
-    "pricing": "Free exports have no watermark. You can normally save or share up to 3 items a day across photos and videos. Export up to 3 minutes of video as MOV for free. Pro removes the daily limit and supports clips up to 10 minutes. You can also choose MP4 and Original resolution. Choose monthly or yearly. When offered, a one-week trial appears on the yearly plan for eligible users. If the app confirms you used it before version 1.4, you keep unlimited daily saves and shares. The same Pro requirements apply to video length and export options.",
+    "pricing": "Free exports have no watermark. You can normally save or share up to 3 items a day across photos and videos. Export up to 3 minutes of video as MOV for free. Pro removes the daily limit and supports clips up to 10 minutes. You can also choose MP4 and Original resolution. Choose monthly or yearly. When offered, a one-week trial appears on the yearly plan for eligible users. If the app confirms you used it before version 1.4, you keep unlimited daily saves and shares. The same Pro requirements apply to video length and export options. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "Face detection and editing run on your device. Your original photo stays unchanged. Photo copies omit the original location and camera metadata. Video export requires at least one cover and omits the original location data.",
     "faq": [
       {
@@ -4532,7 +4578,7 @@
       },
       {
         "question": "Can I save a video for free without a watermark?",
-        "answer": "Yes, you can save without a logo or watermark. You can normally save or share up to 3 items a day across photos and videos for free, with clips up to 3 minutes each. Pro removes the daily limit and supports clips up to 10 minutes, MP4 and Original resolution."
+        "answer": "Yes. Free exports have no watermark. You can normally save or share three items a day across photos and videos. If the app confirms you used it before 1.4, you keep unlimited daily saves and shares. In both cases, clips over three minutes, MP4 and Original resolution require Pro. Pro allows unlimited daily exports and clips up to ten minutes."
       },
       {
         "question": "How do I show only my child’s face in a group photo and hide name tags?",
@@ -4587,7 +4633,7 @@
           "動画なら「動画を隠す」で使う区間を選びます。動く顔を追うには、その顔の枠を選んで「顔を追いかける」を押します。",
           "写真は端まで確認します。動画は最後まで再生し、音声の設定を確かめて「動画を作る」を押します。コピーを保存または共有します。"
         ],
-        "pricing": "無料でも透かしは付きません。写真と動画の保存・共有は通常、合わせて1日3件までです。動画は3分までの区間をMOVで書き出せます。Proは1日の件数制限がなく、動画は10分までです。MP4と「元のサイズ」も選べます。月額と年額があります。年額の1週間無料体験は、提供期間中に対象の方だけに表示されます。1.4より前からの利用が確認できた方は、Proなしでも1日の件数制限がありません。3分を超える区間やMP4、「元のサイズ」にはProが必要です。",
+        "pricing": "無料でも透かしは付きません。写真と動画の保存・共有は通常、合わせて1日3件までです。動画は3分までの区間をMOVで書き出せます。Proは1日の件数制限がなく、動画は10分までです。MP4と「元のサイズ」も選べます。月額と年額があります。年額の1週間無料体験は、提供期間中に対象の方だけに表示されます。1.4より前からの利用が確認できた方は、Proなしでも1日の件数制限がありません。3分を超える区間やMP4、「元のサイズ」にはProが必要です。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "顔の検出と加工は端末内で行います。元の写真は変わりません。写真のコピーには元の位置情報や撮影情報が残りません。動画の書き出しには、少なくとも1か所を覆う必要があります。書き出した動画に元の位置情報は残りません。",
         "faq": [
           {
@@ -4596,7 +4642,7 @@
           },
           {
             "question": "無料で動画を保存するとロゴが入る？",
-            "answer": "アプリのロゴも透かしも入りません。無料では通常、写真と動画を合わせて1日3件まで保存・共有できます。動画は1本3分までです。Proは1日の件数制限がなく、動画は10分までです。MP4と「元のサイズ」も選べます。"
+            "answer": "アプリのロゴも透かしも入りません。無料の保存・共有は写真と動画を合わせて通常1日3件までです。1.4より前からの利用が確認できた方は件数制限がありません。どちらも3分を超える区間やMP4、「元のサイズ」にはProが必要です。Proは1日の件数制限がなく、動画は10分までです。"
           },
           {
             "question": "集合写真でうちの子の顔だけ残して、名札も隠すには？",
@@ -4708,7 +4754,7 @@
           "Para un vídeo, toca «Tapar un vídeo» y elige un fragmento. Para seguir una cara en movimiento, selecciona la zona que la cubre y toca «Seguir la cara».",
           "Revisa los bordes de la foto. Si es un vídeo, reproduce todo el fragmento, comprueba el audio y toca «Crear vídeo». Guarda o comparte la copia."
         ],
-        "pricing": "La versión gratuita no añade marcas de agua. Normalmente puedes guardar o compartir un total de 3 archivos al día entre fotos y vídeos. Puedes exportar hasta 3 minutos de vídeo en formato MOV. Pro elimina el límite diario y permite exportar hasta 10 minutos. También puedes elegir MP4 y «Tamaño original». Hay planes mensuales y anuales. Cuando haya una prueba gratuita de una semana en el plan anual, solo la verás si cumples los requisitos. Si se confirma que usabas la app antes de la versión 1.4, conservas el acceso sin límite diario. Se mantienen los mismos requisitos de Pro para la duración y las opciones de vídeo.",
+        "pricing": "La versión gratuita no añade marcas de agua. Normalmente puedes guardar o compartir un total de 3 archivos al día entre fotos y vídeos. Puedes exportar hasta 3 minutos de vídeo en formato MOV. Pro elimina el límite diario y permite exportar hasta 10 minutos. También puedes elegir MP4 y «Tamaño original». Hay planes mensuales y anuales. Cuando haya una prueba gratuita de una semana en el plan anual, solo la verás si cumples los requisitos. Si se confirma que usabas la app antes de la versión 1.4, conservas el acceso sin límite diario. Se mantienen los mismos requisitos de Pro para la duración y las opciones de vídeo. Para cancelar, abre Ajustes, toca tu nombre y entra en «Suscripciones». Selecciona la app y cancela la suscripción. Si quieres un reembolso, solicítalo a Apple por separado.",
         "privacy": "La detección de caras y la edición se realizan en tu dispositivo. La foto original no cambia. Las copias de fotos no conservan los datos originales de ubicación ni de cámara. Para exportar un vídeo debes cubrir al menos una zona. El vídeo exportado no conserva la ubicación original.",
         "why": [
           "Blur Before Share sirve para ocultar caras y datos personales en fotos y vídeos cortos desde el iPhone antes de compartirlos. Reúne desenfoque, mosaico y cobertura negra, con procesamiento en el propio dispositivo.",
@@ -4771,7 +4817,7 @@
           },
           {
             "question": "¿Puedo guardar un vídeo gratis sin marca de agua?",
-            "answer": "Sí, puedes guardarlo sin logotipos ni marcas de agua. Normalmente puedes guardar o compartir gratis un total de 3 archivos al día entre fotos y vídeos de hasta 3 minutos cada uno. Con Pro no hay límite diario. Puedes exportar hasta 10 minutos y elegir MP4 y «Tamaño original»."
+            "answer": "Sí. Las exportaciones gratuitas no llevan marca de agua. Normalmente puedes guardar o compartir tres archivos al día entre fotos y vídeos. Si se confirma que usabas la app antes de la versión 1.4, no tienes límite diario. En ambos casos, necesitas Pro para superar los tres minutos o elegir MP4 o «Tamaño original». Pro permite exportar hasta diez minutos sin límite diario de archivos."
           },
           {
             "question": "¿Cómo dejo visible solo la cara de mi hijo en una foto de grupo y tapo los nombres?",
@@ -4915,7 +4961,7 @@
       "Listen to the preview in Part, then tap Make Copy with These Parts. To change the settings, tap Edit Again.",
       "Play the whole copy before saving it to Photos or sharing it. You can usually share it again from Created Videos. If the app can’t keep it there, save or share before closing the result."
     ],
-    "pricing": "Muting, editing parts, beeps, the waveform and the share sheet are free, with no ads. New users get a small watermark at the bottom right. The optional Mute Video Pro subscription removes it. If you used the app before 1.5, your copies stay watermark-free.",
+    "pricing": "Muting, editing parts, beeps, the waveform and the share sheet are free, with no ads. New users get a small watermark at the bottom right. The optional Mute Video Pro subscription removes it. If you used the app before 1.5, your copies stay watermark-free. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "Everything runs on your device: no account, no upload, no server processing, no ads, and no tracking. Photos access is used only to select videos and save the silent copies. As a bonus, the exported silent copy carries no location or camera metadata from the original video.",
     "faq": [
       {
@@ -4947,8 +4993,8 @@
         "answer": "Mute clips over a minute long separately. Choose up to 20 videos in the app and tap Remove Audio from All Videos. For each skipped clip, tap Open separately. Mute and save it, then tap Back to batch. The app has no fixed length limit for single videos."
       },
       {
-        "question": "Can I mute a screen recording, and can the copy be an MP4?",
-        "answer": "Yes. Any video in your Photos library, including screen recordings, can be chosen. In Settings, File Format lets you pick Same as Original or MP4 for the silent copy."
+        "question": "Can I save a screen recording as a silent MP4?",
+        "answer": "Yes. Select the recording from Photos and choose MP4 under File Format in Settings before muting it. Choose Same as Original to keep the original format."
       },
       {
         "question": "Will my free copy have a watermark?",
@@ -4964,7 +5010,7 @@
       },
       {
         "question": "Is my video uploaded or my location shared?",
-        "answer": "No. Everything runs on your device with no account or upload. The app makes a new copy and leaves the original untouched, and the copy carries no location, shot date, or device info from the original."
+        "answer": "The app makes a copy on your device without uploading your video or including its location. The copy also omits the recording date and device information. Your original stays unchanged. No account is required."
       }
     ],
     "locales": {
@@ -5002,7 +5048,7 @@
           "「一部」では試聴してから「区間を反映したコピーを作る」を押します。「やり直す」で設定を調整できます。",
           "コピーを最後まで確認してから「写真」に保存するか、共有します。通常は「作った動画」から再び共有できます。保管に失敗したら、結果を閉じる前に保存か共有をしてください。"
         ],
-        "pricing": "消音、区間の編集、ピー音、波形、共有メニューは無料で、広告はありません。初めて使う方が無料で作ったコピーには右下に小さな透かしが入ります。任意の定額プラン「動画の音消し Pro」で透かしが消えます。1.5より前からお使いの方は引き続き透かしなしです。",
+        "pricing": "消音、区間の編集、ピー音、波形、共有メニューは無料で、広告はありません。初めて使う方が無料で作ったコピーには右下に小さな透かしが入ります。任意の定額プラン「動画の音消し Pro」で透かしが消えます。1.5より前からお使いの方は引き続き透かしなしです。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "処理はすべて端末内で行われ、アカウント登録・アップロード・サーバー処理・広告・トラッキングはありません。写真へのアクセスは、動画の選択と無音コピーの保存にのみ使われます。作成された無音コピーには、元動画の位置情報や撮影情報も含まれません。",
         "faq": [
           {
@@ -5034,8 +5080,8 @@
             "answer": "1分を超えた動画は個別に消音します。アプリで最大20本を選び、「すべての動画の音を消す」を押します。飛ばされた行の「この動画だけ開く」から消音・保存し、「まとめて処理した動画に戻る」で一覧に戻れます。"
           },
           {
-            "question": "画面収録の音も消せますか？MP4にできますか？",
-            "answer": "はい。写真アプリにある動画なら、画面収録も同じように選べます。設定の「ファイル形式」で、無音コピーを「元の動画と同じ」か「MP4」にするか選べます。"
+            "question": "画面収録を音なしのMP4にできますか？",
+            "answer": "はい。「写真」にある画面収録を選び、設定の「ファイル形式」で「MP4」を選んで消音します。元の形式で保存するには「元の動画と同じ」を選びます。"
           },
           {
             "question": "無料で保存すると透かしは付きますか？",
@@ -5051,7 +5097,7 @@
           },
           {
             "question": "動画をアップロードしたり、コピーに位置情報を残したりしますか？",
-            "answer": "いいえ。処理はすべて端末内で、元の動画はそのままです。コピーには元の位置情報、撮影日時、機種の情報は入りません。"
+            "answer": "動画は送信せず、端末内で位置情報のないコピーを作ります。撮影日時や機種の情報もコピーには入りません。元の動画はそのまま残ります。"
           }
         ]
       },
@@ -5125,7 +5171,7 @@
       "Move, resize, and turn stamps with your fingers; undo one step or clear everything if you change your mind.",
       "Check the whole photo, then save it as a new image or share it. Your original photo is untouched."
     ],
-    "pricing": "The free app includes 16 animals, headwear, subtle covers and unlimited exports without ads. Free videos carry a small app mark. Free photos carry it too, except for people who used the app before version 1.6. The optional monthly or yearly Pro subscription adds eight animals and seven seasonal designs, giving Mix 31 choices. It also includes batch editing for up to 10 photos, a puffy sticker finish and mark-free exports. Eligible yearly subscribers may receive a one-week trial. Check the App Store for current terms.",
+    "pricing": "The free app includes 16 animals, headwear, subtle covers and unlimited exports without ads. Free videos carry a small app mark. Free photos carry it too, except for people who used the app before version 1.6. The optional monthly or yearly Pro subscription adds eight animals and seven seasonal designs, giving Mix 31 choices. It also includes batch editing for up to 10 photos, a puffy sticker finish and mark-free exports. Eligible yearly subscribers may receive a one-week trial. Check the App Store for current terms. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "Everything happens on your device and nothing is uploaded. There is no account and no ads. Your original photo is never modified; the covered photo is saved as a new image, and saved images contain no location data from the original. For the authoritative summary of data practices, see the privacy label on the app's App Store page.",
     "faq": [
       {
@@ -5203,7 +5249,7 @@
           "スタンプは指で動かして、大きさや向きを調整します。ひとつ戻す・ぜんぶ消すもできます。",
           "写真全体を確かめてから、新しい画像として保存するか、共有します。元の写真は変更されません。"
         ],
-        "pricing": "広告なしで、どうぶつ16種、かぶりもの、すりガラスなどが無料です。写真も動画も何度でも書き出せます。無料版では動画に小さなマークが入ります。写真も、1.6より前からの利用者を除いてマークが入ります。任意の「どうぶつかくし Pro」は月額・年額制です。どうぶつ8種と季節の柄7種が加わり、「おまかせ」は全31種から選びます。最大10枚の一括編集、ぷっくりシール仕上げ、マークなしの書き出しも使えます。対象者は年額を1週間無料で試せます。最新条件はApp Storeでご確認ください。",
+        "pricing": "広告なしで、どうぶつ16種、かぶりもの、すりガラスなどが無料です。写真も動画も何度でも書き出せます。無料版では動画に小さなマークが入ります。写真も、1.6より前からの利用者を除いてマークが入ります。任意の「どうぶつかくし Pro」は月額・年額制です。どうぶつ8種と季節の柄7種が加わり、「おまかせ」は全31種から選びます。最大10枚の一括編集、ぷっくりシール仕上げ、マークなしの書き出しも使えます。対象者は年額を1週間無料で試せます。最新条件はApp Storeでご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "写真の加工はすべて端末の中で行い、アップロードはしません。アカウント不要・広告なしです。元の写真は変更されず、隠した写真は新しい画像として保存されます。保存した画像には、元の写真の位置情報は含まれません。データの取り扱いの正式な内容は、App Storeページのプライバシーラベルをご確認ください。",
         "faq": [
           {
@@ -5640,7 +5686,7 @@
       "Check the length and width. Choose a name and side, then save the result. If the other foot hasn’t been recorded today, use the button on the saved result to measure it next.",
       "Share the growth card with family or turn on reminders to measure your child’s feet again."
     ],
-    "pricing": "Measurements, records, growth charts, outlines and reminders are free. The free plan normally covers one person and one pair of shoes in total. Foot Size Check Pro offers monthly and annual plans. Pro adds more people and pairs, a same-age reference band and shoe replacement estimates for children. Eligible customers can try the annual plan free for one week. Check the offer before subscribing.",
+    "pricing": "Measurements, records, growth charts, outlines and reminders are free. The free plan normally covers one person and one pair of shoes in total. Foot Size Check Pro offers monthly and annual plans. Pro adds more people and pairs, a same-age reference band and shoe replacement estimates for children. Eligible customers can try the annual plan free for one week. Check the offer before subscribing. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "No account is required. The app analyses measurement photos on your device. Optional iCloud sync saves measurements, outlines, memory photos, profile photos, shoe photos and clothing sizes to your own iCloud. Annotated measurement photos and original shoe size labels stay on this device. Fit history, available from version 2.43, also stays on the device. Where available, Find shoes includes affiliate links.",
     "faq": [
       {
@@ -5680,8 +5726,16 @@
         "answer": "Measurements, records, growth charts, outlines and reminders are free. The free plan normally covers one person and one pair of shoes in total. Pro is optional, with monthly and annual plans. Eligible customers can try the annual plan free for one week. Check the offer before subscribing."
       },
       {
-        "question": "Do I need an account, and where do my photos go?",
-        "answer": "No account is required. The app analyses measurement photos on your device. Optional iCloud sync saves measurements, outlines, memory photos, profile photos, shoe photos and clothing sizes to your own iCloud. Annotated measurement photos and original shoe size labels stay on this device. Fit history, available from version 2.43, also stays on the device."
+        "question": "Which photos and records can I move to a new phone?",
+        "answer": "iCloud sync transfers measurements, outlines, memory photos, profile photos, shoe photos and clothing sizes. Turn on sync before switching. Check your records on the new device with the same iCloud account. Annotated measurement photos and original shoe size labels stay on the old device. Fit history, available from version 2.43, also stays there."
+      },
+      {
+        "question": "Can I measure feet on an iPad?",
+        "answer": "Yes. Foot Size Check supports iPhone and iPad. You don’t need an app account. Photos are analyzed on your device."
+      },
+      {
+        "question": "Are the links in Find shoes ads?",
+        "answer": "In some regions, Find shoes includes affiliate links. Purchases through those links may earn us a commission."
       }
     ],
     "locales": {
@@ -5730,7 +5784,7 @@
           "足長と足幅を確認し、名前と左右を選んで保存します。その日、反対の足が未記録なら「左足も測る」か「右足も測る」で続けられます。",
           "成長カードを家族に送ったり、子どもの測定リマインダーをオンにしたりできます。"
         ],
-        "pricing": "計測・記録・成長グラフ・足型・測定リマインダーは無料です。名前は原則1人、靴は全員合わせて1足まで無料で登録できます。足はかる Pro（月額・年額）では、名前や靴の追加、同年齢の「めやす帯」、子どもの靴の買い替え時期の目安などが使えます。対象の方は年額プランを1週間無料で試せます。購入画面で条件をご確認ください。",
+        "pricing": "計測・記録・成長グラフ・足型・測定リマインダーは無料です。名前は原則1人、靴は全員合わせて1足まで無料で登録できます。足はかる Pro（月額・年額）では、名前や靴の追加、同年齢の「めやす帯」、子どもの靴の買い替え時期の目安などが使えます。対象の方は年額プランを1週間無料で試せます。購入画面で条件をご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "アカウント登録は不要で、計測写真は端末内で解析します。iCloud同期をオンにすると、測定記録や足型、思い出の写真、プロフィール写真、靴の写真、服などのサイズを自分のiCloudにも保存します。線入りの計測写真と入力時の靴のサイズ表記は端末だけに残ります。2.43以降の履き心地の変更履歴も同期されません。「靴を探す」が使える地域では、リンクにアフィリエイト広告を含みます。",
         "faq": [
           {
@@ -5770,8 +5824,16 @@
             "answer": "計測・記録・成長グラフ・足型・測定リマインダーは無料です。名前は原則1人、靴は全員合わせて1足まで無料で登録できます。Proは任意の月額・年額プランです。対象の方は年額プランを1週間無料で試せます。購入画面で条件をご確認ください。"
           },
           {
-            "question": "アカウントは必要？ 写真はどこに保存されますか？",
-            "answer": "アカウント登録は不要で、計測写真は端末内で解析します。iCloud同期をオンにすると、測定記録や足型、思い出の写真、プロフィール写真、靴の写真、服などのサイズを自分のiCloudにも保存します。線入りの計測写真と入力時の靴のサイズ表記は端末だけに残ります。2.43以降の履き心地の変更履歴も同期されません。"
+            "question": "機種変更で写真や測定記録を移せますか？",
+            "answer": "iCloud同期で測定記録や足型、思い出・プロフィール・靴の写真、服などのサイズを移せます。機種変更前に同期をオンにし、同じiCloudを使う新しい端末で記録を確認してください。線入りの計測写真と入力時の靴のサイズ表記は元の端末にだけ残ります。2.43以降の履き心地の変更履歴も同期されません。"
+          },
+          {
+            "question": "iPadでも足を測れますか？",
+            "answer": "はい。iPhoneとiPadに対応しています。アプリへの登録は不要です。計測写真は端末内で解析します。"
+          },
+          {
+            "question": "「靴を探す」のリンクは広告ですか？",
+            "answer": "地域によっては、リンク先での購入に応じて紹介料が発生する広告が含まれます。"
           }
         ],
         "why": [
@@ -5989,7 +6051,7 @@
       "At an appointment, open a day, tap a photo and pinch to zoom in. To share a few days, choose dates for a photo PDF in Pro and check it before sharing.",
       "For ongoing access to past and future entries, invite family for free under Settings → Share my meals."
     ],
-    "pricing": "Logging photos, the calendar, Grid search, Summary, restaurant records and map pins are free. So are CSV export, backup, Apple Health integration, iCloud sync and sharing by invitation. Pro includes Food recap, photo PDFs, extra cards, Flip through your month and color themes. Pro also lets you search the map, filter pins by stars or tags and share the map as an image. Monthly and yearly plans renew automatically. Eligible first-time subscribers can try the yearly plan free for one month.",
+    "pricing": "Logging photos, the calendar, Grid search, Summary, restaurant records and map pins are free. So are CSV export, backup, Apple Health integration, iCloud sync and sharing by invitation. Pro includes Food recap, photo PDFs, extra cards, Flip through your month and color themes. Pro also lets you search the map, filter pins by stars or tags and share the map as an image. Monthly and yearly plans renew automatically. Eligible first-time subscribers can try the yearly plan free for one month. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "Meal photos are identified on your device. Sync and sharing by invitation are separate options. Each saves copies of photos and notes in your iCloud. Place names, locations and past meal suggestions sync across your devices and are excluded from invitations. Both options exclude calorie fields, past mood entries and Health integration data. Manual backups include calories and past moods. CSV exports have fields for notes, calories you entered, place names, latitude and longitude. Place searches can send a name you type or the search location to Apple Maps.",
     "faq": [
       {
@@ -6002,7 +6064,7 @@
       },
       {
         "question": "What can my family see if I invite them?",
-        "answer": "They can see past and future photos, dates, times, dish names, notes and Home cooking or Eating out labels. They can’t edit entries. Calorie fields and locations are excluded, but anything in a photo or note is visible."
+        "answer": "They can see past and future photos, dates, times, dish names, notes and Home cooking or Eating out labels. Inviting and viewing are free. Viewers can’t edit entries. Calorie fields and locations are excluded, but anything in a photo or note is visible."
       },
       {
         "question": "Can I log several photos at once?",
@@ -6031,6 +6093,10 @@
       {
         "question": "Does the app read my Apple Health data?",
         "answer": "It never reads your Apple Health data. If you turn on Apple Health integration, it writes only the calories you enter as dietary energy. It is off by default."
+      },
+      {
+        "question": "How do I move meal photos and notes to a new phone?",
+        "answer": "Use personal iCloud sync or restore a manual backup. To keep the calories you entered, make a manual backup before switching. Check your photos on the new phone too. You don’t need to invite anyone."
       }
     ],
     "locales": {
@@ -6076,7 +6142,7 @@
           "受診時は日付を開いて写真をタップし、指で広げて見せられます。数日分を渡すなら、Proの写真つきPDFで期間を選び、内容を確認してから渡します。",
           "家族に過去と今後の記録を見せたいときは、設定の「見てもらう共有」から無料で招待できます。"
         ],
-        "pricing": "写真の記録、カレンダー、一覧の検索、まとめ、お店の記録と地図のピンは無料です。CSV書き出し、バックアップ、ヘルスケア連携、iCloud同期、招待共有も無料です。Proでは食べたもののふりかえり、写真つきPDF、追加のカード、「月のごはんをめくる」、色のテーマが使えます。地図上の文字検索、星やタグでの絞り込み、地図画像の共有もProの機能です。月額・年額ともに自動更新です。対象の方は初回登録時に年額プランを1か月無料で試せます。",
+        "pricing": "写真の記録、カレンダー、一覧の検索、まとめ、お店の記録と地図のピンは無料です。CSV書き出し、バックアップ、ヘルスケア連携、iCloud同期、招待共有も無料です。Proでは食べたもののふりかえり、写真つきPDF、追加のカード、「月のごはんをめくる」、色のテーマが使えます。地図上の文字検索、星やタグでの絞り込み、地図画像の共有もProの機能です。月額・年額ともに自動更新です。対象の方は初回登録時に年額プランを1か月無料で試せます。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "食事写真の判定は端末内で行います。同期と招待共有は別々に設定でき、それぞれ自分のiCloudに写真とメモのコピーを保存します。店名・位置・過去の食事の候補は自分の端末間で同期できますが、招待した人には共有しません。どちらもカロリー欄、以前の気分、ヘルスケア連携情報は含みません。手動バックアップにはカロリーと以前の気分も入ります。CSVにはメモ、入力したカロリー、店名、緯度・経度の欄があります。お店を探すときは、入力した店名や検索に使う位置をAppleマップに送ることがあります。",
         "faq": [
           {
@@ -6089,7 +6155,7 @@
           },
           {
             "question": "離れて暮らす家族を招待すると、どこまで見える？",
-            "answer": "過去と今後の写真・日時・料理名・メモ・自炊と外食の区分が見えます。相手は編集できません。カロリー欄や位置は共有しませんが、写真やメモに残した内容は見えます。"
+            "answer": "過去と今後の写真・日時・料理名・メモ・自炊と外食の区分が見えます。招待も閲覧も無料で、相手は編集できません。カロリー欄や位置は共有しませんが、写真やメモに残した内容は見えます。"
           },
           {
             "question": "撮りためた写真をまとめて記録できる？",
@@ -6118,6 +6184,10 @@
           {
             "question": "ヘルスケアのデータも読み取る？",
             "answer": "ヘルスケアのデータを読み取ることはありません。連携をオンにすると、入力したカロリーだけを「食事エネルギー」に書き込みます。初期設定はオフです。"
+          },
+          {
+            "question": "機種変更で食事の写真やメモを移すには？",
+            "answer": "自分用のiCloud同期か、手動バックアップの復元で移せます。入力したカロリーも移すなら、機種変更前に手動でバックアップしてください。新しい端末で写真も確認しましょう。家族への招待は不要です。"
           }
         ]
       },
@@ -6154,13 +6224,13 @@
   "6789844338": {
     "slug": "korean-travel-phrase-card",
     "short_description": "Offline Korean phrase cards for travelers: search in Japanese, show big Korean (Hangul) text, play speech.",
-    "meta_description": "Korean Travel Phrase Card shows 106 offline Korean (Hangul) travel phrases on iPhone. Search in Japanese, show large text, play speech. No ads.",
+    "meta_description": "Korean Travel Phrase Card shows offline Korean (Hangul) travel phrases on iPhone. Search in Japanese, show large text, play speech. No ads.",
     "categories": [
       "travel"
     ],
     "overview": [
       "Korean Travel Phrase Card is a practical phrase card app for travelers visiting Korea, designed especially for Japanese speakers. Instead of memorizing Korean, you search for a phrase, open it, and show large Korean text to a local person - or play the phrase aloud, at normal speed or slowly, using the iPhone's built-in text-to-speech.",
-      "It is a phrase card app, not a language-learning app, and it does not translate text you enter. All 106 phrases across 13 travel categories are bundled inside the app, so everything works offline from the moment you land - no account, no ads, no external translation API. You can also save Korean text you prepared, such as an address or allergy note, as a My Card.",
+      "It is a phrase card app, not a language-learning app, and it does not translate text you enter. You can browse 13 travel categories offline. There’s no account, no advertising and no external translation service. You can also save Korean text you prepared, such as an address or allergy note, as a My Card.",
       "Phrases are organized by real travel situations - basics and greetings, restaurants, cafes, shopping, cosmetics and beauty, hotels, transportation, payment, photo requests, sightseeing, fan events, health and allergies, and trouble - and ordered by practical usefulness so the phrases you actually need come first."
     ],
     "target_users": [
@@ -6171,7 +6241,7 @@
       "Travelers who want to communicate about allergies or health issues clearly"
     ],
     "features": [
-      "106 offline travel phrases across 13 categories, bundled in the app",
+      "Offline travel phrases across 13 categories, bundled in the app",
       "Two-pane iPhone Duo layout: choose a phrase or My Card on the left and show large Korean text with its reading and meaning on the right",
       "Search in Japanese, English, and Korean (plus katakana readings)",
       "Large Show mode for presenting the Korean phrase to a local person, with even larger text when you turn your iPhone sideways",
@@ -6197,7 +6267,7 @@
       },
       {
         "question": "Does it work offline?",
-        "answer": "Yes. All 106 phrases are bundled in the app, so search, Show mode, and speech playback work without an internet connection - useful when you have no data plan in Korea."
+        "answer": "Yes. You can search the built-in phrases and show them in large Korean text offline."
       },
       {
         "question": "What data does the app collect?",
@@ -6212,8 +6282,8 @@
         "answer": "13 categories: basics and greetings, restaurants, cafes, shopping, cosmetics and beauty, hotels, transportation, payment, photo requests, sightseeing, fan events, health and allergies, and trouble."
       },
       {
-        "question": "How does speech playback work?",
-        "answer": "The app plays Korean phrases using the iPhone's built-in text-to-speech system (AVSpeechSynthesizer), at normal speed or slowly when a Korean voice is available. No audio is recorded and no external service is used."
+        "question": "Can I slow down the Korean voice?",
+        "answer": "Yes, if a Korean voice is available on your iPhone. The app reads the phrase on your device without recording audio or using an external service."
       },
       {
         "question": "Can I rely on it for emergencies?",
@@ -6223,11 +6293,11 @@
     "locales": {
       "ja": {
         "name": "韓国旅行フレーズカード",
-        "short_description": "韓国旅行で使える106の韓国語フレーズをオフライン収録。ハングルを大きく見せるだけの指さし会話カードで、音声再生にも対応。",
-        "meta_description": "韓国旅行フレーズカードは、旅行中によく使う106の韓国語（ハングル）フレーズをオフライン収録。日本語で探して大きく見せるだけ、音声再生にも対応。広告なし。",
+        "short_description": "韓国旅行で使える韓国語フレーズをオフライン収録。ハングルを大きく見せるだけの指さし会話カードで、音声再生にも対応。",
+        "meta_description": "韓国旅行フレーズカードは、旅行中によく使う韓国語（ハングル）フレーズをオフライン収録。日本語で探して大きく見せるだけ、音声再生にも対応。広告なし。",
         "overview": [
           "韓国旅行フレーズカードは、韓国を旅行する日本語話者のためのフレーズカードアプリです。韓国語を覚えなくても、日本語でフレーズを探して開き、大きな韓国語表示を現地の方に見せる、あるいはiPhoneの読み上げ機能で通常またはゆっくりの音声を再生する、という使い方ができます。",
-          "語学学習アプリでも、入力した文を翻訳するアプリでもありません。13カテゴリ・106フレーズをすべてアプリ内に収録しているため、現地に着いた瞬間からオフラインで使えます。アカウント登録も広告も外部の翻訳APIもありません。住所やアレルギーなど、自分で用意した韓国語の文は「自分のカード」に保存できます。",
+          "語学学習アプリでも、入力した文を翻訳するアプリでもありません。13カテゴリのフレーズを通信なしで探せます。アカウント登録も広告も外部の翻訳APIもありません。住所やアレルギーなど、自分で用意した韓国語の文は「自分のカード」に保存できます。",
           "フレーズは、基本・あいさつ・飲食店・カフェ・買い物・コスメ美容・ホテル・交通・支払い・写真のお願い・観光・推し活イベント・体調とアレルギー・トラブルといった実際の旅行シーン別に整理され、カテゴリ内では実用度の高い順に並んでいます。"
         ],
         "target_users": [
@@ -6238,7 +6308,7 @@
           "アレルギーや体調について現地で正確に伝えたい方"
         ],
         "features": [
-          "13カテゴリ・106の旅行フレーズをアプリ内にオフライン収録",
+          "13カテゴリの旅行フレーズをアプリ内にオフライン収録",
           "iPhone Duoでは、左でフレーズや自分のカードを選び、右に大きなハングル・読み方・日本語訳を表示。画面を切り替えても選択を保持",
           "日本語・英語・韓国語（カタカナ読みを含む）での検索",
           "現地の方に見せるための大きな韓国語表示モード（横向きにするとさらに大きく表示）",
@@ -6264,7 +6334,7 @@
           },
           {
             "question": "オフラインでも使えますか？",
-            "answer": "使えます。106フレーズすべてをアプリ内に収録しているため、検索・大きな表示・音声再生のいずれもインターネット接続なしで動作します。現地で通信手段がないときにも役立ちます。"
+            "answer": "はい。通信なしで収録フレーズを検索し、ハングルを大きく表示して相手に見せられます。"
           },
           {
             "question": "アプリはどんなデータを集めますか？",
@@ -6279,8 +6349,8 @@
             "answer": "基本・あいさつ、飲食店、カフェ、買い物、コスメ・美容、ホテル、交通、支払い、写真のお願い、観光、推し活・イベント、体調・アレルギー、トラブルの13カテゴリです。"
           },
           {
-            "question": "音声再生はどのように動きますか？",
-            "answer": "iPhoneに内蔵された読み上げ機能（AVSpeechSynthesizer）で韓国語を再生します。韓国語の声がある端末では、ゆっくり再生もできます。録音は行わず、外部サービスも使いません。"
+            "question": "韓国語をゆっくり読んでもらえますか？",
+            "answer": "iPhoneで韓国語の音声が使える場合は、ゆっくり再生できます。端末内で読み上げるので、録音も外部への送信もありません。"
           },
           {
             "question": "緊急時にも頼れますか？",
@@ -6300,7 +6370,7 @@
     ],
     "overview": [
       "ClipMD turns web pages and copied text into clean Markdown clips you keep on your device. Paste a URL or share a page to ClipMD, and it extracts the article body and converts it to Markdown - headings, lists, and links preserved - ready to paste into your notes app or keep as a reading archive.",
-      "It is a focused clipping tool, not a read-it-later service or a browser replacement. You can save .md files to a folder you choose (such as an Obsidian vault), copy an AI-ready version with summary and body sections, search your clips, and convert URLs or clipboard text from Apple Shortcuts. There is no account, no cloud sync, and no telemetry; the only network requests it makes are fetching the exact pages you ask it to convert.",
+      "Save a .md file to a folder or Obsidian vault, copy the summary and body together for an AI tool, or search your clips. You can also convert URLs and clipboard text with Shortcuts. ClipMD fetches web pages from the sites you choose and checks prices and purchases with the App Store.",
       "Made for note-takers who live in Markdown: clip it now, paste it anywhere later."
     ],
     "target_users": [
@@ -6320,7 +6390,7 @@
       "Save .md files to a chosen folder or Obsidian vault",
       "Copy an AI-ready version with clear summary and body sections",
       "Convert URLs or clipboard text from Apple Shortcuts",
-      "All clips stored locally on your device; network used only to fetch pages you request",
+      "Local clip storage and free conversion of one URL at a time. Batch conversion requires Pro.",
       "App interface available in 25 languages"
     ],
     "how_to_use": [
@@ -6330,20 +6400,20 @@
       "Save it as a clip, then copy or share it into your notes app whenever you need it.",
       "Edit or delete clips from the list; your archive stays on your device."
     ],
-    "pricing": "ClipMD is free on the App Store, with no ads. App Store pricing and availability can change, so check the store listing for current details.",
-    "privacy": "Clips, titles, and settings are stored locally on your device and are never uploaded to the developer or any third party. There is no account, no analytics, no tracking, no ads, no crash reporting, and no third-party SDKs. Network access is user-initiated only: when you give ClipMD a URL, it fetches that page directly from the site you specified and makes no other requests. Uninstalling the app removes all stored data.",
+    "pricing": "Convert one URL at a time or paste text for free. There are no ads. Batch conversion requires ClipMD Pro, a monthly or yearly subscription. Check the purchase screen for current prices. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
+    "privacy": "Clips, titles and settings stay on your device. ClipMD fetches pages directly from the sites you specify and checks product prices and purchases with the App Store. There’s no app account, cloud sync, analytics, tracking, advertising or crash reporting. Deleting the app removes its local clips. Files exported separately stay where you saved them.",
     "faq": [
       {
-        "question": "Is ClipMD free?",
-        "answer": "Yes. ClipMD is free on the App Store with no ads. Pricing can change, so check the listing for current details."
+        "question": "Can I convert several URLs at once for free?",
+        "answer": "Batch conversion requires ClipMD Pro and handles up to 20 URLs at a time. You can convert one URL at a time for free."
       },
       {
         "question": "Where are my clips stored?",
-        "answer": "Only on your device (including App Group storage shared with the share extension). Nothing is uploaded to the developer or any third party, and uninstalling the app removes all stored data. If you choose to save .md files to a folder, those files are saved where you pick."
+        "answer": "Clips stay on this device. Deleting ClipMD removes them. Any .md files you exported separately stay in the folder you chose."
       },
       {
-        "question": "Does ClipMD connect to the internet?",
-        "answer": "Only when you ask it to convert a URL - it fetches that page directly from the site you specified. It makes no other network requests and has no telemetry."
+        "question": "When does ClipMD go online?",
+        "answer": "When you convert a URL, ClipMD fetches the page from that site. It converts pasted text on your device. It also contacts the App Store for prices and purchase information."
       },
       {
         "question": "Can I clip from Safari?",
@@ -6354,8 +6424,8 @@
         "answer": "ClipMD extracts the article body and preserves structure - headings, lists, and links - so the clip pastes cleanly into any Markdown notes app."
       },
       {
-        "question": "Does it sync between devices?",
-        "answer": "No. There is no cloud sync or account; clips live on the device where you saved them. You can copy or share a clip, or save it as a .md file, to move it elsewhere."
+        "question": "How can I keep my clips when I switch devices?",
+        "answer": "Export the clips you want to keep as .md files to a folder you can access on the new device. The clip list doesn’t sync automatically."
       },
       {
         "question": "Can I edit a clip after saving it?",
@@ -6373,7 +6443,7 @@
         "meta_description": "ClipMDは、WebページをきれいなMarkdownに変換して保存するiPhoneアプリです。URLの貼り付けや共有シートからクリップでき、見出し・箇条書き・リンクを保ったままノートアプリに貼り付けられます。",
         "overview": [
           "ClipMDは、WebページやコピーしたテキストをきれいなMarkdownに変換し、端末内にクリップとして保存するアプリです。URLを貼り付けるか、共有シートからページをClipMDに送ると、記事本文を抽出して、見出し・箇条書き・リンクを保ったMarkdownに変換します。ノートアプリに貼り付けても、読み物のアーカイブとして残してもかまいません。",
-          "「あとで読む」サービスでもブラウザの代わりでもなく、クリップに特化した道具です。選んだフォルダやObsidianの保管庫へ.mdファイルで保存したり、要約と本文をまとめた「AI用」でコピーしたり、クリップを検索したり、ショートカットからURLやクリップボードを変換したりできます。アカウントもクラウド同期もテレメトリもなく、通信を行うのは、あなたが変換を指示したページを取得するときだけです。",
+          "選んだフォルダやObsidianの保管庫に.mdファイルを保存できます。要約と本文をまとめた「AI用」のコピーや、クリップの検索もできます。ショートカットではURLやクリップボードの内容を変換できます。ページは指定したサイトから取得し、料金や購入状況はApp Storeで確認します。",
           "Markdownでメモを取るすべての人のために。今クリップしておけば、あとでどこにでも貼り付けられます。"
         ],
         "target_users": [
@@ -6393,7 +6463,7 @@
           "選んだフォルダやObsidianの保管庫へ.mdファイルで保存",
           "要約と本文をまとめた「AI用」でコピー",
           "ショートカットからURLやクリップボードをMarkdown化",
-          "クリップはすべて端末内に保存。通信は指定したページの取得のみ",
+          "クリップは端末に保存。URLは1件ずつ無料で変換でき、一括変換はProで利用可能",
           "アプリの表示は25言語に対応"
         ],
         "how_to_use": [
@@ -6403,20 +6473,20 @@
           "クリップとして保存し、必要なときにコピーや共有でノートアプリへ貼り付けます。",
           "クリップは一覧から編集・削除できます。アーカイブは端末内に残り続けます。"
         ],
-        "pricing": "App Storeで無料で提供されており、広告はありません。最新の価格・提供状況はApp Storeでご確認ください。",
-        "privacy": "クリップ・タイトル・設定は端末内にのみ保存され、開発者や第三者にアップロードされることはありません。アカウント、アナリティクス、トラッキング、広告、クラッシュレポート、サードパーティSDKはいずれもなく、通信はあなたがURLを指定したときにそのページを直接取得するためだけに行われます。アプリを削除すると保存データもすべて削除されます。",
+        "pricing": "URLを1件ずつ変換する場合と、貼り付けた文章の変換は無料です。広告はありません。複数のURLの一括変換には月額または年額のClipMD Proが必要です。料金は購入画面で確認できます。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
+        "privacy": "クリップ、タイトル、設定は端末内に保存します。指定したサイトからページを取得し、料金や購入状況はApp Storeで確認します。アカウント登録、クラウド同期、利用状況の解析、トラッキング、広告、クラッシュ報告はありません。アプリを削除すると中のクリップも消えます。別に書き出したファイルは保存先に残ります。",
         "faq": [
           {
-            "question": "ClipMDは無料ですか？",
-            "answer": "はい。広告なしで無料でお使いいただけます。価格は変更される場合があるため、最新の情報はApp Storeでご確認ください。"
+            "question": "複数のURLを無料でまとめて変換できますか？",
+            "answer": "一括変換にはClipMD Proが必要で、一度に20件まで変換できます。1件ずつなら無料です。"
           },
           {
             "question": "クリップはどこに保存されますか？",
-            "answer": "端末内だけです（共有エクステンションと共用するApp Group領域を含みます）。開発者や第三者にアップロードされることはなく、アプリを削除すると保存データもすべて消えます。.mdファイルをフォルダに保存した場合、そのファイルはあなたが選んだ場所に残ります。"
+            "answer": "クリップはこの端末に保存します。アプリを削除するとクリップも消えます。別に書き出した.mdファイルは選んだ保存先に残ります。"
           },
           {
-            "question": "インターネット通信は行いますか？",
-            "answer": "URLの変換を指示したときだけです。指定されたページをそのサイトから直接取得するのみで、それ以外の通信やテレメトリはありません。"
+            "question": "クリップするとき、いつ通信しますか？",
+            "answer": "URLを変換するときに指定したサイトからページを取得します。貼り付けた文章は端末内で変換します。料金や購入状況の確認にはApp Storeと通信します。"
           },
           {
             "question": "Safariからクリップできますか？",
@@ -6427,8 +6497,8 @@
             "answer": "記事本文を抽出し、見出し・箇条書き・リンクといった構造を保ちます。そのため、Markdown対応のノートアプリにきれいに貼り付けられます。"
           },
           {
-            "question": "デバイス間で同期できますか？",
-            "answer": "同期機能はありません。クラウドもアカウントもなく、クリップは保存した端末の中にあります。別の場所に移したいときは、クリップをコピー・共有するか、.mdファイルとして保存してください。"
+            "question": "機種変更でクリップを移すには？",
+            "answer": "残したいクリップを.mdファイルで書き出し、新しい端末でも開ける場所に保存してください。クリップ一覧は自動で同期されません。"
           },
           {
             "question": "保存したクリップを編集できますか？",
@@ -6438,6 +6508,28 @@
             "question": "ObsidianやAIツール、ショートカットと使えますか？",
             "answer": "はい。選んだフォルダやObsidianの保管庫へ.mdファイルで保存でき、要約と本文をまとめた「AI用」でコピーできます。ショートカットからURLやクリップボードを変換することもできます。"
           }
+        ]
+      },
+      "ko": {
+        "overview": [
+          "웹 페이지와 복사한 텍스트를 깔끔한 Markdown 클립으로 저장하세요.",
+          "제목, 목록, 링크를 유지한 채 본문을 기기에 저장합니다. 클립을 검색하거나 복사하고 원하는 폴더에 .md 파일로 내보낼 수 있습니다.",
+          "URL을 하나씩 변환하거나 붙여넣은 글을 변환하는 것은 무료입니다. 여러 URL을 한꺼번에 변환하려면 ClipMD Pro가 필요합니다. 웹 페이지는 지정한 사이트에서 가져오고, 가격과 구매 내역은 App Store에서 확인합니다. 계정 등록이나 광고는 없습니다.",
+          "Pro에서는 URL을 최대 20개까지 한꺼번에 변환하고 실패한 항목을 확인할 수 있습니다. AI 지시문 템플릿을 관리하거나 긴 글을 나눠 복사할 수도 있습니다."
+        ]
+      },
+      "zh-hans": {
+        "overview": [
+          "ClipMD 可将网页和复制的文本转换为清爽的 Markdown 剪藏，并保存在你的设备上。",
+          "粘贴网址或通过共享菜单发送网页，即可提取正文并保留标题、列表和链接。你可以搜索剪藏、将内容拷贝到笔记 App，或将 .md 文件存入指定文件夹或 Obsidian 仓库。",
+          "逐个转换网址或转换粘贴的文本都是免费的。批量转换网址需要订阅 ClipMD Pro。App 会从你指定的网站获取网页，并通过 App Store 查询价格和购买记录。无需注册，没有广告。"
+        ]
+      },
+      "zh-hant": {
+        "overview": [
+          "ClipMD 可將網頁與複製的文字轉成清爽的 Markdown 剪藏，並儲存在你的裝置上。",
+          "貼上網址或透過分享選單傳送網頁，即可擷取正文並保留標題、清單和連結。你可以搜尋剪藏、將內容拷貝到筆記 App，或將 .md 檔案存入指定資料夾或 Obsidian 資料庫。",
+          "逐一轉換網址或轉換貼上的文字都免費。批次轉換網址需訂閱 ClipMD Pro。App 會從你指定的網站取得網頁，並透過 App Store 查詢價格和購買紀錄。無須註冊，沒有廣告。"
         ]
       }
     }
@@ -6452,7 +6544,7 @@
     ],
     "overview": [
       "Number Forge is a daily number puzzle. Every day brings exactly one new puzzle: combine six numbers using addition, subtraction, multiplication, and division to forge the target number. Pick two tiles and an operation, forge them into a new number, and work your way to the target in as few operations as you can.",
-      "Because there is only one puzzle per day and everyone in the world gets the same one, it becomes a short daily brain habit rather than an endless time sink. Par shows the minimum possible number of operations, so even after you solve it there's a reason to think harder. Once you solve it, see where you stand on the optional Game Center daily leaderboard (scores start at 2,000), and look for other ways to forge the target to raise your title for the day. Streaks, par-match counts, and spoiler-free result sharing keep the habit going.",
+      "Because there is only one puzzle per day and everyone in the world gets the same one, it becomes a short daily brain habit rather than an endless time sink. Par shows the minimum possible number of operations, so even after you solve it there's a reason to think harder. After solving, sign in to Game Center to see your daily rank. Scores start at 2,000. Try other solutions to raise your title for the day. Streaks, par-match counts, and spoiler-free result sharing keep the habit going.",
       "Not quite there? You can finish whenever you like: within 10 of the target earns 2 stars and within 25 earns 1 star, and stars keep your streak going. Once you have finished, you can see an example solution, and finishing today's puzzle also unlocks practice on earlier dates. A Home Screen widget (small and medium) shows today's target before you solve, or your result after, and an optional once-a-day reminder helps you keep the chain. The app and widget are available in the 13 App Store languages."
     ],
     "target_users": [
@@ -6467,7 +6559,7 @@
       "Larger iPhone Duo layout for today's puzzle and results",
       "Forge mechanic: pick two tiles and an operation (+ - x /) to combine them, with undo and reset",
       "Par shows the minimum possible operations - match it if you can",
-      "Daily Forge leaderboard on Game Center: scores start at 2,000, minus 200 per move over par and 1 per second (time stops counting at 20 minutes); sign-in is optional",
+      "Daily Forge leaderboard on Game Center: scores start at 2,000, minus 200 per move over par and 1 per second (time stops counting at 20 minutes); sign in to see your rank",
       "Finish whenever you like: 2 stars within 10 of the target, 1 star within 25, and stars keep your streak going; see an example solution afterwards",
       "Find other ways to forge the target after solving to raise your daily title: Apprentice, Smith, Master Smith, Legend",
       "Practice earlier puzzles on your device after finishing today's; practice never affects rankings, streaks, titles, or stats",
@@ -6482,11 +6574,11 @@
       "Pick two number tiles and an operation to forge them into a new number.",
       "Keep combining until you hit the target; use undo or reset if you take a wrong turn. If you cannot get there, you can finish whenever you like and still earn stars.",
       "Try to match par - the minimum possible number of operations.",
-      "After solving, check your place on the Daily Forge leaderboard (optional Game Center sign-in), look for other ways to reach the target, and share your result as spoiler-free text.",
+      "After solving, sign in to Game Center to see your rank on the Daily Forge leaderboard. You can also try other solutions or share a spoiler-free result.",
       "Come back tomorrow for the next puzzle and keep your streak alive - the widget shows the new target at a glance."
     ],
     "pricing": "Number Forge is free on the App Store, with no ads and no in-app purchases. App Store pricing and features can change, so check the store listing for current details.",
-    "privacy": "No account is required, and there are no ads and no tracking. Your progress - solved days, streaks, and settings - is stored locally on your device (shared with the widget via an App Group, on-device only), with no iCloud sync and no server of our own. Signing in to Game Center is optional; only if you do, your daily score is sent to Game Center for the leaderboard, and everything else works without it. The optional daily reminder is a local notification.",
+    "privacy": "No account is required, and there are no ads and no tracking. Your progress - solved days, streaks, and settings - is stored locally on your device (shared with the widget via an App Group, on-device only), with no iCloud sync and no server of our own. You can play without signing in. To see your rank, sign in to Game Center. Your daily score then goes to Game Center for the leaderboard. The optional daily reminder is a local notification.",
     "faq": [
       {
         "question": "Is Number Forge free?",
@@ -6501,8 +6593,8 @@
         "answer": "Par is the minimum possible number of operations for that day's puzzle. Solving is one thing - matching par is the real challenge, and the app counts your par matches over time."
       },
       {
-        "question": "How does the daily leaderboard work?",
-        "answer": "After you solve today's puzzle, you can see \"Today: #N of M\" on the Game Center Daily Forge leaderboard. Scores start at 2,000, minus 200 per move over par and 1 per second (time stops counting at 20 minutes). Game Center sign-in is optional, and everything works without it."
+        "question": "How do I see my rank today?",
+        "answer": "Sign in to Game Center and solve today’s puzzle to see your rank on the Daily Forge leaderboard. You start with 2,000 points and lose 200 per move over par and one per second for up to 20 minutes."
       },
       {
         "question": "What if I cannot reach the target?",
@@ -6514,15 +6606,15 @@
       },
       {
         "question": "Does it work offline?",
-        "answer": "Puzzles are generated on your device, so you can play offline. Only the optional Game Center leaderboard needs a connection."
+        "answer": "You can play offline without signing in. To see your rank, go online and sign in to Game Center."
       },
       {
         "question": "Is there a widget?",
         "answer": "Yes, in small and medium sizes. Before you solve, it shows today's target with a quick way into the game; after you solve, it shows your result. It updates at midnight for the next puzzle."
       },
       {
-        "question": "What data does the app collect?",
-        "answer": "There is no account, no ads, and no tracking. Your streaks and results stay on your device. Only if you sign in to Game Center, your daily score is sent to Game Center for the leaderboard."
+        "question": "Where are my scores saved?",
+        "answer": "Results and streaks stay on your device. If you sign in to Game Center, the app also sends your daily score there for the leaderboard. There’s no separate app account, advertising or tracking."
       },
       {
         "question": "Will it send me notifications?",
@@ -6536,7 +6628,7 @@
         "meta_description": "かず鍛冶は1日1問の数字パズル。6つの数字を+−×÷で組み合わせて目標の数を作る、暗算向きの脳トレ。最少手数「パー」や連続記録、きょうのランキングに挑戦できます。",
         "overview": [
           "かず鍛冶は、1日1問だけの数字パズルです。毎日新しい問題が1問届き、6つの数字を足す・引く・掛ける・割るで組み合わせて目標の数を作ります。数字を2つ選んで演算を選ぶと新しい数字が生まれるので、できるだけ少ない手数で目標にたどり着きましょう。",
-          "問題は毎日1問だけで、世界中のプレイヤーが同じ問題に挑戦します。だらだら遊び続けるゲームではなく、短い「毎日の頭の体操」として続けられる設計です。「パー」は理論上の最少手数。解けたあとも「パーで解けるか」というもうひと粘りの楽しみがあります。解いたあとは、任意のGame Centerで「きょうのランキング」の順位（2000点満点）を確かめたり、ほかの作り方を探して今日の称号を上げたりできます。連続記録やパー達成数の記録、ネタバレなしの結果シェアが習慣を後押しします。",
+          "問題は毎日1問だけで、世界中のプレイヤーが同じ問題に挑戦します。だらだら遊び続けるゲームではなく、短い「毎日の頭の体操」として続けられる設計です。「パー」は理論上の最少手数。解けたあとも「パーで解けるか」というもうひと粘りの楽しみがあります。解いたあとは、Game Centerにサインインして「きょうのランキング」の順位（2000点満点）を確かめたり、ほかの作り方を探して今日の称号を上げたりできます。連続記録やパー達成数の記録、ネタバレなしの結果シェアが習慣を後押しします。",
           "惜しくても大丈夫。いつでも「ここで終える」ことができ、目標との差が10以内なら星2つ、25以内なら星1つ、星がつけば連続記録は続きます。終えたあとは答えの例を見られ、今日の問題を終えると前の日付の問題も練習できます。ホーム画面ウィジェット（小・中サイズ）では、解く前は今日の目標の数を、クリア後は結果をひと目で確認でき、任意の1日1回リマインダーにも対応します。アプリとウィジェットはストアと同じ13言語に対応しています。"
         ],
         "target_users": [
@@ -6551,7 +6643,7 @@
           "iPhone Duoの大きな画面で、今日の問題と結果を表示",
           "数字を2つ選んで+−×÷で合成する「フォージ」操作。やり直し・リセットにも対応",
           "理論上の最少手数「パー」を表示。同じ手数でのクリアに挑戦できる",
-          "Game Centerの「今日のフォージ」ランキング。2000点満点で、パー超過は1手ごとに−200点、時間は1秒ごとに−1点（20分で打ち切り）。サインインは任意",
+          "Game Centerの「今日のフォージ」ランキング。2000点満点で、パー超過は1手ごとに−200点、時間は1秒ごとに−1点（20分で打ち切り）。順位の表示にはサインインが必要",
           "いつでも「ここで終える」: 目標との差が10以内なら星2つ、25以内なら星1つで、連続記録は続きます。終えたあとは答えの例を表示",
           "解いたあとにほかの作り方を探すと、今日の称号が上がります（見習い → 職人 → 名工 → 刀匠）",
           "今日の問題を終えると、前の日付の問題を端末内で練習できます。順位・連続・称号・統計には数えません",
@@ -6565,7 +6657,7 @@
           "数字タイルを2つ選び、演算を選んで新しい数字を作ります。",
           "目標の数になるまで組み合わせを続けます。間違えたらやり直し・リセットで戻れます。届かないときも、いつでも終えて星を獲得できます。",
           "理論上の最少手数「パー」と同じ手数でのクリアに挑戦してみましょう。",
-          "解いたら「きょうのランキング」で順位を確認（Game Centerのサインインは任意）し、ほかの作り方を探したり、結果をネタバレなしのテキストでシェアしたりできます。",
+          "解いたら「きょうのランキング」で順位を確認（Game Centerへのサインインが必要）し、ほかの作り方を探したり、結果をネタバレなしのテキストでシェアしたりできます。",
           "翌日また新しい問題に挑戦して連続記録をつなぎましょう。ウィジェットで新しい目標の数がひと目でわかります。"
         ],
         "pricing": "無料で、広告もアプリ内課金もありません。最新の価格・提供状況はApp Storeでご確認ください。",
@@ -6584,8 +6676,8 @@
             "answer": "その日の問題を解くのに必要な理論上の最少手数です。解くだけでなくパーと同じ手数でクリアできるかが本当の挑戦で、パー達成数はアプリが記録してくれます。"
           },
           {
-            "question": "きょうのランキングはどういう仕組みですか？",
-            "answer": "今日の問題を解くと、Game Centerの「今日のフォージ」で「今日 N位 / M人」と表示されます。2000点満点で、パー超過は1手ごとに−200点、時間は1秒ごとに−1点（20分で打ち切り）です。サインインは任意で、しなくても全機能を使えます。"
+            "question": "今日の順位を見るには？",
+            "answer": "Game Centerにサインインして今日の問題を解くと、「今日のフォージ」で順位を確認できます。持ち点は2000点です。パーを超えた1手ごとに200点、1秒ごとに1点引かれます。時間による減点は20分までです。"
           },
           {
             "question": "目標に届かないときはどうなりますか？",
@@ -6597,15 +6689,15 @@
           },
           {
             "question": "オフラインでも遊べますか？",
-            "answer": "問題は端末内で生成されるので、オフラインでも遊べます。通信が必要なのは、任意のGame Centerランキングだけです。"
+            "answer": "サインインも通信もなしで遊べます。順位を見るには通信とGame Centerへのサインインが必要です。"
           },
           {
             "question": "ウィジェットはありますか？",
             "answer": "はい、小・中サイズがあります。解く前は今日の目標の数を、解いたあとは結果を表示し、日付が変わると次の問題に更新されます。"
           },
           {
-            "question": "アプリはどんなデータを集めますか？",
-            "answer": "アカウントも広告もトラッキングもありません。連続記録や結果は端末内にのみ保存されます。Game Centerにサインインした場合にのみ、ランキング用に当日のスコアがGame Centerへ送られます。"
+            "question": "スコアはどこに保存されますか？",
+            "answer": "結果と連続記録は端末に保存し、Game Centerにサインインすると当日のスコアをランキング用に送ります。アプリ独自の登録や広告、トラッキングはありません。"
           },
           {
             "question": "通知は届きますか？",
@@ -6837,7 +6929,7 @@
       "Check what is due today and tap when you water it.",
       "Optionally add dated growth photos and reminders or widgets."
     ],
-    "pricing": "Up to 3 plants and viewing their current photos are free. Plant Tap Pro is an optional monthly or yearly auto-renewing subscription for unlimited plants and continued additions to each growth album; eligible new subscribers may receive a one-week trial. Saved plants, photos, and records remain viewable if Pro ends. Check the App Store for current terms.",
+    "pricing": "Up to 3 plants and viewing their current photos are free. Plant Tap Pro is an optional monthly or yearly auto-renewing subscription for unlimited plants and continued additions to each growth album; eligible new subscribers may receive a one-week trial. Saved plants, photos, and records remain viewable if Pro ends. Check the App Store for current terms. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "Plant records and photos stay on the device. The app requires no account and has no ads, analytics, or tracking.",
     "faq": [
       {
@@ -6879,12 +6971,12 @@
           "今日必要な植物を確認して、水やり後にタップします。",
           "必要なら成長写真、通知、ウィジェットを追加します。"
         ],
-        "pricing": "3鉢までと現在の写真の表示は無料です。任意のPlant Tap Proは月額・年額の自動更新サブスクリプションで、植物を無制限に登録し、成長アルバムへ写真を追加できます。対象の新規登録者には1週間の無料体験があります。Pro終了後も保存済みデータは表示できます。最新条件はApp Storeでご確認ください。",
+        "pricing": "3鉢までと現在の写真の表示は無料です。任意のPlant Tap Proは月額・年額の自動更新サブスクリプションで、植物を無制限に登録し、成長アルバムへ写真を追加できます。対象の新規登録者には1週間の無料体験があります。Pro終了後も保存済みデータは表示できます。最新条件はApp Storeでご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "植物の記録と写真は端末内に保存されます。アカウント・広告・分析・トラッキングはありません。",
         "faq": [
           {
             "question": "無料で何鉢まで使えますか？",
-            "answer": "3鉢まで無料で、現在の写真も表示できます。"
+            "answer": "3鉢まで無料で、現在の写真も表示できます。広告はありません。"
           },
           {
             "question": "Proが終わるとデータは消えますか？",
@@ -6897,14 +6989,14 @@
   "6824399488": {
     "slug": "japanese-phrase-cards",
     "short_description": "Show polite, native-written Japanese phrase cards to staff, let them point to a prepared answer, and flip the answer into your language.",
-    "meta_description": "Japanese Phrase Cards offers 137 offline travel phrases, staff-answer cards, allergy and health cards, number entry, speech, and a one-time full unlock.",
+    "meta_description": "Japanese Phrase Cards offers offline travel phrases, staff-answer cards, allergy and health cards, number entry, speech, and a one-time full unlock.",
     "categories": [
       "travel"
     ],
     "overview": [
       "Japanese Phrase Cards is built for showing, not typing under pressure. Pick a polite Japanese phrase written and checked by a native speaker, show it in large type, and let restaurant, station, hotel, pharmacy, or shop staff point to a prepared Japanese answer. Tap the answer and the card turns around to show it in your language.",
       "A keypad handles prices, minutes, platforms, and exits. Fixed, checked sentences build allergy cards from Japan's food-labeling allergens and dietary needs, health cards with conditions, medicines, drug allergies, and an emergency contact, and hotel cards with a Japanese address. Personal cards stay on your phone.",
-      "The app contains 137 phrases across 10 scenes and works offline. Full-screen cards keep the screen awake, landscape makes text larger, Japanese speech can play normally or slowly, and supported devices can translate spoken replies on device after any needed language download."
+      "The built-in phrases cover 10 travel situations and work offline. Full-screen cards keep the screen awake, landscape makes text larger, Japanese speech can play normally or slowly, and supported devices can translate spoken replies on device after any needed language download."
     ],
     "target_users": [
       "Travelers in Japan who want checked phrases instead of live text entry",
@@ -6912,7 +7004,7 @@
       "Travelers showing taxi, hotel, pharmacy, station, restaurant, or emergency information"
     ],
     "features": [
-      "137 offline phrases in 10 travel scenes",
+      "Offline phrases in 10 travel scenes",
       "Staff-facing prepared answers that flip into the traveler's language",
       "Number keypad for prices, time, platforms, and exits",
       "Native-written polite Japanese with short context where needed",
@@ -6932,11 +7024,11 @@
     "faq": [
       {
         "question": "Does it work offline?",
-        "answer": "Yes. The 137 fixed phrase cards work offline. Optional spoken-reply translation may require downloading a language first."
+        "answer": "Yes. The built-in phrase cards work offline. You may need to download a language before translating spoken replies."
       },
       {
-        "question": "Is the full app a subscription?",
-        "answer": "No. The full unlock is an optional one-time purchase."
+        "question": "Do I pay once or monthly for the full app?",
+        "answer": "One payment unlocks all phrases and unlimited cards. There’s no subscription."
       },
       {
         "question": "Does an allergy card guarantee a food is safe?",
@@ -6983,7 +7075,7 @@
       "Set a target width and height and crop if needed. The file limit takes priority, so the result may be smaller.",
       "Check the file size and pixel dimensions before saving or sharing the JPG."
     ],
-    "pricing": "All size, dimension, crop, JPG export, save, and share tools are free for one photo at a time. One video at a time and one saved preset are also free. There are no ads. Photo Resize Pro is an optional monthly or yearly auto-renewing subscription for batch processing and multiple presets. Any trial terms appear on the purchase screen. Check the App Store for current terms.",
+    "pricing": "All size, dimension, crop, JPG export, save, and share tools are free for one photo at a time. One video at a time and one saved preset are also free. There are no ads. Photo Resize Pro is an optional monthly or yearly auto-renewing subscription for batch processing and multiple presets. Any trial terms appear on the purchase screen. Check the App Store for current terms. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "Photos are processed on the device and are not sent to a server. Originals remain unchanged. JPG export removes location information and keeps capture date unless you choose to remove it in Settings.",
     "faq": [
       {
@@ -6991,8 +7083,8 @@
         "answer": "Choose 2 MB, check the final size and dimensions, then save the JPG. Photo Resize never enlarges the cropped area and may shrink it further to fit."
       },
       {
-        "question": "Can it guarantee an upload will be accepted?",
-        "answer": "No. It shows the finished size and pixels, but you must compare them with the receiving service's requirements."
+        "question": "Will the app check my photo against the upload requirements?",
+        "answer": "No. Compare the final file size and pixel dimensions shown in the app with the upload requirements."
       },
       {
         "question": "Does it check passport-photo rules?",
@@ -7000,7 +7092,7 @@
       },
       {
         "question": "Can I reduce video size for free too?",
-        "answer": "Yes. Process one video at a time for free with a limit from 1 to 1,000 MB. Single photos and one saved preset are also free. Pro adds batch processing and multiple presets."
+        "answer": "Yes. Process one video at a time for free with a limit from 1 to 1,000 MB. Single photos and one saved preset are also free. There are no ads. Pro adds batch processing and multiple presets."
       }
     ],
     "locales": {
@@ -7034,7 +7126,7 @@
           "必要に応じて幅と高さを指定し、切り抜きます。容量を優先するため、指定より小さくなることがあります。",
           "仕上がりの容量と縦横のピクセル数を確かめてから、JPGを保存・共有します。"
         ],
-        "pricing": "写真は1枚ずつ、動画は1本ずつ無料です。プリセットも1件保存できます。広告はありません。任意のPhoto Resize Proは月額・年額の自動更新サブスクリプションです。一括処理と複数のプリセットを使えます。無料体験の条件は購入画面で、最新の料金はApp Storeでご確認ください。",
+        "pricing": "写真は1枚ずつ、動画は1本ずつ無料です。プリセットも1件保存できます。広告はありません。任意のPhoto Resize Proは月額・年額の自動更新サブスクリプションです。一括処理と複数のプリセットを使えます。無料体験の条件は購入画面で、最新の料金はApp Storeでご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "写真は端末内で処理し、サーバーへ送りません。元写真は変更せず、JPGの書き出しでは位置情報を削除し、撮影日は設定に応じて保持または削除します。",
         "faq": [
           {
@@ -7042,12 +7134,12 @@
             "answer": "「2 MB」を選び、仕上がりの容量と縦横を確認してJPGを保存します。元の写真や切り抜いた範囲より大きくはせず、容量に合わせてさらに縮める場合があります。"
           },
           {
-            "question": "提出条件を自動判定しますか？",
-            "answer": "いいえ。仕上がりの容量とピクセルを確認し、提出先の条件と比べてください。"
+            "question": "提出先のサイズ指定に合うか確認してくれますか？",
+            "answer": "自動では判定しません。仕上がりの容量と縦横のピクセル数を、提出先の条件と比べてください。"
           },
           {
             "question": "動画も無料で小さくできますか？",
-            "answer": "動画は1本ずつ無料で、上限は1〜1000MBです。写真も1枚ずつ無料で、プリセットを1件保存できます。一括処理と複数のプリセットにはProが必要です。"
+            "answer": "動画は1本ずつ無料で、上限は1〜1000MBです。写真も1枚ずつ無料で、プリセットを1件保存できます。広告はありません。一括処理と複数のプリセットにはProが必要です。"
           }
         ]
       },
@@ -7111,7 +7203,7 @@
       "Preview the video to check the speed and sound.",
       "Tap Export video, then save to Photos or share. You can usually share it again from Created videos. If the app can’t keep it there, save or share before closing the result."
     ],
-    "pricing": "Speeds from 0.25× to 4× are free for the whole video or individual segments. Audio settings are free too. All free exports have a small watermark. Pro removes it and unlocks 0.1× to 16×. Monthly and yearly plans renew automatically.",
+    "pricing": "Speeds from 0.25× to 4× are free for the whole video or individual segments. Audio settings are free too. All free exports have a small watermark. Pro removes it and unlocks 0.1× to 16×. Monthly and yearly plans renew automatically. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "Video processing stays on your device. There are no uploads, accounts, ads or tracking.",
     "faq": [
       {
@@ -7171,7 +7263,7 @@
           "プレビューで動きと音を確認します。",
           "「動画を書き出す」を押し、「写真」に保存するか、共有します。通常は「作った動画」から再び共有できます。保管に失敗したら、結果を閉じる前に保存か共有をしてください。"
         ],
-        "pricing": "全体でも区間ごとでも、0.25〜4倍の速度変更と音声設定は無料です。無料の書き出しにはすべて小さな透かしが付きます。Proでは透かしが外れ、0.1〜16倍を使えます。月額・年額ともに自動更新です。",
+        "pricing": "全体でも区間ごとでも、0.25〜4倍の速度変更と音声設定は無料です。無料の書き出しにはすべて小さな透かしが付きます。Proでは透かしが外れ、0.1〜16倍を使えます。月額・年額ともに自動更新です。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "動画は端末内で処理し、アップロードしません。アカウントは不要で、広告や追跡もありません。",
         "faq": [
           {
@@ -7281,7 +7373,7 @@
       "For a backup underground, turn on “Also alert at a time” on the confirmation screen and choose your expected arrival time.",
       "Start monitoring your stop. Location monitoring ends after three hours and you can stop it earlier."
     ],
-    "pricing": "Station Alarm is free to download. The arrival alert, time alarms, both together, all three distance levels and two saved stations are free. Station Alarm Pro is an optional monthly or yearly auto-renewing subscription that adds unlimited saved stations, days and time windows, and alarm sound choices. Check the App Store for current prices.",
+    "pricing": "Station Alarm is free to download. The arrival alert, time alarms, both together, all three distance levels and two saved stations are free. Station Alarm Pro is an optional monthly or yearly auto-renewing subscription that adds unlimited saved stations, days and time windows, and alarm sound choices. Check the App Store for current prices. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "With permission, the map and nearby station search can use your location before a trip. Station monitoring also uses it in the background. A time-only alarm needs no location permission. Location checks and saved stations stay on your device. Apple provides maps, search and payment services. No account or ads.",
     "faq": [
       {
@@ -7346,7 +7438,7 @@
           "地下などで位置を取得できない場合に備え、確認画面で「時刻でも知らせる」をオンにして到着予定時刻を選びます。",
           "駅の見守りを開始します。位置の見守りは3時間で終了し、途中でも止められます。"
         ],
-        "pricing": "ダウンロードは無料です。基本の到着アラーム、時刻アラーム、その両方、3段階の距離、駅2件の保存は無料で使えます。任意の Pro は月額・年額の自動更新サブスクリプションで、駅の保存無制限、使う曜日と時間帯、起こす音の選択を追加します。最新の価格は App Store でご確認ください。",
+        "pricing": "ダウンロードは無料です。基本の到着アラーム、時刻アラーム、その両方、3段階の距離、駅2件の保存は無料で使えます。任意の Pro は月額・年額の自動更新サブスクリプションで、駅の保存無制限、使う曜日と時間帯、起こす音の選択を追加します。最新の価格は App Store でご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "許可すると、地図の表示や近くの駅の検索にも現在地を使います。駅の見守り中はバックグラウンドでも使います。時刻だけのアラームには位置情報の許可は不要です。位置の判定と駅の保存は端末内で行います。地図・検索と決済にはAppleのサービスを使います。アカウント登録・広告はありません。",
         "faq": [
           {
@@ -7442,7 +7534,7 @@
       "Look at the list: the nearest dates are at the top.",
       "Allow notifications to get a reminder before items expire."
     ],
-    "pricing": "Expiry Catch Pro is an auto-renewing monthly or yearly subscription for unlimited saved items and folders. The yearly plan includes a one-week free trial for eligible subscribers; the monthly plan has no free trial. A subscription is required after the trial. Check the App Store for current prices.",
+    "pricing": "Expiry Catch Pro is an auto-renewing monthly or yearly subscription for unlimited saved items and folders. The yearly plan includes a one-week free trial for eligible subscribers; the monthly plan has no free trial. A subscription is required after the trial. Check the App Store for current prices. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "Images and text are not uploaded for recognition. No account is needed. If you add an item to Reminders, its name and expiry date may sync with that account, and later edits in Expiry Catch do not update that reminder.",
     "faq": [
       {
@@ -7502,7 +7594,7 @@
           "一覧を見ます。期限が近いものが一番上に並びます。",
           "通知を許可すると、期限の前日と当日にお知らせします。"
         ],
-        "pricing": "期限キャッチ Pro は、保存件数とフォルダ数が無制限になる月額・年額の自動更新サブスクリプションです。年額プランは対象の方に1週間の無料体験があり、月額プランに無料体験はありません。無料体験の後の利用には購読が必要です。最新の価格は App Store でご確認ください。",
+        "pricing": "期限キャッチ Pro は、保存件数とフォルダ数が無制限になる月額・年額の自動更新サブスクリプションです。年額プランは対象の方に1週間の無料体験があり、月額プランに無料体験はありません。無料体験の後の利用には購読が必要です。最新の価格は App Store でご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "画像と文字は読み取りのためにアップロードしません。アカウント登録は不要です。リマインダーに追加した名前と期限はそのアカウントで同期される場合があり、期限キャッチで後から編集・削除しても反映されません。",
         "faq": [
           {
@@ -7566,7 +7658,7 @@
       "Select a range on the waveform. Preview it if you like, then tap Transcribe section.",
       "Tap Copy or Share. If the transcript has timestamps, choose Copy with timestamps or Share → Share with timestamps before editing."
     ],
-    "pricing": "Transcribe up to 10 minutes at a time, three times a day for free. Translation is free. If your transcript has timestamps, you can include them when copying or sharing the unedited text for free. With at least two saved transcripts, use Export to create one text file or separate files for free. Pro removes both limits, adds batch transcription and lets you export unedited transcripts with timestamps as SRT files. Monthly and yearly subscriptions renew automatically.",
+    "pricing": "Transcribe up to 10 minutes at a time, three times a day for free. Translation is free. If your transcript has timestamps, you can include them when copying or sharing the unedited text for free. With at least two saved transcripts, use Export to create one text file or separate files for free. Pro removes both limits, adds batch transcription and lets you export unedited transcripts with timestamps as SRT files. Monthly and yearly subscriptions renew automatically. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "Transcription runs on your device. Audio and text are not sent to our servers. No account, ads, tracking or data collection. Before going offline, download the spoken language data and the recording or video to your device. Separate speakers (β) needs an extra download of about 100 MB the first time.",
     "faq": [
       {
@@ -7649,7 +7741,7 @@
           "波形で範囲を選びます。必要なら試聴し、「この区間を文字にする」を押します。",
           "「コピー」か「共有」を押します。時刻が付いた本文なら、編集前に「時刻付きでコピー」か「共有」→「時刻つきで共有」を選べます。"
         ],
-        "pricing": "無料は1日3回、1回10分までです。翻訳も無料です。時刻付きの本文は、編集前なら無料で時刻を残してコピー・共有できます。保存した記録が2件以上あれば、「書き出す」から無料でテキストファイルに保存できます。1つにまとめるか、別々にするかを選べます。Proでは回数と長さの制限がなくなり、複数の録音をまとめて文字にできます。時刻付きの本文を編集前に字幕（SRT）として書き出すにはProが必要です。月額・年額ともに自動更新です。",
+        "pricing": "無料は1日3回、1回10分までです。翻訳も無料です。時刻付きの本文は、編集前なら無料で時刻を残してコピー・共有できます。保存した記録が2件以上あれば、「書き出す」から無料でテキストファイルに保存できます。1つにまとめるか、別々にするかを選べます。Proでは回数と長さの制限がなくなり、複数の録音をまとめて文字にできます。時刻付きの本文を編集前に字幕（SRT）として書き出すにはProが必要です。月額・年額ともに自動更新です。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "文字起こしは端末内で行い、音声も文字も外部のサーバーには送りません。登録・広告・トラッキング・データ収集はありません。圏外で使う前に、話している言語のデータと録音や動画を端末にダウンロードしてください。「話す人で分ける（β）」は初回に別途約100 MBのダウンロードが必要です。",
         "faq": [
           {
@@ -7802,7 +7894,7 @@
       "Keep the camera app open and use Dim screen if needed. Locking the camera or switching apps stops capture.",
       "Before locking the viewer, turn up the volume and check that live audio is playing. If it stops on the Lock Screen or Home Screen, reopen the viewer and check the live picture and sound."
     ],
-    "pricing": "Monitor Cam is free to download. Live video and sound for one viewer and night enhancement are free with no time limit. Monitor Cam Pro is an optional monthly or yearly auto-renewing subscription for cry and motion alerts, automatic clips, up to four viewers and talk back. Pro on either device works on both paired devices. Check the App Store for local prices.",
+    "pricing": "Monitor Cam is free to download. Live video and sound for one viewer and night enhancement are free with no time limit. Monitor Cam Pro is an optional monthly or yearly auto-renewing subscription for cry and motion alerts, automatic clips, up to four viewers and talk back. Pro on either device works on both paired devices. Check the App Store for local prices. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "Video, sound and clips stay on your paired devices. There is no account, cloud, relay server, advertising or analytics. Recording files contain no location or capture-date metadata, and the pairing key is stored only in the device's Keychain.",
     "faq": [
       {
@@ -7834,8 +7926,8 @@
         "answer": "Yes, for up to seven days after Pro was last confirmed if the camera app stays open. Clip retention is separate. Access ends if you reset pairing or the camera confirms that the original viewer no longer has Pro. Reconnect the Pro viewer after restarting the camera app."
       },
       {
-        "question": "Is it a baby safety device?",
-        "answer": "No. It is not a medical device and does not guarantee anyone's safety. It is not a substitute for an adult checking in person."
+        "question": "Can I rely on the video alone to check on my baby?",
+        "answer": "No. An adult still needs to check on the baby in person. Monitor Cam is not a medical device and cannot guarantee safety."
       }
     ],
     "locales": {
@@ -7886,7 +7978,7 @@
           "カメラ側のアプリは開いたままにします。暗くしたいときは「画面を暗くする」を使います。ロックや別のアプリへの切り替えで撮影は止まります。",
           "見る側をロックする前に、音量を上げて音声が流れていることを確認します。ロック中やホーム画面で音が止まったら、見る側を開き直して映像と音を確認してください。"
         ],
-        "pricing": "見る側1台へのライブ映像と音声、夜間補正は時間制限なく無料です。Proでは見る側を最大4台までつなげます。泣き声や動きの検知と通知、自動録画、カメラ側への話しかけも使えます。どちらか1台にProがあれば、ペアにした2台で使えます。Proは月額・年額の自動更新制です。料金はApp Storeでご確認ください。",
+        "pricing": "見る側1台へのライブ映像と音声、夜間補正は時間制限なく無料です。Proでは見る側を最大4台までつなげます。泣き声や動きの検知と通知、自動録画、カメラ側への話しかけも使えます。どちらか1台にProがあれば、ペアにした2台で使えます。Proは月額・年額の自動更新制です。料金はApp Storeでご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "映像・音・録画は、つないだ端末の中だけに残ります。アカウント・クラウド・中継サーバー・広告・解析はありません。録画ファイルに位置情報や撮影日時のメタデータを付けず、ペアリングの鍵は端末の Keychain にだけ保存します。",
         "faq": [
           {
@@ -7918,8 +8010,8 @@
             "answer": "カメラ側のアプリを開いたままなら、Proの最終確認から最長7日間は録画できます。録画の保存日数とは別です。ペアを設定し直すか、契約した見る側でProが使えなくなったと確認すると、引き継ぎは終わります。カメラ側のアプリを再起動したら、Proの見る側をつなぎ直してください。"
           },
           {
-            "question": "赤ちゃんの安全を守る機器ですか？",
-            "answer": "いいえ。医療機器ではなく、安全を保証するものでもありません。大人が直接ようすを見ることの代わりにはなりません。"
+            "question": "赤ちゃんの様子は映像だけで確認しても大丈夫ですか？",
+            "answer": "いいえ。大人が直接様子を確認してください。医療機器ではなく、安全を保証するものでもありません。"
           }
         ]
       },
@@ -7997,7 +8089,7 @@
       "Choose whether the photo shows the whole mouth, upper teeth, lower teeth or one tooth.",
       "Look back on the timeline, or press and hold a photo to compare it with the previous one."
     ],
-    "pricing": "Baby Teeth Log is free to download. One child and up to 30 photos are free. Pro is an optional monthly or yearly auto-renewing subscription for more children, unlimited photos, time-lapse video, and CSV and PDF export. Existing records stay available without Pro. Check the App Store for current prices.",
+    "pricing": "Baby Teeth Log is free to download. One child and up to 30 photos are free. Pro is an optional monthly or yearly auto-renewing subscription for more children, unlimited photos, time-lapse video, and CSV and PDF export. Existing records stay available without Pro. Check the App Store for current prices. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "No account, ads, analytics or tracking. Records and photos stay inside the app on your device, outside your photo library, and are not automatically sent anywhere.",
     "faq": [
       {
@@ -8058,7 +8150,7 @@
           "写っているもの（口全体・上の歯・下の歯・1本の歯）を選びます。",
           "タイムラインで振り返り、写真を長押しして前回と見比べます。"
         ],
-        "pricing": "ダウンロードは無料です。1人分の記録と写真30枚までは無料で使えます。任意の Pro は月額・年額の自動更新サブスクリプションで、2人目からの登録、写真の枚数無制限、移り変わりの動画の書き出し、PDF・CSV の書き出しを追加します。作った記録は Pro がなくても見られます。最新の価格は App Store でご確認ください。",
+        "pricing": "ダウンロードは無料です。1人分の記録と写真30枚までは無料で使えます。任意の Pro は月額・年額の自動更新サブスクリプションで、2人目からの登録、写真の枚数無制限、移り変わりの動画の書き出し、PDF・CSV の書き出しを追加します。作った記録は Pro がなくても見られます。最新の価格は App Store でご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "アカウント登録・広告・利用状況の解析・追跡はありません。記録と写真は端末のアプリの中に保存し、写真ライブラリには入らず、自動で送信しません。",
         "faq": [
           {

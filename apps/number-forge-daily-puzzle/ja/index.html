@@ -71,10 +71,10 @@
         },
         {
           "@type": "Question",
-          "name": "きょうのランキングはどういう仕組みですか？",
+          "name": "今日の順位を見るには？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "今日の問題を解くと、Game Centerの「今日のフォージ」で「今日 N位 / M人」と表示されます。2000点満点で、パー超過は1手ごとに−200点、時間は1秒ごとに−1点（20分で打ち切り）です。サインインは任意で、しなくても全機能を使えます。"
+            "text": "Game Centerにサインインして今日の問題を解くと、「今日のフォージ」で順位を確認できます。持ち点は2000点です。パーを超えた1手ごとに200点、1秒ごとに1点引かれます。時間による減点は20分までです。"
           }
         },
         {
@@ -98,7 +98,7 @@
           "name": "オフラインでも遊べますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "問題は端末内で生成されるので、オフラインでも遊べます。通信が必要なのは、任意のGame Centerランキングだけです。"
+            "text": "サインインも通信もなしで遊べます。順位を見るには通信とGame Centerへのサインインが必要です。"
           }
         },
         {
@@ -111,10 +111,10 @@
         },
         {
           "@type": "Question",
-          "name": "アプリはどんなデータを集めますか？",
+          "name": "スコアはどこに保存されますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "アカウントも広告もトラッキングもありません。連続記録や結果は端末内にのみ保存されます。Game Centerにサインインした場合にのみ、ランキング用に当日のスコアがGame Centerへ送られます。"
+            "text": "結果と連続記録は端末に保存し、Game Centerにサインインすると当日のスコアをランキング用に送ります。アプリ独自の登録や広告、トラッキングはありません。"
           }
         },
         {
@@ -219,7 +219,7 @@
     <section class="block prose">
       <h2>概要</h2>
       <p class="lead-para">かず鍛冶は、1日1問だけの数字パズルです。毎日新しい問題が1問届き、6つの数字を足す・引く・掛ける・割るで組み合わせて目標の数を作ります。数字を2つ選んで演算を選ぶと新しい数字が生まれるので、できるだけ少ない手数で目標にたどり着きましょう。</p>
-      <p>問題は毎日1問だけで、世界中のプレイヤーが同じ問題に挑戦します。だらだら遊び続けるゲームではなく、短い「毎日の頭の体操」として続けられる設計です。「パー」は理論上の最少手数。解けたあとも「パーで解けるか」というもうひと粘りの楽しみがあります。解いたあとは、任意のGame Centerで「きょうのランキング」の順位（2000点満点）を確かめたり、ほかの作り方を探して今日の称号を上げたりできます。連続記録やパー達成数の記録、ネタバレなしの結果シェアが習慣を後押しします。</p>
+      <p>問題は毎日1問だけで、世界中のプレイヤーが同じ問題に挑戦します。だらだら遊び続けるゲームではなく、短い「毎日の頭の体操」として続けられる設計です。「パー」は理論上の最少手数。解けたあとも「パーで解けるか」というもうひと粘りの楽しみがあります。解いたあとは、Game Centerにサインインして「きょうのランキング」の順位（2000点満点）を確かめたり、ほかの作り方を探して今日の称号を上げたりできます。連続記録やパー達成数の記録、ネタバレなしの結果シェアが習慣を後押しします。</p>
       <p>惜しくても大丈夫。いつでも「ここで終える」ことができ、目標との差が10以内なら星2つ、25以内なら星1つ、星がつけば連続記録は続きます。終えたあとは答えの例を見られ、今日の問題を終えると前の日付の問題も練習できます。ホーム画面ウィジェット（小・中サイズ）では、解く前は今日の目標の数を、クリア後は結果をひと目で確認でき、任意の1日1回リマインダーにも対応します。アプリとウィジェットはストアと同じ13言語に対応しています。</p>
     </section>
 
@@ -230,7 +230,7 @@
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>iPhone Duoの大きな画面で、今日の問題と結果を表示</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>数字を2つ選んで+−×÷で合成する「フォージ」操作。やり直し・リセットにも対応</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>理論上の最少手数「パー」を表示。同じ手数でのクリアに挑戦できる</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Game Centerの「今日のフォージ」ランキング</strong>。2000点満点で、パー超過は1手ごとに−200点、時間は1秒ごとに−1点（20分で打ち切り）。サインインは任意</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Game Centerの「今日のフォージ」ランキング</strong>。2000点満点で、パー超過は1手ごとに−200点、時間は1秒ごとに−1点（20分で打ち切り）。順位の表示にはサインインが必要</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>いつでも「ここで終える」</strong>: 目標との差が10以内なら星2つ、25以内なら星1つで、連続記録は続きます。終えたあとは答えの例を表示</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>解いたあとにほかの作り方を探すと</strong>、今日の称号が上がります（見習い → 職人 → 名工 → 刀匠）</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>今日の問題を終えると</strong>、前の日付の問題を端末内で練習できます。順位・連続・称号・統計には数えません</span></li>
@@ -259,7 +259,7 @@
         <li><span>数字タイルを2つ選び、演算を選んで新しい数字を作ります。</span></li>
         <li><span>目標の数になるまで組み合わせを続けます。間違えたらやり直し・リセットで戻れます。届かないときも、いつでも終えて星を獲得できます。</span></li>
         <li><span>理論上の最少手数「パー」と同じ手数でのクリアに挑戦してみましょう。</span></li>
-        <li><span>解いたら「きょうのランキング」で順位を確認（Game Centerのサインインは任意）し、ほかの作り方を探したり、結果をネタバレなしのテキストでシェアしたりできます。</span></li>
+        <li><span>解いたら「きょうのランキング」で順位を確認（Game Centerへのサインインが必要）し、ほかの作り方を探したり、結果をネタバレなしのテキストでシェアしたりできます。</span></li>
         <li><span>翌日また新しい問題に挑戦して連続記録をつなぎましょう。ウィジェットで新しい目標の数がひと目でわかります。</span></li>
       </ol>
     </section>
@@ -291,8 +291,8 @@
           <p>その日の問題を解くのに必要な理論上の最少手数です。解くだけでなくパーと同じ手数でクリアできるかが本当の挑戦で、パー達成数はアプリが記録してくれます。</p>
         </details>
         <details>
-          <summary>きょうのランキングはどういう仕組みですか？</summary>
-          <p>今日の問題を解くと、Game Centerの「今日のフォージ」で「今日 N位 / M人」と表示されます。2000点満点で、パー超過は1手ごとに−200点、時間は1秒ごとに−1点（20分で打ち切り）です。サインインは任意で、しなくても全機能を使えます。</p>
+          <summary>今日の順位を見るには？</summary>
+          <p>Game Centerにサインインして今日の問題を解くと、「今日のフォージ」で順位を確認できます。持ち点は2000点です。パーを超えた1手ごとに200点、1秒ごとに1点引かれます。時間による減点は20分までです。</p>
         </details>
         <details>
           <summary>目標に届かないときはどうなりますか？</summary>
@@ -304,15 +304,15 @@
         </details>
         <details>
           <summary>オフラインでも遊べますか？</summary>
-          <p>問題は端末内で生成されるので、オフラインでも遊べます。通信が必要なのは、任意のGame Centerランキングだけです。</p>
+          <p>サインインも通信もなしで遊べます。順位を見るには通信とGame Centerへのサインインが必要です。</p>
         </details>
         <details>
           <summary>ウィジェットはありますか？</summary>
           <p>はい、小・中サイズがあります。解く前は今日の目標の数を、解いたあとは結果を表示し、日付が変わると次の問題に更新されます。</p>
         </details>
         <details>
-          <summary>アプリはどんなデータを集めますか？</summary>
-          <p>アカウントも広告もトラッキングもありません。連続記録や結果は端末内にのみ保存されます。Game Centerにサインインした場合にのみ、ランキング用に当日のスコアがGame Centerへ送られます。</p>
+          <summary>スコアはどこに保存されますか？</summary>
+          <p>結果と連続記録は端末に保存し、Game Centerにサインインすると当日のスコアをランキング用に送ります。アプリ独自の登録や広告、トラッキングはありません。</p>
         </details>
         <details>
           <summary>通知は届きますか？</summary>
