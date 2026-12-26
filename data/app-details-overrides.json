@@ -2526,16 +2526,16 @@
   },
   "6765842391": {
     "slug": "undocam",
-    "short_description": "Reverse video maker for iPhone: play any clip backwards, sound included. Pick the part you want, then save or share the rewind clip.",
-    "meta_description": "UndoCam is a reverse video maker for iPhone. Play any clip backwards with reversed sound, pick the part you want (up to 15 s), then save or share. No ads.",
+    "short_description": "Pick a clip on iPhone, reverse it with sound, then save or share it.",
+    "meta_description": "Reverse video with sound on iPhone. New users can select up to 15 seconds at 1× free with a logo. Pro removes the logo and allows up to 60 seconds.",
     "categories": [
       "photo-memory",
       "tap-tools"
     ],
     "overview": [
-      "UndoCam is a simple reverse video maker for iPhone. Pick a video from Photos, choose where to start and how long (up to 15 seconds), and UndoCam plays it backwards, sound included. Spilled water jumps back into the glass, a diver flies out of the pool, a tower of blocks rebuilds itself — everyday moments get fun in reverse.",
-      "There is no timeline and no complicated editing. You pick a video, choose the part you want, tap Reverse, preview the result in the app, and then save it to Photos or send it anywhere with the share sheet. The sound plays backwards too, or you can turn it off for a silent clip. You can also choose a speed from 0.25× to 2×, or use Boomerang to join forward and reverse into one clip.",
-      "Everything is processed on your iPhone. Videos are never uploaded, and there is no account to create. Your original video stays untouched, there is no watermark, and exports keep the original resolution and frame rate (HDR is converted to SDR). The app is free, with no ads and no subscription, and is available in 25 languages."
+      "UndoCam plays your iPhone videos backwards, sound included. Pick a video from Photos and choose the part you want to reverse. Watch spilled water jump back into a glass or a diver fly out of the pool.",
+      "New users can reverse up to 15 seconds at 1× for free. A small logo appears at the bottom right. The optional Pro subscription removes the logo and unlocks selections up to 60 seconds, speed controls and Boomerang.",
+      "Preview the clip, then save it to Photos or share it. UndoCam works on your iPhone without uploads, ads or an account. Your original stays untouched."
     ],
     "target_users": [
       "People who want a quick reverse video or rewind effect for social posts, Shorts, or Reels",
@@ -2544,49 +2544,48 @@
       "Users who prefer on-device processing with no upload and no account"
     ],
     "features": [
-      "Pick any video from Photos, of any length, and reverse just the part you want (up to 15 seconds per clip)",
+      "Select any part of a long video from Photos, up to 15 seconds free or 60 seconds with Pro.",
       "Reversed sound, or turn the sound off for a silent clip",
-      "Free speed control: 0.25×, 0.5×, 1×, 1.5× or 2×",
-      "Boomerang joins forward and reverse into one clip, with or without sound",
+      "Reverse at 1× for free. With Pro, you can also choose 0.25×, 0.5×, 1.5× or 2×.",
+      "Boomerang plays up to 10 seconds forward and then backward. New users need Pro.",
+      "Export to MP4 or MOV for free. Choose Original Size, 1080p or 720p depending on the source.",
       "Preview in the app, then save to Photos or share through the iOS share sheet",
-      "No watermark; keeps the original resolution and frame rate, with HDR converted to SDR",
-      "Processed entirely on your iPhone — no upload, no account, your original video stays untouched",
-      "Free, with no ads and no subscription; available in 25 languages"
+      "Processed entirely on your iPhone — no upload, no account, your original video stays untouched"
     ],
     "how_to_use": [
       "Open UndoCam and pick a video from your Photos library.",
-      "Choose where to start and how long, up to 15 seconds.",
-      "Optionally choose a speed, turn the sound off, or switch on Boomerang.",
-      "Tap Reverse and wait a moment while your iPhone creates the clip.",
-      "Preview the rewind clip in the app.",
-      "Save it to Photos or share it with the share sheet."
+      "Choose Reverse or, if available, Boomerang.",
+      "Drag the middle of the selection to move it and the ends to resize it. Select up to 15 seconds free or 60 with Pro. Boomerang has a 10-second limit.",
+      "Choose whether to include sound. Adjust the speed if you have access to speed controls.",
+      "Tap Reverse or Make Boomerang, then preview the finished clip.",
+      "Save to Photos or share. You can usually share it again from Created Videos. If the app can’t keep it there, save or share before closing the result."
     ],
-    "pricing": "UndoCam is free, with no ads, no subscription, and no account. Speed control and Boomerang are free too. App Store pricing and availability can change, so check the store listing for current details.",
+    "pricing": "New users can reverse a selection of up to 15 seconds at 1× for free with a small logo at the bottom right. The optional Pro subscription removes the logo and adds speed controls, Boomerang and selections up to 60 seconds. If you used UndoCam before 1.4, you keep speed controls, Boomerang and logo-free exports for free. Selecting more than 15 seconds still requires Pro.",
     "privacy": "Videos are processed entirely on your iPhone. UndoCam does not require an account, does not upload your videos, and has no ads. Your original video stays untouched. See the App Store privacy label for the current declaration.",
     "faq": [
       {
-        "question": "Is UndoCam free?",
-        "answer": "Yes. UndoCam is free, with no ads, no subscription, and no account. Speed control and Boomerang are free too. Pricing on the App Store can change, so check the listing for current details."
+        "question": "Can I save a reversed video for free without a logo?",
+        "answer": "Only if you used UndoCam before 1.4. You also keep speed controls and Boomerang. New users can reverse up to 15 seconds at 1× for free with a small logo at the bottom right. Pro removes the logo and adds speed controls and Boomerang. Everyone needs Pro for selections over 15 seconds, up to 60 seconds."
+      },
+      {
+        "question": "Can I reverse a part in the middle of a long video?",
+        "answer": "Yes. Drag the middle of the selection to move it, then adjust the ends. Tap Reverse to make a clip of just that part. MP4 is the default. MOV is free too."
+      },
+      {
+        "question": "Can I turn an existing video into a boomerang?",
+        "answer": "Yes. New users need Pro. Choose Boomerang, select up to 10 seconds and tap Make Boomerang. At 1×, a five-second clip takes ten seconds to play forward and back. For a Live Photo, use Bounce in Photos."
+      },
+      {
+        "question": "Can I reverse the sound too?",
+        "answer": "Yes. Choose Reverse and turn on Include Sound (Reversed Audio). The preview is silent while you select a range. Play the finished clip to hear the reversed sound. For a silent clip, turn the switch off before exporting."
+      },
+      {
+        "question": "Will the picture look the same?",
+        "answer": "It may change. Original Size rounds the width and height to even numbers. Frame timing can change, and HDR becomes SDR. Smaller videos may not offer 1080p or 720p."
       },
       {
         "question": "Are my videos uploaded anywhere?",
         "answer": "No. All video processing happens on your iPhone. UndoCam does not upload videos and does not require an account."
-      },
-      {
-        "question": "How long can the video be?",
-        "answer": "You can pick a video of any length, then choose the part you want. Each reversed clip can be up to 15 seconds long."
-      },
-      {
-        "question": "Does the reversed video keep its sound?",
-        "answer": "Yes. The sound plays backwards too, or you can turn it off for a silent clip."
-      },
-      {
-        "question": "What quality is the exported video?",
-        "answer": "UndoCam keeps the original resolution and frame rate. HDR videos are converted to SDR with correct colors. There is no watermark."
-      },
-      {
-        "question": "Can I change the speed or make a boomerang?",
-        "answer": "Yes. Choose 0.25×, 0.5×, 1×, 1.5× or 2× for free. Boomerang joins forward and reverse into one clip, with or without sound."
       },
       {
         "question": "Does UndoCam change my original video?",
@@ -2597,11 +2596,11 @@
       "ja": {
         "name": "動画の逆再生 - UndoCam",
         "short_description": "動画を音ごと逆再生。逆再生したい部分を選んで、巻き戻しクリップを作り、そのまま保存・共有できるiPhoneアプリです。",
-        "meta_description": "UndoCamは、動画を音ごと逆再生にするiPhoneアプリ。好きな部分を選んで最大15秒の巻き戻し動画を作り、保存・共有できます。無料・広告なし・端末内で処理。",
+        "meta_description": "UndoCamは動画を音ごと逆再生するiPhoneアプリです。初めて使う方は15秒までの区間を等速で無料で保存できます。右下にロゴが入ります。Proならロゴなしで最長60秒の区間を選べます。",
         "overview": [
-          "UndoCamは、動画を最後から最初へ、音ごと逆向きに再生する動画に変えるiPhoneアプリです。写真から動画を選び、開始位置と長さ（最大15秒）を決めて逆再生にするだけ。こぼれた水がコップに戻る、プールに飛び込んだ人が水から飛び出してくる、崩れた積み木が元どおりに積み上がる。いつもの動画も、巻き戻すとちょっと楽しいネタになります。",
-          "タイムライン編集のような複雑な操作はありません。動画を選び、逆再生したい部分を決めて「逆再生にする」をタップし、アプリ内でプレビューしたら、写真に保存するか共有シートでそのまま送れます。音も逆再生になり、スイッチで音なしにもできます。速さは0.25×から2×まで選べ、ブーメランで前→後ろをひとつにつなぐこともできます。",
-          "処理はすべてiPhoneの中で行われます。動画がアップロードされることはなく、アカウント登録も不要です。元の動画はそのまま残り、透かし（ウォーターマーク）もなく、元の解像度とfpsを保って保存します（HDRはSDRへ変換）。無料・広告なし・サブスクなしで、25言語に対応しています。"
+          "UndoCamは、動画を音ごと逆再生するiPhoneアプリです。「写真」から動画を選び、巻き戻したい部分を決めます。こぼれた水がコップに戻ったり、プールに飛び込んだ人が水から飛び出したりします。",
+          "初めて使う方は、15秒までの区間を等速で無料で逆再生できます。右下に小さなロゴが入ります。任意の定額プラン「Pro」ならロゴが消え、最長60秒の区間選択、速度変更、ブーメランが使えます。",
+          "仕上がりを確認してから「写真」に保存したり、共有したりできます。処理はiPhoneの中で行い、元の動画はそのまま残します。アップロードも広告もなく、登録は不要です。"
         ],
         "target_users": [
           "SNSやショート動画向けに、手軽な逆再生・巻き戻しエフェクトを使いたい方",
@@ -2610,54 +2609,77 @@
           "アップロードなし・アカウントなしの端末内処理を好む方"
         ],
         "features": [
-          "写真から長さを問わず動画を選び、好きなところだけ逆再生（1回15秒まで）",
+          "「写真」の長い動画から好きな区間を選択。逆再生は無料で15秒まで、Proで60秒まで",
           "音も逆再生。スイッチで音なしにもできる",
-          "速さは0.25×・0.5×・1×・1.5×・2×から無料で選択",
-          "ブーメランで前→後ろをひとつにつなぎ、音あり・なしも選択",
+          "等速は無料。Proなら0.25倍・0.5倍・1.5倍・2倍も選択可能",
+          "ブーメランは10秒までの区間を順方向と逆方向につないで再生。初めて使う方はProが必要",
+          "MP4とMOVはどちらも無料。元の動画に応じて「元のサイズ」・1080p・720pから選択",
           "アプリ内でプレビューして、写真に保存、またはiOSの共有シートから共有",
-          "透かしなし。元の解像度・fpsを保って保存し、HDRはSDRへ変換",
-          "すべてiPhoneの中で処理——アップロードなし・アカウント不要。元の動画はそのまま残る",
-          "無料・広告なし・サブスクなしで、25言語に対応"
+          "すべてiPhoneの中で処理——アップロードなし・アカウント不要。元の動画はそのまま残る"
         ],
         "how_to_use": [
           "UndoCamを開き、写真ライブラリから動画を選びます。",
-          "開始位置と長さ（最大15秒）を決めます。",
-          "必要に応じて、速さを選んだり、音なしにしたり、ブーメランをオンにしたりします。",
-          "「逆再生にする」をタップして、iPhoneの中で変換が終わるまで少し待ちます。",
-          "できあがった巻き戻しクリップをアプリ内でプレビューします。",
-          "写真に保存するか、共有シートで送ります。"
+          "「逆再生」を選びます。往復させる場合は「ブーメラン」を選びます。",
+          "範囲の中央をドラッグして位置を決め、両端で長さを合わせます。逆再生は無料で15秒、Proで60秒まで。ブーメランは10秒までです。",
+          "音を入れるかどうかを選びます。速度変更が使える場合は速さも選べます。",
+          "「逆再生にする」か「ブーメランを作る」を押して、仕上がりを確認します。",
+          "「写真」に保存するか、共有します。通常は「作った動画」から再び共有できます。保管に失敗したら、結果を閉じる前に保存か共有をしてください。"
         ],
-        "pricing": "無料で、広告・サブスク・アカウント登録はありません。速さの変更とブーメランも無料です。最新の価格・提供状況はApp Storeでご確認ください。",
+        "pricing": "初めて使う方は、15秒までの区間を等速で無料で逆再生できます。右下に小さなロゴが入ります。任意の定額プラン「Pro」ならロゴが消え、最長60秒の区間選択、速度変更、ブーメランが使えます。1.4より前からお使いの方は、引き続きロゴなしで、速度変更とブーメランも無料です。15秒を超える区間を選ぶにはProが必要です。",
         "privacy": "動画の処理はすべてiPhoneの中で行われます。アカウント不要で、動画のアップロードも広告もありません。元の動画はそのまま残ります。最新の取り扱い内容はApp Storeのプライバシーラベルをご確認ください。",
         "faq": [
           {
-            "question": "UndoCamは無料ですか？",
-            "answer": "はい、無料で、広告・サブスク・アカウント登録はありません。速さの変更とブーメランも無料です。価格は変更される場合があるため、最新の情報はApp Storeでご確認ください。"
+            "question": "無料で逆再生して保存するとロゴは付きますか？",
+            "answer": "初めて使う方は右下に小さなロゴが付きます。無料で逆再生できるのは15秒までの区間で、速さは等速です。Proならロゴが消え、速度変更とブーメランも使えます。1.4より前からお使いの方はこの3つが引き続き無料です。15秒を超える区間を選ぶにはProが必要です。上限は60秒です。"
+          },
+          {
+            "question": "長い動画の途中だけ逆再生できますか？",
+            "answer": "はい。範囲の中央をドラッグして場所を決め、両端で長さを合わせます。「逆再生にする」を押すと、選んだ部分だけの動画ができます。標準はMP4で、MOVも無料です。"
+          },
+          {
+            "question": "撮った動画を往復させるには？",
+            "answer": "「ブーメラン」で10秒までの区間を選び、「ブーメランを作る」を押します。初めて使う方はProが必要です。等速なら5秒の区間が往復で10秒になります。Live Photosの往復には「写真」の「バウンス」が使えます。"
+          },
+          {
+            "question": "音も逆再生できますか？",
+            "answer": "はい。音のある普通の動画で「逆再生」を選び、「音も入れる（逆再生の音）」をオンにします。範囲を選ぶ間は無音です。完成後のプレビューで音を聞けます。無音にするには作成前にスイッチをオフにします。"
+          },
+          {
+            "question": "保存すると画質は変わりますか？",
+            "answer": "変わることがあります。「元のサイズ」でも縦横の画素数を偶数にそろえます。コマの間隔が変わることもあり、HDRはSDRに変わります。元の動画が小さいと、1080pや720pを選べないことがあります。"
           },
           {
             "question": "動画はどこかにアップロードされますか？",
             "answer": "いいえ。処理はすべてiPhoneの中で完結します。動画のアップロードはなく、アカウントも不要です。"
           },
           {
-            "question": "動画の長さに制限はありますか？",
-            "answer": "選べる動画の長さは問いません。その中から逆再生したい部分を選びます。1回に逆再生できるのは15秒までです。"
-          },
-          {
-            "question": "逆再生した動画に音は残りますか？",
-            "answer": "はい。音も逆再生になります。スイッチで音なしにすることもできます。"
-          },
-          {
-            "question": "書き出した動画の画質はどうなりますか？",
-            "answer": "元の解像度とfpsを保って保存します。HDRの動画は正しい色のSDRに変換されます。透かし（ウォーターマーク）は入りません。"
-          },
-          {
-            "question": "速さを変えたり、ブーメランを作ったりできますか？",
-            "answer": "はい。0.25×・0.5×・1×・1.5×・2×から無料で選べます。ブーメランは前→後ろをひとつにつなぎ、音あり・なしも選べます。"
-          },
-          {
             "question": "元の動画は変更されますか？",
             "answer": "いいえ。巻き戻しクリップは新しい動画として保存され、元の動画は写真ライブラリにそのまま残ります。"
           }
+        ]
+      },
+      "ko": {
+        "overview": [
+          "쏟아진 물이 컵 안으로 되돌아갑니다. 수영장에 뛰어든 사람이 물 밖으로 솟아오릅니다. 어질러진 방이 저절로 정리됩니다. 늘 보던 장면도 거꾸로 돌리면 조금 더 재미있어집니다.",
+          "사진 앱에서 동영상을 고른 뒤 거꾸로 재생할 구간을 선택하세요. 소리도 거꾸로 재생하거나 끌 수 있습니다. 결과를 미리 보고 사진 앱에 저장하거나 공유하세요.",
+          "처음 사용하는 분은 최대 15초 구간을 원래 속도로 무료로 거꾸로 재생할 수 있습니다. 오른쪽 아래에 작은 로고가 표시됩니다. Pro를 구독하면 로고가 사라지고 최대 60초까지 선택할 수 있습니다. 속도 조절과 부메랑도 사용할 수 있습니다.",
+          "1.4 버전 이전부터 사용한 분은 로고 없이 속도 조절과 부메랑을 계속 무료로 사용할 수 있습니다. 15초를 넘는 구간을 선택하려면 Pro가 필요합니다. 부메랑은 최대 10초까지 선택할 수 있습니다."
+        ]
+      },
+      "zh-hans": {
+        "overview": [
+          "洒出去的水飞回杯子里。 跳进泳池的人从水里倒飞起来。 凌乱的房间自己收拾整齐。平常的小片段倒过来看，就多了一点乐趣。",
+          "从“照片”中选择视频，选好要倒放的片段。声音可以一起倒放，也可以静音。预览后，存储到“照片”或分享。",
+          "新用户可以免费按原速倒放最长 15 秒的片段，右下角会有一个小标志。订阅 Pro 可去掉标志，选择最长 60 秒的片段，还能调速和使用“回旋”。",
+          "从 1.4 版之前就开始使用的用户仍可免费调速、使用“回旋”并导出无标志的视频。选择超过 15 秒的片段仍需订阅 Pro。“回旋”最多可选 10 秒。"
+        ]
+      },
+      "zh-hant": {
+        "overview": [
+          "灑出來的水飛回杯子裡。 跳進泳池的人從水面倒飛起來。 凌亂的房間自己收拾整齊。日常的小片段倒過來看，就多了一點樂趣。",
+          "從「照片」選擇影片，選好要倒放的片段。聲音可以一起倒放，也可以靜音。預覽後，儲存到「照片」或分享。",
+          "新使用者可以免費以原速倒放最長 15 秒的片段，右下角會有一個小標誌。訂閱 Pro 可移除標誌，選取最長 60 秒的片段，還能調整速度和使用「迴旋」。",
+          "從 1.4 版之前就開始使用的使用者仍可免費調整速度、使用「迴旋」並輸出沒有標誌的影片。選取超過 15 秒的片段仍需訂閱 Pro。「迴旋」最多可選 10 秒。"
         ]
       }
     }
@@ -4688,16 +4710,16 @@
   },
   "6789844158": {
     "slug": "mute-video-before-share",
-    "short_description": "Remove sound from a video in one tap, mute up to 20 videos at once, or beep out or lower just the parts you pick — from the share sheet too. Everything runs on your device.",
-    "meta_description": "Mute Video Before Share removes sound from videos in one tap, mutes up to 20 at once, and beeps out or lowers selected parts, even from the share sheet.",
+    "short_description": "Mute a video from the share sheet. In the app, mute up to 20 short clips at once or beep out a word.",
+    "meta_description": "From the share sheet, mute videos up to 15 minutes long or lower the volume on clips up to 3 minutes. Use the app for beeps or batches of up to 20 clips.",
     "categories": [
       "tap-tools",
       "photo-memory"
     ],
     "overview": [
-      "Mute Video Before Share removes the audio track from a video so you can share it without background voices, conversations, or noise. Pick a video, tap once, and get a silent copy ready to post or send — while your original video stays completely unchanged. You can also choose Mute & Share straight from the share sheet to make a silent copy without opening the app, or choose up to 20 videos, mute them in order, and save or share them all together.",
-      "If you only need to hide part of the sound, choose Part and remove, lower, or beep out just the parts you pick, using the sound's waveform to spot where people are talking. The preview sounds exactly the way the copy will, and after the copy is made you can tap Edit Again to adjust it with the same settings. On a wide unfolded iPhone Duo screen, the video and the editor sit side by side.",
-      "Free copies get a small watermark in the corner. With Mute Video Pro (an optional subscription), copies have no watermark and keep the video exactly as it is, with no re-encoding, so the picture quality stays the same and even long videos finish fast. The silent copy contains no location or camera metadata from the source video. The app is available in 25 languages and works in portrait and landscape on iPhone, and on iPad."
+      "Mute Video Before Share removes the audio track so you can send a silent copy without background conversations or noise. Your original stays unchanged. In the share sheet, choose Mute & Share. Mute works on the whole video up to 15 minutes. Lower works on the whole video up to 3 minutes.",
+      "Open the app to mute up to 20 videos at once, each up to a minute long. To hide just a few words, choose Part. Use the waveform to find the speech, then remove it, lower the volume or replace it with a beep.",
+      "New users get a small watermark on free copies. You can export without it if you subscribe to Mute Video Pro or used the app before 1.5. Without a watermark, the app copies the picture as is when possible. Some formats still require re-encoding, which can change quality and file size."
     ],
     "target_users": [
       "People posting videos to social media who want background conversations muted",
@@ -4708,75 +4730,83 @@
     "features": [
       "Remove all sound from a video in one tap",
       "Batch mute: choose up to 20 videos, mute them in order, and save or share them together (up to 60 seconds each)",
-      "Mute & Share from the share sheet to make a silent copy without opening the app",
+      "Mute & Share applies to one whole video. Choose Mute for up to 15 minutes or Lower for up to 3 minutes.",
       "Part: remove, lower, or beep out selected parts, with a waveform to help you find where people are talking",
-      "The preview sounds the way the copy will; Edit Again lets you adjust a finished copy with the same settings",
-      "No length limit when muting one video at a time",
-      "Mute Video Pro (optional subscription): no watermark, and the video track is copied as-is without re-encoding, so quality stays the same",
+      "Preview your edits before making a copy. Tap Edit Again to adjust the same settings.",
+      "No fixed length limit when muting one video at a time in the app",
+      "Mute Video Pro removes the watermark. Even without a watermark, some formats require re-encoding.",
       "Silent copy contains no location or camera metadata from the original",
       "Original video stays unchanged — everything runs on your device, with no account, no upload, and no ads",
-      "Supports the inner and outer displays of iPhone Duo; available in 25 languages, in portrait and landscape on iPhone, and on iPad"
+      "Works in portrait and landscape on iPhone and on both iPhone Duo displays. Also available on iPad."
     ],
     "how_to_use": [
-      "Open the app and choose a video from your Photos library (or up to 20 for batch mute), or choose Mute & Share from the share sheet in another app.",
-      "Preview the selected video.",
-      "Remove all the sound, or choose Part to remove, lower, or beep out just the parts you pick.",
-      "Preview the result — it sounds the way the copy will. Tap Edit Again if you want to change it.",
-      "Save it to Photos or share it directly with the share sheet."
+      "Open the app, tap Choose Video and select one video from Photos.",
+      "To mute the whole video, choose Whole Video and tap Remove Audio.",
+      "To edit just a few seconds instead, choose Part. Tap Add Part Here, then choose Remove, Lower or Beep.",
+      "Listen to the preview in Part, then tap Make Copy with These Parts. To change the settings, tap Edit Again.",
+      "Play the whole copy before saving it to Photos or sharing it. You can usually share it again from Created Videos. If the app can’t keep it there, save or share before closing the result."
     ],
-    "pricing": "Mute Video Before Share is free on the App Store, with no ads. Free copies get a small watermark in the corner. Mute Video Pro is an optional subscription that removes the watermark. Removing audio, Part, beep, the waveform, and the share sheet stay free. App Store pricing and availability can change, so check the store listing for current details.",
+    "pricing": "Muting, editing parts, beeps, the waveform and the share sheet are free, with no ads. New users get a small watermark at the bottom right. The optional Mute Video Pro subscription removes it. If you used the app before 1.5, your copies stay watermark-free.",
     "privacy": "Everything runs on your device: no account, no upload, no server processing, no ads, and no tracking. Photos access is used only to select videos and save the silent copies. As a bonus, the exported silent copy carries no location or camera metadata from the original video.",
     "faq": [
       {
         "question": "How do I mute a video on iPhone before sharing it?",
-        "answer": "Open Mute Video Before Share, tap Choose Video, then tap Remove Audio. You get a silent copy you can Save to Photos or Share right away; the original stays as it is. From the Photos share sheet you can also choose Mute & Share without opening the app."
+        "answer": "In the app, choose Whole Video and tap Remove Audio to make a separate copy without an audio track. Your original stays unchanged. You can also mute the whole video in the Photos editor."
       },
       {
-        "question": "How do I remove the sound from only part of a video, or bleep out a word?",
-        "answer": "Switch from Whole Video to Part, tap Add Part Here on the timeline, and choose Remove, Lower, or Beep for that part. Play the preview to hear it the way the copy will sound, then Save or Share."
+        "question": "What can I do from the share sheet?",
+        "answer": "Mute & Share works on one whole video. Tap Mute for videos up to 15 minutes long. For clips up to 3 minutes, you can choose Lower, set the volume to 10–90% and tap Make Copy. Save or share it there. It won’t appear in Created Videos."
       },
       {
-        "question": "How do I lower the volume of a video instead of muting it?",
-        "answer": "Choose Part, add a part over the loud section, and pick Lower. The Volume slider goes from 1% to 100% of the original, and the preview plays at that level."
+        "question": "How do I mute part of a video or beep out a word?",
+        "answer": "In the app, choose Part, tap Add Part Here and select Remove or Beep. Listen to the preview, then tap Make Copy with These Parts. Play the copy through before saving or sharing it. Sound outside the selected parts stays in the copy."
       },
       {
-        "question": "Can it remove just the music, voices, or background noise?",
-        "answer": "No. The app removes, lowers, or beeps the whole audio for the time you pick; it cannot separate music, voices, or noise from each other. To silence someone talking, use Part and remove only those seconds."
+        "question": "How do I make one part quieter?",
+        "answer": "In Part, tap Add Part Here and choose Lower. Set Volume to 1–100% of the original. Speech may still be audible."
       },
       {
-        "question": "How do I find where a child's name is said in a video?",
-        "answer": "In Part, tap Find Spoken Names. The video is transcribed on your device, and spots that sound like a name or place are marked on the timeline. Nothing is removed automatically: listen, then tap Remove This Part. The transcript is not saved."
+        "question": "Can I remove just the music, voices or background noise?",
+        "answer": "No. Each edit affects all sounds in the selected interval."
       },
       {
-        "question": "How do I mute multiple videos at once?",
-        "answer": "Choose up to 20 videos, then tap Remove Audio from All Videos. They are muted in the order you picked them, and you can Save All to Photos or Share them together. Videos longer than 1 minute are skipped; mute those one at a time, which has no length limit."
+        "question": "How do I find where a child’s name is said in a video?",
+        "answer": "In Part, tap Find Names. Listen to the suggestions and tap Remove This Part where needed. You need speech recognition permission and a supported language. Listen through for missed names and check for names visible in the picture, too."
+      },
+      {
+        "question": "How do I mute several videos if one is over a minute long?",
+        "answer": "Mute clips over a minute long separately. Choose up to 20 videos in the app and tap Remove Audio from All Videos. For each skipped clip, tap Open separately. Mute and save it, then tap Back to batch. The app has no fixed length limit for single videos."
       },
       {
         "question": "Can I mute a screen recording, and can the copy be an MP4?",
         "answer": "Yes. Any video in your Photos library, including screen recordings, can be chosen. In Settings, File Format lets you pick Same as Original or MP4 for the silent copy."
       },
       {
-        "question": "Is Mute Video Before Share free? Why is there a watermark?",
-        "answer": "Yes. Removing audio, Part, Beep, the waveform, and the share sheet are free, with no ads. Free copies get a small watermark (the app's icon and name) in the bottom right; Mute Video Pro, an optional subscription, removes it. If you used the app before version 1.5, no watermark is added. Check the App Store listing for current prices."
-      },
-      {
-        "question": "Is my video uploaded? Does it keep location data or change the original?",
-        "answer": "No. Everything runs on your device with no account or upload. The app makes a new copy and leaves the original untouched, and the copy carries no location, shot date, or device info from the original."
+        "question": "Will my free copy have a watermark?",
+        "answer": "Yes, if you’re a new user. A small watermark appears at the bottom right. The optional Mute Video Pro subscription removes it. If you used the app before 1.5, your copies stay watermark-free."
       },
       {
         "question": "Does removing the audio reduce video quality?",
-        "answer": "Copies without a watermark (Mute Video Pro, or people who used the app before 1.5) copy the video track as-is without re-encoding, so the picture is identical to the original and even long videos finish fast. Free copies are re-encoded to add the watermark."
+        "answer": "It can. Adding a watermark re-encodes the picture. With Pro or if you used the app before 1.5, there’s no watermark. The app copies the video track as is when possible. Otherwise, quality and file size may change."
+      },
+      {
+        "question": "Why can’t I share an older copy from Created Videos?",
+        "answer": "An older copy can stay in the list even if the app can’t remove its captions. If that happens, you can’t save or share it. Make a new copy from the original."
+      },
+      {
+        "question": "Is my video uploaded or my location shared?",
+        "answer": "No. Everything runs on your device with no account or upload. The app makes a new copy and leaves the original untouched, and the copy carries no location, shot date, or device info from the original."
       }
     ],
     "locales": {
       "ja": {
         "name": "動画の音消し",
-        "short_description": "動画の音を消してから共有。ワンタップで無音コピーを作成し、最大20本をまとめて消音、選んだ区間だけ消す・小さく・ピー音にも。共有メニューからも使え、処理は端末内です。",
-        "meta_description": "「動画の音消し」は、動画の音をワンタップで消すミュートアプリ。最大20本をまとめて消音、選んだ区間だけ消す・小さく・ピー音にも。共有メニューから使えます。",
+        "short_description": "動画の音を消してから共有。共有メニューでは動画全体の消音と音量調整ができます。最大20本のまとめて消音や、一部だけの消音・ピー音はアプリで使えます。",
+        "meta_description": "「動画の音消し」は無音のコピーを作るアプリです。共有メニューでは動画全体の消音は15分、音量を下げる操作は3分まで。区間のピー音や最大20本のまとめて消音はアプリで使えます。",
         "overview": [
-          "「動画の音消し」は、動画から音声だけを取り除き、無音のコピーを作るアプリです。後ろの会話や生活音、風の音が入ってしまった動画も、動画を選んでワンタップするだけで、そのままSNSに投稿したり送ったりできる状態になります。元の動画は一切変更されません。共有メニューから「音を消して共有」を選べば、アプリを開かずに無音コピーを作れます。旅行や行事で撮った動画は、最大20本を選んだ順に消音し、全部まとめて写真に保存・共有できます。",
-          "一部の音だけ隠したいときは、選んだ区間だけ音を消す・小さくする・ピー音に置き換えることができ、音の波形を見ながら話し声の位置を探せます。編集中のプレビューは書き出しと同じ聞こえ方なので、ピー音も「小さく」もその場で確かめられます。できあがったあとも「やり直す」で、同じ設定のまま直せます。iPhone Duoを開いた大きな画面では、動画と編集が左右に並びます。",
-          "無料版のコピーには、右下に小さな透かしが入ります。透かしなしのコピー（動画の音消し Pro・サブスクリプション・任意）は映像を再エンコードせずそのまま使うため、画質はまったく劣化せず、長い動画でも高速に処理できます。作成された無音コピーには、元動画の位置情報や撮影情報が引き継がれません。25言語に対応し、iPhoneでは縦向き・横向きどちらでも、iPadでも使えます。"
+          "「動画の音消し」は、動画から音声を取り除き、無音のコピーを作るアプリです。後ろの会話や生活音を消して送れます。元の動画はそのままです。共有メニューの「音を消して共有」では、動画全体を「消音」するなら15分まで、「小さく」で音量を下げるなら3分までです。",
+          "アプリでは1本1分以内の動画を最大20本まとめて消音できます。一言だけ隠すなら「一部」を選びます。波形を見て話している区間を探し、音を消したり、小さくしたり、ピー音に置き換えたりできます。",
+          "初めて使う方が無料で作ったコピーには、小さな透かしが入ります。Proの方と1.5より前からお使いの方は透かしなしです。透かしがなければ、対応する形式では映像をそのままコピーします。形式によっては画質や容量が変わります。"
         ],
         "target_users": [
           "SNSに動画を投稿する際、背景の会話や生活音を消したい方",
@@ -4787,65 +4817,100 @@
         "features": [
           "ワンタップで動画の音をすべて削除",
           "まとめて消音：最大20本を選んだ順に消音し、全部まとめて保存・共有（1本60秒まで）",
-          "共有メニューの「音を消して共有」から、アプリを開かずに無音コピーを作成",
+          "共有メニューの「音を消して共有」は動画全体が対象。「消音」は15分、「小さく」は3分まで",
           "選んだ区間だけ音を消す・小さくする・ピー音に置き換え。波形を見ながら話し声の位置を探せます",
           "プレビューは書き出しと同じ聞こえ方。できあがったあとも「やり直す」で同じ設定のまま直せる",
-          "1本ずつなら長さ制限なし",
-          "動画の音消し Pro（サブスクリプション・任意）：透かしなし。映像は再エンコードせずそのままコピーするため画質劣化ゼロ",
+          "アプリで1本ずつ消音する場合は、長さに一律の上限なし",
+          "動画の音消し Proなら透かしなし。形式によっては映像を作り直すため、画質や容量が変わる場合があります",
           "無音コピーには元動画の位置情報・撮影情報が含まれません",
           "元の動画はそのまま。アカウント不要・アップロードなし・広告なしで、すべて端末内で処理",
-          "iPhone Duoの内側・外側の画面に対応。25言語、iPhoneは縦向き・横向き、iPadでも利用可能"
+          "iPhoneの縦向き・横向き、iPhone Duoの内側・外側の画面、iPadに対応"
         ],
         "how_to_use": [
-          "アプリを開いて写真ライブラリから動画を選ぶ（まとめて消音なら最大20本）か、他のアプリの共有メニューから「音を消して共有」を選びます。",
-          "選んだ動画をプレビューで確認します。",
-          "音を全部消すか、区間を選んで、その部分だけ消す・小さくする・ピー音にします。",
-          "仕上がりをプレビューで確認します。書き出しと同じ聞こえ方です。直したいときは「やり直す」をタップします。",
-          "写真アプリに保存するか、共有シートからそのまま共有します。"
+          "アプリを開き、「動画を選ぶ」で「写真」から1本選びます。",
+          "動画全体を無音にする場合は、「全体」で「音を消す」を押します。",
+          "一部だけ編集する場合は、「一部」で「ここに区間を追加」を押し、「消す」「小さく」「ピー音」から選びます。",
+          "「一部」では試聴してから「区間を反映したコピーを作る」を押します。「やり直す」で設定を調整できます。",
+          "コピーを最後まで確認してから「写真」に保存するか、共有します。通常は「作った動画」から再び共有できます。保管に失敗したら、結果を閉じる前に保存か共有をしてください。"
         ],
-        "pricing": "App Storeで無料で提供されており、広告はありません。無料版のコピーには右下に小さな透かしが入ります。任意のサブスクリプション「動画の音消し Pro」で透かしなしになります。音の削除、区間の編集、ピー音、波形、共有メニューからの利用は無料のままです。最新の価格・提供状況はApp Storeでご確認ください。",
+        "pricing": "消音、区間の編集、ピー音、波形、共有メニューは無料で、広告はありません。初めて使う方が無料で作ったコピーには右下に小さな透かしが入ります。任意の定額プラン「動画の音消し Pro」で透かしが消えます。1.5より前からお使いの方は引き続き透かしなしです。",
         "privacy": "処理はすべて端末内で行われ、アカウント登録・アップロード・サーバー処理・広告・トラッキングはありません。写真へのアクセスは、動画の選択と無音コピーの保存にのみ使われます。作成された無音コピーには、元動画の位置情報や撮影情報も含まれません。",
         "faq": [
           {
-            "question": "iPhoneで動画の音を消すには？",
-            "answer": "「動画の音消し」を開き、「動画を選ぶ」→「音を消す」をタップするだけです。無音のコピーができるので、そのまま「保存」か「共有」を選びます。元の動画はそのまま残ります。写真アプリの共有メニューから「音を消して共有」を選べば、アプリを開かずに作れます。"
+            "question": "iPhoneで動画の音を消して送るには？",
+            "answer": "アプリの「全体」で「音を消す」を押すと、音声の入っていない別のファイルができます。元の動画はそのまま残ります。「写真」の編集でも動画全体を消音できます。"
           },
           {
-            "question": "動画の一部だけ音を消す・ピー音を入れるには？",
-            "answer": "「全体」から「一部」に切り替え、タイムラインで「ここに区間を追加」をタップし、その区間に「消す」「小さく」「ピー音」のどれかを選びます。プレビューを再生すると書き出しと同じ聞こえ方で確かめられ、そのまま保存・共有できます。"
+            "question": "共有メニューでは何ができますか？",
+            "answer": "「音を消して共有」で動画全体を消音したり、音量を下げたりできます。「消音」は15分までです。「小さく」は3分までで、音量を10〜90%にして「コピーを作る」を押します。「作った動画」には残らないので、その場で保存か共有をしてください。"
           },
           {
-            "question": "動画の音量を下げるには？",
-            "answer": "「一部」で大きい音の区間を追加し、「小さく」を選びます。「音量」のスライダーで元の1〜100%に調整でき、プレビューもその大きさで再生されます。"
+            "question": "一言だけ消したり、ピー音に変えたりするには？",
+            "answer": "アプリの「一部」で「ここに区間を追加」を押し、「消す」か「ピー音」を選びます。試聴して「区間を反映したコピーを作る」を押します。区間外の音は残るので、最後まで確認してから保存・共有してください。"
+          },
+          {
+            "question": "一部だけ音量を下げるには？",
+            "answer": "「一部」で「ここに区間を追加」を押し、「小さく」を選びます。「音量」で元の1〜100%に調整できます。話し声が聞こえることもあります。"
           },
           {
             "question": "動画のBGMや声、雑音だけを消せますか？",
-            "answer": "できません。このアプリは選んだ時間の音をまとめて消す・小さくする・ピー音にするもので、音楽・声・雑音を分けて取り出すことはできません。話し声を消したいときは「一部」でその数秒だけ消してください。"
+            "answer": "できません。選んだ区間のすべての音に同じ編集がかかります。"
           },
           {
             "question": "動画で子どもの名前が聞こえるところを消すには？",
-            "answer": "「一部」で「名前が聞こえるところを探す」をタップします。端末内で文字起こしし、人名や地名らしい言葉の前後をタイムラインに印で示します。自動では消さないので、聞いて確かめてから「この区間を消す」を押してください。文字起こしは保存しません。"
+            "answer": "「一部」で「名前を探す」を押し、候補を聞いて「この区間を消す」を選びます。音声認識の許可と対応言語が必要です。見落としがないか最後まで聞いてください。映像に名前が写っていないかも確認してください。"
           },
           {
-            "question": "複数の動画をまとめて消音するには？",
-            "answer": "動画を最大20本まで選び、「すべての動画の音を消す」をタップします。選んだ順に消音し、「写真に全部保存」またはまとめて共有できます。1分を超える動画は飛ばされるので、1本ずつ消してください（1本ずつなら長さの制限はありません）。"
+            "question": "まとめて消音するときに1分を超える動画があったら？",
+            "answer": "1分を超えた動画は個別に消音します。アプリで最大20本を選び、「すべての動画の音を消す」を押します。飛ばされた行の「この動画だけ開く」から消音・保存し、「まとめて処理した動画に戻る」で一覧に戻れます。"
           },
           {
             "question": "画面収録の音も消せますか？MP4にできますか？",
             "answer": "はい。写真アプリにある動画なら、画面収録も同じように選べます。設定の「ファイル形式」で、無音コピーを「元の動画と同じ」か「MP4」にするか選べます。"
           },
           {
-            "question": "「動画の音消し」は無料ですか？透かしが入るのはなぜ？",
-            "answer": "はい。音を消す・一部・ピー音・波形・共有メニューはすべて無料で、広告もありません。無料版のコピーには右下に小さな透かし（アプリのアイコンと名前）が入り、任意のサブスクリプション「動画の音消し Pro」で透かしなしになります。1.5より前からお使いの方には透かしは入りません。最新の価格はApp Storeでご確認ください。"
-          },
-          {
-            "question": "動画はアップロードされますか？位置情報や元の動画はどうなりますか？",
-            "answer": "アップロードされません。処理はすべて端末内で、アカウントも不要です。アプリは新しいコピーを作るだけで元の動画は変わらず、コピーには元動画の位置情報・撮影日時・機種の情報は入りません。"
+            "question": "無料で保存すると透かしは付きますか？",
+            "answer": "初めて使う方は右下に小さな透かしが付きます。任意の定額プラン「動画の音消し Pro」で外せます。1.5より前からお使いの方には付きません。"
           },
           {
             "question": "音を消すと画質は落ちますか？",
-            "answer": "透かしなしのコピー（動画の音消し Pro、または1.5より前からお使いの方）は、映像を再エンコードせずそのままコピーするため、画質は元の動画とまったく同じで、長い動画でも速く終わります。無料版のコピーは透かしを入れるために再エンコードします。"
+            "answer": "変わることがあります。透かしを入れると映像を作り直します。Proの方と1.5より前からお使いの方は透かしなしで、対応する動画では映像をそのままコピーします。形式によっては画質や容量が変わります。"
+          },
+          {
+            "question": "「作った動画」にある古いコピーを共有できないのはなぜ？",
+            "answer": "古いコピーから字幕を取り除けないと、一覧に残っていても保存や共有ができません。元の動画からコピーを作り直してください。"
+          },
+          {
+            "question": "動画をアップロードしたり、コピーに位置情報を残したりしますか？",
+            "answer": "いいえ。処理はすべて端末内で、元の動画はそのままです。コピーには元の位置情報、撮影日時、機種の情報は入りません。"
           }
+        ]
+      },
+      "ko": {
+        "short_description": "앱에서 1분 이하의 동영상을 최대 20개까지 선택해 순서대로 음소거하고 한꺼번에 저장하거나 공유할 수 있습니다.",
+        "tagline": "앱에서 1분 이하의 동영상을 최대 20개까지 선택해 순서대로 음소거하고 한꺼번에 저장하거나 공유할 수 있습니다.",
+        "overview": [
+          "앱에서 1분 이하의 동영상을 최대 20개까지 선택해 순서대로 음소거하고 한꺼번에 저장하거나 공유할 수 있습니다.",
+          "공유 메뉴에서 ‘음소거 후 공유’를 선택하면 동영상 전체에 적용됩니다. ‘음소거’는 최대 15분, ‘줄이기’는 최대 3분까지 가능합니다. 특정 구간만 삐 소리로 바꾸려면 앱에서 편집하세요.",
+          "앱에서 동영상을 하나씩 음소거할 때는 길이 제한이 없습니다. 오디오 트랙을 뺀 복사본을 저장하거나 공유할 수 있고 원본은 그대로 남습니다."
+        ]
+      },
+      "zh-hans": {
+        "short_description": "在 App 中一次最多可选择 20 个视频，每个不超过 1 分钟。按顺序消音后，可统一存储到“照片”或分享。",
+        "tagline": "在 App 中一次最多可选择 20 个视频，每个不超过 1 分钟。按顺序消音后，可统一存储到“照片”或分享。",
+        "overview": [
+          "在 App 中一次最多可选择 20 个视频，每个不超过 1 分钟。按顺序消音后，可统一存储到“照片”或分享。",
+          "在共享菜单中选择“消音并共享”，操作会应用到整个视频。“消音”适用于最长 15 分钟的视频，“调小”适用于最长 3 分钟的视频。要把某一段的声音替换为哔声，请在 App 中编辑。",
+          "在 App 中逐个为视频消音时，视频时长没有固定上限。你可以存储或分享没有音轨的副本，原视频保持不变。"
+        ]
+      },
+      "zh-hant": {
+        "short_description": "在 App 中一次最多可選取 20 部影片，每部不超過 1 分鐘。依序消音後，可一次儲存到「照片」或分享。",
+        "tagline": "在 App 中一次最多可選取 20 部影片，每部不超過 1 分鐘。依序消音後，可一次儲存到「照片」或分享。",
+        "overview": [
+          "在 App 中一次最多可選取 20 部影片，每部不超過 1 分鐘。依序消音後，可一次儲存到「照片」或分享。",
+          "在分享選單中選擇「消音並分享」，操作會套用到整部影片。「消音」適用於最長 15 分鐘的影片，「調小」適用於最長 3 分鐘的影片。若要將某個片段的聲音替換成嗶聲，請在 App 中編輯。",
+          "在 App 中逐部為影片消音時，影片長度沒有固定上限。你可以儲存或分享沒有音軌的副本，原始影片保持不變。"
         ]
       }
     }
@@ -6770,7 +6835,7 @@
     ],
     "overview": [
       "Slow down a swing or speed up a cooking video without uploading it. For free, you can set the whole video to any speed from 0.25× to 4×. Every free export has a small watermark.",
-      "To slow down just one moment, use a speed curve. Set the speed for each section and smooth the transitions. Preview the result before saving it to Photos or sharing it."
+      "For a regular video, choose Change by segment to slow just the middle to 0.25×. The first and last segments play at normal speed. Preview the result before saving it to Photos or sharing it."
     ],
     "target_users": [
       "People reviewing a golf, tennis or baseball swing",
@@ -6780,53 +6845,57 @@
     "features": [
       "Set one speed for the whole video or use different speeds for individual sections.",
       "Keep the original pitch, change pitch with speed or mute the sound.",
-      "Edit without an app-imposed time limit.",
+      "Edit videos of any length in the app. The Change Movie Speed action in Photos has separate limits.",
       "Slow motion repeats frames when needed. It does not create new frames between them.",
       "Pro supports 0.1× to 16× and removes the watermark from every export."
     ],
     "how_to_use": [
       "Choose an existing video.",
-      "Set one speed for the whole video, or use a speed curve to adjust individual sections.",
+      "Set one speed for the whole video, or choose Change by segment. In the initial layout, the end of segment 1 sets where slow motion starts. The end of segment 2 sets where it stops.",
       "Choose whether to keep the pitch, let it change with speed or mute the sound.",
       "Preview the video to check the speed and sound.",
-      "Save it to Photos or share it."
+      "Tap Export video, then save to Photos or share. You can usually share it again from Created videos. If the app can’t keep it there, save or share before closing the result."
     ],
-    "pricing": "Constant speeds from 0.25× to 4× and audio settings are free. All free exports have a small watermark, including speed curves. Pro removes it from every export and unlocks 0.1× to 16×. Monthly and yearly plans renew automatically.",
+    "pricing": "Speeds from 0.25× to 4× are free for the whole video or individual segments. Audio settings are free too. All free exports have a small watermark. Pro removes it and unlocks 0.1× to 16×. Monthly and yearly plans renew automatically.",
     "privacy": "Video processing stays on your device. There are no uploads, accounts, ads or tracking.",
     "faq": [
+      {
+        "question": "Can I slow down just one part of a video?",
+        "answer": "Yes. Choose Change by segment on a regular video. The middle segment defaults to 0.25×. If you use “Slow the highlight,” do it before fine-tuning. It resets the layout to three segments. Slow motion starts at the end of segment 1 and stops at the end of segment 2."
+      },
+      {
+        "question": "How do I get slow motion to start at just the right moment?",
+        "answer": "Turn off Smooth joins to switch speeds right at the boundary. If the boundary can move across more than 10 seconds, tap the magnifier to adjust it in 0.1-second steps."
+      },
+      {
+        "question": "What can I slow down in Photos?",
+        "answer": "Photos can slow high-frame-rate footage and adjust the slow part of a Slo-mo recording. For a regular clip, tap Share and choose Change Movie Speed. It changes the whole clip, up to 3 minutes and about 1080p. Only speeds that finish within 10 minutes appear. Save or share there. This clip won’t appear in Created videos."
+      },
+      {
+        "question": "How do I shorten a long video?",
+        "answer": "To keep speech, speed up the whole video with Keep pitch. For a silent video, choose Time lapse. You can pick 15, 30 or 60 seconds if the source is at least that long. The app has no fixed length limit. Keep it open during long exports."
+      },
       {
         "question": "Does the free version add a watermark?",
         "answer": "Yes. Every free export has a small watermark, even at a constant speed. Pro removes it from all exports."
       },
       {
         "question": "How slow or fast can I make a video?",
-        "answer": "For free, you can set a constant speed from 0.25× to 4×. Pro extends the range to 0.1× through 16×."
-      },
-      {
-        "question": "Can I speed up a video without making voices sound higher?",
-        "answer": "Yes. Keep the original pitch. You can also let pitch change with speed or mute the sound."
-      },
-      {
-        "question": "Is there a limit on video length?",
-        "answer": "The app sets no duration limit, even in the free version."
+        "answer": "You can use 0.25× to 4× for free, even on individual segments. Pro extends the range to 0.1× through 16×."
       },
       {
         "question": "Will my video keep its original quality?",
-        "answer": "Exporting re-encodes the video. Constant speeds and speed curves preserve the original resolution, frame rate and supported HDR. Time lapses default to 1080p. They always use 30 fps and SDR, even at the original resolution."
-      },
-      {
-        "question": "Can I slow down just one part of a video?",
-        "answer": "Yes. Use a speed curve to set a different speed for each section and smooth the transitions."
+        "answer": "Quality may change because the app re-encodes the video. Speed edits normally keep the original dimensions and supported HDR. If storage is low, choosing Export at 1080p shrinks larger videos. Time lapses default to 1080p and always use 30 fps and SDR."
       }
     ],
     "locales": {
       "ja": {
         "name": "動画のスロー・倍速",
         "short_description": "動画をアップロードせずに、全体の速さを無料で0.25〜4倍に変えられます。無料の書き出しにはすべて小さな透かしが付きます。",
-        "meta_description": "動画のスロー・倍速なら、全体の速度を無料で0.25〜4倍に変更できます。速度カーブで一部だけスローにもできます。無料の書き出しにはすべて小さな透かしが付きます。",
+        "meta_description": "動画のスロー・倍速なら、全体も一部も無料で0.25〜4倍に変更できます。「区間ごとに変える」で一瞬だけスローに。無料の書き出しには小さな透かしが付きます。",
         "overview": [
           "動画全体を同じ速さにする場合は、0.25〜4倍まで無料です。説明の声の高さを保ったまま倍速にでき、保存前に音をプレビューで確かめられます。",
-          "一瞬だけスローにしたいときは、速度カーブを使います。区間ごとに速さを決め、つなぎ目をなめらかにできます。プレビューで確かめてから写真に保存したり、共有したりできます。"
+          "普通に撮った動画で一瞬だけスローにするには、「区間ごとに変える」を選びます。最初は真ん中の区間だけが0.25倍で、前後は等速です。プレビューで確かめてから「写真」に保存したり、共有したりできます。"
         ],
         "target_users": [
           "ゴルフやテニス、野球のフォームを見直したい方",
@@ -6836,48 +6905,76 @@
         "features": [
           "動画全体を同じ速さにしたり、区間ごとに速さを変えたりできます。",
           "元の音の高さを保てます。速さに合わせて高さを変えたり、音を消したりすることもできます。",
-          "アプリに動画の長さの制限はありません。",
+          "アプリ本体には動画の長さに一律の上限はありません。「写真」の「動画の速度を変える」には上限があります。",
           "スローでは必要に応じて同じコマを繰り返します。コマとコマの間に新しい映像は作りません。",
           "Proでは0.1〜16倍を使えます。どの動画にも透かしが付きません。"
         ],
         "how_to_use": [
           "速さを変えたい動画を選びます。",
-          "全体の速さを決めます。一部だけ変えたいときは、速度カーブで区間ごとに速さを決めます。",
+          "全体の速さを決めます。一部だけスローにするなら「区間ごとに変える」を選びます。最初の設定では「区間1の終わり」がスローの始まり、「区間2の終わり」がスローの終わりです。",
           "音の高さを保つか、速さに合わせて変えるか、音を消すかを選びます。",
           "プレビューで動きと音を確認します。",
-          "写真に保存するか、共有します。"
+          "「動画を書き出す」を押し、「写真」に保存するか、共有します。通常は「作った動画」から再び共有できます。保管に失敗したら、結果を閉じる前に保存か共有をしてください。"
         ],
-        "pricing": "動画全体を一定の速さにする機能（0.25〜4倍）と音声設定は無料です。速度カーブを含め、無料の書き出しにはすべて小さな透かしが付きます。Proでは透かしが外れ、0.1〜16倍を使えます。月額・年額ともに自動更新です。",
+        "pricing": "全体でも区間ごとでも、0.25〜4倍の速度変更と音声設定は無料です。無料の書き出しにはすべて小さな透かしが付きます。Proでは透かしが外れ、0.1〜16倍を使えます。月額・年額ともに自動更新です。",
         "privacy": "動画は端末内で処理し、アップロードしません。アカウントは不要で、広告や追跡もありません。",
         "faq": [
+          {
+            "question": "動画の一部だけスローにできますか？",
+            "answer": "はい。普通に撮った動画で「区間ごとに変える」を選ぶと、真ん中だけ0.25倍になります。「見せ場だけスロー」は最初の3区間に戻すので、使うなら調整前に押します。「区間1の終わり」でスローの開始、「区間2の終わり」で終了を合わせます。"
+          },
+          {
+            "question": "狙った瞬間にスローに切り替えるには？",
+            "answer": "「つなぎ目をなめらかに」をオフにすると、区切りで速さが切り替わります。区切りを動かせる範囲が10秒を超えると、虫眼鏡で0.1秒ずつ調整できます。"
+          },
+          {
+            "question": "「写真」ではどんな動画をスローにできますか？",
+            "answer": "「写真」では高フレームレートの動画を遅くしたり、スロー撮影の区間を調整したりできます。普通の動画全体なら、共有メニューの「動画の速度を変える」を使います。元の動画は3分以内、おおむね1080p以下が対象です。完成が10分以内の倍率だけが表示されます。「作った動画」には残らないので、その場で保存か共有をしてください。"
+          },
+          {
+            "question": "長い動画を短くして保存するには？",
+            "answer": "声を残すなら、全体を倍速にして「音程そのまま」を選びます。無音でよければ「タイムラプス」で、元の長さに応じて15秒・30秒・60秒から選べます。アプリ本体では長さに一律の上限はありません。長い書き出し中はアプリを開いたままにしてください。"
+          },
           {
             "question": "無料で保存すると透かしは付きますか？",
             "answer": "はい。動画全体を同じ速さにした場合も、区間ごとに変えた場合も、小さな透かしが付きます。Proではすべての書き出しで透かしが外れます。"
           },
           {
-            "question": "動画の一部だけスローにできますか？",
-            "answer": "はい。速度カーブで区間ごとに速さを変えられます。つなぎ目もなめらかにできます。"
-          },
-          {
             "question": "スローや倍速は何倍までできますか？",
-            "answer": "動画全体を同じ速さにする場合、無料で0.25〜4倍にできます。Proでは0.1〜16倍まで選べます。"
-          },
-          {
-            "question": "倍速にしても声の高さを変えずに済みますか？",
-            "answer": "はい。元の音の高さを保てます。速さに合わせて高さを変えたり、音を消したりすることもできます。"
-          },
-          {
-            "question": "動画の長さに制限はありますか？",
-            "answer": "無料でも、アプリ側で動画の長さを制限していません。"
+            "answer": "動画全体でも一部だけでも、無料で0.25〜4倍にできます。Proでは0.1〜16倍まで選べます。"
           },
           {
             "question": "保存すると画質は変わりますか？",
-            "answer": "書き出すときに動画を再エンコードします。一定速度と速度カーブでは、元の解像度・フレームレート・対応するHDRを保ちます。タイムラプスの初期設定は1080pです。元の解像度を選んでも、必ず30fps・SDRになります。"
+            "answer": "映像を作り直すので、画質は変わることがあります。速度変更では通常、元の解像度と対応するHDRを保ちます。空き容量が足りず「1080pで書き出す」を選ぶと、大きな動画は縮小されます。タイムラプスは初期設定が1080pで、常に30fps・SDRです。"
           }
         ],
         "page_title": "動画を倍速にして保存できるアプリ｜動画のスロー・倍速",
         "page_heading": "動画のスロー・倍速で、全体や一部の速さを変える",
-        "tagline": "料理の動画を短くするなら、全体を2倍速にして「写真」に保存。ボールを打つ瞬間だけスローにするなら、速度カーブでその区間の速さを変えます。無料で書き出す動画にはすべて小さな透かしが付きます。"
+        "tagline": "料理の動画を短くするなら、全体を2倍速にして「写真」に保存。ボールを打つ瞬間だけスローにするなら、「区間ごとに変える」を選びます。無料で書き出す動画にはすべて小さな透かしが付きます。"
+      },
+      "ko": {
+        "overview": [
+          "골프·테니스·야구 동작을 슬로 모션으로 다시 확인하세요. 아이의 첫걸음, 반려동물이나 새의 짧은 순간을 천천히 다시 보세요. 요리나 손작업 과정은 빠르게 돌려 짧은 동영상으로 만드세요.",
+          "앱에서는 동영상 길이 제한 없이 전체 또는 구간별로 속도를 0.25배에서 4배까지 무료로 바꿀 수 있습니다. 음높이를 유지하거나 속도에 따라 바꾸거나 소리를 끌 수 있습니다. 무료로 내보낸 동영상에는 작은 워터마크가 표시됩니다.",
+          "속도를 바꾸면 보통 원본 해상도와 지원되는 HDR이 유지됩니다. 저장 공간이 부족할 때 ‘1080p로 내보내기’를 선택하면 해상도가 더 높은 영상은 축소됩니다. 타임랩스는 기본 해상도가 1080p이며 항상 30fps와 SDR로 저장됩니다.",
+          "사진 앱의 공유 메뉴에서 ‘동영상 속도 변경’을 선택하면 동영상 전체의 속도를 바꿀 수 있습니다. 원본은 3분 이내, 해상도는 약 1080p 이하까지 지원합니다. 완성된 동영상이 10분 이내가 되는 속도만 표시됩니다. 그 자리에서 저장하거나 공유하세요."
+        ]
+      },
+      "zh-hans": {
+        "overview": [
+          "用慢动作回看高尔夫、网球或棒球动作。 慢慢重看孩子迈出的第一步、宠物或飞鸟的一瞬。 把烹饪或手工作业过程加速成更短的视频。",
+          "在 App 中可以免费将整个视频或某个片段的速度调至 0.25 至 4 倍，视频时长没有固定上限。可以保持音调、让音调随速度变化或静音。免费导出的视频都会带有小水印。",
+          "调速后通常会保留原分辨率和支持的 HDR。如果存储空间不足，选择“以1080p导出”会将分辨率更高的视频缩小至 1080p。延时摄影默认为 1080p，始终以 30fps 和 SDR 导出。",
+          "在“照片”的共享菜单中选择“更改视频速度”，可以调整整个视频的速度。原视频最长 3 分钟，分辨率上限约为 1080p。只有能让成片时长不超过 10 分钟的倍速才会显示。请直接在这里存储或分享。"
+        ]
+      },
+      "zh-hant": {
+        "overview": [
+          "用慢動作回看高爾夫、網球或棒球動作。 慢慢重看孩子踏出的第一步、寵物或飛鳥的一瞬。 把烹飪或手工作業過程加速成更短的影片。",
+          "在 App 中可以免費將整部影片或某個片段的速度調整為 0.25 至 4 倍，影片長度沒有固定上限。可以保留音高、讓音高隨速度改變或靜音。免費輸出的影片都會加上小浮水印。",
+          "調整速度後通常會保留原解析度和支援的 HDR。如果儲存空間不足，選擇「以1080p輸出」會將解析度更高的影片縮小至 1080p。縮時攝影預設為 1080p，一律以 30fps 和 SDR 輸出。",
+          "在「照片」的分享選單中選擇「更改影片速度」，可以調整整部影片的速度。原始影片最長 3 分鐘，解析度上限約為 1080p。只有能讓輸出影片長度不超過 10 分鐘的倍速才會顯示。請直接在這裡儲存或分享。"
+        ]
       }
     },
     "store_campaign": "speed"

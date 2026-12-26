@@ -47,6 +47,38 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "Can I slow down just one part of a video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Choose Change by segment on a regular video. The middle segment defaults to 0.25×. If you use “Slow the highlight,” do it before fine-tuning. It resets the layout to three segments. Slow motion starts at the end of segment 1 and stops at the end of segment 2."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get slow motion to start at just the right moment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turn off Smooth joins to switch speeds right at the boundary. If the boundary can move across more than 10 seconds, tap the magnifier to adjust it in 0.1-second steps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can I slow down in Photos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Photos can slow high-frame-rate footage and adjust the slow part of a Slo-mo recording. For a regular clip, tap Share and choose Change Movie Speed. It changes the whole clip, up to 3 minutes and about 1080p. Only speeds that finish within 10 minutes appear. Save or share there. This clip won’t appear in Created videos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I shorten a long video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "To keep speech, speed up the whole video with Keep pitch. For a silent video, choose Time lapse. You can pick 15, 30 or 60 seconds if the source is at least that long. The app has no fixed length limit. Keep it open during long exports."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Does the free version add a watermark?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -58,23 +90,7 @@
           "name": "How slow or fast can I make a video?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For free, you can set a constant speed from 0.25× to 4×. Pro extends the range to 0.1× through 16×."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I speed up a video without making voices sound higher?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Keep the original pitch. You can also let pitch change with speed or mute the sound."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is there a limit on video length?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The app sets no duration limit, even in the free version."
+            "text": "You can use 0.25× to 4× for free, even on individual segments. Pro extends the range to 0.1× through 16×."
           }
         },
         {
@@ -82,15 +98,7 @@
           "name": "Will my video keep its original quality?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Exporting re-encodes the video. Constant speeds and speed curves preserve the original resolution, frame rate and supported HDR. Time lapses default to 1080p. They always use 30 fps and SDR, even at the original resolution."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I slow down just one part of a video?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Use a speed curve to set a different speed for each section and smooth the transitions."
+            "text": "Quality may change because the app re-encodes the video. Speed edits normally keep the original dimensions and supported HDR. If storage is low, choosing Export at 1080p shrinks larger videos. Time lapses default to 1080p and always use 30 fps and SDR."
           }
         }
       ]
@@ -187,7 +195,7 @@
     <section class="block prose">
       <h2>Overview</h2>
       <p class="lead-para">Slow down a swing or speed up a cooking video without uploading it. For free, you can set the whole video to any speed from 0.25× to 4×. Every free export has a small watermark.</p>
-      <p>To slow down just one moment, use a speed curve. Set the speed for each section and smooth the transitions. Preview the result before saving it to Photos or sharing it.</p>
+      <p>For a regular video, choose Change by segment to slow just the middle to 0.25×. The first and last segments play at normal speed. Preview the result before saving it to Photos or sharing it.</p>
     </section>
 
     <section class="block">
@@ -195,7 +203,7 @@
       <ul class="feature-grid">
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Set one speed for the whole video or use different speeds for individual sections.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Keep the original pitch</strong>, change pitch with speed or mute the sound.</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Edit without an app-imposed time limit.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Edit videos of any length in the app. The Change Movie Speed action in Photos has separate limits.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Slow motion repeats frames when needed. It does not create new frames between them.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pro supports 0.1× to 16× and removes the watermark from every export.</span></li>
       </ul>
@@ -214,17 +222,17 @@
       <h2>How to Use</h2>
       <ol class="steps">
         <li><span>Choose an existing video.</span></li>
-        <li><span>Set one speed for the whole video, or use a speed curve to adjust individual sections.</span></li>
+        <li><span>Set one speed for the whole video, or choose Change by segment. In the initial layout, the end of segment 1 sets where slow motion starts. The end of segment 2 sets where it stops.</span></li>
         <li><span>Choose whether to keep the pitch, let it change with speed or mute the sound.</span></li>
         <li><span>Preview the video to check the speed and sound.</span></li>
-        <li><span>Save it to Photos or share it.</span></li>
+        <li><span>Tap Export video, then save to Photos or share. You can usually share it again from Created videos. If the app can’t keep it there, save or share before closing the result.</span></li>
       </ol>
     </section>
 
     <div class="info-pair">
       <section class="info-card">
         <h2>Pricing</h2>
-        <p>Constant speeds from 0.25× to 4× and audio settings are free. All free exports have a small watermark, including speed curves. Pro removes it from every export and unlocks 0.1× to 16×. Monthly and yearly plans renew automatically.</p>
+        <p>Speeds from 0.25× to 4× are free for the whole video or individual segments. Audio settings are free too. All free exports have a small watermark. Pro removes it and unlocks 0.1× to 16×. Monthly and yearly plans renew automatically.</p>
         <p class="meta">Pricing and availability can vary by country and may change on the App Store.</p>
       </section>
       <section class="info-card">
@@ -236,28 +244,32 @@
     <section class="block faq">
       <h2>FAQ</h2>
         <details>
+          <summary>Can I slow down just one part of a video?</summary>
+          <p>Yes. Choose Change by segment on a regular video. The middle segment defaults to 0.25×. If you use “Slow the highlight,” do it before fine-tuning. It resets the layout to three segments. Slow motion starts at the end of segment 1 and stops at the end of segment 2.</p>
+        </details>
+        <details>
+          <summary>How do I get slow motion to start at just the right moment?</summary>
+          <p>Turn off Smooth joins to switch speeds right at the boundary. If the boundary can move across more than 10 seconds, tap the magnifier to adjust it in 0.1-second steps.</p>
+        </details>
+        <details>
+          <summary>What can I slow down in Photos?</summary>
+          <p>Photos can slow high-frame-rate footage and adjust the slow part of a Slo-mo recording. For a regular clip, tap Share and choose Change Movie Speed. It changes the whole clip, up to 3 minutes and about 1080p. Only speeds that finish within 10 minutes appear. Save or share there. This clip won’t appear in Created videos.</p>
+        </details>
+        <details>
+          <summary>How do I shorten a long video?</summary>
+          <p>To keep speech, speed up the whole video with Keep pitch. For a silent video, choose Time lapse. You can pick 15, 30 or 60 seconds if the source is at least that long. The app has no fixed length limit. Keep it open during long exports.</p>
+        </details>
+        <details>
           <summary>Does the free version add a watermark?</summary>
           <p>Yes. Every free export has a small watermark, even at a constant speed. Pro removes it from all exports.</p>
         </details>
         <details>
           <summary>How slow or fast can I make a video?</summary>
-          <p>For free, you can set a constant speed from 0.25× to 4×. Pro extends the range to 0.1× through 16×.</p>
-        </details>
-        <details>
-          <summary>Can I speed up a video without making voices sound higher?</summary>
-          <p>Yes. Keep the original pitch. You can also let pitch change with speed or mute the sound.</p>
-        </details>
-        <details>
-          <summary>Is there a limit on video length?</summary>
-          <p>The app sets no duration limit, even in the free version.</p>
+          <p>You can use 0.25× to 4× for free, even on individual segments. Pro extends the range to 0.1× through 16×.</p>
         </details>
         <details>
           <summary>Will my video keep its original quality?</summary>
-          <p>Exporting re-encodes the video. Constant speeds and speed curves preserve the original resolution, frame rate and supported HDR. Time lapses default to 1080p. They always use 30 fps and SDR, even at the original resolution.</p>
-        </details>
-        <details>
-          <summary>Can I slow down just one part of a video?</summary>
-          <p>Yes. Use a speed curve to set a different speed for each section and smooth the transitions.</p>
+          <p>Quality may change because the app re-encodes the video. Speed edits normally keep the original dimensions and supported HDR. If storage is low, choosing Export at 1080p shrinks larger videos. Time lapses default to 1080p and always use 30 fps and SDR.</p>
         </details>
     </section>
 
@@ -265,7 +277,7 @@
       <h2>More apps in this category</h2>
       <div class="related">
         <a class="related-card" href="/apps/foodsnapquest/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/5f/0f/055f0fb9-996d-79e3-6d19-840016160dc6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><span><h3>Food Photo Diary: Meal Tracker</h3><p>Log meal photos in batches for free. No calorie counting required.</p></span></a>
-        <a class="related-card" href="/apps/undocam/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/1e/9e/7f1e9e70-e34c-99ac-782c-d3b6e3729a48/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><span><h3>Reverse Video Maker: UndoCam</h3><p>Reverse video maker for iPhone: play any clip backwards, sound included....</p></span></a>
+        <a class="related-card" href="/apps/undocam/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/1e/9e/7f1e9e70-e34c-99ac-782c-d3b6e3729a48/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><span><h3>Reverse Video Maker: UndoCam</h3><p>Pick a clip on iPhone, reverse it with sound, then save or share it.</p></span></a>
         <a class="related-card" href="/apps/photo-day/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/82/d7/0482d78f-8cb0-beeb-cb5c-b8daf79eadbf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><span><h3>DailyAlbum: One Photo a Day</h3><p>Keep one photo a day as a simple photo diary and memory calendar, then hang...</p></span></a>
       </div>
     </section>

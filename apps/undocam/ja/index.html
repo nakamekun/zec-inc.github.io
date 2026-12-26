@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>動画の逆再生 - UndoCam | ZEC Apps</title>
-  <meta name="description" content="UndoCamは、動画を音ごと逆再生にするiPhoneアプリ。好きな部分を選んで最大15秒の巻き戻し動画を作り、保存・共有できます。無料・広告なし・端末内で処理。">
+  <meta name="description" content="UndoCamは動画を音ごと逆再生するiPhoneアプリです。初めて使う方は15秒までの区間を等速で無料で保存できます。右下にロゴが入ります。Proならロゴなしで最長60秒の区間を選べます。">
   <link rel="canonical" href="https://zec-inc.jp/apps/undocam/ja/">
   <link rel="alternate" hreflang="en" href="https://zec-inc.jp/apps/undocam/">
   <link rel="alternate" hreflang="ja" href="https://zec-inc.jp/apps/undocam/ja/">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ZEC Apps">
   <meta property="og:title" content="動画の逆再生 - UndoCam | ZEC Apps">
-  <meta property="og:description" content="UndoCamは、動画を音ごと逆再生にするiPhoneアプリ。好きな部分を選んで最大15秒の巻き戻し動画を作り、保存・共有できます。無料・広告なし・端末内で処理。">
+  <meta property="og:description" content="UndoCamは動画を音ごと逆再生するiPhoneアプリです。初めて使う方は15秒までの区間を等速で無料で保存できます。右下にロゴが入ります。Proならロゴなしで最長60秒の区間を選べます。">
   <meta property="og:url" content="https://zec-inc.jp/apps/undocam/ja/">
   <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/1e/9e/7f1e9e70-e34c-99ac-782c-d3b6e3729a48/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg">
   <script type="application/ld+json">
@@ -26,7 +26,7 @@
     {
       "@type": "SoftwareApplication",
       "name": "動画の逆再生 - UndoCam",
-      "description": "UndoCamは、動画を音ごと逆再生にするiPhoneアプリ。好きな部分を選んで最大15秒の巻き戻し動画を作り、保存・共有できます。無料・広告なし・端末内で処理。",
+      "description": "UndoCamは動画を音ごと逆再生するiPhoneアプリです。初めて使う方は15秒までの区間を等速で無料で保存できます。右下にロゴが入ります。Proならロゴなしで最長60秒の区間を選べます。",
       "operatingSystem": "iOS",
       "offers": {
         "@type": "Offer",
@@ -47,10 +47,42 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "UndoCamは無料ですか？",
+          "name": "無料で逆再生して保存するとロゴは付きますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい、無料で、広告・サブスク・アカウント登録はありません。速さの変更とブーメランも無料です。価格は変更される場合があるため、最新の情報はApp Storeでご確認ください。"
+            "text": "初めて使う方は右下に小さなロゴが付きます。無料で逆再生できるのは15秒までの区間で、速さは等速です。Proならロゴが消え、速度変更とブーメランも使えます。1.4より前からお使いの方はこの3つが引き続き無料です。15秒を超える区間を選ぶにはProが必要です。上限は60秒です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "長い動画の途中だけ逆再生できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。範囲の中央をドラッグして場所を決め、両端で長さを合わせます。「逆再生にする」を押すと、選んだ部分だけの動画ができます。標準はMP4で、MOVも無料です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "撮った動画を往復させるには？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "「ブーメラン」で10秒までの区間を選び、「ブーメランを作る」を押します。初めて使う方はProが必要です。等速なら5秒の区間が往復で10秒になります。Live Photosの往復には「写真」の「バウンス」が使えます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "音も逆再生できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。音のある普通の動画で「逆再生」を選び、「音も入れる（逆再生の音）」をオンにします。範囲を選ぶ間は無音です。完成後のプレビューで音を聞けます。無音にするには作成前にスイッチをオフにします。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "保存すると画質は変わりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "変わることがあります。「元のサイズ」でも縦横の画素数を偶数にそろえます。コマの間隔が変わることもあり、HDRはSDRに変わります。元の動画が小さいと、1080pや720pを選べないことがあります。"
           }
         },
         {
@@ -59,38 +91,6 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "いいえ。処理はすべてiPhoneの中で完結します。動画のアップロードはなく、アカウントも不要です。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "動画の長さに制限はありますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "選べる動画の長さは問いません。その中から逆再生したい部分を選びます。1回に逆再生できるのは15秒までです。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "逆再生した動画に音は残りますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "はい。音も逆再生になります。スイッチで音なしにすることもできます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "書き出した動画の画質はどうなりますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "元の解像度とfpsを保って保存します。HDRの動画は正しい色のSDRに変換されます。透かし（ウォーターマーク）は入りません。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "速さを変えたり、ブーメランを作ったりできますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "はい。0.25×・0.5×・1×・1.5×・2×から無料で選べます。ブーメランは前→後ろをひとつにつなぎ、音あり・なしも選べます。"
           }
         },
         {
@@ -194,22 +194,21 @@
 
     <section class="block prose">
       <h2>概要</h2>
-      <p class="lead-para">UndoCamは、動画を最後から最初へ、音ごと逆向きに再生する動画に変えるiPhoneアプリです。写真から動画を選び、開始位置と長さ（最大15秒）を決めて逆再生にするだけ。こぼれた水がコップに戻る、プールに飛び込んだ人が水から飛び出してくる、崩れた積み木が元どおりに積み上がる。いつもの動画も、巻き戻すとちょっと楽しいネタになります。</p>
-      <p>タイムライン編集のような複雑な操作はありません。動画を選び、逆再生したい部分を決めて「逆再生にする」をタップし、アプリ内でプレビューしたら、写真に保存するか共有シートでそのまま送れます。音も逆再生になり、スイッチで音なしにもできます。速さは0.25×から2×まで選べ、ブーメランで前→後ろをひとつにつなぐこともできます。</p>
-      <p>処理はすべてiPhoneの中で行われます。動画がアップロードされることはなく、アカウント登録も不要です。元の動画はそのまま残り、透かし（ウォーターマーク）もなく、元の解像度とfpsを保って保存します（HDRはSDRへ変換）。無料・広告なし・サブスクなしで、25言語に対応しています。</p>
+      <p class="lead-para">UndoCamは、動画を音ごと逆再生するiPhoneアプリです。「写真」から動画を選び、巻き戻したい部分を決めます。こぼれた水がコップに戻ったり、プールに飛び込んだ人が水から飛び出したりします。</p>
+      <p>初めて使う方は、15秒までの区間を等速で無料で逆再生できます。右下に小さなロゴが入ります。任意の定額プラン「Pro」ならロゴが消え、最長60秒の区間選択、速度変更、ブーメランが使えます。</p>
+      <p>仕上がりを確認してから「写真」に保存したり、共有したりできます。処理はiPhoneの中で行い、元の動画はそのまま残します。アップロードも広告もなく、登録は不要です。</p>
     </section>
 
     <section class="block">
       <h2>主な機能</h2>
       <ul class="feature-grid">
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>写真から長さを問わず動画を選び</strong>、好きなところだけ逆再生（1回15秒まで）</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>「写真」の長い動画から好きな区間を選択。逆再生は無料で15秒まで、Proで60秒まで</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>音も逆再生</strong>。スイッチで音なしにもできる</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>速さは0.25×・0.5×・1×・1.5×・2×から無料で選択</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>ブーメランで前→後ろをひとつにつなぎ、音あり・なしも選択</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>等速は無料</strong>。Proなら0.25倍・0.5倍・1.5倍・2倍も選択可能</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>ブーメランは10秒までの区間を順方向と逆方向につないで再生。初めて使う方はProが必要</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>MP4とMOVはどちらも無料</strong>。元の動画に応じて「元のサイズ」・1080p・720pから選択</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>アプリ内でプレビューして</strong>、写真に保存、またはiOSの共有シートから共有</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>透かしなし</strong>。元の解像度・fpsを保って保存し、HDRはSDRへ変換</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>すべてiPhoneの中で処理——アップロードなし・アカウント不要。元の動画はそのまま残る</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>無料・広告なし・サブスクなしで、25言語に対応</span></li>
       </ul>
     </section>
 
@@ -227,18 +226,18 @@
       <h2>使い方</h2>
       <ol class="steps">
         <li><span>UndoCamを開き、写真ライブラリから動画を選びます。</span></li>
-        <li><span>開始位置と長さ（最大15秒）を決めます。</span></li>
-        <li><span>必要に応じて、速さを選んだり、音なしにしたり、ブーメランをオンにしたりします。</span></li>
-        <li><span>「逆再生にする」をタップして、iPhoneの中で変換が終わるまで少し待ちます。</span></li>
-        <li><span>できあがった巻き戻しクリップをアプリ内でプレビューします。</span></li>
-        <li><span>写真に保存するか、共有シートで送ります。</span></li>
+        <li><span>「逆再生」を選びます。往復させる場合は「ブーメラン」を選びます。</span></li>
+        <li><span>範囲の中央をドラッグして位置を決め、両端で長さを合わせます。逆再生は無料で15秒、Proで60秒まで。ブーメランは10秒までです。</span></li>
+        <li><span>音を入れるかどうかを選びます。速度変更が使える場合は速さも選べます。</span></li>
+        <li><span>「逆再生にする」か「ブーメランを作る」を押して、仕上がりを確認します。</span></li>
+        <li><span>「写真」に保存するか、共有します。通常は「作った動画」から再び共有できます。保管に失敗したら、結果を閉じる前に保存か共有をしてください。</span></li>
       </ol>
     </section>
 
     <div class="info-pair">
       <section class="info-card">
         <h2>価格</h2>
-        <p>無料で、広告・サブスク・アカウント登録はありません。速さの変更とブーメランも無料です。最新の価格・提供状況はApp Storeでご確認ください。</p>
+        <p>初めて使う方は、15秒までの区間を等速で無料で逆再生できます。右下に小さなロゴが入ります。任意の定額プラン「Pro」ならロゴが消え、最長60秒の区間選択、速度変更、ブーメランが使えます。1.4より前からお使いの方は、引き続きロゴなしで、速度変更とブーメランも無料です。15秒を超える区間を選ぶにはProが必要です。</p>
         <p class="meta">価格・提供状況は国や地域によって異なり、App Store上で変更される場合があります。</p>
       </section>
       <section class="info-card">
@@ -250,28 +249,28 @@
     <section class="block faq">
       <h2>よくある質問</h2>
         <details>
-          <summary>UndoCamは無料ですか？</summary>
-          <p>はい、無料で、広告・サブスク・アカウント登録はありません。速さの変更とブーメランも無料です。価格は変更される場合があるため、最新の情報はApp Storeでご確認ください。</p>
+          <summary>無料で逆再生して保存するとロゴは付きますか？</summary>
+          <p>初めて使う方は右下に小さなロゴが付きます。無料で逆再生できるのは15秒までの区間で、速さは等速です。Proならロゴが消え、速度変更とブーメランも使えます。1.4より前からお使いの方はこの3つが引き続き無料です。15秒を超える区間を選ぶにはProが必要です。上限は60秒です。</p>
+        </details>
+        <details>
+          <summary>長い動画の途中だけ逆再生できますか？</summary>
+          <p>はい。範囲の中央をドラッグして場所を決め、両端で長さを合わせます。「逆再生にする」を押すと、選んだ部分だけの動画ができます。標準はMP4で、MOVも無料です。</p>
+        </details>
+        <details>
+          <summary>撮った動画を往復させるには？</summary>
+          <p>「ブーメラン」で10秒までの区間を選び、「ブーメランを作る」を押します。初めて使う方はProが必要です。等速なら5秒の区間が往復で10秒になります。Live Photosの往復には「写真」の「バウンス」が使えます。</p>
+        </details>
+        <details>
+          <summary>音も逆再生できますか？</summary>
+          <p>はい。音のある普通の動画で「逆再生」を選び、「音も入れる（逆再生の音）」をオンにします。範囲を選ぶ間は無音です。完成後のプレビューで音を聞けます。無音にするには作成前にスイッチをオフにします。</p>
+        </details>
+        <details>
+          <summary>保存すると画質は変わりますか？</summary>
+          <p>変わることがあります。「元のサイズ」でも縦横の画素数を偶数にそろえます。コマの間隔が変わることもあり、HDRはSDRに変わります。元の動画が小さいと、1080pや720pを選べないことがあります。</p>
         </details>
         <details>
           <summary>動画はどこかにアップロードされますか？</summary>
           <p>いいえ。処理はすべてiPhoneの中で完結します。動画のアップロードはなく、アカウントも不要です。</p>
-        </details>
-        <details>
-          <summary>動画の長さに制限はありますか？</summary>
-          <p>選べる動画の長さは問いません。その中から逆再生したい部分を選びます。1回に逆再生できるのは15秒までです。</p>
-        </details>
-        <details>
-          <summary>逆再生した動画に音は残りますか？</summary>
-          <p>はい。音も逆再生になります。スイッチで音なしにすることもできます。</p>
-        </details>
-        <details>
-          <summary>書き出した動画の画質はどうなりますか？</summary>
-          <p>元の解像度とfpsを保って保存します。HDRの動画は正しい色のSDRに変換されます。透かし（ウォーターマーク）は入りません。</p>
-        </details>
-        <details>
-          <summary>速さを変えたり、ブーメランを作ったりできますか？</summary>
-          <p>はい。0.25×・0.5×・1×・1.5×・2×から無料で選べます。ブーメランは前→後ろをひとつにつなぎ、音あり・なしも選べます。</p>
         </details>
         <details>
           <summary>元の動画は変更されますか？</summary>
