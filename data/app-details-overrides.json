@@ -1,18 +1,18 @@
 {
   "6761641437": {
     "slug": "photo-day",
-    "short_description": "Keep one photo a day as a simple photo diary and memory calendar, then hang it in a frame: a spare iPhone, iPad, or your TV shows today's photo. Free optional iCloud sync.",
-    "meta_description": "DailyAlbum is a one-photo-a-day photo diary and digital photo frame: memory calendar, notes, widgets, TV frame, recap video, and free iCloud sync.",
+    "short_description": "Start a one-photo-a-day diary with yesterday’s photo. Use a spare iPhone or iPad as a frame.",
+    "meta_description": "DailyAlbum is a one-photo-a-day diary and digital photo frame with a calendar, widgets, recap videos and free iCloud sync for choices and notes.",
     "categories": [
       "photo-memory",
       "widgets",
       "family"
     ],
     "overview": [
-      "DailyAlbum keeps one photo a day and hangs it in a frame, without turning it into a photo management task. Open a date, choose one photo that captures the day, and the daily choices grow into a memory calendar.",
-      "It fits everyday moments, your own life, trips, plants, creative work, pets, and family. Empty days can even fill themselves: DailyAlbum quietly suggests one good photo, favoring people and pets and skipping screenshots and document shots, with all processing done on the device.",
-      "Each day can hold a note of up to 300 characters, and you can search notes later to find a day again. Frame Mode shows today's photo full screen with its date and note, so a spare iPad or an old iPhone becomes a photo frame for your room, and you can also show it on a TV with AirPlay or an HDMI adapter. At the start of each month, replay last month as a monthly album, and save or share the monthly recap as a vertical video for free. On iPhone Duo, a full month sits on the left and the selected day's photos on the right.",
-      "With the optional DailyAlbum Premium subscription, you can also invite family to view one shared photo per day in DailyAlbum; viewing is always free for them. Full details, guides and the video are on the app's own site: https://dailyalbum.app/"
+      "DailyAlbum turns one photo a day into a memory calendar you can display in a frame. To start with yesterday, open that date and choose a photo you took that day.",
+      "If you miss a day, DailyAlbum can pick a suitable photo on your device, favoring people and pets. You can change its pick later.",
+      "Add a searchable note of up to 300 characters each day. Open Frame Mode on an iPhone or iPad to display the photo, date and note. Your own album is free for five minutes per session. At the start of each month, you can replay the previous month and save a vertical video for free.",
+      "For just the photo and date, turn off “Include your notes” before inviting family. Sending invitations requires Premium. Viewing is free. Find guides and videos at https://dailyalbum.app/"
     ],
     "target_users": [
       "Parents and families who want a gentle daily photo habit for kids, pets, and everyday moments",
@@ -22,12 +22,12 @@
     ],
     "features": [
       "One-photo-a-day memory calendar, with a monthly album replay at the start of each month",
-      "On-device photo suggestions that can fill empty days automatically",
+      "On-device suggestions for empty days with suitable photos",
       "Notes up to 300 characters per day, with note search",
       "Frame Mode: today's photo full screen with its date and note, on a spare iPhone or iPad, or on a TV via AirPlay or HDMI",
       "Share any day as a card with its photo, date, and note, and save the monthly recap as a vertical video for free",
       "Home Screen and StandBy widgets and gentle 'on this day in past years' notices",
-      "Free optional iCloud sync that restores your records after a phone change or reinstall, plus a free ZIP export of every day's photo and note",
+      "Free ZIP export of available daily photos, dates, notes and tags. Check the result for skipped photos.",
       "Wide two-pane view on iPhone Duo: a full month on the left, the selected day's photos on the right",
       "Optional DailyAlbum Premium subscription: Archive, unlimited Frame Mode and monthly album replays, photo copy sync, year images, extra designs, and family sharing (view-only and free for family)"
     ],
@@ -35,124 +35,72 @@
       "Install DailyAlbum from the App Store.",
       "Open a date and choose one photo that captures the day.",
       "Add a short note if you want (up to 300 characters per day).",
-      "Turn on iCloud Sync (free, optional) so your records survive a new phone or a reinstall.",
-      "Add the widget, or open Frame Mode on a spare iPhone, iPad, or TV, to revisit saved days without opening the app.",
+      "Turn on “Sync choices & notes” for free iCloud sync. Transfer your photo library too when switching phones.",
+      "Use a widget to see photos without opening the app. For a full-screen frame, open Frame Mode on your iPhone or iPad. Connect it to a TV for a larger display.",
       "Share a favorite day as a card - photo, date, and note - or a month as a recap video, whenever you choose to."
     ],
-    "pricing": "The core app is free: the calendar, photo picking, notes, note search, iCloud sync for choices and notes, and saving the monthly recap as a video. DailyAlbum Premium is an optional auto-renewing subscription (monthly or yearly) that adds Archive, unlimited Frame Mode, unlimited monthly album replays, photo copy sync, year images and extra designs, and lets invited family view one shared photo per day; viewing is always free for them. Plus is no longer sold, and people who already own it keep all their Plus benefits permanently. See the App Store for current prices and availability.",
-    "privacy": "No account is required. By default DailyAlbum shows photos straight from your photo library and does not upload them. With iCloud Sync on (free), your day choices and notes are stored in your personal iCloud. Only if you turn on photo sync or share with family is a copy of just those photos kept in your own iCloud too — never on the developer's servers, and never readable by the developer. Full policy: https://dailyalbum.app/privacy/",
+    "pricing": "The calendar, photo selection, notes, note search, ZIP exports and monthly recap videos are free. Free iCloud sync covers choices, notes and tags for matched photos. Premium is an optional monthly or yearly subscription that renews automatically. It adds Archive, unlimited framing and album replays, photo copy sync, year images, extra designs and family invitations. Viewing is free for invited family. Plus is no longer sold. Existing owners keep their Plus benefits. See the App Store for current prices.",
+    "privacy": "No app account is required. DailyAlbum normally reads your photo library. Free iCloud sync saves your choices and notes, plus tags for photos it can match in iCloud. Photo copy sync and family sharing also save copies of the relevant photos in your iCloud. Photos do not go to the developer’s servers. See https://dailyalbum.app/privacy/",
     "faq": [
       {
-        "question": "What is DailyAlbum for?",
-        "answer": "DailyAlbum keeps a one-photo-a-day record of everyday life, family moments, trips, hobbies, and projects, arranged as a memory calendar you can revisit."
+        "question": "Can I start with yesterday’s photos?",
+        "answer": "Open yesterday on the calendar and choose a photo taken that day. You can replace an automatic pick."
       },
       {
-        "question": "Is DailyAlbum a full photo library manager?",
-        "answer": "No. DailyAlbum focuses on choosing and remembering one photo per day. It does not replace the Photos app or a full album system."
+        "question": "Why did the app skip a day?",
+        "answer": "A day stays blank if there’s no suitable photo. Auto-pick skips videos, screenshots and document shots. Sparkles mark suggestions or automatic picks. A star marks your choice."
       },
       {
-        "question": "Does DailyAlbum post my photos publicly?",
-        "answer": "No. There is no social feed and nothing is published automatically. When you want to share a day, you create a card with the photo, date, and note, and share it yourself."
+        "question": "What comes back on a new iPhone?",
+        "answer": "Free iCloud sync restores your choices and notes. Tags sync when iCloud can match the photos. Turn on “Sync choices & notes” on both phones and transfer your photo library too."
       },
       {
-        "question": "How much of DailyAlbum is free?",
-        "answer": "The calendar, photo picking, notes up to 300 characters, note search, iCloud sync for choices and notes, and saving the monthly recap as a video are free. Frame Mode is free for 5 minutes at a time. DailyAlbum Premium, an optional subscription, adds Archive, unlimited Frame Mode, unlimited monthly album replays, photo copy sync, year images and extra designs, and family sharing."
+        "question": "Can I keep copies of the photos in iCloud too?",
+        "answer": "Turn on “Sync this day’s photo” to store a copy of each day’s photo in your iCloud. This requires Premium or an existing Plus purchase."
       },
       {
-        "question": "Where are my photos stored?",
-        "answer": "DailyAlbum uses photos from your iPhone photo library. When you choose a photo for a day, DailyAlbum remembers which photo you chose — it does not copy the photo itself. If the original is deleted from the Photos app, DailyAlbum may no longer be able to show it, unless it was saved with DailyAlbum Archive. When iCloud Sync is on, your choices and notes are stored only in your personal iCloud."
+        "question": "Will I still see a photo if I delete the original?",
+        "answer": "You can still view copies saved in Archive. Auto-picked photos have a separate Archive setting. Deleting the app can remove its copies, so check for another backup before deleting originals."
       },
       {
-        "question": "Will my records survive a new iPhone?",
-        "answer": "Yes, if you turn on iCloud Sync. iCloud Sync is free for everyone. Its purpose is simple: your photo choices and notes exist only in DailyAlbum, so this keeps them safe when you switch phones or reinstall the app. How to use it: open Settings, and under iCloud Sync turn on \"Sync choices & notes\" (you need to be signed in to iCloud). On a new iPhone, turn it on again and your records come back. Everything is stored only in your personal iCloud — photos themselves are never uploaded; they follow your photo library transfer, such as iCloud Photos."
+        "question": "Can my family see my notes?",
+        "answer": "Notes are included by default. For just the photo and date, turn off “Include your notes” before inviting family. Share all days or only days with tags you choose. Invited family can view the album for free."
       },
       {
-        "question": "Does restore happen automatically?",
-        "answer": "If your new iPhone was set up from a backup or Quick Start, iCloud Sync stays on and your records reconnect automatically — nothing to do. After a fresh install, turn iCloud Sync on once in Settings; everything after that is automatic, and there is no separate restore button. This works whenever your records are gone from the device but still in your iCloud: a new phone, a reinstall, or a reset device."
+        "question": "Will my family still see earlier photos if I stop sharing?",
+        "answer": "Earlier photos disappear from the shared album once the viewer’s app detects that sharing has ended. Keep a separate backup."
       },
       {
-        "question": "What's the difference between the two iCloud Sync options?",
-        "answer": "iCloud Sync keeps your day choices and notes safe in your personal iCloud, so they survive a new phone or reinstall and appear on your other devices — for free. The photos themselves aren't uploaded; each device shows them from its own photo library.\n\nIf you use iCloud Photos, that's usually all you need: the photos you keep are already on your other devices, so even a spare iPad can become a photo frame at no extra cost.\n\nIf you don't use iCloud Photos, turn on Sync this day's photo. For a little iCloud storage, DailyAlbum keeps a private copy of each day's photo in your own iCloud, so your days still appear on your other devices — and an old iPhone or iPad can become a family photo frame. Only you can open them; the developer cannot read your data. Photo sync is included with DailyAlbum Premium, or with Plus if you already own it."
+        "question": "Can I use an old iPad or TV as a frame?",
+        "answer": "Open Frame Mode on an iPad or iPhone to cycle through saved days at intervals from 5 seconds to 5 minutes. Connect to a TV via AirPlay or an HDMI adapter. Your own album is free for five minutes per session, or unlimited with Premium or an existing Plus purchase."
       },
       {
-        "question": "What happens if I delete a photo from Photos?",
-        "answer": "If you delete the original photo from the Photos app, it may no longer be available in DailyAlbum. Photos saved with DailyAlbum Archive will still be shown."
+        "question": "Why isn’t the widget showing today’s photo?",
+        "answer": "If today’s photo isn’t ready, Today’s Photo may show a recent photo or stay blank. The Memories widget picks a random saved day for each size."
       },
       {
-        "question": "What does DailyAlbum Premium include?",
-        "answer": "DailyAlbum Premium is one optional auto-renewing subscription (monthly or yearly) for your own album and optional family sharing. It includes Archive (a copy of each day's chosen photo saved inside DailyAlbum), unlimited Frame Mode (the free version plays for 5 minutes at a time), unlimited monthly album replays, photo copy sync, year images and extra designs. Invited family can also view one shared photo per day. The calendar, photo choices, notes and iCloud sync for choices and notes stay free. Manage or cancel it anytime in your Apple Account settings."
+        "question": "How are tags different from notes?",
+        "answer": "Tags help you search or filter days for the frame or family sharing without appearing on the photo. Notes appear with the photo and are searchable."
       },
       {
-        "question": "What if I already own DailyAlbum Plus?",
-        "answer": "Plus is no longer sold, but if you already own it, all your Plus benefits stay yours permanently. New Premium benefits require a subscription."
-      },
-      {
-        "question": "How does family sharing work?",
-        "answer": "Family sharing is part of DailyAlbum Premium. You choose what to share before inviting anyone: all daily photos, or only days with tags you pick. Then send the invite link. Family members open it on an iPhone or iPad with DailyAlbum installed and see one photo per day with its date. It's view-only and always free for them, and you can stop sharing at any time in Settings."
-      },
-      {
-        "question": "What is DailyAlbum Archive?",
-        "answer": "DailyAlbum Archive saves a copy of the photo you chose for each day inside DailyAlbum. Even if the original is later deleted from your photo library, DailyAlbum can still show the saved copy. It also makes browsing steadier and faster: archived copies display instantly, even when the original lives in iCloud and would otherwise need to download first. You can choose whether auto-picked photos are saved too, and see everything that's been saved in Settings > Archived photos. Archive is included with DailyAlbum Premium, or with Plus if you already own it."
-      },
-      {
-        "question": "Does DailyAlbum Archive copy my entire photo library?",
-        "answer": "No. DailyAlbum Archive saves only the daily photos you choose so they can be displayed more reliably inside the app. If DailyAlbum is deleted or the device is erased, photos saved only inside DailyAlbum may also be lost."
-      },
-      {
-        "question": "What do the star and sparkles icons mean?",
-        "answer": "The star means you picked the photo yourself. The sparkles mean DailyAlbum suggested or picked the photo automatically for that day."
-      },
-      {
-        "question": "How does DailyAlbum pick photos automatically?",
-        "answer": "Auto-pick only fills days that are still empty — it never replaces a photo you chose. It looks for photos with people or pets, and skips videos, screenshots, and shots that look like documents or receipts. If a day has only that kind of photo, the day stays empty on the calendar and you can pick one yourself. Everything is analyzed on your device; nothing is uploaded. To change an auto-picked photo, open the day and choose another — the sparkles turn into a star."
-      },
-      {
-        "question": "Can I use an iPad or old iPhone as a photo frame?",
-        "answer": "Yes. Open Frame Mode to show your chosen photo full screen with its date and note; the controls fade away after a few seconds, leaving just the photo. Stand an iPad or a spare iPhone on a shelf and it becomes a family photo frame. Frame Mode is free for 5 minutes at a time; DailyAlbum Premium removes the time limit and adds a sleep schedule, so the frame goes dark at night and wakes by itself in the morning."
-      },
-      {
-        "question": "Can I show the frame on a TV?",
-        "answer": "Yes. Connect your iPhone or iPad to a TV with AirPlay or an HDMI adapter, then open Frame Mode. The TV shows only the framed photo with its date and note, while your device works as the remote."
-      },
-      {
-        "question": "Can I search my notes?",
-        "answer": "Yes. Open your saved days and use the search bar to find a note by a word you wrote. This is free for everyone."
-      },
-      {
-        "question": "What's the difference between notes and tags?",
-        "answer": "A note is a short text shown together with the photo — on the day screen, in Frame Mode, and on share cards. Tags are short labels, like a family member's name, that are not shown on the photo; they work behind the scenes for search and for choosing which photos Frame Mode shows. Once you create a tag it is saved, so next time you can add it with one tap instead of typing it again. You can see, rename, and delete all your tags in Settings > Tags."
-      },
-      {
-        "question": "Can I share a day or a month?",
-        "answer": "Yes. From a day, tap the share button to create a card with that photo, its date, and note. A month can be shared as one calendar image, and the monthly recap can be saved and shared as a vertical video — both free. DailyAlbum Premium adds a whole year in one image and more designs. Sharing happens through the normal share sheet — nothing is posted automatically, and DailyAlbum never uploads your photos in the background."
+        "question": "Will my cards or videos appear on social media?",
+        "answer": "Nothing is posted automatically. You choose where to share a photo card with its date and note, a monthly calendar image or a recap video."
       },
       {
         "question": "How do I restore my purchase?",
         "answer": "In Settings, open your plan and tap Restore Purchases. Use the same Apple Account as before. This restores existing Plus purchases as well as active subscriptions."
-      },
-      {
-        "question": "Why does the widget show a different photo depending on the widget size?",
-        "answer": "That's the Memories widget: it picks a random saved day on its own for each size, so a small, medium, and large widget next to each other can show different photos. If you'd rather see the same photo everywhere, use the Today's Photo widget — it shows your photo of the day in every size."
-      },
-      {
-        "question": "Why can I keep only one photo per day?",
-        "answer": "DailyAlbum is designed around choosing one meaningful photo for each day. Keeping one photo makes your calendar simple, easy to look back on, and focused on the photo that best represents the day."
-      },
-      {
-        "question": "Why do photos sometimes take time to load?",
-        "answer": "DailyAlbum reads photos available on your device. Loading may take a little time when there are many photos to show, when the image is large, or when the app is opening that day’s photos for the first time."
       }
     ],
     "locales": {
       "ja": {
         "name": "1枚かざる - 1日1枚の写真日記",
-        "short_description": "1日1枚の写真日記。その日の1枚をカレンダーに残し、使わなくなったiPhoneやiPad、テレビをフォトフレームにして飾れます。iCloud同期は無料。",
+        "short_description": "1日1枚の写真日記。昨日の写真もカレンダーに残せます。古いiPhoneやiPadで飾って、テレビにも映せます。選んだ記録とメモのiCloud同期は無料です。",
         "meta_description": "1枚かざるは1日1枚の写真日記アプリ。思い出カレンダーに残した写真を、iPadや古いiPhone、テレビのフォトフレームやウィジェットで飾って見返せます。",
         "overview": [
-          "1枚かざるは、1日1枚の写真を額に入れて飾るアプリです。写真を大量に整理するのではなく、日付を開いて「今日の1枚」を選ぶだけ。その積み重ねが、そのまま思い出のカレンダーになります。",
-          "日常、自分の暮らし、旅行、植物、作品づくり、ペット、家族など、あとで見返したい日を1枚で残せます。空いた日は自動でも埋まります。人やペットの写った写真を優先し、スクリーンショットや書類のような写真は避けて、端末の中だけの処理でその日の1枚をそっとおすすめします。",
-          "1日300字までのメモを添えられて、あとから言葉で検索してあの日をすぐに見つけられます。フレームモードでは今日の1枚を日付・メモと一緒に画面いっぱいに飾れて、iPadや使わなくなったiPhoneが部屋のフォトフレームに。AirPlayやHDMIアダプタでテレビに映すこともできます。月のはじめには先月の写真を月間アルバムとしてふりかえれて、月のふりかえりは無料で縦型動画に保存・共有できます。iPhone Duoでは、広い画面の左にひと月、右に選んだ日の写真が並びます。",
-          "サブスクリプション「1枚かざる プレミアム」では、招待した家族へ1日1枚を共有することもでき、家族側の閲覧はずっと無料です。詳しい説明・ガイド・動画は、アプリの公式サイト https://dailyalbum.app/ja/ にあります。"
+          "1枚かざるは、1日1枚の写真を選んで飾るアプリです。昨日から始めるなら、カレンダーで昨日を開き、その日に撮った写真から1枚選びます。",
+          "選び忘れた日は、候補があればアプリが端末内で1枚選んでくれます。人やペットの写真を優先します。あとから自分で選び直せます。",
+          "1日300字までのメモを添えて検索できます。iPhoneやiPadでフレームモードを開くと、日付とメモも一緒に飾れます。自分のアルバムは1回5分まで無料です。月初には先月の写真を振り返り、無料で縦型動画に保存できます。",
+          "家族に写真と日付だけを見せたいときは、招待前に「メモも共有する」をオフにします。招待にはプレミアムが必要で、家族の閲覧は無料です。ガイドと動画は公式サイト https://dailyalbum.app/ja/ でご覧ください。"
         ],
         "target_users": [
           "子どもの成長や家族の毎日をゆるやかに残したい方",
@@ -163,12 +111,12 @@
         "features": [
           "1日1枚を選ぶだけのシンプルな写真記録",
           "毎日の1枚が並ぶ思い出のカレンダーと、月のはじめの月間アルバム",
-          "空いた日は自動でも埋まる、端末内だけで動くおすすめ機能（人・ペットの写真を優先）",
+          "候補がある日だけ、端末内で写真を自動選択。自分で選んだ日はそのまま",
           "フレームモードで日付・メモと一緒に写真を飾れる（iPadや古いiPhone、AirPlay・HDMIでテレビにも）",
           "気に入った日を写真・日付・メモのカードにして共有。月のふりかえりは無料で縦型動画に",
           "ホーム画面・スタンバイのウィジェットと、過去の同じ日のお知らせ",
           "1日300字までのメモと、あとからのメモ検索",
-          "iCloud同期（無料・任意）で機種変更後も記録を復元。全部の写真とメモをZIPで書き出すことも無料",
+          "読み出せた各日の写真と日付・メモ・タグを無料でZIPにまとめられます。完了後に抜けた写真がないか確認してください。",
           "iPhone Duoの広い画面で、左にひと月・右に選んだ日の写真",
           "任意のサブスクリプション「1枚かざる プレミアム」：Archive、時間制限のないフレーム、月間アルバムの再生、写真コピー同期、年の画像と追加デザイン、家族への共有（閲覧専用・家族側は無料）"
         ],
@@ -176,115 +124,93 @@
           "App Storeから1枚かざるをインストールします。",
           "日付を開いて、その日を代表する1枚を選びます。",
           "必要に応じてメモを添えます（1日300字まで）。",
-          "iCloud同期（無料・任意）をONにして、機種変更やアプリの入れ直しに備えます。",
-          "ウィジェットを置いたり、使わなくなったiPhone・iPad・テレビでフレームモードを開いたりして、アプリを開かなくても思い出に触れられます。",
+          "設定で「選んだ記録とメモを同期」をオンにすると、無料でiCloudに保存できます。機種変更の際は写真ライブラリも引き継ぎます。",
+          "アプリを開かずに見るにはウィジェットを使います。大きく飾るにはiPhoneかiPadでフレームモードを開き、テレビに映すときは端末をつなぎます。",
           "気に入った日はカードに、ひと月は縦型動画にして、好きなときに共有します。"
         ],
-        "pricing": "カレンダー・写真選び・1日300字のメモ・メモ検索・選択とメモのiCloud同期・月のふりかえり動画の保存は無料です。「1枚かざる プレミアム」は任意の自動更新サブスクリプション（月額または年額）で、Archive、時間制限のないフレーム、月間アルバムの再生、写真コピー同期、年の画像と追加デザインが加わり、招待した家族へ1日1枚を共有できます。家族側の閲覧はずっと無料です。Plusの新規販売は終了しましたが、すでにお持ちの方はこれまでの特典をずっと使えます。最新の価格・提供状況はApp Storeでご確認ください。",
-        "privacy": "アカウントは不要です。1枚かざるは写真を端末のライブラリからそのまま表示し、標準ではアップロードしません。iCloud同期（無料）をオンにすると、その日の選択とメモがあなた自身のiCloudに保存されます。写真の同期や家族との共有をオンにしたときだけ、その写真のコピーもあなた自身のiCloudに保存されます。開発者のサーバーに送られることはなく、開発者がその中身を見ることもできません。詳細: https://dailyalbum.app/ja/privacy/",
+        "pricing": "カレンダー、写真選び、メモと検索、ZIPの書き出し、月のふりかえり動画の保存は無料です。選んだ記録、メモ、照合できた写真のタグも無料でiCloudに同期できます。プレミアムは月額または年額の自動更新です。Archive、時間制限のないフレーム、月間アルバムの再生、写真コピー同期、年の画像、追加デザイン、家族の招待が使えます。招待された家族の閲覧は無料です。Plusの新規販売は終了しましたが、購入済みの特典は引き続き使えます。最新の価格はApp Storeでご確認ください。",
+        "privacy": "アカウント登録は不要です。通常は端末の写真ライブラリから表示します。無料のiCloud同期では選んだ記録とメモを保存します。iCloudで写真を照合できた場合はタグも同期します。写真コピー同期や家族共有を使うと、対象の写真も自分のiCloudに保存されます。開発者のサーバーには送りません。詳細は https://dailyalbum.app/ja/privacy/ をご覧ください。",
         "faq": [
           {
-            "question": "1枚かざるはどんなアプリですか？",
-            "answer": "1日1枚の写真で毎日を記録するアプリです。家族の思い出、旅行、趣味、プロジェクトなど、あとで見返したい日々を気軽に残せます。"
+            "question": "昨日の写真から日記を始められますか？",
+            "answer": "カレンダーで昨日を開き、その日に撮った写真から1枚選べます。自動で選ばれた写真も選び直せます。"
           },
           {
-            "question": "写真アプリやアルバム管理の代わりになりますか？",
-            "answer": "いいえ。1枚かざるは「その日の1枚を選んで残す」ことに絞ったアプリで、写真ライブラリ全体の管理を置き換えるものではありません。"
+            "question": "自動で選ばれない日があるのはなぜ？",
+            "answer": "候補がない日は空欄になります。動画やスクリーンショット、書類に見える写真は自動選択から外れます。キラキラはおすすめや自動選択、星は自分で選んだ印です。"
           },
           {
-            "question": "写真は外部に公開されますか？",
-            "answer": "1枚かざるは個人の記録のためのアプリで、SNSのように自動で公開される仕組みはありません。共有したい日だけ、写真と日付とメモを1枚のカードにして自分で共有できます。"
+            "question": "機種変更で何が戻りますか？",
+            "answer": "無料のiCloud同期で選んだ記録とメモが戻ります。iCloudで照合できた写真はタグも同期します。新旧の端末で「選んだ記録とメモを同期」をオンにし、写真ライブラリも引き継いでください。"
           },
           {
-            "question": "無料でどこまで使えますか？",
-            "answer": "カレンダー・写真選び・1日300字のメモ・メモ検索・選択とメモのiCloud同期・月のふりかえり動画の保存は無料で使えます。フレームモードは1回5分まで無料です。任意のサブスクリプション「1枚かざる プレミアム」では、Archive、時間制限のないフレーム、月間アルバムの再生、写真コピー同期、年の画像と追加デザイン、家族への共有が加わります。"
+            "question": "写真のコピーもiCloudに保存できますか？",
+            "answer": "「この日の1枚を同期」をオンにすると、その日の写真のコピーも自分のiCloudに保存できます。プレミアムか、購入済みのPlusで使えます。"
           },
           {
-            "question": "写真はどこに保存されていますか？",
-            "answer": "1枚かざるはiPhoneの写真ライブラリにある写真を使用します。日ごとに写真を選ぶと、1枚かざるはどの写真を選んだかを記録しますが、写真自体はコピーしません。写真アプリから元の写真を削除すると、1枚かざる Archiveで保存していない限り、1枚かざるで表示できなくなる場合があります。iCloud同期がONの場合、選んだ記録とメモはあなたのiCloudにのみ保存されます。"
+            "question": "元の写真を消しても見られますか？",
+            "answer": "Archiveでアプリ内に保存したコピーは見られます。自動で選ばれた写真を保存するかは別に設定します。アプリを消すとコピーも失うことがあるので、元の写真を消す前に別の保存先も確認してください。"
           },
           {
-            "question": "機種変更しても記録は残りますか？",
-            "answer": "はい、iCloud同期をONにしていれば残ります。iCloud同期は誰でも使える無料機能です。選んだ記録とメモは1枚かざるにしか存在しないため、機種変更やアプリの入れ直しで消えないように守るのが目的です。使い方：設定の「iCloud同期」で「選んだ記録とメモを同期」をONにします（iCloudへのサインインが必要です）。新しいiPhoneでも同じようにONにすれば記録が戻ります。保存先はあなたのiCloudのみで、写真そのものはアップロードされません。写真本体はiCloudフォトなど写真ライブラリの引き継ぎに従います。"
+            "question": "家族にはメモも見えますか？",
+            "answer": "初期設定では写真と日付に加えてメモも見えます。写真と日付だけにするには招待前に「メモも共有する」をオフにします。すべての日か、選んだタグが付いた日だけを共有できます。家族は招待リンクから無料で閲覧できます。"
           },
           {
-            "question": "復元は自動で行われますか？",
-            "answer": "新しいiPhoneをバックアップやクイックスタートから設定した場合は、iCloud同期はONのまま引き継がれ、記録は自動でつながり直します。何もする必要はありません。まっさらにインストールした場合は、設定でiCloud同期を一度ONにしてください。それ以降はすべて自動で、復元ボタンのような操作はありません。機種変更・アプリの入れ直し・端末の初期化など、端末から記録が消えてもあなたのiCloudに残っていれば同じように戻ります。"
+            "question": "家族への共有をやめると、前の写真はどうなりますか？",
+            "answer": "共有の終了が家族のアプリに反映されると、以前の写真も共有アルバムから消えます。共有アルバムはバックアップには使えません。"
           },
           {
-            "question": "2つのiCloud同期はどう違いますか？",
-            "answer": "iCloud同期は、選んだ日の記録とメモをあなたのiCloudに保存します。機種変更やアプリの入れ直しでも消えず、ほかの端末にも無料で表示されます。写真そのものはアップロードされず、各端末の写真ライブラリから表示されます。\n\niCloud写真を使っている場合は、通常これだけで十分です。その日の1枚はすでにほかの端末にもあるため、追加料金なしで、使っていないiPadをフォトフレームにすることもできます。\n\niCloud写真を使っていない場合は、「この日の1枚を同期」をONにしてください。わずかなiCloud容量で、その日の1枚のプライベートなコピーをあなた自身のiCloudに保存し、ほかの端末にも選んだ日を表示できます。古いiPhoneやiPadを家族のフォトフレームにすることもできます。開けるのはあなただけで、開発者はデータを読めません。写真の同期は1枚かざる プレミアムに含まれます（Plusをお持ちの方も使えます）。"
+            "question": "古いiPadやテレビに写真を飾れますか？",
+            "answer": "iPadやiPhoneでフレームモードを開くと、保存した日を5秒〜5分の間隔で順に映せます。テレビにはAirPlayかHDMIアダプタでつなぎます。自分のアルバムは1回5分まで無料で、プレミアムと購入済みのPlusでは時間制限がありません。"
           },
           {
-            "question": "写真アプリから写真を削除するとどうなりますか？",
-            "answer": "写真アプリで元の写真を削除すると、1枚かざるで利用できなくなる場合があります。1枚かざる Archiveで保存済みの写真は、引き続き表示できます。"
+            "question": "ウィジェットに今日の写真が出ないのはなぜ？",
+            "answer": "「今日の1枚」は今日の写真がまだないと、最近の写真が出たり空欄になったりします。思い出をランダムに表示するウィジェットでは、サイズごとに違う日が選ばれることもあります。"
           },
           {
-            "question": "1枚かざる プレミアムには何が含まれますか？",
-            "answer": "自分のアルバムをもっと楽しむための、任意の自動更新サブスクリプション（月額または年額）です。Archive（選んだ1枚のコピーをアプリ内にも保存）、時間制限のないフレーム（無料版は1回5分まで）、月間アルバムの再生、写真コピー同期、年の画像と追加デザインが含まれます。招待した家族へ1日1枚を共有することもできます。カレンダー・写真選び・メモ・選択とメモのiCloud同期は無料のままです。管理・解約はいつでもApple Accountの設定から行えます。"
+            "question": "メモとタグはどう使い分けますか？",
+            "answer": "メモは写真と一緒に表示され、あとから言葉で検索できます。タグは写真に表示されず、検索やフレーム、家族に見せる日の絞り込みに使えます。"
           },
           {
-            "question": "1枚かざる Plus を持っている場合はどうなりますか？",
-            "answer": "Plusの新規販売は終了しましたが、すでにお持ちの方は、これまでの特典をずっと使えます。新しいプレミアム特典にはサブスクが必要です。"
-          },
-          {
-            "question": "家族との共有はどのように使いますか？",
-            "answer": "家族への共有は1枚かざる プレミアムの特典です。招待する前に、共有する範囲（すべての日、または選んだタグの付いた日だけ）を選び、招待リンクを送ります。家族は1枚かざるを入れたiPhoneやiPadでリンクを開くと、1日1枚の写真を日付と一緒に見られます。閲覧専用で、家族側はずっと無料です。共有はいつでも設定から止められます。"
-          },
-          {
-            "question": "1枚かざる Archive とは何ですか？",
-            "answer": "各日に選んだ写真のコピーを1枚かざる内にも保存する機能です。あとで元の写真がライブラリから削除されても、保存したコピーを表示できます。また、閲覧が安定して速くなります。保存したコピーはすぐに表示されるため、元の写真がiCloudにあって先にダウンロードが必要な場合でも待たされません。自動で選ばれた写真も保存するかは設定で選べ、保存済みの写真は設定の「保存済みの写真」からいつでも確認できます。1枚かざる プレミアムに含まれます（Plusをお持ちの方も使えます）。"
-          },
-          {
-            "question": "1枚かざる Archiveは写真ライブラリ全体をコピーしますか？",
-            "answer": "いいえ。1枚かざる Archiveは、アプリ内でより安定して表示できるように、選んだ日々の写真だけを保存します。1枚かざるを削除したり端末を消去した場合、1枚かざる内にのみ保存された写真も失われる場合があります。"
-          },
-          {
-            "question": "星とキラキラのマークは何ですか？",
-            "answer": "星マークは自分で選んだ写真、キラキラマークは1枚かざるがその日におすすめまたは自動で選んだ写真を表します。"
-          },
-          {
-            "question": "1枚かざるはどうやって写真を自動で選んでいますか？",
-            "answer": "自動選択は、まだ空いている日だけを埋めます。自分で選んだ写真を差し替えることはありません。人やペットが写った写真を探し、動画、スクリーンショット、書類やレシートのように見える写真は対象外にします。その日にそうした写真しかない場合、カレンダー上ではその日は空いたままになり、自分で写真を選べます。分析はすべて端末内で行われ、何もアップロードされません。自動選択された写真を変えたい場合は、その日を開いて別の写真を選ぶだけで、キラキラのマークが星のマークに変わります。"
-          },
-          {
-            "question": "iPadや古いiPhoneをフォトフレームにできますか？",
-            "answer": "はい。フレームモードを開くと、選んだ写真が日付・メモとともに画面いっぱいに表示され、数秒たつと操作ボタンが消えて写真だけになります。iPadや使わなくなったiPhoneを棚に立てておけば、家族のフォトフレームになります。フレームモードは1回5分まで無料で、1枚かざる プレミアムにすると時間制限がなくなり、夜は暗くなって朝に自動で戻る「消灯スケジュール」も使えます。"
-          },
-          {
-            "question": "テレビに映せますか？",
-            "answer": "はい。AirPlayやHDMIアダプタでiPhoneやiPadをテレビにつなぎ、フレームモードを開きます。テレビには額に入った写真と日付・メモだけが映り、手元の端末はリモコンとして使えます。"
-          },
-          {
-            "question": "メモを検索できますか？",
-            "answer": "はい。保存した日の一覧で検索バーに言葉を入力すると、その言葉を含むメモの日が見つかります。誰でも使える無料機能です。"
-          },
-          {
-            "question": "メモとタグの違いは何ですか？",
-            "answer": "メモは写真と一緒に表示される短いテキストで、日付の画面・フレームモード・共有カードに表示されます。タグは家族の名前などの短いラベルで、写真の上には表示されません。検索や、フレームモードに表示する写真の絞り込みに裏側で使われます。一度作成したタグは保存されるので、次回からは入力し直さずにワンタップで追加できます。タグの確認・名前の変更・削除は、設定の「タグ」からいつでも行えます。"
-          },
-          {
-            "question": "1日や1ヶ月を共有できますか？",
-            "answer": "はい。日付の画面で共有ボタンを押すと、その写真・日付・メモを1枚のカードにできます。ひと月はカレンダーの1枚画像にでき、月のふりかえりは縦型動画として保存・共有できます。どちらも無料です。1枚かざる プレミアムでは、1年を1枚にした画像や追加デザインも使えます。共有は通常の共有シートから行われ、自動で投稿されることはありません。1枚かざるが写真をバックグラウンドでアップロードすることもありません。"
+            "question": "カードや動画を作るとSNSに投稿されますか？",
+            "answer": "SNSに自動投稿されることはありません。写真・日付・メモのカードや月の画像、ふりかえり動画を作り、共有先は自分で選びます。"
           },
           {
             "question": "購入を復元するには？",
             "answer": "設定でご利用中のプランを開き、「購入を復元」をタップしてください。購入時と同じApple Accountでのサインインが必要です。以前購入したPlusも、有効なサブスクリプションも復元されます。"
-          },
-          {
-            "question": "なぜウィジェットのサイズによって違う写真が表示されるのですか？",
-            "answer": "ランダムに思い出を出すウィジェットは、サイズごとに保存済みの日をランダムに選ぶため、小・中・大を並べるとそれぞれ違う写真が出ることがあります。どのサイズでも同じ写真を出したい場合は、その日の1枚を表示する「今日の1枚」ウィジェットをお使いください。"
-          },
-          {
-            "question": "なぜ1日1枚だけなのですか？",
-            "answer": "1枚かざるは、1日を表す大切な1枚を選ぶためのアプリです。1日1枚にすることで、カレンダーがすっきりし、あとから見返しやすく、その日らしい写真に集中できます。"
-          },
-          {
-            "question": "なぜ写真の読み込みに時間がかかることがありますか？",
-            "answer": "1枚かざるは端末内で利用できる写真を読み込みます。表示する写真が多い場合、画像サイズが大きい場合、その日の写真を初めて開く場合などは、読み込みに少し時間がかかることがあります。"
           }
         ],
         "site_url": "https://dailyalbum.app/ja/"
+      },
+      "ko": {
+        "short_description": "DailyAlbum은 하루에 사진 한 장을 액자에 넣어 보여 주는 앱입니다.",
+        "tagline": "DailyAlbum은 하루에 사진 한 장을 액자에 넣어 보여 주는 앱입니다.",
+        "overview": [
+          "쓰지 않는 iPhone이나 iPad를 디지털 액자로 활용하세요. 어제부터 일기를 쓰려면 달력에서 어제를 열고 그날 찍은 사진 한 장을 고르세요. 적당한 사진이 있으면 기기에서 자동으로 골라 주며 나중에 바꿀 수 있습니다.",
+          "프레임 모드를 열면 날짜와 메모도 함께 표시됩니다. 내 앨범은 한 번에 5분까지 무료입니다. AirPlay나 HDMI 어댑터로 TV에 연결할 수도 있습니다.",
+          "무료 iCloud 동기화로 선택 기록과 메모를 옮길 수 있습니다. iCloud에서 같은 사진을 찾을 수 있으면 태그도 동기화됩니다. 새 기기로 사진 보관함도 옮겨 주세요.",
+          "사진 사본을 동기화하거나 가족과 공유하면 해당 사진도 내 iCloud에 저장됩니다. Premium으로 가족을 초대하면 메모도 기본으로 공유됩니다. 사진과 날짜만 보여 주려면 초대 전에 ‘메모 포함’을 끄세요. 가족은 무료로 볼 수 있습니다."
+        ]
+      },
+      "zh-hans": {
+        "short_description": "DailyAlbum 每天保留一张照片，并把它放进相框。",
+        "tagline": "DailyAlbum 每天保留一张照片，并把它放进相框。",
+        "overview": [
+          "闲置的 iPhone 或 iPad 可以变成电子相框。想从昨天开始写日记？在日历里打开昨天，选一张当天拍的照片。有合适的照片时，设备也能自动挑选，之后可以换一张。",
+          "打开相框模式，照片会和日期、备注一起显示。自己的相册每次可免费展示 5 分钟。用隔空播放或 HDMI 转接器连接电视，就能在大屏幕上看。",
+          "免费 iCloud 同步可保留选择记录和备注。能在 iCloud 中匹配到的照片还会同步标签。换设备时，请同时迁移照片图库。",
+          "同步照片副本或与家人共享时，相关照片也会存入你的 iCloud。通过 Premium 邀请家人时，默认会共享备注。只想分享照片和日期，请在邀请前关闭“包含你的备注”。家人可免费查看。"
+        ]
+      },
+      "zh-hant": {
+        "short_description": "DailyAlbum 每天保留一張照片，並把它放進相框。",
+        "tagline": "DailyAlbum 每天保留一張照片，並把它放進相框。",
+        "overview": [
+          "閒置的 iPhone 或 iPad 可以變成數位相框。想從昨天開始寫日記嗎？在行事曆裡打開昨天，選一張當天拍的照片。有合適的照片時，裝置也能自動挑選，之後可以換一張。",
+          "開啟相框模式，照片會和日期、備註一起顯示。自己的相簿每次可免費展示 5 分鐘。用 AirPlay 或 HDMI 轉接器連接電視，就能在大螢幕上看。",
+          "免費的 iCloud 同步可保留選擇紀錄和備註。在 iCloud 中能比對到的照片也會同步標籤。換裝置時，請一併移轉照片圖庫。",
+          "同步照片副本或與家人共享時，相關照片也會存入你的 iCloud。透過 Premium 邀請家人時，預設會共享備註。只想分享照片和日期，請在邀請前關閉「包含你的備註」。家人可免費查看。"
+        ]
       }
     },
     "site_url": "https://dailyalbum.app/"
@@ -301,7 +227,7 @@
     ],
     "overview": [
       "Packed is a quick check you do at the door every morning, so nothing gets left behind. Make a group for each routine you repeat — your commute, school bag, or gym — and just check it before you leave. You can check items right from the Home Screen widget, without opening the app.",
-      "Every check resets on its own the next day, so there is nothing to clear. Instead of acting like a general task manager, Packed stays close to the packing workflow, and it is handy before a trip, too."
+      "Even if you pack the night before a trip, checks reset at midnight. Item names and quantities stay, so you can use the same list to pack for the trip home."
     ],
     "target_users": [
       "People who ask themselves \"keys? wallet?\" every morning before heading out",
@@ -311,7 +237,7 @@
       "Users who prefer a simple dedicated checklist over a large productivity app"
     ],
     "features": [
-      "Check items from the Home Screen widget, and mark a whole group packed in one tap",
+      "Check items from the widget. Pack All skips items marked as lost.",
       "Two-pane layout for iPhone Duo, with lists and their items visible together on the larger display",
       "Ready lists to start from: commute, school, gym, overnight trip, business trip, doctor's visit, and emergency bag (the items are common examples you can change freely)",
       "Reminders by group, on the days and time you choose (for example weekdays for work, Mon/Wed/Fri for the gym)",
@@ -324,7 +250,7 @@
       "Make a group for a routine you repeat, such as your commute, school bag, or gym, or start from a ready list.",
       "Edit the items, and add counts or short notes if you need them.",
       "Set a reminder for the days and time you leave, and add the widget to your Home Screen.",
-      "Before you leave, check items from the widget or the app, or mark the whole group packed in one tap.",
+      "Check items in the app or widget before leaving. Tap Pack All to check everything except items marked as lost.",
       "The next day, every check resets on its own, ready for the next time."
     ],
     "pricing": "Packed is free on the App Store. According to its listing, there are no ads and no subscription. App Store pricing and availability can change, so check the listing for current details.",
@@ -335,20 +261,20 @@
         "answer": "It is a quick check you do at the door, for commute, school, gym, or trip essentials, so nothing gets left behind."
       },
       {
-        "question": "Is Packed a general to-do app?",
-        "answer": "No. Packed is designed around packing and preparation rather than broad project management."
+        "question": "Do I have to delete a missing key?",
+        "answer": "No. Swipe left on it and choose Mark as Lost to leave it out of Pack All. Open the item and tap Found It when it turns up."
       },
       {
-        "question": "Can families use Packed?",
-        "answer": "Yes. It is useful for family outings, school bags, children’s items, and repeating routines."
+        "question": "Can my family share checks across iPhones?",
+        "answer": "No. Checks stay on one iPhone. Make a group for each family member to check their things on that phone."
       },
       {
-        "question": "Do I need to clear the checks each day?",
-        "answer": "No. Every check resets automatically the next day, so your lists are ready to use again."
+        "question": "Will checks stay if I pack the night before?",
+        "answer": "Checks reset at midnight. Items and quantities stay, so you can check the same list when packing to go home."
       },
       {
-        "question": "Does Packed support widgets?",
-        "answer": "Yes. You can check items right from the Home Screen widget without opening the app, and mark a whole group packed in one tap."
+        "question": "Can I check things off without opening the app?",
+        "answer": "Tap an item on the Home Screen widget or use Pack All for everything except items marked as lost."
       },
       {
         "question": "Can I get reminders?",
@@ -366,11 +292,11 @@
     "locales": {
       "ja": {
         "name": "忘れ物チェック・持ち物リスト Packed",
-        "short_description": "毎朝の「鍵、持った？財布は？」を玄関で3秒で。ウィジェットから持ち物をチェックできる、忘れ物チェックの持ち物リストです。",
+        "short_description": "毎朝の「鍵、持った？財布は？」を玄関で確認。ホーム画面のウィジェットから持ち物をチェックできる、忘れ物防止のリストです。",
         "meta_description": "Packedは、通勤・通学・ジムなどの持ち物をグループで管理する忘れ物チェックアプリ。ウィジェットからチェックでき、通知にも対応。チェックは毎日自動でリセットされます。",
         "overview": [
-          "Packedは、毎朝の「鍵、持った？財布は？」を玄関で3秒で終わらせる忘れ物チェックです。通勤・通学・ジムなど、毎日くり返す持ち物をグループにしておけば、出かける前にチェックするだけ。ホーム画面のウィジェットから、アプリを開かずにチェックできます。",
-          "チェックは毎日自動でリセットされるので、外す手間もありません。汎用のタスク管理アプリとは違い、持ち物の準備に絞った作りで、旅行や出張の前の確認にも使えます。"
+          "Packedは、毎朝の「鍵、持った？財布は？」を玄関で確認するためのアプリです。通勤・通学・ジムなど、出かける先ごとに持ち物をまとめておけます。ホーム画面のウィジェットから、アプリを開かずにチェックできます。",
+          "旅行の前の晩に詰めた物も、日付が変わるとチェックが外れます。品名と個数は残るので、帰る日も同じリストで確認できます。"
         ],
         "target_users": [
           "毎朝「鍵、持った？財布は？」と気になる方",
@@ -380,7 +306,7 @@
           "大きな生産性アプリではなく、持ち物専用のシンプルな道具を好む方"
         ],
         "features": [
-          "ウィジェットから持ち物をチェック。「すべて準備」もワンタップ",
+          "ウィジェットから個別にチェック。「すべて準備」は「なくした」に移した物を除く",
           "iPhone Duoの大きな画面では、持ち物リストと各項目を2ペインで同時に表示",
           "テンプレートからすぐ始められる（通勤・通学・ジム・旅行（1泊）・出張・通院・防災。持ち物は一般的な例で、自由に変えられます）",
           "グループごとに曜日と時刻を決めて通知（平日は通勤、月水金はジムなど）",
@@ -393,7 +319,7 @@
           "通勤・通学・ジムなど、くり返す用事ごとにグループを作ります。テンプレートから始めることもできます。",
           "持ち物を編集し、必要なら数量やひとことメモを加えます。",
           "出かける曜日と時刻に通知を設定し、ホーム画面にウィジェットを追加します。",
-          "出かける前に、ウィジェットやアプリから持ち物をチェックするか、「すべて準備」をワンタップします。",
+          "出かける前にアプリかウィジェットで持ち物をチェックします。「すべて準備」で紛失中の物を除いてまとめてチェックできます。",
           "翌日になると、チェックは自動でリセットされ、次の外出に備えられます。"
         ],
         "pricing": "ダウンロードは無料です。App Storeの説明では、広告もサブスクリプションもありません。最新の価格・提供状況はApp Storeでご確認ください。",
@@ -404,20 +330,20 @@
             "answer": "通勤・通学・ジムや旅行の必需品がそろっているかを、玄関でサッと確認して忘れ物を防ぐためのアプリです。"
           },
           {
-            "question": "普通のToDoアプリと何が違いますか？",
-            "answer": "幅広いタスクやプロジェクトの管理ではなく、持ち物の準備と確認に特化しています。その分、開いてすぐ確認が済みます。"
+            "question": "見つからない鍵はリストから消すしかない？",
+            "answer": "持ち物を左にスワイプして「なくした」を選ぶと、リストに残したまま「すべて準備」の対象から外せます。見つけたら項目を開いて「見つかった」を押します。"
           },
           {
-            "question": "家族でも使えますか？",
-            "answer": "はい。家族のおでかけ、学校のかばん、子どもの持ち物など、くり返しの準備に向いています。"
+            "question": "家族のiPhoneとチェックを共有できますか？",
+            "answer": "別の端末とは共有できません。1台のiPhoneで家族ごとにグループを作り、それぞれの持ち物を確認できます。"
           },
           {
-            "question": "チェックを毎日外す必要はありますか？",
-            "answer": "ありません。チェックは次の日に自動でリセットされるので、リストはそのまま使えます。"
+            "question": "前の晩に詰めたら、朝もチェックは残りますか？",
+            "answer": "日付が変わるとチェックは外れます。品名と個数はそのままなので、帰る日にも同じリストを使えます。"
           },
           {
-            "question": "ウィジェットに対応していますか？",
-            "answer": "はい。ホーム画面のウィジェットから、アプリを開かずに持ち物をチェックでき、グループ全体をワンタップで準備済みにもできます。"
+            "question": "アプリを開かずにチェックできますか？",
+            "answer": "ホーム画面のウィジェットで持ち物をタップできます。「すべて準備」では紛失中の物を除いてまとめてチェックできます。"
           },
           {
             "question": "通知は使えますか？",
@@ -840,7 +766,7 @@
   },
   "6762600691": {
     "slug": "laundrytap",
-    "short_description": "A wash and dry timer with a Lock Screen countdown and reminders, plus a one-tap log of when you last did the laundry.",
+    "short_description": "Set a wash or dry timer with a second alert if you miss the first. See when you last did laundry.",
     "meta_description": "Laundry Tap: a washer and dryer timer with a Lock Screen and Dynamic Island countdown, a one-tap laundry log, reminders, and widgets. No account, no ads.",
     "categories": [
       "tap-tools",
@@ -848,8 +774,8 @@
       "productivity"
     ],
     "overview": [
-      "Laundry Tap reminds you when the wash is done and keeps track of when you last did the laundry. Start a wash or dry timer, put your phone away, and get a notification when the cycle ends. The countdown also stays on your Lock Screen and in the Dynamic Island.",
-      "When the clothes are hung up, tap once to log today's laundry. Home then shows how many days it has been since your last wash and when it is about time again, and a monthly calendar lets you look back at your laundry days.",
+      "Laundry Tap reminds you when your wash or dry timer ends and tracks when you last did laundry. By default, it reminds you again 30 minutes later. Follow the countdown on your Lock Screen or in the Dynamic Island.",
+      "Tap Hung up after washing or Taken out after drying. Home shows the days since your last wash and when the next one is due. For scheduled reminders, choose days and a time.",
       "It is a small, focused tool rather than a full chore manager. It does not connect to your washing machine, so the timer uses the length you set, and it does not handle laundromat payments or weather forecasts."
     ],
     "target_users": [
@@ -863,21 +789,21 @@
       "Wash and dry timers from 5 to 180 minutes, remembering your last length",
       "Live Activity countdown on the Lock Screen and in the Dynamic Island",
       "Notification when the cycle ends, with a button to log today's laundry",
-      "One-tap \"Hung up\" log, plus \"days since last wash\" and a gentle status based on how often you like to wash (every 1–7 days)",
-      "Monthly calendar of your laundry days; tap any day to add or remove it",
+      "Days since your last wash and a status based on your usual interval of 1–7 days",
+      "Tap today or an earlier date on the monthly calendar to add or remove a wash",
       "Up to 5 reminders, each with its own time and days (every day, weekdays, weekends, or days you pick), and an option to stay quiet on days you have already washed",
       "Log laundry with Shortcuts and Siri, Home Screen and Lock Screen widgets, Control Center, or a control on Apple Watch (watchOS 26) without opening the app",
       "Available in 25 languages"
     ],
     "how_to_use": [
-      "Tap \"Wash 45 min\" or \"Dry 60 min\" to start a timer; you choose the length.",
+      "Tap Wash or Dry to start a timer. To adjust the duration or second alert, tap Change time before starting.",
       "Put your phone away. The countdown shows on the Lock Screen and in the Dynamic Island.",
-      "When the notification arrives, hang up the laundry and tap \"Hung up\" to log today's laundry.",
-      "Check Home for the days since your last wash, or open the monthly calendar to look back or fix a day.",
+      "Tap Hung up after washing or Taken out after drying. Use Log it on the notification, or Mark as washed without a timer.",
+      "Check Home for days since your last wash. In History, edit today’s entry or an earlier date.",
       "Optionally set up to 5 reminders and add widgets or the Control Center control for quicker logging."
     ],
     "pricing": "Laundry Tap is free to download. According to its App Store listing, it has no ads and no in-app purchases. App Store pricing and availability can change, so check the listing for current details.",
-    "privacy": "Laundry Tap needs no account and has no ads. According to the App Store listing, everything stays on your iPhone and nothing is sent to a server. The app uses notifications for timers and reminders. See the App Store page for Apple's current privacy label.",
+    "privacy": "Your laundry log is stored on your iPhone. If you use Apple Watch, your paired watch also stores details such as the last wash date and timer status. No account or ads. Notifications are used for timers and reminders.",
     "faq": [
       {
         "question": "What is Laundry Tap for?",
@@ -892,16 +818,16 @@
         "answer": "No. The timer simply counts down the length you set. It also does not handle laundromat payments or weather forecasts."
       },
       {
-        "question": "Does Laundry Tap replace reminders?",
-        "answer": "It includes its own reminders: up to 5, each with its own time, on every day, weekdays, weekends, or days you pick. It can stay quiet on days you have already washed."
+        "question": "What if I miss the first wash alert?",
+        "answer": "By default, you get one more alert 30 minutes later. Before starting, tap Change time and choose 15, 30 or 60 minutes, or Never. Skipping wash days applies only to scheduled reminders."
       },
       {
         "question": "Can I log laundry without opening the app?",
         "answer": "Yes. You can log from the timer notification, Shortcuts and Siri, Home Screen and Lock Screen widgets, Control Center, or a control on Apple Watch with watchOS 26."
       },
       {
-        "question": "Is my data sent anywhere?",
-        "answer": "According to the App Store listing, everything stays on your iPhone and nothing is sent to a server. There is no account."
+        "question": "What does my Apple Watch save?",
+        "answer": "Your paired Apple Watch saves the last wash date, timer status and other details. Your laundry history stays on your iPhone."
       },
       {
         "question": "Where can I download it?",
@@ -911,11 +837,11 @@
     "locales": {
       "ja": {
         "name": "洗濯タップ：洗濯タイマーと記録",
-        "short_description": "洗濯・乾燥のタイマーで終わりを通知し、「前回の洗濯から何日」もわかる、洗濯専用のアプリ。ロック画面にも残り時間を表示します。",
+        "short_description": "洗濯・乾燥タイマーの終了を通知し、見逃したときはもう一度お知らせ。ロック画面で残り時間、ホームで前回の洗濯からの日数がわかります。",
         "meta_description": "洗濯タップは、洗濯・乾燥タイマーと洗濯の記録がひとつになったiPhoneアプリ。ロック画面・ダイナミックアイランドに残り時間を表示。ウィジェットやリマインダーにも対応。広告なし。",
         "overview": [
-          "洗濯タップは、洗濯が終わったら知らせてくれて、最後にいつ洗濯したかを覚えておいてくれるアプリです。洗濯・乾燥のタイマーをセットしたら、スマホを置いて大丈夫。終わると通知でお知らせし、残り時間はロック画面とダイナミックアイランドにも表示されます。",
-          "干し終わったら「干した」をタップするだけで、今日の洗濯を記録できます。ホームには「前回の洗濯から何日か」とそろそろ洗濯の目安が出て、月カレンダーで洗濯した日も見返せます。",
+          "洗濯タップは、洗濯や乾燥の終了予定を知らせ、最後に洗った日を覚えておくアプリです。タイマーが終わると通知し、初期設定では30分後にもう一度知らせます。残り時間はロック画面とダイナミックアイランドで確認できます。",
+          "洗濯後は「干した」、乾燥後は「取り出した」で記録します。ホームには前回からの日数と次の洗濯の目安が出ます。曜日と時刻を決めてリマインダーも設定できます。",
           "家事全体を管理する大きなアプリではなく、洗濯に絞った小さな道具です。洗濯機とは接続せず、タイマーは設定した時間でお知らせします。コインランドリーの支払いや天気予報の機能はありません。"
         ],
         "target_users": [
@@ -929,21 +855,21 @@
           "5〜180分の洗濯・乾燥タイマー（前回の時間を記憶）",
           "ロック画面とダイナミックアイランドに残り時間を表示（ライブアクティビティ）",
           "終わりを通知でお知らせ。通知からそのまま今日の洗濯を記録",
-          "「干した」をタップするだけの記録と、「前回の洗濯から何日」・目安の状態表示（洗濯の間隔は1〜7日で設定）",
-          "月カレンダーで洗濯した日を見返し、日付をタップして付け外し",
+          "前回の洗濯からの日数と、設定した間隔（1〜7日）に応じた目安をホームに表示",
+          "月カレンダーで今日か過去の日付をタップして記録を追加・削除",
           "時刻ごとのリマインダーを5件まで（毎日・平日・週末・曜日指定）。洗濯した日は鳴らさない設定も",
           "ショートカット（Siri）、ホーム画面・ロック画面のウィジェット、コントロールセンター、watchOS 26のApple Watchから、アプリを開かずに記録",
           "25言語に対応"
         ],
         "how_to_use": [
-          "「洗濯 45分」「乾燥 60分」をタップしてタイマーを開始します（時間は自分で決められます）。",
-          "スマホを置いて大丈夫。残り時間はロック画面とダイナミックアイランドに表示されます。",
-          "通知が届いたら洗濯物を干して、「干した」をタップして今日の洗濯を記録します。",
-          "ホームで前回の洗濯からの日数を確認したり、月カレンダーで過去の記録を見返して修正したりできます。",
+          "「洗濯」か「乾燥」でタイマーを始めます。長さや再通知は開始前に「時間を変える」で選べます。",
+          "残り時間はロック画面とダイナミックアイランドで確認できます。",
+          "洗濯後は「干した」、乾燥後は「取り出した」をタップします。通知からは「記録する」、タイマーを使わない日は「洗濯した」で記録できます。",
+          "ホームで前回からの日数を確認します。履歴では今日と過去の日付の記録を直せます。",
           "必要に応じてリマインダー（5件まで）を設定し、ウィジェットやコントロールセンターから記録すると、さらに手早く使えます。"
         ],
         "pricing": "ダウンロードは無料です。App Storeの説明では、広告もアプリ内課金もありません。最新の価格・提供状況はApp Storeでご確認ください。",
-        "privacy": "アカウント登録は不要で、広告もありません。App Storeの説明のとおり、データはすべてiPhoneの中だけに保存され、サーバーには送りません。タイマーとリマインダーのために通知を使用します。最新のプライバシーラベルはApp Storeでご確認ください。",
+        "privacy": "洗濯の記録はiPhoneに保存します。Apple Watchを使うと、最後に洗濯した日やタイマーの状態などをペアリング中のWatchにも保存します。アカウント登録は不要で、広告はありません。通知はタイマーとリマインダーに使います。",
         "faq": [
           {
             "question": "洗濯タップは何のためのアプリですか？",
@@ -958,21 +884,51 @@
             "answer": "いいえ。タイマーは設定した時間をカウントダウンするだけです。コインランドリーの支払いや天気予報の機能もありません。"
           },
           {
-            "question": "リマインダーの代わりになりますか？",
-            "answer": "アプリ自身にリマインダーがあります。時刻ごとに5件まで、毎日・平日・週末・曜日指定で設定でき、洗濯した日は鳴らさない設定も選べます。"
+            "question": "洗い終わりの通知を見逃したら？",
+            "answer": "初期設定ではタイマー終了の30分後にもう一度知らせます。開始前に「時間を変える」で15分後・30分後・60分後・「なし」から選べます。洗濯した日を除く設定は曜日と時刻を決めたリマインダーにだけ適用されます。"
           },
           {
             "question": "アプリを開かずに記録できますか？",
             "answer": "できます。タイマー終了の通知、ショートカット（Siri）、ホーム画面・ロック画面のウィジェット、コントロールセンター、watchOS 26のApple Watchから記録できます。"
           },
           {
-            "question": "データはどこかに送られますか？",
-            "answer": "App Storeの説明のとおり、データはすべてiPhoneの中だけに保存され、サーバーには送りません。アカウント登録もありません。"
+            "question": "Apple Watchにも記録が残りますか？",
+            "answer": "ペアリング中のApple Watchにも最後の洗濯日やタイマーの状態などが残ります。洗濯の履歴はiPhoneに保存します。"
           },
           {
             "question": "どこからダウンロードできますか？",
             "answer": "このページのApp Storeリンクから、洗濯タップの公式ページを開けます。"
           }
+        ]
+      },
+      "ko": {
+        "short_description": "빨래를 언제 했는지 헷갈릴 때, Laundry Tap에서 확인하세요.",
+        "tagline": "빨래를 언제 했는지 헷갈릴 때, Laundry Tap에서 확인하세요.",
+        "overview": [
+          "마지막 세탁일과 그날부터 며칠이 지났는지 홈에서 확인하세요. 세탁이나 건조 타이머가 끝나면 알림이 오고, 기본 설정에서는 30분 뒤에 한 번 더 알려 줘요.",
+          "타이머는 5~180분으로 설정할 수 있어요. 시작 전에 ‘시간 변경’에서 추가 알림을 15분, 30분 또는 60분 뒤로 정하거나 끌 수 있어요. 남은 시간은 잠금 화면과 Dynamic Island에 표시돼요.",
+          "세탁 후에는 ‘널었어요’, 건조 후에는 ‘꺼냈어요’를 탭하세요. 알림에서는 ‘기록하기’를, 타이머를 쓰지 않은 날은 ‘세탁 기록’을 누르세요. 오늘과 지난 날짜의 기록을 수정할 수 있어요.",
+          "기록은 iPhone에 저장돼요. Apple Watch를 사용하면 마지막 세탁일과 타이머 상태 등이 페어링된 시계에도 저장돼요."
+        ]
+      },
+      "zh-hans": {
+        "short_description": "衣服放进洗衣机后，设个计时器，再去忙别的。",
+        "tagline": "衣服放进洗衣机后，设个计时器，再去忙别的。",
+        "overview": [
+          "洗涤或烘干计时结束时，Laundry Tap 会发出通知。默认 30 分钟后再提醒一次。首页显示距上次洗衣的天数。",
+          "计时可设为 5 到 180 分钟，锁定屏幕和灵动岛会显示剩余时间。开始前轻点“更改时长”，可选 15、30 或 60 分钟后再提醒，也可关闭再次提醒。",
+          "洗完晾好后轻点“已晾晒”，烘干取出后轻点“已取出”。也可以在通知中轻点“记录”。没用计时器时，轻点“记录洗衣”。今天和过去的记录都能修改。",
+          "洗衣记录保存在 iPhone 上。如果使用 Apple Watch，配对的手表也会保存上次洗衣日期和计时器状态等信息。"
+        ]
+      },
+      "zh-hant": {
+        "short_description": "Laundry Tap 幫你記住洗衣的日子。",
+        "tagline": "Laundry Tap 幫你記住洗衣的日子。",
+        "overview": [
+          "上次洗衣服是幾天前？在首頁就能看到。洗衣或烘衣計時結束時會收到通知，預設 30 分鐘後再提醒一次。",
+          "計時可設為 5 到 180 分鐘，鎖定畫面和動態島會顯示剩餘時間。開始前點一下「更改時間」，可選 15、30 或 60 分鐘後再提醒，也可關閉再次提醒。",
+          "洗完晾好後點一下「已晾衣」，烘乾取出後點一下「已取出」。也可以在通知中點「記錄」。沒用計時器時，點「記錄洗衣」。今天和過去的記錄都能修改。",
+          "洗衣記錄儲存在 iPhone 上。如果使用 Apple Watch，配對的手錶也會儲存上次洗衣日期和計時器狀態等資訊。"
         ]
       }
     }
@@ -2384,15 +2340,15 @@
   },
   "6765796575": {
     "slug": "sheep-to-sleep",
-    "short_description": "Count sheep aloud and wind down at bedtime: a breathing guide, sleep timer, and your past seven nights of sleep. No ads, no account.",
+    "short_description": "Listen to a voice counting sheep with the screen locked. Prefer words to numbers? Try Sheep Shuffle.",
     "meta_description": "Sheep to Sleep for iPhone counts sheep aloud so you can wind down before bed, with a breathing guide, sleep timer and 7-night sleep view. No ads.",
     "categories": [
       "family",
       "tap-tools"
     ],
     "overview": [
-      "Sheep to Sleep turns the classic bedtime ritual of counting sheep into a quiet companion for winding down. A calm voice counts sheep aloud for you, so you can lie back with your eyes closed and just listen — no need to watch the screen. The voice keeps going when you lock the screen, and ends quietly on its own, after 100 sheep or your sleep timer.",
-      "Beyond counting, the app offers a gentle breathing guide to settle down before bed, a Tonight's Preparation checklist, and a Progress tab that shows your past seven nights of sleep side by side (time in bed and time asleep, read from Apple Health, with a small mark on nights you counted sheep). Sheep, Breathing, Progress, and Settings each have their own tab.",
+      "Sheep to Sleep counts sheep for you in a calm voice. Lock the screen, close your eyes and listen. Counting stops at 100 sheep or when the timer ends, whichever comes first.",
+      "Sheep Shuffle reads unrelated words one at a time. The Progress tab shows seven nights of sleep data. A sheep marks a night when you started counting or Shuffle.",
       "Apple Health is optional and off by default: finished breathing sessions can be saved as Mindful Minutes, and your recorded sleep times can be shown on a morning card and in This week's sleep (read only). Health data stays on your device. There is no account and there are no ads. Sheep to Sleep is a relaxation aid, not a medical tool."
     ],
     "target_users": [
@@ -2405,8 +2361,8 @@
     "features": [
       "Sheep counted aloud for you — just listen, no need to watch the screen",
       "Larger iPhone Duo layout for the sheep and bedtime checklist",
-      "Voice keeps going when the screen is locked and ends quietly after 100 sheep or your timer",
-      "Sleep timer in the Sheep tab that stops the counting automatically",
+      "Counting continues on the Lock Screen and stops at 100 sheep or the timer, whichever comes first",
+      "Adjust the speed and choose whether the voice fades out gradually",
       "Gentle breathing guide with Inhale / Hold / Exhale phases to settle down before bed",
       "This week's sleep in Progress: your past seven nights side by side, read only from Apple Health",
       "Tonight's Preparation checklist in the Progress tab",
@@ -2414,7 +2370,7 @@
       "Optional Apple Health: save finished breathing sessions as Mindful Minutes; off by default"
     ],
     "how_to_use": [
-      "Open the Sheep tab, choose a sleep timer if you like, and tap Start",
+      "On Sheep, tap the row showing speed and time. Choose counting or Sheep Shuffle, set a timer if you like, then tap Start.",
       "Lie back and close your eyes; the voice counts for you, even with the screen locked, and ends on its own",
       "Use the Breathing tab to settle down before bed",
       "Go through Tonight's Preparation in the Progress tab",
@@ -2432,20 +2388,20 @@
         "answer": "There is no account. Apple Health is optional and off by default; sleep records are only read for display and Health data stays on your device. Please also see the privacy policy linked on the App Store page."
       },
       {
-        "question": "Can I listen with the screen locked?",
-        "answer": "Yes. The voice keeps going when you lock the screen and ends quietly on its own, after 100 sheep or your timer. To stop it sooner, use pause on the lock screen or stop it in the app."
+        "question": "Can I listen with the screen locked without following numbers?",
+        "answer": "Sheep Shuffle reads words one at a time with the screen locked. Tap the speed and timer row on Sheep and choose Sheep Shuffle. You can adjust the speed and turn on a gradual fade."
       },
       {
-        "question": "Will it stop by itself when I fall asleep?",
-        "answer": "Yes. Choose a sleep timer in the Sheep tab and the counting stops automatically; it also ends on its own after 100 sheep."
+        "question": "How long will it play?",
+        "answer": "Choose a timer of 5, 10, 15 or 20 minutes. Counting ends at 100 sheep or the timer, whichever comes first. Shuffle also stops if it runs out of words. The app doesn’t detect when you fall asleep."
       },
       {
         "question": "What does it write to Apple Health?",
         "answer": "Only if you turn it on, it saves breathing sessions you finished as Mindful Minutes. Sleep records are only read for display on the morning card and in This week's sleep."
       },
       {
-        "question": "Why is This week's sleep empty?",
-        "answer": "Turn on the Health sleep option in Settings and allow Sleep access for Sheep to Sleep in the Health app. Nights appear only when something, such as a watch or a sleep app, records sleep to Health."
+        "question": "What do the dashes and sheep mean in my sleep history?",
+        "answer": "A dash means there’s no reading to display. Check the sleep display setting and permission to read sleep in Health. A sheep marks a night when you started counting or Shuffle."
       },
       {
         "question": "Is this a medical sleep treatment?",
@@ -2455,11 +2411,11 @@
     "locales": {
       "ja": {
         "name": "Sheep to Sleep ひつじを数える",
-        "short_description": "ひつじを声で数えて、静かに入眠。呼吸ガイド、おやすみタイマー、この1週間の眠りを7夜ぶん表示。広告なし・アカウント不要。",
+        "short_description": "ひつじを数える声を、画面をロックしたまま聞けます。数字を追いたくない夜は、言葉を一つずつ読む「ひつじのシャッフル」に切り替えられます。",
         "meta_description": "Sheep to Sleepは、ひつじを声で数えてくれる入眠のおとも。呼吸ガイド、おやすみタイマー、7夜ぶんの睡眠記録の表示に対応。広告なし・アカウント不要。",
         "overview": [
-          "Sheep to Sleepは、「ひつじを数える」をそのままアプリにした、静かな入眠のおともです。落ち着いた声がひつじを数え上げてくれるので、画面を見ずに、目を閉じたまま聞くだけ。画面をロックしても読み上げは続き、100匹かおやすみタイマーで自動で静かに終わります。",
-          "数え上げのほかに、寝る前の気持ちを整える呼吸ガイドと「今夜の準備」チェックリストを備えています。「記録」タブでは、この1週間の眠りを7夜ぶん並べて確認できます（ヘルスケアから読み取った寝床にいた時間と眠っていた時間。ひつじを数えた夜には小さな印がつきます）。羊・呼吸・記録・設定は下のタブで分かれています。",
+          "Sheep to Sleepは、静かな声でひつじを数えてくれる入眠のおともです。画面をロックして、目を閉じたまま聞けます。数え上げは100匹かタイマーの早いほうで終わります。",
+          "数字を追いたくないときは「ひつじのシャッフル」で、つながりのない言葉を一つずつ聞けます。「記録」タブには7夜分の睡眠が並びます。羊の印は、数え上げかシャッフルを始めた夜に付きます。",
           "ヘルスケア連携は任意で、最初はオフです。最後までやった呼吸ガイドをマインドフルネスに記録でき、睡眠の記録（時刻と長さ）は朝のカードと「この1週間の眠り」に表示するために読むだけです。データは端末の中だけで扱います。アカウント不要・広告なし。あくまでリラックスのための道具で、医療目的のアプリではありません。"
         ],
         "target_users": [
@@ -2472,8 +2428,8 @@
         "features": [
           "ひつじを声で数え上げ。画面を見ずに、聞くだけで数えられます",
           "iPhone Duoの大きな画面で、ひつじと寝る前のチェックリストを表示",
-          "画面をロックしても読み上げは続き、100匹かタイマーで静かに終了",
-          "羊タブのおやすみタイマーで、読み上げを自動停止",
+          "数え上げは画面をロックしても続き、100匹かタイマーの早いほうで終了",
+          "読み上げの速さを選び、終わりに向けて音を小さくする設定も可能",
           "吸う・止める・吐くを目で追える、寝る前の呼吸ガイド",
           "「記録」タブで、この1週間の眠りを7夜ぶん並べて表示（ヘルスケアから読み取りのみ）",
           "「記録」タブの「今夜の準備」チェックリスト",
@@ -2481,7 +2437,7 @@
           "任意のヘルスケア連携：最後までやった呼吸ガイドをマインドフルネスに記録（最初はオフ）"
         ],
         "how_to_use": [
-          "「羊」タブで、必要ならおやすみタイマーを選び、スタートをタップします。",
+          "「羊」タブで速さと時間が並ぶ行を押します。数え上げか「ひつじのシャッフル」を選び、必要ならタイマーを設定してから始めます。",
           "目を閉じて聞くだけ。画面をロックしても読み上げは続き、自動で終わります。",
           "「呼吸」タブで、寝る前の気持ちを整えます。",
           "「記録」タブの「今夜の準備」を確認します。",
@@ -2499,20 +2455,20 @@
             "answer": "アカウントはありません。ヘルスケア連携は任意で最初はオフです。睡眠の記録は表示のために読むだけで、データは端末の中だけで扱います。詳しくはApp Storeページのプライバシーポリシーをご覧ください。"
           },
           {
-            "question": "画面をロックしたまま聞けますか？",
-            "answer": "はい。画面をロックしても読み上げは続き、100匹かタイマーで自動で静かに終わります。途中で止めたいときは、ロック画面の一時停止か、アプリ内で停止してください。"
+            "question": "数字を追わずに、画面を消して聞けますか？",
+            "answer": "「ひつじのシャッフル」なら、画面をロックしたまま言葉を一つずつ聞けます。「羊」タブで速さと時間が並ぶ行を押して選びます。速さを変えたり、終わりに向けて音を小さくしたりできます。"
           },
           {
-            "question": "眠ってしまったら自動で止まりますか？",
-            "answer": "はい。羊タブでおやすみタイマーを選べば読み上げは自動で止まります。タイマーがなくても、100匹で自動的に終わります。"
+            "question": "何分で止まりますか？",
+            "answer": "タイマーは5・10・15・20分から選べます。数え上げは100匹か設定時間の早いほうで終わります。シャッフルは言葉が尽きても止まります。眠ったかどうかは判定しません。"
           },
           {
             "question": "ヘルスケアには何が書き込まれますか？",
             "answer": "オンにした場合のみ、最後までやった呼吸ガイドがマインドフルネスに記録されます。睡眠の記録は、朝のカードと「この1週間の眠り」に表示するために読むだけです。"
           },
           {
-            "question": "「この1週間の眠り」が空なのはなぜ？",
-            "answer": "設定でヘルスケアの睡眠表示をオンにし、ヘルスケアアプリでSheep to Sleepに睡眠の読み取りを許可してください。Apple Watchや睡眠アプリなど、ヘルスケアに睡眠を記録するものがある夜だけ表示されます。"
+            "question": "眠りの記録にある「–」と羊の印は何ですか？",
+            "answer": "「–」は読み取れた睡眠の記録がないところです。設定の睡眠表示とヘルスケアの読み取り許可を確認してください。羊の印は数え上げかシャッフルを始めた夜に付きます。"
           },
           {
             "question": "これは睡眠の治療用アプリですか？",
@@ -2821,8 +2777,8 @@
     ],
     "overview": [
       "Today Ready is a weather app that skips the forecast and gives you the answer. It turns local weather into the choices you make before leaving: what to wear, whether to bring a layer, and whether you need an umbrella.",
-      "The free app gives you today's outfit, layer, and umbrella answer, one morning notification, a runs-cold or runs-hot adjustment, and Home Screen and Lock Screen widgets. There is no account, no ads, and no tracking.",
-      "Optional Today Ready Pro, an auto-renewable subscription, adds an alert the moment you leave home (set up once with a Shortcuts automation, with no \"Always\" location access and never more than one alert a day), the whole family's outfits at once, going-out and coming-home advice, tomorrow's answer the evening before, up to three saved places, forecasts through the weekend when available, and weekday notification choices. Weather data is provided by Apple Weather."
+      "Today’s outfit, layer and umbrella advice, morning reminders and widgets are free. You can adjust the advice if you tend to feel cold or hot. No account, ads or tracking.",
+      "Today Ready Pro adds departure alerts, outfit and umbrella advice by family member, and suggestions for the trip out and back. Plan tomorrow’s outfit the evening before or check days with forecasts over the next seven days, including today. Weather comes from Apple Weather."
     ],
     "target_users": [
       "Commuters who just want to know if they need an umbrella before leaving home",
@@ -2834,56 +2790,56 @@
     "features": [
       "Today's outfit, layer, and umbrella answer, conclusion first",
       "Outerwear and the clothes underneath shown side by side, with distinct clothing colors; sunscreen on high-UV days and a raincoat on wet, windy days",
-      "One morning notification",
+      "Morning reminders with an Umbrella days only option",
       "Runs-cold and runs-hot adjustment",
       "Home Screen and Lock Screen widgets",
       "Built for the larger iPhone Duo display",
       "No account, ads, or tracking",
-      "Pro: get your umbrella and outfit when you leave home, using a one-time Shortcuts automation (home Wi-Fi disconnects, charger comes off, or alarm stops)",
-      "Pro: add family members with their own name, icon and runs-cold or runs-hot setting, and see everyone's outfit on the home screen and in notifications",
-      "Pro: going-out and coming-home advice, tomorrow's answer the evening before, up to three saved places, forecasts through the weekend when available, and weekday notification choices"
+      "Pro departure alerts via a Shortcuts automation, for example when you unplug your charger",
+      "Pro lets you set places and temperature preferences per person. Notifications summarize up to three other people.",
+      "Pro includes outbound and return advice, tomorrow’s outfit the evening before, three saved places and a choice of notification days. See outfits for available forecast days in the seven days starting today."
     ],
     "how_to_use": [
-      "Open Today Ready and allow location access so it can fetch your local weather.",
+      "Use your current location or choose a city for free.",
       "Read today's outfit, layer, and umbrella answer.",
-      "Turn on the morning notification and set your runs-cold or runs-hot adjustment.",
-      "Add the Home Screen or Lock Screen widget to keep the answer visible.",
+      "Set your temperature preference and turn on morning reminders. You can choose Umbrella days only.",
+      "Add a Home Screen or Lock Screen widget. When you change locations, open the app to check the forecast.",
       "Optional: with Today Ready Pro, set up a Shortcuts automation to be notified when you leave home, or add your family."
     ],
     "pricing": "Today Ready is free to download. Today's answer, the morning notification, the runs-cold and runs-hot adjustment, and the widgets are free. Today Ready Pro is an optional auto-renewable subscription, billed monthly or yearly, with a 1-week free trial for eligible new subscribers, and it supports Family Sharing. Your saved places, family and settings are not deleted when a subscription ends, and current-location weather and all free features remain available. Check the App Store listing for current prices and details.",
-    "privacy": "Today Ready uses your location only to fetch local weather for its answers, and does not store your location on a server. There is no account, no tracking, and no ads, and the app does not sell personal data. Weather comes from Apple Weather. If you use Pro, saved places and family settings are kept on your device. The widget never requests location or fetches weather itself — it only reads the latest snapshot the app saved locally in an App Group container. Subscriptions are handled by Apple, and the app does not receive your payment details.",
+    "privacy": "Today Ready requests weather from Apple Weather for your location or chosen city. If the forecast gets old, the widget may also request weather using the coordinates of the last place used. Saved places and family settings stay on your device. No account, ads or tracking. Apple handles payments.",
     "faq": [
       {
         "question": "Is Today Ready free?",
-        "answer": "Yes. It is free to download, and today's outfit, layer, and umbrella answer, one morning notification, the runs-cold and runs-hot adjustment, and the widgets are free, with no account, ads, or tracking. An optional Pro subscription adds more. Check the App Store listing for current prices."
+        "answer": "Yes. Today’s advice, morning reminders, temperature preferences and widgets are free. Check the App Store for current Pro prices."
       },
       {
-        "question": "What is Today Ready Pro?",
-        "answer": "Pro is an optional auto-renewable subscription, billed monthly or yearly, with a 1-week free trial for eligible new subscribers. It adds the leaving-home alert, family outfits, going-out and coming-home advice, tomorrow's answer the evening before, up to three saved places, forecasts through the weekend when available, and weekday notification choices. It supports Family Sharing. If it ends, your saved places, family and settings are kept, and all free features remain available."
+        "question": "How far ahead can I plan outfits with Pro?",
+        "answer": "You can check outfits for days with a forecast over the next seven days, including today. See tomorrow’s advice the night before or check the trip out and back separately."
       },
       {
-        "question": "What does the app do with my location?",
-        "answer": "Location is used only to fetch local weather so the app can show your outfit, layer, and umbrella answer. It is not stored on a server, and there is no account or tracking."
+        "question": "Do I have to share my location?",
+        "answer": "No. You can choose a city for free. Allow location access if you want weather for your current location."
       },
       {
-        "question": "Does Today Ready have a widget?",
-        "answer": "Yes. Home Screen and Lock Screen widgets are free. They show the latest answer the app saved, and may ask you to open the app to refresh."
+        "question": "When does the widget update?",
+        "answer": "There’s no fixed update time. The widget uses the last place and may request fresh weather there when the forecast gets old. Open the app to check after you move."
       },
       {
-        "question": "Where does the weather data come from?",
-        "answer": "Weather data is provided by Apple Weather."
+        "question": "Why did I get an Umbrella days only reminder on a sunny morning?",
+        "answer": "You may still get a morning reminder if someone in your family needs rain gear elsewhere or a forecast is unavailable."
       },
       {
-        "question": "Is this a full forecast app?",
-        "answer": "No, by design. Today Ready shows the answer to what to wear and what to carry today rather than charts and detailed forecasts."
+        "question": "It’s cold in the morning but warm at noon. Should I bring a jacket?",
+        "answer": "Check daytime clothes and extra layers separately. The app suggests a layer when mornings or evenings are cooler and call for at least a light jacket."
       },
       {
-        "question": "How does the leaving-home alert work?",
-        "answer": "In Today Ready Pro, you set up a Shortcuts automation once, triggered when your home Wi-Fi disconnects, the charger comes off, or your alarm stops. You are then told your umbrella and outfit as you leave. It does not need \"Always\" location access, and you never get more than one alert a day."
+        "question": "Is the departure alert separate from my morning reminder?",
+        "answer": "Yes. The Pro shortcut can send one outfit and umbrella answer per day. If the forecast is unavailable, it may ask you to open the app. It doesn’t require “Always” location access."
       },
       {
-        "question": "Can I see my family's outfits?",
-        "answer": "Yes, with Today Ready Pro. Add each person's name, icon and runs-cold or runs-hot setting, and see everyone's outfit on the home screen and in notifications. The umbrella answer is shared."
+        "question": "Can my family get different umbrella advice?",
+        "answer": "Yes. With Pro, choose a saved place for each person. People using the home location share its umbrella advice. Notifications show up to three other people, space permitting. Open the app for everyone’s advice."
       }
     ],
     "locales": {
@@ -2893,8 +2849,8 @@
         "meta_description": "Today Readyは、天気予報を今日の服装・羽織りもの・傘の答えに変えるiPhoneアプリ。朝の通知とウィジェット付き。アカウント不要・広告なし・追跡なし。",
         "overview": [
           "Today Readyは、天気予報を読まずに「答えだけ見る」ための天気アプリです。出かける前の天気を、「なにを着るか」「羽織りものはいるか」「傘を持つか」の答えに変えます。",
-          "無料で、今日の服装・羽織りもの・傘、朝の通知1回、寒がり・暑がりの調整、ホーム画面とロック画面のウィジェットが使えます。アカウント不要・広告なし・追跡なしです。",
-          "任意の自動更新サブスクリプション「Today Ready Pro」では、家を出るときに傘と服をすぐ通知（ショートカットのオートメーションで1回設定するだけ。位置情報の「常に許可」は不要で、通知は1日1回まで）、家族みんなの服装、行き帰りそれぞれの服装と傘、前の晩の「明日の答え」、保存地点3か所、予報がある日だけの週末までの服装、通知する曜日が使えます。天気データはApple Weatherから提供されます。"
+          "今日の服装・羽織りもの・傘の目安、朝の通知、ウィジェットは無料です。寒がり・暑がりに合わせて調整できます。アカウント不要・広告なし・追跡なしです。",
+          "Today Ready Proでは、家を出るときに服装と傘の通知を受け取れます。家族ごとに服装や傘の目安を見たり、行きと帰りで服装を比べたりできます。今日を含む7日間のうち、予報がある日の服装もわかります。天気はApple Weatherから取得します。"
         ],
         "target_users": [
           "家を出る前に傘がいるかだけ知りたい通勤・通学中の方",
@@ -2906,57 +2862,87 @@
         "features": [
           "今日の服装・羽織りもの・傘を、結論ファーストで表示",
           "上着とその下に着る服を並べ、服の種類ごとに色分け。UVが強い日は日焼け止め、雨で風が強い日はレインコートを案内",
-          "朝の通知1回",
+          "朝の通知は「傘がいる日だけ」も選択可能",
           "寒がり・暑がりの調整",
           "ホーム画面とロック画面のウィジェット",
           "iPhone Duoの大きな画面に対応",
           "アカウント不要・広告なし・追跡なし",
-          "Pro：ショートカットのオートメーションを1回設定すると、家を出るとき（家のWi-Fiが切れたら・充電器を外したら・アラームを止めたら）に傘と服を通知",
-          "Pro：人ごとに名前・アイコン・寒がり／暑がりを登録して、みんなの服装をホームと通知に表示",
-          "Pro：行き帰りそれぞれの服装と傘、前の晩の「明日の答え」、保存地点3か所、予報がある日だけの週末までの服装、通知する曜日"
+          "Proでは充電器を外すときなどにショートカットで外出時の服装と傘を通知",
+          "Proでは家族ごとに場所や寒がり・暑がりを設定。通知の家族欄は自分を除いて最大3人",
+          "Proでは行き帰りの服装と傘、前夜の「明日の答え」、3か所の地点保存、通知の曜日指定が使えます。今日を含む7日間のうち、予報がある日の服装もわかります。"
         ],
         "how_to_use": [
-          "アプリを開き、現在地の天気を取得できるよう位置情報の利用を許可します。",
+          "現在地を使うか、無料で都市を選びます。",
           "今日の服装・羽織りもの・傘の答えを確認します。",
-          "朝の通知をオンにして、寒がり・暑がりの調整を設定します。",
-          "ホーム画面やロック画面にウィジェットを追加すると、答えがいつでも見えます。",
+          "寒がり・暑がりを調整し、朝の通知を設定します。「傘がいる日だけ」を選ぶこともできます。",
+          "ホーム画面やロック画面にウィジェットを追加します。場所を変えたらアプリを開いて確認してください。",
           "任意：Proに登録すると、家を出るときの通知をショートカットで設定したり、家族を追加したりできます。"
         ],
         "pricing": "無料でダウンロードできます。今日の答え、朝の通知、寒がり・暑がりの調整、ウィジェットは無料です。「Today Ready Pro」は月額・年額の任意の自動更新サブスクリプションで、初めての方（対象の方のみ）は1週間無料で試せ、ファミリー共有にも対応しています。サブスクリプションが終了しても、保存した地点・家族・設定は削除されず、現在地の天気と無料機能は引き続き使えます。最新の価格・内容はApp Storeでご確認ください。",
-        "privacy": "位置情報は現在地の天気を取得して答えを表示するためだけに使い、サーバーには保存しません。アカウント不要・広告なし・追跡なしで、個人データを販売することもありません。天気はApple Weatherから取得します。Proをご利用の場合、保存した地点や家族の設定は端末に保存されます。ウィジェットは位置情報の取得や天気の取得を行わず、アプリが端末内（App Group）に保存した最新の内容を表示するだけです。サブスクリプションの処理はAppleが行い、アプリが支払い情報を受け取ることはありません。",
+        "privacy": "現在地か選んだ都市の天気をApple Weatherから取得します。ウィジェットも前回の場所の予報が古くなると、その場所の緯度・経度を使って天気の取得を試みることがあります。保存地点や家族の設定は端末に保存します。アカウント不要・広告なし・追跡なしです。決済はAppleが扱います。",
         "faq": [
           {
             "question": "Today Readyは無料ですか？",
-            "answer": "はい、無料でダウンロードできます。今日の服装・羽織りもの・傘の答え、朝の通知1回、寒がり・暑がりの調整、ウィジェットは無料で、アカウント不要・広告なし・追跡なしです。任意のProサブスクリプションでさらに機能が増えます。最新の価格はApp Storeでご確認ください。"
+            "answer": "はい。今日の服装・羽織りもの・傘の目安、朝の通知、寒がり・暑がりの調整、ウィジェットは無料です。Proの最新の価格はApp Storeでご確認ください。"
           },
           {
-            "question": "Today Ready Proとは何ですか？",
-            "answer": "月額・年額の任意の自動更新サブスクリプションで、初めての方（対象の方のみ）は1週間無料で試せます。家を出るときの通知、家族の服装、行き帰りそれぞれの服装と傘、前の晩の「明日の答え」、保存地点3か所、予報がある日だけの週末までの服装、通知する曜日が使えます。ファミリー共有に対応しています。終了しても、保存した地点・家族・設定は削除されず、無料機能は引き続き使えます。"
+            "question": "Proでは何日先の服装までわかりますか？",
+            "answer": "今日を含む7日間のうち、予報がある日の服装を確認できます。前の晩に明日の服装を見たり、行きと帰りで服装や傘を分けて確認したりできます。"
           },
           {
-            "question": "位置情報は何に使われますか？",
-            "answer": "現在地の天気を取得して、服装・羽織りもの・傘の答えを表示するためだけに使います。サーバーに保存されることはなく、アカウントもトラッキングもありません。"
+            "question": "位置情報を許可しないと使えませんか？",
+            "answer": "都市を選べば無料で使えます。現在地の天気を使いたいときに位置情報を許可してください。"
           },
           {
-            "question": "ウィジェットはありますか？",
-            "answer": "あります。ホーム画面とロック画面のウィジェットは無料です。アプリが保存した最新の答えを表示するため、更新が必要なときはアプリを開くよう案内されることがあります。"
+            "question": "ウィジェットの天気はいつ変わりますか？",
+            "answer": "更新時刻は決まっていません。前回の場所の予報を使い、古くなるとウィジェットがその場所の天気を取得することがあります。移動したらアプリを開いて確認してください。"
           },
           {
-            "question": "天気データはどこから取得していますか？",
-            "answer": "天気データはApple Weatherから提供されます。"
+            "question": "晴れているのに「傘がいる日だけ」の通知が来るのはなぜ？",
+            "answer": "家族の場所で雨具が必要なときや、予報を確認できないときも朝の通知が届くことがあります。"
           },
           {
-            "question": "詳しい天気予報も見られますか？",
-            "answer": "あえて用意していません。グラフや詳細な予報ではなく、「今日なにを着て、なにを持つか」の答えを表示するアプリです。"
+            "question": "朝は寒いのに昼は半袖。上着はいる？",
+            "answer": "昼の服装と、朝晩に羽織るものが必要かを分けて確認できます。朝晩が日中より寒く、薄手の上着以上が必要なときに羽織りものを勧めます。"
           },
           {
-            "question": "家を出るときの通知はどういう仕組みですか？",
-            "answer": "Today Ready Proで、ショートカットのオートメーションを1回設定します。家のWi-Fiが切れたとき、充電器を外したとき、アラームを止めたときなどに、傘と服をすぐに通知します。位置情報の「常に許可」は要らず、通知は1日1回までです。"
+            "question": "朝の通知と、家を出るときの通知は別ですか？",
+            "answer": "別です。Proのショートカットで届く外出時の服装と傘の答えは1日1回までです。予報を確認できないときはアプリを開くよう案内されることがあります。位置情報の「常に許可」は不要です。"
           },
           {
-            "question": "家族の服装もわかりますか？",
-            "answer": "はい、Today Ready Proで使えます。人ごとに名前・アイコン・寒がり／暑がりを登録すると、みんなの服装をホームと通知に並べます。傘はみんな共通です。"
+            "question": "家族の行き先によって傘の目安は変わりますか？",
+            "answer": "Proでは家族ごとに保存地点を選べるので、場所によって傘の目安が変わります。ホームと同じ場所なら目安も同じです。通知には自分のほかに最大3人まで表示され、文字数によってはさらに少なくなります。全員分はアプリで確認してください。"
           }
+        ]
+      },
+      "ko": {
+        "short_description": "외출 전에 오늘 입을 옷과 겉옷, 우산이 필요한지 확인하세요.",
+        "tagline": "외출 전에 오늘 입을 옷과 겉옷, 우산이 필요한지 확인하세요.",
+        "overview": [
+          "Today Ready에서 낮에 입을 옷과 아침저녁에 필요한 겉옷을 따로 확인하세요. 현재 위치를 쓰거나 무료로 도시를 선택할 수 있습니다.",
+          "아침 알림은 ‘우산이 필요한 날만’으로 설정할 수 있습니다. 가족이 있는 곳에 비가 오거나 예보를 확인할 수 없을 때도 알림이 올 수 있습니다.",
+          "홈 화면과 잠금 화면 위젯은 마지막으로 사용한 장소의 예보를 표시합니다. 예보가 오래되면 해당 장소의 날씨를 Apple Weather에 다시 요청할 수 있습니다. 이동한 뒤에는 앱에서 확인하세요.",
+          "Pro에서는 가족마다 저장한 장소를 지정할 수 있어 우산이 필요한지도 달라집니다. 알림에는 본인 외에 최대 3명까지 표시됩니다. 외출 단축어로 받는 옷차림과 우산 안내는 하루 한 번까지이며 아침 알림과는 별개입니다."
+        ]
+      },
+      "zh-hans": {
+        "short_description": "出门前，看看今天怎么穿、是否需要外套、要不要带伞。",
+        "tagline": "出门前，看看今天怎么穿、是否需要外套、要不要带伞。",
+        "overview": [
+          "Today Ready 分别给出白天的穿衣建议和早晚的外套建议。可以使用当前位置，也可以免费选择城市。",
+          "早间提醒可选“仅在需要带伞的日子”。如果家人所在的地方需要雨具，或无法确认天气预报，也可能收到通知。",
+          "主屏幕和锁定屏幕小组件使用上次地点的预报。预报过旧时，小组件可能会向 Apple Weather 请求该地点的新预报。换了地方，请打开 App 确认。",
+          "使用 Pro 可以为每位家人选择已保存的地点，带伞建议因地点而异。通知中除你以外最多显示 3 人。出门时的快捷指令每天最多发送一次穿衣和带伞建议，与早间提醒分开。"
+        ]
+      },
+      "zh-hant": {
+        "short_description": "出門前，看看今天怎麼穿、是否需要外套、要不要帶傘。",
+        "tagline": "出門前，看看今天怎麼穿、是否需要外套、要不要帶傘。",
+        "overview": [
+          "Today Ready 分別提供白天的穿衣建議和早晚的外套建議。可以使用目前位置，也可以免費選擇城市。",
+          "早晨通知可選「僅在需要帶傘的日子」。如果家人所在的地方需要雨具，或無法確認天氣預報，也可能收到通知。",
+          "主畫面和鎖定畫面的小工具會使用上次地點的預報。預報過舊時，小工具可能會向 Apple Weather 要求該地點的新預報。換了地方，請打開 App 確認。",
+          "使用 Pro 可以為每位家人選擇已儲存的地點，帶傘建議因地點而異。通知中除了你以外最多顯示 3 人。出門時的捷徑每天最多傳送一次穿衣和帶傘建議，與早晨通知分開。"
         ]
       }
     }
@@ -7140,15 +7126,15 @@
   },
   "6829667946": {
     "slug": "station-alarm-gps-stop-alert",
-    "short_description": "Doze off on the train without worrying about missing your stop. Set a station or any place, and Station Alarm alerts you as you get close, with vibration and headphones or with sound.",
-    "meta_description": "Station Alarm is a GPS stop alert for trains and buses: set a station or place, add a backup arrival time, and get a quiet vibration or headphone alert.",
+    "short_description": "Get an alert near your stop. Headphone audio requires a supported wired connection.",
+    "meta_description": "Station Alarm alerts you as you approach a stop by train or bus. Use vibration or supported wired headphones and add a backup arrival time.",
     "categories": [
       "travel"
     ],
     "why": [
       "Station Alarm is for the moment you want to close your eyes on a train or bus but are afraid of riding past your stop. You choose the station once, start watching, and the app tells you when you are getting close, so you can rest instead of checking the map.",
-      "It is designed to be considerate to people around you. Choose vibration plus wired headphones, vibration only in Silent Mode, or sound too. On iOS 26 or later, permitted system alarms can sound through Silent mode and Focus.",
-      "Location is not always available underground, so you can add an expected arrival time as a backup: whichever comes first, place or time, triggers one alert. For a short nap there is also a time-only alarm that needs no location permission."
+      "“Vibration + headphones” plays app audio only through recognized wired headphones. You can also choose vibration only in Silent Mode. In either case, your phone may play a notification sound outside Silent Mode. On iOS 26 or later, only “Sound too” can use a system alarm. With permission, it can sound even in Silent Mode or Focus.",
+      "Location monitoring lasts three hours. Add an expected arrival time as a backup in case location is unavailable underground. A time-only alarm needs no location permission."
     ],
     "best_for": [
       "Commuters who doze off on the train and do not want to miss their stop.",
@@ -7160,20 +7146,20 @@
       "If you want trips to start automatically, this app will not do that: you start each trip yourself."
     ],
     "overview": [
-      "Station Alarm alerts you before you reach your stop. Search for a station, or move the map to place any destination under the center pin, then start watching. The Lock Screen shows the station and the approximate distance left, and watching ends after three hours by default.",
-      "Add an expected arrival time as a backup, and the place or time that comes first triggers one alert. A time-only alarm for a short nap needs no location permission: choose 10, 15, 20 or 30 minutes, your own duration, or a clock time. The Live Activity shows the distance or time remaining.",
+      "Station Alarm alerts you before you reach your stop. Search for a station, or move the map to place any destination under the center pin, then start watching. The Lock Screen shows the station and the approximate distance left, and location monitoring ends after three hours.",
+      "With a backup time, the first trigger normally wins. In the last three seconds, the scheduled time takes priority. A time-only alarm for a short nap needs no location permission: choose 10, 15, 20 or 30 minutes, your own duration, or a clock time. The Live Activity shows the distance or time remaining.",
       "The core arrival alert, time alarms, both together, all three distance levels and two saved stations are free. Station Alarm Pro is an optional monthly or yearly subscription for unlimited saved stations, days and time windows, and alarm sound choices. No account and no ads."
     ],
     "target_users": [
       "Commuters who want to rest on the train without missing their stop",
       "Travellers going to a station or place they do not know well",
-      "People who prefer a vibration or headphone alert over a loud alarm",
+      "People who prefer vibration or supported wired headphones",
       "Anyone who wants a short nap timer while on the move"
     ],
     "features": [
       "Arrival alert for a station or any place on the map",
-      "Wake method: vibration plus wired headphones, vibration only in Silent Mode, or sound too",
-      "Expected arrival time as a backup; the first of place or time triggers one alert",
+      "Choose Vibration + headphones (supported wired headphones only), vibration only in Silent Mode or Sound too",
+      "With a backup time, the first trigger normally wins. In the last three seconds, the scheduled time takes priority.",
       "Time-only alarm (10, 15, 20, 30 minutes, your own duration, or a clock time) with no location permission",
       "Lock Screen and Live Activity showing the station and distance or time remaining",
       "Saved stations, plus Shortcuts and Control Center to start the last destination",
@@ -7182,19 +7168,19 @@
     "how_to_use": [
       "Search for a station, or move the map so your destination sits under the center pin.",
       "Tap \"Set this location\" and choose how you want to be woken.",
-      "Optionally add an expected arrival time as a backup.",
-      "Start watching. Stop any time, or let the alert tell you when you are close."
+      "For a backup underground, turn on “Also alert at a time” on the confirmation screen and choose your expected arrival time.",
+      "Start monitoring your stop. Location monitoring ends after three hours and you can stop it earlier."
     ],
     "pricing": "Station Alarm is free to download. The arrival alert, time alarms, both together, all three distance levels and two saved stations are free. Station Alarm Pro is an optional monthly or yearly auto-renewing subscription that adds unlimited saved stations, days and time windows, and alarm sound choices. Check the App Store for current prices.",
-    "privacy": "No account and no ads. Location checks and saved stations stay on your device; location is used during a trip, including in the background. Apple provides the map and search services and processes purchases. There are no advertising or analytics SDKs.",
+    "privacy": "With permission, the map and nearby station search can use your location before a trip. Station monitoring also uses it in the background. A time-only alarm needs no location permission. Location checks and saved stations stay on your device. Apple provides maps, search and payment services. No account or ads.",
     "faq": [
       {
-        "question": "Will it work underground?",
-        "answer": "Location can be delayed or unavailable underground. Add an expected arrival time as a backup so that the first of place or time triggers the alert. Arrival alerts are not guaranteed."
+        "question": "Can I add a backup time after I’ve boarded?",
+        "answer": "While monitoring a stop, tap “Also alert at a time” and choose your expected arrival time. Location may be unavailable underground, so a station alert can be missed."
       },
       {
-        "question": "Can it wake me without disturbing people nearby?",
-        "answer": "Yes. Choose vibration plus wired headphones, or vibration only in Silent Mode. App audio goes only to recognized wired headphones; unverified Bluetooth outputs fall back to vibration."
+        "question": "Can I send sound only to Bluetooth earbuds?",
+        "answer": "No. “Vibration + headphones” plays app audio only through recognized wired headphones. A notification may still sound on your phone outside Silent Mode. Vibration depends on device settings."
       },
       {
         "question": "Does it start trips automatically?",
@@ -7208,12 +7194,12 @@
     "locales": {
       "ja": {
         "name": "乗り過ごし・寝過ごし防止アラーム",
-        "short_description": "電車やバスでうとうとしても、降りる駅を逃さない。駅や好きな場所を決めておくと、近づいたときに振動やイヤホン、音で知らせます。",
-        "meta_description": "乗り過ごし・寝過ごし防止アラームは、駅や場所に近づくと知らせるアプリ。到着予定時刻の保険、振動＋イヤホンの静かな起こし方、時間だけのアラームにも対応。",
+        "short_description": "電車やバスでの乗り過ごし防止に。駅や好きな場所に近づくと振動や音で知らせます。「振動＋イヤホン」の音声は対応する有線イヤホン専用です。",
+        "meta_description": "駅や場所に近づくと知らせる乗り過ごし防止アラーム。振動や対応する有線イヤホンでの音声、到着予定時刻の追加、時刻だけのアラームに対応。",
         "why": [
           "電車やバスで目を閉じたいのに、乗り過ごしが心配で眠れない。そんなときのためのアプリです。降りる駅を一度決めて見守りを始めれば、近づいたところで知らせます。地図を何度も確かめる必要はありません。",
-          "周りに配慮した起こし方を選べます。「振動＋イヤホン」「マナーモードでは振動だけ」「音も鳴らす」の3つ。iOS 26 以降では、許可したシステムアラームが消音・集中モード中でも鳴ります。",
-          "地下では位置が取れないこともあるので、到着予定の時間を保険として足せます。場所と時間の早いほうで1回だけ知らせます。軽い仮眠には、位置情報の許可なしで使える時間だけのアラームもあります。"
+          "「振動＋イヤホン」の音声は対応する有線イヤホンだけに流れます。「マナーモードでは振動だけ」も選べます。どちらもマナーモードでないと端末の通知音が鳴ることがあります。「音も鳴らす」では、iOS 26以降で許可したシステムアラームが消音・集中モード中でも鳴ります。",
+          "位置の見守りは開始から3時間です。地下では位置が取れないことがあるので、到着予定時刻も設定できます。時刻だけのアラームなら位置情報の許可は不要です。"
         ],
         "best_for": [
           "通勤電車でうとうとしても、降りる駅を逃したくない人。",
@@ -7225,20 +7211,20 @@
           "見守りを自動で始めたい人には向きません。見守りは毎回自分で始めます。"
         ],
         "overview": [
-          "乗り過ごし・寝過ごし防止アラームは、降りる駅の手前で知らせるアプリです。駅名で検索するか、地図を動かして中央のピンを目的地に合わせ、見守りを始めます。駅以外の好きな場所にも使えます。ロック画面で駅名と大まかな残りの距離を確認でき、既定では3時間で見守りを終了します。",
-          "到着予定の時間も設定すると、場所と時間の早いほうで1回だけ知らせます。位置情報の許可なしで使える時間だけのアラームは、10・15・20・30分後、自由な分数、時刻指定から選べます。ライブアクティビティで残りの距離や時間を確認できます。",
+          "乗り過ごし・寝過ごし防止アラームは、降りる駅の手前で知らせるアプリです。駅名で検索するか、地図を動かして中央のピンを目的地に合わせ、見守りを始めます。駅以外の好きな場所にも使えます。ロック画面で駅名と大まかな残りの距離を確認でき、位置の見守りは開始から3時間で終了します。",
+          "到着予定の時刻も設定すると、通常は場所と時刻の早いほうで1回知らせます。予定時刻まで残り3秒以内なら時刻を優先します。位置情報の許可なしで使える時間だけのアラームは、10・15・20・30分後、自由な分数、時刻指定から選べます。ライブアクティビティで残りの距離や時間を確認できます。",
           "基本の到着アラーム、時刻アラーム、その両方、3段階の距離、駅2件の保存は無料です。任意の Pro（月額・年額）では、駅の保存が無制限になり、使う曜日と時間帯、起こす音の選択が使えます。アカウント登録・広告はありません。"
         ],
         "target_users": [
           "電車で休みたいけれど乗り過ごしが心配な通勤・通学の方",
           "よく知らない駅や場所へ向かう旅行中の方",
-          "大きな音ではなく振動やイヤホンで知らせてほしい方",
+          "振動や対応する有線イヤホンで知らせてほしい方",
           "移動中に短い仮眠のタイマーがほしい方"
         ],
         "features": [
           "駅や地図上の好きな場所への到着アラーム",
-          "起こし方は「振動＋イヤホン」「マナーモードでは振動だけ」「音も鳴らす」から",
-          "到着予定時刻を保険に。場所と時間の早いほうで1回だけ知らせる",
+          "「振動＋イヤホン」（対応する有線のみ）、「マナーモードでは振動だけ」、「音も鳴らす」の3通り",
+          "駅と時刻を併用すると通常は早いほうで1回通知。予定時刻まで残り3秒以内なら時刻を優先",
           "位置情報なしの時間だけのアラーム（10・15・20・30分、自由な分数、時刻指定）",
           "ロック画面とライブアクティビティで駅名と残りの距離・時間",
           "よく使う駅の保存、ショートカットやコントロールセンターから最後の目的地で開始",
@@ -7247,19 +7233,19 @@
         "how_to_use": [
           "駅名で検索するか、地図を動かして中央のピンを目的地に合わせます。",
           "「ここに設定」を押し、起こし方を選びます。",
-          "必要なら到着予定の時間を保険として足します。",
-          "見守りを始めます。いつでも停止でき、近づいたら知らせます。"
+          "地下などで位置を取得できない場合に備え、確認画面で「時刻でも知らせる」をオンにして到着予定時刻を選びます。",
+          "駅の見守りを開始します。位置の見守りは3時間で終了し、途中でも止められます。"
         ],
         "pricing": "ダウンロードは無料です。基本の到着アラーム、時刻アラーム、その両方、3段階の距離、駅2件の保存は無料で使えます。任意の Pro は月額・年額の自動更新サブスクリプションで、駅の保存無制限、使う曜日と時間帯、起こす音の選択を追加します。最新の価格は App Store でご確認ください。",
-        "privacy": "アカウント登録・広告はありません。位置の判定と保存した駅は端末内で扱い、位置情報は見守り中だけ（バックグラウンドを含む）使います。地図・検索は Apple のサービス、購入は Apple の決済を使います。広告・分析 SDK はありません。",
+        "privacy": "許可すると、地図の表示や近くの駅の検索にも現在地を使います。駅の見守り中はバックグラウンドでも使います。時刻だけのアラームには位置情報の許可は不要です。位置の判定と駅の保存は端末内で行います。地図・検索と決済にはAppleのサービスを使います。アカウント登録・広告はありません。",
         "faq": [
           {
-            "question": "地下鉄でも使えますか？",
-            "answer": "地下では位置の取得が遅れたり、取れなかったりします。到着予定の時間を保険として設定すると、場所と時間の早いほうで知らせます。到着のお知らせを保証するものではありません。"
+            "question": "もう電車に乗っています。今から時刻も足せますか？",
+            "answer": "駅の見守り中に「時刻でも知らせる」を押し、到着予定時刻を指定できます。地下では位置が取れず、駅に近づいても通知できないことがあります。"
           },
           {
-            "question": "周りに迷惑をかけずに起きられますか？",
-            "answer": "「振動＋イヤホン」か「マナーモードでは振動だけ」を選べます。アプリの音は識別できる有線イヤホンだけに流し、確認できない Bluetooth 出力では振動に戻します。"
+            "question": "Bluetoothイヤホンだけに音を出せますか？",
+            "answer": "できません。「振動＋イヤホン」の音声は対応する有線イヤホンだけに流れます。マナーモードでないと端末の通知音が鳴ることがあります。振動も端末の設定に従います。"
           },
           {
             "question": "見守りは自動で始まりますか？",
@@ -7269,6 +7255,33 @@
             "question": "無料でどこまで使えますか？",
             "answer": "到着アラーム、時刻アラーム、その両方、3段階の距離、駅2件の保存まで無料です。Pro で駅の保存無制限、曜日と時間帯、起こす音の選択が加わります。"
           }
+        ]
+      },
+      "ko": {
+        "short_description": "‘진동 + 이어폰’ 모드에서는 지원되는 유선 이어폰으로만 앱 소리가 납니다.",
+        "tagline": "‘진동 + 이어폰’ 모드에서는 지원되는 유선 이어폰으로만 앱 소리가 납니다.",
+        "overview": [
+          "이동 중 주변을 배려해 알림 방식을 선택하세요. ‘진동 + 이어폰’에서는 Bluetooth 이어폰으로 앱 소리가 나지 않습니다. 무음 모드가 아니면 기기에서 알림음이 날 수 있습니다. 진동도 기기 설정에 따릅니다.",
+          "역을 검색하거나 지도에서 목적지를 중앙 핀에 맞춘 뒤 모니터링을 시작하세요. 위치 모니터링은 3시간 동안 계속됩니다. 지하에서는 위치를 확인하기 어려우니 모니터링 중에도 ‘지정한 시각에도 알림’을 눌러 도착 예정 시각을 추가하세요.",
+          "위치 접근을 허용하면 지도와 주변 역 검색에서도 현재 위치를 사용합니다. 모니터링 중에는 백그라운드에서도 사용합니다. 시각만 지정하는 알람에는 위치 권한이 필요하지 않습니다."
+        ]
+      },
+      "zh-hans": {
+        "short_description": "在“振动＋耳机”模式下，App 声音只通过能识别的有线耳机播放。",
+        "tagline": "在“振动＋耳机”模式下，App 声音只通过能识别的有线耳机播放。",
+        "overview": [
+          "旅途中可以选择适合周围环境的提醒方式。“振动＋耳机”模式不会通过蓝牙耳机播放 App 声音。未开启静音模式时，手机仍可能发出通知音。振动也受设备设置影响。",
+          "搜索车站，或移动地图，把目的地对准中央图钉，再开始监测。位置监测持续 3 小时。地下可能无法定位。开始监测后，也可以轻点“也在指定时间提醒”，添加预计到达时间。",
+          "允许定位后，地图和附近车站搜索也会使用当前位置。监测时还会在后台使用位置。只按时间提醒无需定位权限。"
+        ]
+      },
+      "zh-hant": {
+        "short_description": "在「震動＋耳機」模式下，App 聲音只會透過能辨識的有線耳機播放。",
+        "tagline": "在「震動＋耳機」模式下，App 聲音只會透過能辨識的有線耳機播放。",
+        "overview": [
+          "旅途中可以選擇適合周遭環境的提醒方式。「震動＋耳機」模式不會透過藍牙耳機播放 App 聲音。未開啟靜音模式時，手機仍可能發出通知音。震動也會受裝置設定影響。",
+          "搜尋車站，或移動地圖，將目的地對準中央圖釘，再開始監測。位置監測持續 3 小時。地下可能無法定位。開始監測後，也可以點「也在指定時間提醒」，加入預計抵達時間。",
+          "允許定位後，地圖和附近車站搜尋也會使用目前位置。監測時還會在背景使用位置。只按時間提醒不需要定位權限。"
         ]
       }
     }

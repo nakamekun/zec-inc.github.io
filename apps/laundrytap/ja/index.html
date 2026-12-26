@@ -71,10 +71,10 @@
         },
         {
           "@type": "Question",
-          "name": "リマインダーの代わりになりますか？",
+          "name": "洗い終わりの通知を見逃したら？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "アプリ自身にリマインダーがあります。時刻ごとに5件まで、毎日・平日・週末・曜日指定で設定でき、洗濯した日は鳴らさない設定も選べます。"
+            "text": "初期設定ではタイマー終了の30分後にもう一度知らせます。開始前に「時間を変える」で15分後・30分後・60分後・「なし」から選べます。洗濯した日を除く設定は曜日と時刻を決めたリマインダーにだけ適用されます。"
           }
         },
         {
@@ -87,10 +87,10 @@
         },
         {
           "@type": "Question",
-          "name": "データはどこかに送られますか？",
+          "name": "Apple Watchにも記録が残りますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "App Storeの説明のとおり、データはすべてiPhoneの中だけに保存され、サーバーには送りません。アカウント登録もありません。"
+            "text": "ペアリング中のApple Watchにも最後の洗濯日やタイマーの状態などが残ります。洗濯の履歴はiPhoneに保存します。"
           }
         },
         {
@@ -162,7 +162,7 @@
       <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/81/d7/4881d7d4-9560-6a06-1c71-1c0f2a3be240/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" alt="洗濯タップ：洗濯タイマーと記録 のアプリアイコン" width="96" height="96">
       <div>
         <h1>洗濯タップ：洗濯タイマーと記録</h1>
-        <p class="tagline">洗濯・乾燥のタイマーで終わりを通知し、「前回の洗濯から何日」もわかる、洗濯専用のアプリ。ロック画面にも残り時間を表示します。</p>
+        <p class="tagline">洗濯・乾燥タイマーの終了を通知し、見逃したときはもう一度お知らせ。ロック画面で残り時間、ホームで前回の洗濯からの日数がわかります。</p>
         <div class="actions">
           <a class="button primary" href="https://apps.apple.com/jp/app/laundry-tap-washer-timer/id6762600691?uo=4">App Storeで見る</a>
           <a class="button" href="/apps/ja/">ZECアプリ一覧</a>
@@ -194,8 +194,8 @@
 
     <section class="block prose">
       <h2>概要</h2>
-      <p class="lead-para">洗濯タップは、洗濯が終わったら知らせてくれて、最後にいつ洗濯したかを覚えておいてくれるアプリです。洗濯・乾燥のタイマーをセットしたら、スマホを置いて大丈夫。終わると通知でお知らせし、残り時間はロック画面とダイナミックアイランドにも表示されます。</p>
-      <p>干し終わったら「干した」をタップするだけで、今日の洗濯を記録できます。ホームには「前回の洗濯から何日か」とそろそろ洗濯の目安が出て、月カレンダーで洗濯した日も見返せます。</p>
+      <p class="lead-para">洗濯タップは、洗濯や乾燥の終了予定を知らせ、最後に洗った日を覚えておくアプリです。タイマーが終わると通知し、初期設定では30分後にもう一度知らせます。残り時間はロック画面とダイナミックアイランドで確認できます。</p>
+      <p>洗濯後は「干した」、乾燥後は「取り出した」で記録します。ホームには前回からの日数と次の洗濯の目安が出ます。曜日と時刻を決めてリマインダーも設定できます。</p>
       <p>家事全体を管理する大きなアプリではなく、洗濯に絞った小さな道具です。洗濯機とは接続せず、タイマーは設定した時間でお知らせします。コインランドリーの支払いや天気予報の機能はありません。</p>
     </section>
 
@@ -205,8 +205,8 @@
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>5〜180分の洗濯・乾燥タイマー（前回の時間を記憶）</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>ロック画面とダイナミックアイランドに残り時間を表示（ライブアクティビティ）</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>終わりを通知でお知らせ</strong>。通知からそのまま今日の洗濯を記録</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>「干した」をタップするだけの記録と</strong>、「前回の洗濯から何日」・目安の状態表示（洗濯の間隔は1〜7日で設定）</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>月カレンダーで洗濯した日を見返し、日付をタップして付け外し</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>前回の洗濯からの日数と</strong>、設定した間隔（1〜7日）に応じた目安をホームに表示</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>月カレンダーで今日か過去の日付をタップして記録を追加・削除</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>時刻ごとのリマインダーを5件まで（毎日・平日・週末・曜日指定）。洗濯した日は鳴らさない設定も</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>ショートカット（Siri）</strong>、ホーム画面・ロック画面のウィジェット、コントロールセンター、watchOS 26のApple Watchから、アプリを開かずに記録</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>25言語に対応</span></li>
@@ -227,10 +227,10 @@
     <section class="block">
       <h2>使い方</h2>
       <ol class="steps">
-        <li><span>「洗濯 45分」「乾燥 60分」をタップしてタイマーを開始します（時間は自分で決められます）。</span></li>
-        <li><span>スマホを置いて大丈夫。残り時間はロック画面とダイナミックアイランドに表示されます。</span></li>
-        <li><span>通知が届いたら洗濯物を干して、「干した」をタップして今日の洗濯を記録します。</span></li>
-        <li><span>ホームで前回の洗濯からの日数を確認したり、月カレンダーで過去の記録を見返して修正したりできます。</span></li>
+        <li><span>「洗濯」か「乾燥」でタイマーを始めます。長さや再通知は開始前に「時間を変える」で選べます。</span></li>
+        <li><span>残り時間はロック画面とダイナミックアイランドで確認できます。</span></li>
+        <li><span>洗濯後は「干した」、乾燥後は「取り出した」をタップします。通知からは「記録する」、タイマーを使わない日は「洗濯した」で記録できます。</span></li>
+        <li><span>ホームで前回からの日数を確認します。履歴では今日と過去の日付の記録を直せます。</span></li>
         <li><span>必要に応じてリマインダー（5件まで）を設定し、ウィジェットやコントロールセンターから記録すると、さらに手早く使えます。</span></li>
       </ol>
     </section>
@@ -243,7 +243,7 @@
       </section>
       <section class="info-card">
         <h2>プライバシー</h2>
-        <p>アカウント登録は不要で、広告もありません。App Storeの説明のとおり、データはすべてiPhoneの中だけに保存され、サーバーには送りません。タイマーとリマインダーのために通知を使用します。最新のプライバシーラベルはApp Storeでご確認ください。</p>
+        <p>洗濯の記録はiPhoneに保存します。Apple Watchを使うと、最後に洗濯した日やタイマーの状態などをペアリング中のWatchにも保存します。アカウント登録は不要で、広告はありません。通知はタイマーとリマインダーに使います。</p>
       </section>
     </div>
 
@@ -262,16 +262,16 @@
           <p>いいえ。タイマーは設定した時間をカウントダウンするだけです。コインランドリーの支払いや天気予報の機能もありません。</p>
         </details>
         <details>
-          <summary>リマインダーの代わりになりますか？</summary>
-          <p>アプリ自身にリマインダーがあります。時刻ごとに5件まで、毎日・平日・週末・曜日指定で設定でき、洗濯した日は鳴らさない設定も選べます。</p>
+          <summary>洗い終わりの通知を見逃したら？</summary>
+          <p>初期設定ではタイマー終了の30分後にもう一度知らせます。開始前に「時間を変える」で15分後・30分後・60分後・「なし」から選べます。洗濯した日を除く設定は曜日と時刻を決めたリマインダーにだけ適用されます。</p>
         </details>
         <details>
           <summary>アプリを開かずに記録できますか？</summary>
           <p>できます。タイマー終了の通知、ショートカット（Siri）、ホーム画面・ロック画面のウィジェット、コントロールセンター、watchOS 26のApple Watchから記録できます。</p>
         </details>
         <details>
-          <summary>データはどこかに送られますか？</summary>
-          <p>App Storeの説明のとおり、データはすべてiPhoneの中だけに保存され、サーバーには送りません。アカウント登録もありません。</p>
+          <summary>Apple Watchにも記録が残りますか？</summary>
+          <p>ペアリング中のApple Watchにも最後の洗濯日やタイマーの状態などが残ります。洗濯の履歴はiPhoneに保存します。</p>
         </details>
         <details>
           <summary>どこからダウンロードできますか？</summary>
