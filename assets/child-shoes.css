@@ -1,0 +1,39 @@
+/* 子ども靴のガイド。品番と寸法をひとまとまりで読めるようにする。 */
+.foot-measures{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.foot-measures :is(th,td){padding:8px 2px;text-align:center;border:1px solid var(--line);background:var(--surface)}
+.foot-measures th{background:var(--soft)}
+.foot-measures caption,.shoe-table caption{text-align:left;font-weight:700;margin-bottom:8px}
+.foot-measures{margin-bottom:1em}
+.shoe-table+.shoe-table{margin-top:32px}
+.shoe-table{line-height:1.5;font-variant-numeric:tabular-nums}
+.shoe-table :is(th,td){padding:8px 10px;text-wrap:wrap;vertical-align:middle}
+.shoe-table thead th:first-child{width:41%}
+.shoe-table thead th:nth-child(2){width:24%}
+.shoe-table .brand{display:inline-block;max-width:100%;color:var(--muted);font-weight:500}
+.shoe-table .size-step{margin-left:.5em;color:var(--muted)}
+.selected-size,.selected-only .shoe-table td div{display:none}
+.selected-only .selected-size{display:inline}
+.shoe-table [hidden],.shoe-table[hidden]{display:none}
+.shoe-filters:not([hidden]){display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center;gap:8px 12px;margin-bottom:10px}
+.shoe-filters label{font-weight:700;min-width:0}
+.shoe-filters select{display:block;width:100%;min-height:44px;margin-top:4px;border-radius:12px;padding:6px 8px;border:1px solid var(--muted);background:var(--surface);color:var(--text);font:inherit}
+.shoe-filters select:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.shoe-filters .button{justify-self:start;min-height:44px;cursor:pointer;font:inherit;font-size:.9em;padding-inline:8px}
+.shoe-range:not([hidden]){display:flex;align-items:center;gap:.4em;min-height:44px;font-size:.9em;cursor:pointer}
+.shoe-range input{width:1.2em;height:1.2em;margin:0;accent-color:var(--accent)}
+main.guide .shoe-count{grid-column:1/-1;margin:0;font-weight:700}
+main.guide .shoe-note{font-size:.9em;line-height:1.6;margin-bottom:.6em;color:var(--muted)}
+@media(max-width:640px){
+  .shoe-table caption{display:block}
+  .shoe-table .brand{font-size:.92em}
+  .shoe-table tbody tr{display:flex;flex-wrap:wrap;column-gap:.8em;margin:0;padding:7px 10px;border-radius:0;border-width:0 0 1px;background:var(--surface);overflow:visible}
+  .shoe-table tbody :is(th,td){padding:0;border:0;background:transparent;min-width:0}
+  .shoe-table tbody th{flex-basis:100%}
+  .shoe-table tbody td{width:auto;font-size:.9em}
+  .shoe-table tbody td:first-of-type{font-weight:700}
+  .shoe-table tbody td:last-child{margin-left:auto;text-align:right}
+}
+@media(max-width:350px){
+  .shoe-table tbody tr{padding-inline:7px}
+  .shoe-table tbody th{font-size:.9375em}
+}

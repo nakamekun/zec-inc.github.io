@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>子ども靴のサイズ別一覧｜表示サイズと幅から探す | ZEC</title>
+  <meta name="description" content="子ども靴を8cmから31cmまでの表示サイズで絞り込めます。瞬足、IFME、ミキハウスなどの品番ごとに、ハーフサイズの有無や幅表記をメーカーや販売店の情報で確認できます。">
+  <link rel="canonical" href="https://zec-inc.jp/guides/child-shoe-sizes/ja/">
+  <link rel="alternate" hreflang="ja" href="https://zec-inc.jp/guides/child-shoe-sizes/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://zec-inc.jp/guides/child-shoe-sizes/ja/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ZEC">
+  <meta property="og:title" content="子ども靴のサイズ別一覧｜表示サイズと幅から探す">
+  <meta property="og:description" content="子ども靴を8cmから31cmまでの表示サイズで絞り込めます。瞬足、IFME、ミキハウスなどの品番ごとに、ハーフサイズの有無や幅表記をメーカーや販売店の情報で確認できます。">
+  <meta property="og:url" content="https://zec-inc.jp/guides/child-shoe-sizes/ja/">
+  <meta property="og:image" content="https://zec-inc.jp/favicon.svg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "測った足長をそのまま選ぶ？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "表では、靴の箱やタグに書かれる表示サイズを選びます。まず左右の足長を測り、メーカーのサイズ案内を見て、試したいサイズを決めてください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "同じサイズ範囲なら、どの靴にもハーフサイズがある？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "品番によってサイズの刻みが違います。たとえば瞬足のJJ-195には18.5cmがありますが、フォーマルのJC-203は18cmの次が19cmです。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "子ども靴のサイズ別一覧｜表示サイズと幅から探す",
+      "datePublished": "2026-12-26",
+      "dateModified": "2026-12-26",
+      "inLanguage": "ja",
+      "mainEntityOfPage": "https://zec-inc.jp/guides/child-shoe-sizes/ja/",
+      "image": "https://zec-inc.jp/favicon.svg"
+    }
+  ]
+}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/assets/site.css?v=20261226y">
+  <script src="/assets/theme.js?v=20261226c"></script>
+  <link rel="stylesheet" href="/assets/child-shoes.css?v=20261226b">
+  <script defer src="/assets/child-shoes.js?v=20261226b"></script>
+</head>
+<body>
+  <header class="site">
+    <div class="site-in">
+      <a class="logo" href="/"><i></i>ZEC</a>
+      <nav aria-label="メイン">
+        <a href="/">ホーム</a>
+        <a href="/apps/ja/">アプリ</a>
+        <a href="/guides/">ガイド一覧</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="detail guide">
+    <nav class="crumbs" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/apps/foot-size-check/ja/">足はかる</a></li><li aria-current="page">サイズ別の子ども靴</li></ol></nav>
+
+    <section>
+      <h1><span class="phrase">サイズ別に探す</span><span class="phrase">子ども靴</span></h1>
+      <p>選ぶのは、靴の箱やタグにある<strong>表示サイズ</strong>です。まだ決めていないときは、<a href="#measure">両足を測って</a>からメーカーのサイズ案内を見てみましょう。</p>
+    </section>
+
+    <section id="choose">
+      <h2><span class="phrase">サイズと幅で</span><span class="phrase">靴を探す</span></h2>
+      <p class="actions"><a href="/guides/child-shoe-width/ja/">幅の見方</a><a href="#half">ハーフサイズ</a><a href="#formal">式典用の靴</a></p>
+      <div class="shoe-filters" hidden>
+        <label>表示サイズ<select id="shoe-size"><option value="">すべて</option></select></label>
+        <label>幅の表記<select id="shoe-width"><option value="">すべて</option></select></label>
+        <button type="button" class="button">条件をクリア</button>
+        <label class="shoe-range" hidden><input type="checkbox">サイズ展開を見る</label>
+        <p class="shoe-count" role="status"></p>
+      </div>
+      <p class="shoe-note"><time datetime="2026-12-26">2026年12月26日</time>の掲載サイズです。在庫や色ごとのサイズは各品番のリンク先でご確認ください。</p>
+      <p class="shoe-note" id="vans"><a href="https://www.vans.co.jp/size-chart.html">VANS</a>はJP表記（<span class="unit">16.5</span>は目安<span class="unit">18cm</span>）。</p>
+      <table class="comparison-table shoe-table" id="shoes">
+        <caption>普段の靴・通学靴・上履きなど</caption>
+        <thead><tr><th scope="col">ブランド・品番</th><th scope="col">幅の表記</th><th scope="col">表示サイズ</th></tr></thead>
+        <tbody>
+          <tr data-sizes="16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/sjc2400-b"><span class="phrase">瞬足</span> <span class="phrase">JC-240</span></a></th>
+            <td><span class="width"><span class="phrase">1E</span></span></td>
+            <td><div><span class="phrase">16〜23cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-5311"><span class="phrase">20-5311</span></a></th>
+            <td><span class="width"><span class="phrase">E相当</span></span></td>
+            <td><div><span class="phrase">15〜21cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/lec8530-ow"><span class="phrase">瞬足</span> <span class="phrase">LC-853</span></a></th>
+            <td><span class="width"><span class="phrase">1E</span></span></td>
+            <td><div><span class="phrase">16〜23cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-5346"><span class="phrase">20-5346</span></a></th>
+            <td><span class="width"><span class="phrase">E相当</span></span></td>
+            <td><div><span class="phrase">19.5〜24.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-5351"><span class="phrase">運動用</span> <span class="phrase">20-5351</span></a></th>
+            <td><span class="width"><span class="phrase">E相当</span></span></td>
+            <td><div><span class="phrase">19.5〜24.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-5836"><span class="phrase">20-5836</span></a></th>
+            <td><span class="width"><span class="phrase">E相当</span></span></td>
+            <td><div><span class="phrase">19.5〜24.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-5837"><span class="phrase">20-5837</span></a></th>
+            <td><span class="width"><span class="phrase">E相当</span></span></td>
+            <td><div><span class="phrase">19.5〜24.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-6322-2"><span class="phrase">運動用</span> <span class="phrase">20-6322</span></a></th>
+            <td><span class="width"><span class="phrase">E相当</span></span></td>
+            <td><div><span class="phrase">19.5〜24.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-5352"><span class="phrase">水遊び・夏</span> <span class="phrase">20-5352</span></a></th>
+            <td><span class="width"><span class="phrase">E相当</span></span></td>
+            <td><div><span class="phrase">19.5〜24.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-6329"><span class="phrase">水遊び・夏</span> <span class="phrase">20-6329</span></a></th>
+            <td><span class="width"><span class="phrase">E相当</span></span></td>
+            <td><div><span class="phrase">19.5〜24.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr data-sizes="15 16 17 18 19 20 21 21.5 22">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/csc4017-n"><span class="phrase">プチピオ</span> <span class="phrase">C-401</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">15〜21cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">21.5・22cm</span></div></td>
+          </tr>
+          <tr data-sizes="13 13.5 14 14.5 15 15.5 16">
+            <th scope="row"><span class="brand">ミキハウス</span> <a href="https://www.mikihouse.co.jp/products/11-9304-798"><span class="phrase">11-9304-798</span></a></th>
+            <td><span class="width"><span class="phrase">2Eラスト</span></span></td>
+            <td><div><span class="phrase">13〜16cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="21 21.5 22 22.5 23 23.5 24 24.5 25">
+            <th scope="row"><span class="brand">ミズノ</span> <a href="https://jpn.mizuno.com/ec/g/gK1GC242506210/"><span class="phrase">運動用</span> <span class="phrase">K1GC2425</span></a></th>
+            <td><span class="width"><span class="phrase">2E(ノーマル)</span><span class="phrase">相当の方向け</span></span></td>
+            <td><div><span class="phrase">21〜25cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16 17 18 19 20 21 21.5 22 22.5 23 23.5 24 24.5 25">
+            <th scope="row"><span class="brand">アサヒ</span> <a href="https://www.asahi-netshop.com/shopdetail/000000000304/ct317/page1/recommend/"><span class="phrase">KE74554</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">16〜21cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">21.5〜25cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="17 18 19 20 21 21.5 22 22.5 23 23.5 24 24.5 25 25.5 26">
+            <th scope="row"><span class="brand">ムーンスター</span> <a href="https://item.rakuten.co.jp/yoikutsu/11330076/"><span class="phrase">SS J01SD</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">17〜21cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">21.5〜26cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5 25 25.5 26 26.5 27">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/sjj1950-w-w"><span class="phrase">瞬足</span> <span class="phrase">JJ-195</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">15〜27cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="13 13.5 14 14.5 15 15.5 16">
+            <th scope="row"><span class="brand">ミキハウス</span> <a href="https://www.mikihouse.co.jp/products/11-9305-791"><span class="phrase">11-9305-791</span></a></th>
+            <td><span class="width"><span class="phrase">2Eラスト</span></span></td>
+            <td><div><span class="phrase">13〜16cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="19 20 21 21.5 22 22.5 23 23.5 24">
+            <th scope="row"><span class="brand">アサヒ</span> <a href="https://www.asahi-netshop.com/shopdetail/000000001663/ct317/page1/recommend/"><span class="phrase">KE74935TA</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">19〜21cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">21.5〜24cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="14 15 16 17 18 19 20 21 21.5 22 22.5 23 23.5 24 24.5 25 25.5 26 26.5 27 27.5 28 29 30">
+            <th scope="row"><span class="brand">ムーンスター</span> <a href="https://www.moonstar.co.jp/moonstartimes/2026/08/post-49.html"><span class="phrase">上履き</span> <span class="phrase">11210352</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">14〜21cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">21.5〜28cm</span><span class="size-step phrase">0.5cm刻み</span></div><div><span class="phrase">29・30cm</span></div></td>
+          </tr>
+          <tr data-sizes="15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5 25 25.5 26 26.5 27">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/sjj1970-w-w"><span class="phrase">瞬足</span> <span class="phrase">JJ-197</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">15〜27cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="13.5 14 14.5 15 15.5">
+            <th scope="row"><span class="brand">ミキハウス</span> <a href="https://www.mikihouse.co.jp/products/13-9312-571"><span class="phrase">13-9312-571</span></a></th>
+            <td><span class="width"><span class="phrase">2Eラスト設計</span></span></td>
+            <td><div><span class="phrase">13.5〜15.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="19 20 21 21.5 22 22.5 23 23.5 24">
+            <th scope="row"><span class="brand">アサヒ</span> <a href="https://www.asahi-netshop.com/shopdetail/000000001671/ct277-1-4/page1/recommend/"><span class="phrase">KE74974TA</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">19〜21cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">21.5〜24cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="14 14.5 15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5 25">
+            <th scope="row"><span class="brand">ムーンスター</span> <a href="https://item.rakuten.co.jp/yoikutsu/1213016/"><span class="phrase">上履き</span> <span class="phrase">CR ST11 2E</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">14〜25cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/lej8360-p"><span class="phrase">瞬足</span> <span class="phrase">LJ-836</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">15〜24.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16 17 18 19">
+            <th scope="row"><span class="brand">ミキハウス</span> <a href="https://www.mikihouse.co.jp/products/12-9402-491"><span class="phrase">12-9402-491</span></a></th>
+            <td><span class="width"><span class="phrase">2Eラスト設計</span></span></td>
+            <td><div><span class="phrase">16〜19cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="13 14 15 16 17 18 19 20 21">
+            <th scope="row"><span class="brand">アサヒ</span> <a href="https://www.asahi-netshop.com/shopdetail/000000001588/"><span class="phrase">上履き</span> <span class="phrase">KD37184</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">13〜21cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 16 17 18 19 20 21 21.5 22 22.5 23 23.5 24">
+            <th scope="row"><span class="brand">ムーンスター</span> <a href="https://www.moonstar.co.jp/moonstartimes/2026/08/post-49.html"><span class="phrase">上履き</span> <span class="phrase">11210794</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">15〜21cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">21.5〜24cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5 25">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/sjc2390-bk"><span class="phrase">瞬足</span> <span class="phrase">JC-239</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">16〜25cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16 17 18 19 20 21">
+            <th scope="row"><span class="brand">ミキハウス</span> <a href="https://www.mikihouse.co.jp/products/13-9401-570"><span class="phrase">13-9401-570</span></a></th>
+            <td><span class="width"><span class="phrase">2Eラスト設計</span></span></td>
+            <td><div><span class="phrase">16〜21cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="14 15 16 17 18 19 20 21 21.5 22 22.5 23 23.5 24 24.5 25 25.5 26 26.5 27 27.5 28 29">
+            <th scope="row"><span class="brand">アサヒ</span> <a href="https://www.asahi-netshop.com/shopdetail/000000001363/ct286-2-8/page1/recommend/"><span class="phrase">上履き</span> <span class="phrase">KD38561</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">14〜21cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">21.5〜27.5cm</span><span class="size-step phrase">0.5cm刻み</span></div><div><span class="phrase">28・29cm</span></div></td>
+          </tr>
+          <tr data-sizes="16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/sjc2660-bk"><span class="phrase">瞬足</span> <span class="phrase">JC-266</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">16〜21cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16 17 18 19">
+            <th scope="row"><span class="brand">ミキハウス</span> <a href="https://www.mikihouse.co.jp/products/63-9401-148"><span class="phrase">63-9401-148</span></a></th>
+            <td><span class="width"><span class="phrase">2Eラスト</span></span></td>
+            <td><div><span class="phrase">16〜19cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="14 15 16 17 18 19 20 21 21.5 22 22.5 23 23.5 24 24.5 25 25.5 26 26.5 27 27.5 28 29">
+            <th scope="row"><span class="brand">アサヒ</span> <a href="https://www.asahi-netshop.com/shopdetail/000000001483/ct286-2/page1/"><span class="phrase">上履き</span> <span class="phrase">KD38571</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">14〜21cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">21.5〜27.5cm</span><span class="size-step phrase">0.5cm刻み</span></div><div><span class="phrase">28・29cm</span></div></td>
+          </tr>
+          <tr data-sizes="16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5 25">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/sjj2410-b"><span class="phrase">瞬足</span> <span class="phrase">JJ-241</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">16〜25cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16 17 18 19 20">
+            <th scope="row"><span class="brand">ミキハウス</span> <a href="https://www.mikihouse.co.jp/products/63-9403-571"><span class="phrase">63-9403-571</span></a></th>
+            <td><span class="width"><span class="phrase">2Eラスト設計</span></span></td>
+            <td><div><span class="phrase">16〜20cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/lec8520-sx"><span class="phrase">瞬足</span> <span class="phrase">LC-852</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">16〜23cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="17 18 19 20 21 21.5 22 22.5 23 23.5 24 24.5">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/sjj2780-gm"><span class="phrase">瞬足</span> <span class="phrase">JJ-278</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">17〜21cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">21.5〜24.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5 25 25.5 26 26.5 27">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/sjj1960-w-w"><span class="phrase">瞬足</span> <span class="phrase">JJ-196</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">19〜27cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="19 20 21 21.5 22 22.5 23 23.5 24 24.5">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/lej8850-by"><span class="phrase">瞬足</span> <span class="phrase">LJ-885</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">19〜21cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">21.5〜24.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5 25">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/ski0017-b-b"><span class="phrase">瞬足</span> <span class="phrase">内外兼用</span> <span class="phrase">CI-001</span></a></th>
+            <td><span class="width"><span class="phrase">2E</span></span></td>
+            <td><div><span class="phrase">15〜25cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr data-sizes="16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5 25">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/sjj2870-b-bk"><span class="phrase">瞬足</span> <span class="phrase">JJ-287</span></a></th>
+            <td><span class="width"><span class="phrase">2.5E</span></span></td>
+            <td><div><span class="phrase">16〜25cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/lej8860-p-br"><span class="phrase">瞬足</span> <span class="phrase">LJ-886</span></a></th>
+            <td><span class="width"><span class="phrase">2.5E</span></span></td>
+            <td><div><span class="phrase">19〜24.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr data-sizes="12 12.5 13 13.5 14 14.5 15">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/sjb0680-na"><span class="phrase">瞬足</span> <span class="phrase">JB-068</span></a></th>
+            <td><span class="width"><span class="phrase">3E</span></span></td>
+            <td><div><span class="phrase">12〜15cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="12 12.5 13 13.5 14 14.5 15">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-5301"><span class="phrase">20-5301</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">12〜15cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="21 21.5 22 22.5 23 23.5 24 24.5">
+            <th scope="row"><span class="brand">ミズノ</span> <a href="https://jpn.mizuno.com/ec/g/gK1GC260601210/"><span class="phrase">運動用</span> <span class="phrase">K1GC2606</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span><span class="phrase">(ワイド)</span><span class="phrase">の方向け</span></span></td>
+            <td><div><span class="phrase">21〜24.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16 17 18 19 20 21 21.5 22 22.5 23 23.5 24">
+            <th scope="row"><span class="brand">アウトドアプロダクツ</span> <a href="https://www.asahi-netshop.com/shopdetail/000000001571/ct277/page1/recommend/"><span class="phrase">KE77017</span></a></th>
+            <td><span class="width"><span class="phrase">3E</span></span></td>
+            <td><div><span class="phrase">16〜21cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">21.5〜24cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="12.5 13 13.5 14 14.5">
+            <th scope="row"><span class="brand">ムーンスター</span> <a href="https://shop.akachan.jp/shop/g/g264994001/"><span class="phrase">アイボリー</span> <span class="phrase">B172</span></a></th>
+            <td><span class="width"><span class="phrase">3E</span></span></td>
+            <td><div><span class="phrase">12.5〜14.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16 17 18 19 20 21 21.5 22">
+            <th scope="row"><span class="brand">ハルタ</span> <a href="https://www.haruta-shoes.co.jp/items/01048140"><span class="phrase">通学・式典兼用</span> <span class="phrase">01048140</span></a></th>
+            <td><span class="width"><span class="phrase">3E</span></span></td>
+            <td><div><span class="phrase">16〜21cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">21.5・22cm</span></div></td>
+          </tr>
+          <tr data-sizes="12 12.5 13 13.5 14 14.5 15">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/sjb1790-b"><span class="phrase">瞬足</span> <span class="phrase">JB-179</span></a></th>
+            <td><span class="width"><span class="phrase">3E</span></span></td>
+            <td><div><span class="phrase">12〜15cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="12 12.5 13 13.5 14 14.5 15">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-5305-2"><span class="phrase">20-5305</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">12〜15cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="19 20 21 21.5 22 22.5 23 23.5 24 24.5 25">
+            <th scope="row"><span class="brand">アウトドアプロダクツ</span> <a href="https://www.asahi-netshop.com/shopdetail/000000001570/"><span class="phrase">KE77006</span></a></th>
+            <td><span class="width"><span class="phrase">3E</span></span></td>
+            <td><div><span class="phrase">19〜21cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">21.5〜25cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 16 17">
+            <th scope="row"><span class="brand">ムーンスター</span> <a href="https://shop.akachan.jp/shop/g/g264873001/"><span class="phrase">かもめ</span> <span class="phrase">2146JR</span></a></th>
+            <td><span class="width"><span class="phrase">3E</span></span></td>
+            <td><div><span class="phrase">15〜17cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="14 14.5 15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/skf2600-b"><span class="phrase">瞬足</span> <span class="phrase">C-260</span></a></th>
+            <td><span class="width"><span class="phrase">3E</span></span></td>
+            <td><div><span class="phrase">14〜22cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="12 12.5 13 13.5 14 14.5 15">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-5324"><span class="phrase">20-5324</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">12〜15cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="21 21.5 22 22.5 23 23.5 24 24.5 25 25.5 26 26.5 27 28 29 30">
+            <th scope="row"><span class="brand">アウトドアプロダクツ</span> <a href="https://www.asahi-netshop.com/shopdetail/000000001587/ct277/page1/recommend/"><span class="phrase">KE77023</span></a></th>
+            <td><span class="width"><span class="phrase">3E</span></span></td>
+            <td><div><span class="phrase">21〜27cm</span><span class="size-step phrase">0.5cm刻み</span></div><div><span class="phrase">28〜30cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="14 14.5 15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5 25">
+            <th scope="row"><span class="brand">ムーンスター</span> <a href="https://item.rakuten.co.jp/yoikutsu/st11-3e/"><span class="phrase">上履き</span> <span class="phrase">CR ST11 3E</span></a></th>
+            <td><span class="width"><span class="phrase">3E</span></span></td>
+            <td><div><span class="phrase">14〜25cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="14 14.5 15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/skf2620-nb"><span class="phrase">瞬足</span> <span class="phrase">C-262</span></a></th>
+            <td><span class="width"><span class="phrase">3E</span></span></td>
+            <td><div><span class="phrase">14〜22cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="12 12.5 13 13.5 14 14.5 15">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-6300"><span class="phrase">20-6300</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">12〜15cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5 25">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/sjj1990-b"><span class="phrase">瞬足</span> <span class="phrase">JJ-199</span></a></th>
+            <td><span class="width"><span class="phrase">3E</span></span></td>
+            <td><div><span class="phrase">16〜25cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/30-5313-2"><span class="phrase">30-5313</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">15〜21cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5 25">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/lec8140-lv-pp"><span class="phrase">瞬足</span> <span class="phrase">LC-814</span></a></th>
+            <td><span class="width"><span class="phrase">3E</span></span></td>
+            <td><div><span class="phrase">16〜25cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/30-6318-2"><span class="phrase">30-6318</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">15〜21cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5 25 25.5 26">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/sjj1520-b-b"><span class="phrase">瞬足</span> <span class="phrase">防水・厚底</span> <span class="phrase">JJ-152</span></a></th>
+            <td><span class="width"><span class="phrase">3E</span></span></td>
+            <td><div><span class="phrase">19〜26cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="11.5 12 12.5 13">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-4826"><span class="phrase">冬用</span> <span class="phrase">20-4826</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">11.5〜13cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="11.5 12 12.5 13">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-6800"><span class="phrase">歩き始め</span> <span class="phrase">20-6800</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">11.5〜13cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="12 12.5 13 13.5 14 14.5 15">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-4829"><span class="phrase">冬用</span> <span class="phrase">20-4829</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">12〜15cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="12 12.5 13 13.5 14 14.5 15">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-4830"><span class="phrase">冬用</span> <span class="phrase">20-4830</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">12〜15cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="12 12.5 13 13.5 14 14.5 15">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-5303"><span class="phrase">水遊び・夏</span> <span class="phrase">20-5303</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">12〜15cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="12 12.5 13 13.5 14 14.5 15">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-6303"><span class="phrase">水遊び・夏</span> <span class="phrase">20-6303</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">12〜15cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="12 12.5 13 13.5 14 14.5">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/30-5813"><span class="phrase">冬用</span> <span class="phrase">30-5813</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">12〜14.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="13 14 15 16 17 18 19">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/50-4831"><span class="phrase">雨用</span> <span class="phrase">50-4831</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">13〜19cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-5318"><span class="phrase">水遊び・夏</span> <span class="phrase">20-5318</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">15〜21cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-5319"><span class="phrase">水遊び・夏</span> <span class="phrase">20-5319</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">15〜21cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-5344"><span class="phrase">水遊び・夏</span> <span class="phrase">20-5344</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">15〜21cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 15.5 16 16.5 17 17.5 18 18.5 19">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-5348"><span class="phrase">水遊び・夏</span> <span class="phrase">20-5348</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">15〜19cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 15.5 16 16.5 17 17.5 18 18.5 19">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-5357"><span class="phrase">水遊び・夏</span> <span class="phrase">20-5357</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">15〜19cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 16 17 18 19">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-5839"><span class="phrase">冬用</span> <span class="phrase">20-5839</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">15〜19cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-6315"><span class="phrase">水遊び・夏</span> <span class="phrase">20-6315</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">15〜21cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 16 17 18 19">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/20-6812"><span class="phrase">冬用</span> <span class="phrase">20-6812</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">15〜19cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/sc-0002"><span class="phrase">上履き</span> <span class="phrase">SC-0002</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">15〜24cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/sc-0007"><span class="phrase">上履き</span> <span class="phrase">SC-0007</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">15〜24cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24">
+            <th scope="row"><span class="brand">IFME</span> <a href="https://ifme.jp/products/sc-0009"><span class="phrase">上履き</span> <span class="phrase">SC-0009</span></a></th>
+            <td><span class="width"><span class="phrase">3E相当</span></span></td>
+            <td><div><span class="phrase">15〜24cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr data-sizes="17 17.5 18 18.5 19 19.5 20 20.5 21 21.5">
+            <th scope="row"><span class="brand">ニューバランス</span> <a href="https://item.rakuten.co.jp/yoikutsu/pv323/"><span class="phrase">PV323</span></a></th>
+            <td><span class="width"><span class="phrase">W</span></span></td>
+            <td><div><span class="phrase">17〜21.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr data-sizes="12 12.5 13 13.5 14 14.5 15">
+            <th scope="row"><span class="brand">コンバース</span> <a href="https://converse.co.jp/products/32713560"><span class="phrase">32713560</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">12〜15cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16.5 17.5 18.5 19 20 21">
+            <th scope="row"><span class="brand">VANS</span> <a href="https://www.vans.co.jp/p/%E3%82%AD%E3%83%83%E3%82%BA_%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B9%E3%82%AF%E3%83%BC%E3%83%AB_v/VN000CYDTD81.html"><span class="phrase">VN000CYDTD81</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">16.5〜18.5cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">19〜21cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22">
+            <th scope="row"><span class="brand">ミズノ</span> <a href="https://jpn.mizuno.com/ec/g/gC1GD264201150/"><span class="phrase">C1GD2642</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">15〜22cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="8 9 10 11 12 13 14 15 16">
+            <th scope="row"><span class="brand">ナイキ</span> <a href="https://www.nike.com/jp/t/%E3%83%8A%E3%82%A4%E3%82%AD-%E3%82%B3%E3%83%BC%E3%83%88-%E3%83%9C%E3%83%AD%E3%83%BC-low-%E3%83%AA%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88-%E3%83%99%E3%83%93%E3%83%BC%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%BA-Hwr009Jf/DV5458-008"><span class="phrase">DV5458-008</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">8〜16cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="13 13.5 14 14.5 15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5 25 25.5 26 26.5 27 27.5 28 29">
+            <th scope="row"><span class="brand">教育シューズ</span> <a href="https://www.power-shoes.com/shopdetail/000000000145/"><span class="phrase">上履き</span> <span class="phrase">バレーDX</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">13〜27.5cm</span><span class="size-step phrase">0.5cm刻み</span></div><div><span class="phrase">28・29cm</span></div></td>
+          </tr>
+          <tr data-sizes="12 12.5 13 13.5 14 14.5 15">
+            <th scope="row"><span class="brand">ムーンスター</span> <a href="https://item.rakuten.co.jp/yoikutsu/12111424/"><span class="phrase">AP B61</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">12〜15cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="12 13 14 15 16">
+            <th scope="row"><span class="brand">プーマ</span> <a href="https://item.rakuten.co.jp/puma/400583_01/"><span class="phrase">400583-01</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">12〜16cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="12 12.5 13 13.5 14">
+            <th scope="row"><span class="brand">アカチャンホンポ</span> <a href="https://shop.akachan.jp/shop/g/g264433201/"><span class="phrase">白</span> <span class="phrase">264433201</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">12〜14cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="17 18 19 20 21 21.5 22 22.5 23">
+            <th scope="row"><span class="brand">アディダス</span> <a href="https://item.rakuten.co.jp/adidas/kj1939/"><span class="phrase">運動用</span> <span class="phrase">KJ1939</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">17〜21cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">21.5〜23cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="12 12.5 13 13.5 14">
+            <th scope="row"><span class="brand">アキレス</span> <a href="https://shop.akachan.jp/shop/g/g264408301/"><span class="phrase">瞬足</span> <span class="phrase">白</span> <span class="phrase">JB-274</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">12〜14cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="13 13.5 14.5">
+            <th scope="row"><span class="brand">アシックス</span> <a href="https://shop.akachan.jp/shop/g/g264490901/"><span class="phrase">アイボリー</span> <span class="phrase">KT-ESG3</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">13・13.5・14.5cm</span></div></td>
+          </tr>
+          <tr data-sizes="12 12.5 13 13.5 14 14.5 15">
+            <th scope="row"><span class="brand">コンバース</span> <a href="https://converse.co.jp/products/37303762"><span class="phrase">37303762</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">12〜15cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16.5 17.5 18.5 19 20 21">
+            <th scope="row"><span class="brand">VANS</span> <a href="https://www.vans.co.jp/p/%E3%82%AD%E3%83%83%E3%82%BA_%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B9%E3%82%AF%E3%83%BC%E3%83%AB/VN000CYVRV21.html"><span class="phrase">VN000CYVRV21</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">16.5〜18.5cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">19〜21cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16.5 17 17.5 18 18.5 19 19.5 20 20.5 21">
+            <th scope="row"><span class="brand">ミズノ</span> <a href="https://jpn.mizuno.com/ec/g/gC1GD261001165/"><span class="phrase">C1GD2610</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">16.5〜21cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22">
+            <th scope="row"><span class="brand">ナイキ</span> <a href="https://www.nike.com/jp/t/%E3%83%8A%E3%82%A4%E3%82%AD-%E3%82%B3%E3%83%BC%E3%83%88-%E3%83%9C%E3%83%AD%E3%83%BC-low-%E3%83%AA%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88-%E3%83%AA%E3%83%88%E3%83%AB%E3%82%AD%E3%83%83%E3%82%BA%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%BA-Hwr009Jf/DV5457-600"><span class="phrase">DV5457-600</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">16.5〜22cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="14 15 16 17 18 19 20 21 21.5 22 22.5 23 23.5 24 24.5 25 25.5 26 26.5 27 27.5 28 29 30">
+            <th scope="row"><span class="brand">教育シューズ</span> <a href="https://www.power-shoes.com/shopdetail/000000000147/"><span class="phrase">上履き</span> <span class="phrase">2型</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">14〜21cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">21.5〜28cm</span><span class="size-step phrase">0.5cm刻み</span></div><div><span class="phrase">29・30cm</span></div></td>
+          </tr>
+          <tr data-sizes="15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23">
+            <th scope="row"><span class="brand">ムーンスター</span> <a href="https://item.rakuten.co.jp/yoikutsu/12241615/"><span class="phrase">SS K1269</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">15〜23cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="12.5 13 13.5 14 14.5">
+            <th scope="row"><span class="brand">アカチャンホンポ</span> <a href="https://shop.akachan.jp/shop/g/g264875901/"><span class="phrase">ピンク</span> <span class="phrase">264875901</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">12.5〜14.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5">
+            <th scope="row"><span class="brand">アディダス</span> <a href="https://item.rakuten.co.jp/adidas/kz6362/"><span class="phrase">KZ6362</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">17〜24.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="12 12.5 13 13.5 14 14.5 15">
+            <th scope="row"><span class="brand">コンバース</span> <a href="https://converse.co.jp/collections/boa/products/37303991"><span class="phrase">ボア</span> <span class="phrase">37303991</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">12〜15cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16.5 17.5 18.5 19 20 21">
+            <th scope="row"><span class="brand">VANS</span> <a href="https://www.vans.co.jp/p/%E3%82%AD%E3%83%83%E3%82%BA_%E3%82%AA%E3%83%BC%E3%82%BB%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF/VN000WWX6BT1.html"><span class="phrase">VN000WWX6BT1</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">16.5〜18.5cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">19〜21cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22">
+            <th scope="row"><span class="brand">ナイキ</span> <a href="https://www.nike.com/jp/t/%E3%83%8A%E3%82%A4%E3%82%AD-%E3%82%B9%E3%82%BF%E3%83%BC-%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC-5-%E3%83%AA%E3%83%88%E3%83%AB%E3%82%AD%E3%83%83%E3%82%BA-%E3%83%A9%E3%83%B3%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%BA-MmP13yRt/HF7005-011"><span class="phrase">運動用</span> <span class="phrase">HF7005-011</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">16.5〜22cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="14 14.5 15 15.5 16 16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22 22.5 23 23.5 24 24.5 25 25.5 26 26.5 27 27.5 28 29 30">
+            <th scope="row"><span class="brand">教育シューズ</span> <a href="https://www.power-shoes.com/shopdetail/000000000143/"><span class="phrase">上履き</span> <span class="phrase">MR2</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">14〜28cm</span><span class="size-step phrase">0.5cm刻み</span></div><div><span class="phrase">29・30cm</span></div></td>
+          </tr>
+          <tr data-sizes="13 13.5 14 14.5 15 15.5 16 16.5 19">
+            <th scope="row"><span class="brand">アカチャンホンポ</span> <a href="https://shop.akachan.jp/shop/g/g263016301/"><span class="phrase">上履き</span> <span class="phrase">263016301</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">13〜16cm</span><span class="size-step phrase">0.5cm刻み</span></div><div><span class="phrase">16.5・19cm</span></div></td>
+          </tr>
+          <tr data-sizes="15 16 17 18 19 20 21 22">
+            <th scope="row"><span class="brand">コンバース</span> <a href="https://converse.co.jp/collections/kids/products/37303410"><span class="phrase">37303410</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">15〜22cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16.5 17.5 18.5 19 20 21">
+            <th scope="row"><span class="brand">VANS</span> <a href="https://www.vans.co.jp/p/%E3%82%AD%E3%83%83%E3%82%BA_%E3%82%AF%E3%83%A9%E3%82%B7%E3%83%83%E3%82%AF_%E3%82%B9%E3%83%AA%E3%83%83%E3%83%9D%E3%83%B3/VN000ZBU6BT1.html"><span class="phrase">VN000ZBU6BT1</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">16.5〜18.5cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">19〜21cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="16.5 17 17.5 18 18.5 19 19.5 20 20.5 21 21.5 22">
+            <th scope="row"><span class="brand">ナイキ</span> <a href="https://www.nike.com/jp/t/%E3%83%8A%E3%82%A4%E3%82%AD-%E3%83%95%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9-%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC-4-%E3%83%AA%E3%83%88%E3%83%AB%E3%82%AD%E3%83%83%E3%82%BA%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%BA-GJtrmBDs/IM1376-500"><span class="phrase">IM1376-500</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">16.5〜22cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="21 21.5 22 22.5 23 23.5 24 24.5 25 25.5 26 26.5 27 27.5 28 29 30 31">
+            <th scope="row"><span class="brand">教育シューズ</span> <a href="https://www.power-shoes.com/shopdetail/000000000156/"><span class="phrase">体育館用</span> <span class="phrase">400</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">21〜28cm</span><span class="size-step phrase">0.5cm刻み</span></div><div><span class="phrase">29〜31cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 16 17 18 19 20 21 22">
+            <th scope="row"><span class="brand">コンバース</span> <a href="https://converse.co.jp/products/37303741"><span class="phrase">37303741</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">15〜22cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="22.5 23 23.5 24 24.5 25">
+            <th scope="row"><span class="brand">ナイキ</span> <a href="https://www.nike.com/jp/t/%E3%83%8A%E3%82%A4%E3%82%AD-%E3%82%B3%E3%83%BC%E3%83%88-%E3%83%9C%E3%83%AD%E3%83%BC-low-%E3%83%AA%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88-%E3%82%B8%E3%83%A5%E3%83%8B%E3%82%A2%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%BA-Hwr009Jf/DV5456-145"><span class="phrase">DV5456-145</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">22.5〜25cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="15 16 17 18 19 20 21 22">
+            <th scope="row"><span class="brand">コンバース</span> <a href="https://converse.co.jp/products/37303751"><span class="phrase">37303751</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">15〜22cm</span><span class="size-step phrase">1cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="22.5 23 23.5 24 24.5 25">
+            <th scope="row"><span class="brand">ナイキ</span> <a href="https://www.nike.com/jp/t/%E3%83%8A%E3%82%A4%E3%82%AD-%E3%82%B9%E3%82%BF%E3%83%BC-%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC-5-%E3%82%B8%E3%83%A5%E3%83%8B%E3%82%A2-%E3%83%A9%E3%83%B3%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%BA-WM39aHJE/HF7004-407"><span class="phrase">運動用</span> <span class="phrase">HF7004-407</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">22.5〜25cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+          <tr data-sizes="22.5 23 23.5 24 24.5 25">
+            <th scope="row"><span class="brand">ナイキ</span> <a href="https://www.nike.com/jp/t/%E3%83%8A%E3%82%A4%E3%82%AD-%E3%83%95%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9-%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC-4-%E3%82%B8%E3%83%A5%E3%83%8B%E3%82%A2-%E3%83%A9%E3%83%B3%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%BA-KNVLg3qn/IF2893-002"><span class="phrase">運動用</span> <span class="phrase">IF2893-002</span></a></th>
+            <td><span class="width"><span class="phrase">幅の表示なし</span></span></td>
+            <td><div><span class="phrase">22.5〜25cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+          </tr>
+        </tbody>
+      </table>
+      <div id="formal">
+        <h3 id="formal-title">式典用の靴</h3>
+        <table class="comparison-table shoe-table" id="formal-shoes" aria-labelledby="formal-title">
+          <thead><tr><th scope="col">ブランド・品番</th><th scope="col">幅の表記</th><th scope="col">表示サイズ</th></tr></thead>
+          <tbody>
+            <tr data-sizes="15 16 17 18 19 20 21 21.5 22 22.5 23 23.5 24 24.5">
+              <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/sjc2030-b-b"><span class="phrase">瞬足</span> <span class="phrase">JC-203</span></a></th>
+              <td><span class="width"><span class="phrase">2E</span></span></td>
+              <td><div><span class="phrase">15〜21cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">21.5〜24.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+            </tr>
+            <tr data-sizes="15 16 17 18 19 20 21 21.5 22 22.5 23 23.5 24 24.5">
+              <th scope="row"><span class="brand">アキレス</span> <a href="https://achilles-webshop.com/products/sjc2020-b-b"><span class="phrase">瞬足</span> <span class="phrase">JC-202</span></a></th>
+              <td><span class="width"><span class="phrase">2E</span></span></td>
+              <td><div><span class="phrase">15〜21cm</span><span class="size-step phrase">1cm刻み</span></div><div><span class="phrase">21.5〜24.5cm</span><span class="size-step phrase">0.5cm刻み</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><a href="#choose">サイズと幅の選択に戻る</a></p>
+    </section>
+
+    <section id="half">
+      <h2><span class="phrase">ハーフサイズが</span><span class="phrase">あるか確かめる</span></h2>
+      <p>たとえば<span class="unit">18.5cm</span>を探すときは、<strong>サイズの刻み</strong>に注目してください。瞬足の<a href="https://achilles-webshop.com/products/sjj1950-w-w" class="unit">JJ-195</a>には<span class="unit">18.5cm</span>があります。フォーマルの<a href="https://achilles-webshop.com/products/sjc2030-b-b" class="unit">JC-203</a>は<span class="unit">18cm</span>の次が<span class="unit">19cm</span>で、<span class="unit">21cm</span>からは<span class="unit">0.5cm</span>刻みになります。</p>
+      <p>メーカーや販売店が載せているサイズは、色や店舗によっても異なります。たとえば<a href="https://item.rakuten.co.jp/yoikutsu/1213016/">ムーンスターの上履き CR ST11（2E）</a>は<span class="unit">25cm</span>までありますが、ミントなど一部の色は<span class="unit">21cm</span>までです。</p>
+      <h3>幅の表記で絞り込むには</h3>
+      <p>「幅の表示なし」は、メーカーや販売店の掲載情報で幅の記号を確認できなかった靴です。ニューバランスの「W」はEに換算せず、そのまま載せています。</p>
+      <p>幅を選ぶと、表記が一致する靴だけが残ります。「3E」と「3E相当」、「2E」と「2Eラスト設計」は別々に探せます。<a href="/guides/child-shoe-width/ja/">足囲と幅の記号の読み方</a>もあわせてご覧ください。</p>
+    </section>
+
+    <section id="measure">
+      <h2><span class="phrase">買う前に</span><span class="phrase">両足を測る</span></h2>
+      <p>紙の上に立ってもらい、左右の足をなぞります。かかとから一番長い指先までが足長です。<a href="/guides/child-foot-size/ja/">紙と定規で足を測る手順</a>に沿って、左右それぞれの長さを書き留めましょう。</p>
+      <p>メーカーのサイズ案内で試したいサイズを決め、両足で履いて確かめましょう。上履きは<a href="/guides/uwabaki-size/ja/">中敷きでゆとりを確かめる方法</a>もあります。</p>
+      <p>なぞった紙をiPhoneで撮ると、<span class="unit">足はかる</span>で足長と足幅の目安を左右別に記録できます。足囲は測れないので、メジャーで別に測ってください。</p>
+      <p><a class="button primary" href="/apps/foot-size-check/ja/"><span class="phrase">足はかるの</span><span class="phrase">使い方を見る</span></a></p>
+    </section>
+
+    <section>
+      <h2>出典</h2>
+      <ul class="sources">
+        <li><a href="https://fha.gr.jp/ashi/size">足と靴と健康協議会「靴のサイズについて」</a>（足長と足囲、年齢区分、試し履き）</li>
+        <li><a href="https://www.moonstar.co.jp/kidsnavi/foot/">ムーンスター「キッズナビ」</a>（子どもの足長と足囲の測り方）</li>
+        <li><a href="/apps/foot-size-check/ja/">足はかるの機能と使い方</a>（計測と記録）</li>
+      </ul>
+      <p class="note">確認日 <time datetime="2026-12-26">2026年12月26日</time>。表の品番から、幅とサイズの出典となるメーカーや販売店のページを開けます。</p>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="site-in">
+      <nav aria-label="フッター"><a href="/apps/">Apps</a><a href="/works/">Works</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

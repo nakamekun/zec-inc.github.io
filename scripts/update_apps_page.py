@@ -1794,7 +1794,7 @@ def render_shell(
 {render_head(title, description, canonical, og_image, alternates)}{json_block}  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="{FONTS_CSS}">
-  <link rel="stylesheet" href="/assets/site.css?v=20261226x">
+  <link rel="stylesheet" href="/assets/site.css?v=20261226y">
   <script src="/assets/theme.js?v={theme_version}"></script>
 </head>
 <body>
@@ -2599,7 +2599,7 @@ def render_ja_redirect(app: dict[str, Any], overrides: dict[str, Any]) -> str:
 <head>
 {render_head(title, title, page_url(app, "ja"))}  <meta name="robots" content="noindex">
   <meta http-equiv="refresh" content="0; url={href}">
-  <link rel="stylesheet" href="/assets/site.css?v=20261226x">
+  <link rel="stylesheet" href="/assets/site.css?v=20261226y">
 </head>
 <body>
   <main><p><a href="{href}">{html.escape(title)}</a></p></main>
