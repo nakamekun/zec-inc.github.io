@@ -47,6 +47,14 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "写真を2MB以下にするには？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "「2 MB」を選び、仕上がりの容量と縦横を確認してJPGを保存します。元の写真や切り抜いた範囲より大きくはせず、容量に合わせてさらに縮める場合があります。"
+          }
+        },
+        {
+          "@type": "Question",
           "name": "提出条件を自動判定しますか？",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -55,10 +63,10 @@
         },
         {
           "@type": "Question",
-          "name": "無料の範囲は？",
+          "name": "動画も無料で小さくできますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "1枚ずつの全機能とプリセット1件です。Proで複数枚と複数プリセットを使えます。"
+            "text": "動画は1本ずつ無料で、上限は1〜1000MBです。写真も1枚ずつ無料で、プリセットを1件保存できます。一括処理と複数のプリセットにはProが必要です。"
           }
         }
       ]
@@ -155,18 +163,19 @@
     <section class="block prose">
       <h2>概要</h2>
       <p class="lead-para">提出用の写真を、容量上限・ピクセル・切り抜きで整えます。仕上がりの実容量とピクセルを保存前に確認でき、元写真は変更しません。</p>
-      <p>1枚ずつとプリセット1件は無料です。Proでは複数枚を同じ設定で処理し、プリセットを複数保存できます。位置情報は削除し、撮影日は設定で削除できます。</p>
+      <p>幅と高さを指定すると、その比率で切り抜けます。元の範囲より大きくはしません。容量に収めるため、まずJPGの画質を調整し、必要なら縦横も縮めます。</p>
+      <p>動画の上限は写真とは別に1〜1000MBで指定できます。音声を残し、必要なときだけ圧縮してコピーを作ります。写真は1枚ずつ、動画は1本ずつ無料です。</p>
     </section>
 
     <section class="block">
       <h2>主な機能</h2>
       <ul class="feature-grid">
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>容量上限と仕上がり実容量の確認</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>長辺または幅×高さの指定</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>長辺や幅と高さを指定</strong>。拡大はせず、容量によっては指定より小さくなります。</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>自由切り抜きと複数の縦横比</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>JPGで写真・ファイルへ保存、共有、ドラッグ</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>位置情報を削除し</strong>、撮影日は任意で削除</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>1枚とプリセット1件は無料</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>JPGから位置情報を削除</strong>。撮影日も設定で削除できます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>写真は1枚ずつ</strong>、動画は1本ずつ無料。プリセットは1件まで無料。</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Proで複数枚処理・複数プリセット</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>端末内処理・広告なし・25言語対応</span></li>
       </ul>
@@ -184,33 +193,38 @@
     <section class="block">
       <h2>使い方</h2>
       <ol class="steps">
-        <li><span>写真を選びます。</span></li>
-        <li><span>容量上限・ピクセル・切り抜きを設定します。</span></li>
-        <li><span>実容量とピクセルを確認し、新しいJPGを保存・共有します。</span></li>
+        <li><span>HEIC・PNG・JPGの写真を選びます。</span></li>
+        <li><span>提出条件が2MB以下なら「2 MB」を選びます。200KBなら本体の「指定…」から選べます。</span></li>
+        <li><span>必要に応じて幅と高さを指定し、切り抜きます。容量を優先するため、指定より小さくなることがあります。</span></li>
+        <li><span>仕上がりの容量と縦横のピクセル数を確かめてから、JPGを保存・共有します。</span></li>
       </ol>
     </section>
 
     <div class="info-pair">
       <section class="info-card">
         <h2>価格</h2>
-        <p>1枚ずつの全機能とプリセット1件は無料で、広告はありません。任意のPhoto Resize Proは月額・年額の自動更新サブスクリプションで、複数枚処理と複数プリセットを追加します。無料体験がある場合の条件は購入画面に表示されます。最新条件はApp Storeでご確認ください。</p>
+        <p>写真は1枚ずつ、動画は1本ずつ無料です。プリセットも1件保存できます。広告はありません。任意のPhoto Resize Proは月額・年額の自動更新サブスクリプションです。一括処理と複数のプリセットを使えます。無料体験の条件は購入画面で、最新の料金はApp Storeでご確認ください。</p>
         <p class="meta">価格・提供状況は国や地域によって異なり、App Store上で変更される場合があります。</p>
       </section>
       <section class="info-card">
         <h2>プライバシー</h2>
-        <p>写真は端末内で処理し、サーバーへ送りません。元写真は変更せず、書き出しでは位置情報を削除し、撮影日は設定に応じて保持または削除します。</p>
+        <p>写真は端末内で処理し、サーバーへ送りません。元写真は変更せず、JPGの書き出しでは位置情報を削除し、撮影日は設定に応じて保持または削除します。</p>
       </section>
     </div>
 
     <section class="block faq">
       <h2>よくある質問</h2>
         <details>
+          <summary>写真を2MB以下にするには？</summary>
+          <p>「2 MB」を選び、仕上がりの容量と縦横を確認してJPGを保存します。元の写真や切り抜いた範囲より大きくはせず、容量に合わせてさらに縮める場合があります。</p>
+        </details>
+        <details>
           <summary>提出条件を自動判定しますか？</summary>
           <p>いいえ。仕上がりの容量とピクセルを確認し、提出先の条件と比べてください。</p>
         </details>
         <details>
-          <summary>無料の範囲は？</summary>
-          <p>1枚ずつの全機能とプリセット1件です。Proで複数枚と複数プリセットを使えます。</p>
+          <summary>動画も無料で小さくできますか？</summary>
+          <p>動画は1本ずつ無料で、上限は1〜1000MBです。写真も1枚ずつ無料で、プリセットを1件保存できます。一括処理と複数のプリセットにはProが必要です。</p>
         </details>
     </section>
 

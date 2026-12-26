@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Remove Photo Location: ExifOff | ZEC Apps</title>
-  <meta name="description" content="ExifOff removes location and EXIF metadata from photos on iPhone and iPad. See where a photo was taken on a map, then share a clean copy. Free, on-device.">
+  <meta name="description" content="ExifOff removes location and EXIF data on your iPhone or iPad. Check a photo’s GPS coordinates on a map when available. Share a verified copy for free.">
   <link rel="canonical" href="https://zec-inc.jp/apps/exifoff/">
   <link rel="alternate" hreflang="en" href="https://zec-inc.jp/apps/exifoff/">
   <link rel="alternate" hreflang="ja" href="https://zec-inc.jp/apps/exifoff/ja/">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ZEC Apps">
   <meta property="og:title" content="Remove Photo Location: ExifOff | ZEC Apps">
-  <meta property="og:description" content="ExifOff removes location and EXIF metadata from photos on iPhone and iPad. See where a photo was taken on a map, then share a clean copy. Free, on-device.">
+  <meta property="og:description" content="ExifOff removes location and EXIF data on your iPhone or iPad. Check a photo’s GPS coordinates on a map when available. Share a verified copy for free.">
   <meta property="og:url" content="https://zec-inc.jp/apps/exifoff/">
   <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/5e/bc/045ebc8e-9cfc-121f-72ce-3d614d266994/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg">
   <script type="application/ld+json">
@@ -26,7 +26,7 @@
     {
       "@type": "SoftwareApplication",
       "name": "Remove Photo Location: ExifOff",
-      "description": "ExifOff removes location and EXIF metadata from photos on iPhone and iPad. See where a photo was taken on a map, then share a clean copy. Free, on-device.",
+      "description": "ExifOff removes location and EXIF data on your iPhone or iPad. Check a photo’s GPS coordinates on a map when available. Share a verified copy for free.",
       "operatingSystem": "iOS",
       "offers": {
         "@type": "Offer",
@@ -58,7 +58,7 @@
           "name": "Are my photos uploaded to a server?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Metadata checking and cleaning run entirely on your device. There is no account, no upload, and no tracking."
+            "text": "No. Opening the map may send coordinates to Apple to look up a place name, but the photo stays on your device."
           }
         },
         {
@@ -66,7 +66,7 @@
           "name": "Does it delete or change my original photos?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. ExifOff always creates a new copy for saving or sharing. Your originals are never edited or deleted."
+            "text": "No. ExifOff leaves originals untouched and makes a separate copy for sharing."
           }
         },
         {
@@ -74,7 +74,7 @@
           "name": "What metadata does it remove?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The new copy is created without the source photo's metadata, including location data. HEIC, PNG, and JPEG keep their original format. Before cleaning, the app shows whether location data was found (and where it was taken on a map) plus the date taken, camera, size, and file type."
+            "text": "It removes capture details such as location, date and camera. Photos keep their JPEG, PNG or HEIC format. HEIC is encoded again at high quality."
           }
         },
         {
@@ -90,15 +90,15 @@
           "name": "Can I use it without opening the app?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Share photos from Photos or another app to ExifOff via the share sheet and share the copies right away. It also works in Shortcuts."
+            "text": "Yes. Choose ExifOff in the Photos share sheet to make copies without opening the map. These copies aren’t kept in Created in the main app. Shortcuts are also supported."
           }
         },
         {
           "@type": "Question",
-          "name": "Why should I remove EXIF data before sharing?",
+          "name": "How do I know the location is gone from a photo or video?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Photos can carry embedded location coordinates and other details about when and how they were taken. Stripping that metadata before posting or sending prevents strangers from learning where a photo was taken."
+            "text": "ExifOff reads the copy again and only offers it for saving or sharing if it passes the metadata check. The original stays untouched. Check the picture for visible clues too."
           }
         }
       ]
@@ -162,7 +162,7 @@
       <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/5e/bc/045ebc8e-9cfc-121f-72ce-3d614d266994/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" alt="Remove Photo Location: ExifOff app icon" width="96" height="96">
       <div>
         <h1>Remove Photo Location: ExifOff</h1>
-        <p class="tagline">Remove photo location and other EXIF metadata. See where a photo was taken on a map, check what it reveals, then share a clean copy.</p>
+        <p class="tagline">Remove photo location and EXIF data. If GPS data is available, check the map before sharing a copy.</p>
         <div class="actions">
           <a class="button primary" href="https://apps.apple.com/us/app/remove-photo-location-exifoff/id6789844259?uo=4">View on the App Store</a>
           <a class="button" href="/apps/">All ZEC Apps</a>
@@ -194,28 +194,29 @@
 
     <section class="block prose">
       <h2>Overview</h2>
-      <p class="lead-para">ExifOff checks what a photo reveals and creates a clean copy for safer sharing. Pick a photo to see whether it contains location data (and where it was taken, on a map), along with basics like date taken, camera, image size, original file type, and file size - then create a new copy with the metadata removed before you post or send it. HEIC, PNG, and JPEG keep their original format; only the photo info is removed.</p>
-      <p>It is a single-purpose privacy tool, not a photo editor or a full EXIF browser: it shows only the fields that matter for a sharing decision, and it never edits or deletes your originals. Everything runs on your device with no account, no upload, and no tracking. It is free, with no ads and no subscription.</p>
-      <p>You can clean up to 50 photos at once, and even clean straight from the share sheet - share photos from Photos or another app to ExifOff and share the copies right away. It also works on iPad and in Shortcuts.</p>
+      <p class="lead-para">ExifOff checks what a photo reveals and makes a copy without the capture details. The original stays untouched. Open one photo to check the date and camera. If ExifOff can read the coordinates, tap Location to open a map.</p>
+      <p>Metadata removal happens on your device. Opening the map may send coordinates to Apple for a place name. The photo itself isn’t sent.</p>
+      <p>Clean up to 50 photos at once. Choosing ExifOff in the Photos share sheet starts making copies without opening a map. For video, use the main app.</p>
     </section>
 
     <section class="block">
       <h2>Main Features</h2>
       <ul class="feature-grid">
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>See whether location (GPS) data is found in a photo, and see where it was taken on a map</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Check for GPS data and open the map when coordinates are available.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Check key metadata</strong>: date taken, camera, image size, original file type, and file size</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Create a copy without the metadata</strong> - HEIC, PNG, and JPEG keep their original format, and originals stay untouched</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Copies keep their JPEG</strong>, PNG or HEIC format. HEIC is encoded again at high quality.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Clean up to 50 photos at once, then save or share them together</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Clean straight from the share sheet</strong>: share photos from Photos or another app and share the copies right away</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Works on iPad and in Shortcuts</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Everything runs on your device</strong> - no account, no upload, no tracking; free, with no ads and no subscription</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Video and audio aren’t re-encoded. ExifOff rechecks the copy for location, recording date, camera and software details.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>On-device metadata removal. Free</strong>, with no account, ads, tracking or subscription.</span></li>
       </ul>
     </section>
 
     <section class="block">
       <h2>Who It Is For</h2>
       <ul class="audience-grid">
-        <li>Anyone posting photos to social media who doesn&#x27;t want to reveal where they were taken</li>
+        <li>Anyone who wants to remove GPS data before posting photos online</li>
         <li>People selling items online who share photos taken at home</li>
         <li>Parents sharing kids&#x27; photos and worried about embedded location data</li>
         <li>Users sending photos to strangers via marketplaces, forums, or chat apps</li>
@@ -226,11 +227,10 @@
     <section class="block">
       <h2>How to Use</h2>
       <ol class="steps">
-        <li><span>Open ExifOff and pick a photo (or select up to 50 at once).</span></li>
-        <li><span>Review what the photo reveals: whether location data was found (and where it was taken on a map), plus date taken, camera, size, and file type.</span></li>
-        <li><span>Tap to create a clean copy - a new file without the source metadata, in the original format.</span></li>
-        <li><span>Save the clean copy or share it straight from the app.</span></li>
-        <li><span>Alternatively, share photos to ExifOff from the share sheet of Photos or another app and share the copies right away.</span></li>
+        <li><span>Open a photo or video in ExifOff.</span></li>
+        <li><span>Review the capture details. If the photo has readable coordinates, tap Location to see the map.</span></li>
+        <li><span>Make a copy if there are details to remove. If none are found, the detail screen won’t show the copy button. “Could not verify” doesn’t mean the location is absent.</span></li>
+        <li><span>Save or share the copy once it passes the second check. Look for visible clues such as signs and house numbers too.</span></li>
       </ol>
     </section>
 
@@ -242,7 +242,7 @@
       </section>
       <section class="info-card">
         <h2>Privacy</h2>
-        <p>All processing happens on your device - photos are never uploaded, and there is no account and no tracking. ExifOff creates new clean copies for sharing; it does not edit or delete your original photos. See the App Store privacy label for the current details.</p>
+        <p>Metadata removal happens on your device. Opening the map may send coordinates to Apple for a place name. The photo itself isn’t sent. There’s no account or tracking. Original photos and videos are never edited or deleted.</p>
       </section>
     </div>
 
@@ -254,15 +254,15 @@
         </details>
         <details>
           <summary>Are my photos uploaded to a server?</summary>
-          <p>No. Metadata checking and cleaning run entirely on your device. There is no account, no upload, and no tracking.</p>
+          <p>No. Opening the map may send coordinates to Apple to look up a place name, but the photo stays on your device.</p>
         </details>
         <details>
           <summary>Does it delete or change my original photos?</summary>
-          <p>No. ExifOff always creates a new copy for saving or sharing. Your originals are never edited or deleted.</p>
+          <p>No. ExifOff leaves originals untouched and makes a separate copy for sharing.</p>
         </details>
         <details>
           <summary>What metadata does it remove?</summary>
-          <p>The new copy is created without the source photo&#x27;s metadata, including location data. HEIC, PNG, and JPEG keep their original format. Before cleaning, the app shows whether location data was found (and where it was taken on a map) plus the date taken, camera, size, and file type.</p>
+          <p>It removes capture details such as location, date and camera. Photos keep their JPEG, PNG or HEIC format. HEIC is encoded again at high quality.</p>
         </details>
         <details>
           <summary>Can I clean multiple photos at once?</summary>
@@ -270,11 +270,11 @@
         </details>
         <details>
           <summary>Can I use it without opening the app?</summary>
-          <p>Yes. Share photos from Photos or another app to ExifOff via the share sheet and share the copies right away. It also works in Shortcuts.</p>
+          <p>Yes. Choose ExifOff in the Photos share sheet to make copies without opening the map. These copies aren’t kept in Created in the main app. Shortcuts are also supported.</p>
         </details>
         <details>
-          <summary>Why should I remove EXIF data before sharing?</summary>
-          <p>Photos can carry embedded location coordinates and other details about when and how they were taken. Stripping that metadata before posting or sending prevents strangers from learning where a photo was taken.</p>
+          <summary>How do I know the location is gone from a photo or video?</summary>
+          <p>ExifOff reads the copy again and only offers it for saving or sharing if it passes the metadata check. The original stays untouched. Check the picture for visible clues too.</p>
         </details>
     </section>
 

@@ -58,31 +58,31 @@
           "name": "すべての追跡パラメータを削除できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "あらゆる追跡の仕組みを完全に除去できると保証できるアプリはありません。CleanURL Tapはよく使われるURLのノイズを対象としていて、どのパラメータを消したかも確認できます。機密性の高いリンクは、送る前にご自身でも確認してください。"
+            "text": "すべては消せません。よく使われる追跡項目を対象にします。消した項目名は6種類まで、残りは件数で表示します。"
           }
         },
         {
           "@type": "Question",
-          "name": "どんな人に向いていますか？",
+          "name": "共有したリンクで商品の色が変わったら、どう直せますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "リンクをコピーして共有する機会が多く、送る・保存する・投稿する前にサッとURLを整えたい方に向いています。"
+            "text": "元のリンクを本体に貼り、「クリーニング設定」で消す種類を減らしてください。ページが開かないときも同じです。「?」以降をすべて消すと、色やサイズも消えることがあります。共有メニューとショートカットでは常に標準設定を使います。"
           }
         },
         {
           "@type": "Question",
-          "name": "ブラウザの代わりになりますか？",
+          "name": "「消すものはありませんでした」と出たのに、なぜURLが変わったの？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "いいえ。CleanURL TapはURLを整理するための小さなユーティリティで、ブラウザを置き換えるものではありません。共有メニューやショートカットから、アプリを開かずに使えます。"
+            "text": "この表示は、今の設定で消した追跡項目が0件という意味です。転送用リンクから行き先だけを取り出すと、項目を消さなくてもURLが変わります。"
           }
         },
         {
           "@type": "Question",
-          "name": "リンクはどこかに送信されますか？",
+          "name": "リンクの整理に通信は必要ですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "いいえ。処理は端末内で完結し、アカウント、解析、URL履歴、クリーン処理のための通信はありません。データの取り扱いの正式な情報は、App Storeのプライバシーラベルをご確認ください。"
+            "text": "整理だけなら通信しません。「行き先を確かめる」を押すと、短縮リンクを最大3段までたどります。再試行を含めて通信は計6回までです。行き先のページは開きませんが、短縮サービスにIPアドレスや時刻が残ることがあります。"
           }
         },
         {
@@ -187,8 +187,8 @@
     <section class="block prose">
       <h2>概要</h2>
       <p class="lead-para">CleanURL Tapは、コピーしたURLに付いている追跡パラメータやキャンペーンタグなどの「余計な部分」を取り除く、リンク整理専用アプリです。iOSの追跡防止で消えないUTM、アフィリエイトタグ、広告クリックID、ショップの長い引数は、コピーしたリンクに残ることがあります。</p>
-      <p>URLだけでなく文章をまるごと貼り付けても、中のリンクをすべてきれいにし、URL以外の文字はそのまま残します。消したパラメータ名は取り消し線つきの札で確認でき、色・サイズ・数量など商品の選択情報は残します。共有メニューやショートカットから、アプリを開かずに整理することもできます。</p>
-      <p>処理は端末内で完結し、無料で広告もありません。あらゆるパラメータを完全に除去できると約束するものではないため、機密性の高いリンクを送る前には、整理後のURLをご自身でも確認することをおすすめします。</p>
+      <p>文章を貼ると、本文や改行は残してリンクをまとめて整理します。標準設定では色・サイズ・数量などを残します。「?」以降をすべて消すと、商品の選択も消えることがあります。</p>
+      <p>リンクの整理は端末内で行います。対応する短縮リンクで「行き先を確かめる」を押すと、短縮サービスに問い合わせます。無料で広告はありません。</p>
     </section>
 
     <section class="block">
@@ -196,11 +196,11 @@
       <ul class="feature-grid">
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>リンクからUTM・アフィリエイトタグ・広告クリックIDなどの追跡パラメータを削除</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>文章内の複数URLをまとめて整理（URL以外の文字と改行はそのまま）</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>消したパラメータ名を</strong>、取り消し線つきの札で確認</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>共有メニューとショートカットから、アプリを開かずに実行</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Amazon</strong>、楽天、eBay、Etsy、AliExpress、SNS、一般的なリンクに対応。色・サイズ・数量など商品の選択情報は保持</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>消す種類を自分でON・OFF</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>処理は端末内で完結</strong>。アカウント、広告、解析、URL履歴はありません</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>消した項目名は取り消し線付きで6種類まで表示。残りは件数で表示します。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>共有メニューとショートカットは標準設定で実行</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Amazon</strong>、楽天、eBay、Etsy、AliExpress、SNSなどのリンクに対応。標準設定では色やサイズなどを残します。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>本体の「クリーニング設定」で消す種類を選択</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>整理は端末内</strong>。アカウント、広告、解析、URL履歴はありません。</span></li>
       </ul>
     </section>
 
@@ -219,9 +219,9 @@
       <ol class="steps">
         <li><span>App StoreからCleanURL Tapをインストールします。</span></li>
         <li><span>Safariや他のアプリで、リンク（またはリンクを含む文章）をコピーします。</span></li>
-        <li><span>CleanURL Tapに貼り付けるか、共有メニューやショートカットから、アプリを開かずに整理します。</span></li>
-        <li><span>整理後のリンクと、消したパラメータの札を確認してから、共有または保存します。</span></li>
-        <li><span>消す種類は、アプリの設定でON・OFFを選べます。</span></li>
+        <li><span>本体に貼り付け、「クリーニング設定」で消す種類を選びます。標準設定なら共有メニューやショートカットからも使えます。</span></li>
+        <li><span>短縮リンクの行き先を知りたいときは、本体で「行き先を確かめる」を押します。対応する短縮サービスと通信します。安全性の判定はしません。</span></li>
+        <li><span>整理後のリンクと、商品の色やサイズなどの選択を確認してから共有・保存します。</span></li>
       </ol>
     </section>
 
@@ -233,7 +233,7 @@
       </section>
       <section class="info-card">
         <h2>プライバシー</h2>
-        <p>処理は端末内で完結します。App Storeの説明のとおり、アカウント、広告、解析、URL履歴、クリーン処理のための通信はありません。1.5 からは、短縮リンクで「行き先を確かめる」を押したときだけ、そのよく知られた短縮サービスに HTTPS で 1 回問い合わせて転送先の住所を読み取ります。行き先のページは開きません。データの取り扱いの正式な内容は、App Storeページのプライバシーラベルをご確認ください。</p>
+        <p>リンクの整理だけなら通信はなく、履歴も残しません。「行き先を確かめる」を押すと、対応する短縮リンクを最大3段までたどります。短縮サービスへの問い合わせは再試行を含めて計6回までです。行き先のページは開きません。短縮サービスにIPアドレスや時刻が記録されることがあります。</p>
       </section>
     </div>
 
@@ -245,19 +245,19 @@
         </details>
         <details>
           <summary>すべての追跡パラメータを削除できますか？</summary>
-          <p>あらゆる追跡の仕組みを完全に除去できると保証できるアプリはありません。CleanURL Tapはよく使われるURLのノイズを対象としていて、どのパラメータを消したかも確認できます。機密性の高いリンクは、送る前にご自身でも確認してください。</p>
+          <p>すべては消せません。よく使われる追跡項目を対象にします。消した項目名は6種類まで、残りは件数で表示します。</p>
         </details>
         <details>
-          <summary>どんな人に向いていますか？</summary>
-          <p>リンクをコピーして共有する機会が多く、送る・保存する・投稿する前にサッとURLを整えたい方に向いています。</p>
+          <summary>共有したリンクで商品の色が変わったら、どう直せますか？</summary>
+          <p>元のリンクを本体に貼り、「クリーニング設定」で消す種類を減らしてください。ページが開かないときも同じです。「?」以降をすべて消すと、色やサイズも消えることがあります。共有メニューとショートカットでは常に標準設定を使います。</p>
         </details>
         <details>
-          <summary>ブラウザの代わりになりますか？</summary>
-          <p>いいえ。CleanURL TapはURLを整理するための小さなユーティリティで、ブラウザを置き換えるものではありません。共有メニューやショートカットから、アプリを開かずに使えます。</p>
+          <summary>「消すものはありませんでした」と出たのに、なぜURLが変わったの？</summary>
+          <p>この表示は、今の設定で消した追跡項目が0件という意味です。転送用リンクから行き先だけを取り出すと、項目を消さなくてもURLが変わります。</p>
         </details>
         <details>
-          <summary>リンクはどこかに送信されますか？</summary>
-          <p>いいえ。処理は端末内で完結し、アカウント、解析、URL履歴、クリーン処理のための通信はありません。データの取り扱いの正式な情報は、App Storeのプライバシーラベルをご確認ください。</p>
+          <summary>リンクの整理に通信は必要ですか？</summary>
+          <p>整理だけなら通信しません。「行き先を確かめる」を押すと、短縮リンクを最大3段までたどります。再試行を含めて通信は計6回までです。行き先のページは開きませんが、短縮サービスにIPアドレスや時刻が残ることがあります。</p>
         </details>
         <details>
           <summary>どこからダウンロードできますか？</summary>

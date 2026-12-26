@@ -50,7 +50,7 @@
           "name": "外出先から見られますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "いいえ。つながるのは2台が同じ Wi-Fi にあるときだけです。外出先から見る機能はありません。"
+            "text": "同じWi-Fiにつないだ端末間でのみ使えます。外出先の別の回線からは見られません。"
           }
         },
         {
@@ -58,7 +58,7 @@
           "name": "映像はクラウドを通りますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "いいえ。映像と音は2台の端末の間を暗号化（TLS）した接続で直接通ります。アカウントも中継サーバーもありません。"
+            "text": "通りません。映像と音はペアにした端末間で暗号化して直接送ります。"
           }
         },
         {
@@ -66,7 +66,39 @@
           "name": "カメラ側の端末をロックしてもいいですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "カメラ側はアプリを開いたままにしてください。ロックすると撮影が止まります。発熱や電池切れでも止まります。"
+            "text": "ロックすると撮影が止まります。アプリを開いたまま「画面を暗くする」を使ってください。発熱や電池切れでも止まることがあります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "見る側をロックしても音は聞こえますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "接続中で音声を再生していて、音量がゼロでなければ、ロック中も聞けます。見る側のアプリを終了すると、音声も検知の通知も止まります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "途中で音が切れたらどうすればいい？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "見る側を開き直し、ライブ映像と音を確認してください。アプリを開いている間は再接続を試みます。ロック中やホーム画面で音が途切れると、裏で再接続は続けません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "一晩中ずっと録画しますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Proで録画するのは、泣き声や動きを検知した前後の短い動画です。検知には見逃しや誤反応があります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Proを契約した見る側を閉じても録画できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "カメラ側のアプリを開いたままなら、Proの最終確認から最長7日間は録画できます。録画の保存日数とは別です。ペアを設定し直すか、契約した見る側でProが使えなくなったと確認すると、引き継ぎは終わります。カメラ側のアプリを再起動したら、Proの見る側をつなぎ直してください。"
           }
         },
         {
@@ -170,21 +202,21 @@
 
     <section class="block prose" aria-labelledby="why-heading">
       <h2 id="why-heading">なぜ要るか</h2>
-          <p>家事をしながら隣の部屋でお昼寝中のようすを見たい、別の部屋にいる犬や猫を確かめたい。手元の iPhone や iPad 2台でできます。使わなくなった古い iPhone を、見守りカメラとしてもう一度使えます。</p>
-          <p>アカウント登録もクラウドも中継サーバーもありません。映像と音は、家の Wi-Fi の中であなたの2台の端末の間だけを、暗号化した接続で直接通ります。録画もつないだ端末の中だけに残ります。</p>
-          <p>設定は QR コードを一度読み取るだけ。見る側1台へのライブの映像と音、夜間補正、自動再接続は無料で、時間制限もありません。</p>
+          <p>家事をしながら隣の部屋でお昼寝中のようすを見たい、別の部屋にいる犬や猫を確かめたい。手元の iPhone や iPad 2台でできます。使わなくなったiOS 17以降の iPhone を、見守りカメラとしてもう一度使えます。</p>
+          <p>映像と音は同じWi-Fiでペアにした端末間を、暗号化して直接送ります。録画は端末に残ります。アカウントもクラウドも中継サーバーも使いません。</p>
+          <p>見る側は無料で1台、Proで最大4台です。ライブの映像と音、夜間補正に時間制限はありません。接続が切れると、見る側はアプリを開いている間に再接続を試みます。</p>
     </section>
 
     <section class="block">
       <h2>主な機能</h2>
       <ul class="feature-grid">
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>同じ Wi-Fi の2台の間でライブの映像と音</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>QR コードを一度読み取るだけのペアリングと自動再接続</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>同じWi-Fiでペアにした端末にライブ映像と音声を送信</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>QRコードでペアリング</strong>。見る側のアプリを開いている間は再接続を試みます。</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>暗い部屋を見やすくする夜間補正</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>端末間の直接の暗号化（TLS）接続、アカウント・クラウド・中継サーバーなし</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pro：泣き声や動きの検知と見る側への通知</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pro：検知した瞬間の自動録画（1日・3日・7日から保存日数を選択）</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pro：見る側を最大4台に、カメラ側へ話しかける</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Proでは泣き声や動きを検知し、通知を許可した見る側に知らせます。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Proは検知前後の短い動画を残し</strong>、再接続時に残っている分を転送します。保存期間は1・3・7日。端末ごとに100件または500MBが上限で、古い録画から早めに消えることがあります。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>見る側は無料で1台</strong>、Proで最大4台。Proではカメラ側に話しかけられます。</span></li>
       </ul>
     </section>
 
@@ -192,10 +224,12 @@
     <section class="block">
       <h2>使い方</h2>
       <ol class="steps">
-        <li><span>2台の端末を同じ Wi-Fi につなぎます。</span></li>
-        <li><span>1台で「カメラ」、もう1台で「見る側」を選びます。</span></li>
-        <li><span>カメラに出る QR コードを見る側で読み取ります。</span></li>
-        <li><span>カメラ側はアプリを開いたままにします。見る側にライブの映像と音が届きます。</span></li>
+        <li><span>iOS・iPadOS 17以降の2台を同じWi-Fiにつなぎます。ゲスト用Wi-Fiでは端末同士がつながらないことがあります。</span></li>
+        <li><span>1台で「カメラにする」、もう1台で「見る側にする」を選び、それぞれ「続ける」を押します。</span></li>
+        <li><span>両方でローカルネットワークへのアクセスを許可します。カメラ側ではカメラとマイクの使用も許可します。</span></li>
+        <li><span>カメラに出たQRコードを、見る側で読み取ります。</span></li>
+        <li><span>カメラ側のアプリは開いたままにします。暗くしたいときは「画面を暗くする」を使います。ロックや別のアプリへの切り替えで撮影は止まります。</span></li>
+        <li><span>見る側をロックする前に、音量を上げて音声が流れていることを確認します。ロック中やホーム画面で音が止まったら、見る側を開き直して映像と音を確認してください。</span></li>
       </ol>
     </section>
 
@@ -204,7 +238,7 @@
       <h3>向いている人</h3>
       <ul class="audience-grid">
             <li>隣の部屋で眠る赤ちゃんのようすを、映像と音で見たい保護者。</li>
-            <li>使わなくなった iPhone や iPad を家の中のカメラにしたい人。</li>
+            <li>iOS・iPadOS 17以降の予備の端末を家の中のカメラにしたい人。</li>
             <li>家の中の映像をクラウドに通したくない人。</li>
       </ul>
       <h3>向いていない人</h3>
@@ -217,7 +251,7 @@
     <div class="info-pair">
       <section class="info-card">
         <h2>価格</h2>
-        <p>ダウンロードは無料です。見る側1台へのライブの映像と音、夜間補正、自動再接続は無料で、時間制限はありません。任意の Pro は月額・年額の自動更新サブスクリプションで、検知と通知、自動録画、見る側最大4台、話しかけを追加します。料金は地域により異なります。App Store でご確認ください。</p>
+        <p>見る側1台へのライブ映像と音声、夜間補正は時間制限なく無料です。Proでは見る側を最大4台までつなげます。泣き声や動きの検知と通知、自動録画、カメラ側への話しかけも使えます。どちらか1台にProがあれば、ペアにした2台で使えます。Proは月額・年額の自動更新制です。料金はApp Storeでご確認ください。</p>
         <p class="meta">価格・提供状況は国や地域によって異なり、App Store上で変更される場合があります。</p>
       </section>
       <section class="info-card">
@@ -230,15 +264,31 @@
       <h2>よくある質問</h2>
         <details>
           <summary>外出先から見られますか？</summary>
-          <p>いいえ。つながるのは2台が同じ Wi-Fi にあるときだけです。外出先から見る機能はありません。</p>
+          <p>同じWi-Fiにつないだ端末間でのみ使えます。外出先の別の回線からは見られません。</p>
         </details>
         <details>
           <summary>映像はクラウドを通りますか？</summary>
-          <p>いいえ。映像と音は2台の端末の間を暗号化（TLS）した接続で直接通ります。アカウントも中継サーバーもありません。</p>
+          <p>通りません。映像と音はペアにした端末間で暗号化して直接送ります。</p>
         </details>
         <details>
           <summary>カメラ側の端末をロックしてもいいですか？</summary>
-          <p>カメラ側はアプリを開いたままにしてください。ロックすると撮影が止まります。発熱や電池切れでも止まります。</p>
+          <p>ロックすると撮影が止まります。アプリを開いたまま「画面を暗くする」を使ってください。発熱や電池切れでも止まることがあります。</p>
+        </details>
+        <details>
+          <summary>見る側をロックしても音は聞こえますか？</summary>
+          <p>接続中で音声を再生していて、音量がゼロでなければ、ロック中も聞けます。見る側のアプリを終了すると、音声も検知の通知も止まります。</p>
+        </details>
+        <details>
+          <summary>途中で音が切れたらどうすればいい？</summary>
+          <p>見る側を開き直し、ライブ映像と音を確認してください。アプリを開いている間は再接続を試みます。ロック中やホーム画面で音が途切れると、裏で再接続は続けません。</p>
+        </details>
+        <details>
+          <summary>一晩中ずっと録画しますか？</summary>
+          <p>Proで録画するのは、泣き声や動きを検知した前後の短い動画です。検知には見逃しや誤反応があります。</p>
+        </details>
+        <details>
+          <summary>Proを契約した見る側を閉じても録画できますか？</summary>
+          <p>カメラ側のアプリを開いたままなら、Proの最終確認から最長7日間は録画できます。録画の保存日数とは別です。ペアを設定し直すか、契約した見る側でProが使えなくなったと確認すると、引き継ぎは終わります。カメラ側のアプリを再起動したら、Proの見る側をつなぎ直してください。</p>
         </details>
         <details>
           <summary>赤ちゃんの安全を守る機器ですか？</summary>

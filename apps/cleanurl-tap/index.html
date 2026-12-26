@@ -58,31 +58,31 @@
           "name": "Does it remove every possible tracking parameter?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No app can guarantee removal of every possible tracking mechanism. CleanURL Tap focuses on common URL clutter, and you can see exactly which parameters were removed. Review sensitive links before sending them."
+            "text": "No. It targets common tracking fields. You’ll see up to six distinct names and a count of the rest. Check the link before sending."
           }
         },
         {
           "@type": "Question",
-          "name": "Who is it for?",
+          "name": "What if a shared link breaks or loses my product choices?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is for people who copy and share links often and want a quick way to clean them before sending, saving, or posting."
+            "text": "Paste the original into the main app and turn off categories in Clean Settings. Removing everything after “?” can clear color or size choices. The share sheet and Shortcuts always use standard settings."
           }
         },
         {
           "@type": "Question",
-          "name": "Does CleanURL Tap replace a browser?",
+          "name": "Why did the link change when it said “Nothing to remove”?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. It is a small URL utility, not a browser replacement. You can use it from the share sheet and Shortcuts without opening the app."
+            "text": "No tracking fields were removed with your settings. The app may still have extracted the destination from a redirect link."
           }
         },
         {
           "@type": "Question",
-          "name": "Are my links sent anywhere?",
+          "name": "Does cleaning a link require an internet connection?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Cleanup happens on your device, with no account, analytics, link history, or network request for cleanup. The App Store privacy label remains the source for current data disclosure details."
+            "text": "No. Only the optional Check destination step contacts supported shorteners. It checks up to three redirects with at most six requests including retries. The destination page stays closed, but the shortener may log your IP address and the time."
           }
         },
         {
@@ -187,8 +187,8 @@
     <section class="block prose">
       <h2>Overview</h2>
       <p class="lead-para">CleanURL Tap is a focused link-cleaning utility for moments when a copied URL contains tracking parameters, campaign tags, or other clutter you do not want to keep. iOS blocks some known tracking, but copied links can still carry UTM campaign tags, affiliate tags, ad click IDs, and long shop parameters.</p>
-      <p>Paste a URL or a whole block of text and CleanURL Tap cleans every link while leaving the rest of the text unchanged. Removed parameter names are shown as crossed-out tags, and product choices such as variant, size, color, and quantity are kept. You can also clean links from the share sheet and Shortcuts without opening the app.</p>
-      <p>Cleanup happens on your device, and everything is free and ad-free. The app does not promise perfect removal of every possible parameter, so review sensitive links before sending them.</p>
+      <p>Paste a block of text to clean all its links and keep the surrounding text and line breaks. Standard settings keep choices like color, size and quantity. Removing everything after “?” can clear those choices.</p>
+      <p>Cleaning works offline. Tapping Check destination on a supported short link contacts the shortener. The app is free with no ads.</p>
     </section>
 
     <section class="block">
@@ -196,11 +196,11 @@
       <ul class="feature-grid">
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Removes tracking parameters such as UTM tags, affiliate tags, and ad click IDs from links</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Cleans every URL inside a block of text at once, leaving the rest of the text unchanged</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Shows removed parameter names as crossed-out tags</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Works from the share sheet and Shortcuts without opening the app</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Handles Amazon</strong>, Rakuten, eBay, Etsy, AliExpress, social, and general links, and keeps choices like variant, size, color, and quantity</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lets you choose which cleanup categories are enabled</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Cleanup runs on your device</strong>, with no account, ads, analytics, or link history</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Shows up to six distinct removed field names with a strikethrough and a count of the rest.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>The share sheet and Shortcuts use standard settings.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Supports Amazon</strong>, Rakuten, eBay, Etsy, AliExpress and social links. Standard settings keep choices like color and size.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Choose categories in Clean Settings in the main app.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>On-device cleaning with no account, ads, analytics or link history.</span></li>
       </ul>
     </section>
 
@@ -219,9 +219,9 @@
       <ol class="steps">
         <li><span>Install CleanURL Tap from the App Store.</span></li>
         <li><span>Copy a link (or a block of text containing links) from Safari or another app.</span></li>
-        <li><span>Paste it into CleanURL Tap, or use the share sheet or Shortcuts to clean it without opening the app.</span></li>
-        <li><span>Review the cleaned link and the removed parameter tags before sharing or saving it.</span></li>
-        <li><span>Choose which cleanup categories are enabled in the app&#x27;s settings.</span></li>
+        <li><span>Paste it into the app and choose categories in Clean Settings. For standard settings, you can also use the share sheet or Shortcuts.</span></li>
+        <li><span>To preview a supported short link, tap Check destination in the app. This contacts the shortener and doesn’t assess site safety.</span></li>
+        <li><span>Check the cleaned link and any product choices before sharing or saving.</span></li>
       </ol>
     </section>
 
@@ -233,7 +233,7 @@
       </section>
       <section class="info-card">
         <h2>Privacy</h2>
-        <p>Cleanup happens on your device. According to the App Store listing, there is no account, advertising, analytics, link history, or network request for cleanup. From version 1.5, only when you tap &quot;Check destination&quot; on a short link, the app asks that well-known short-link service once over HTTPS for the redirect address; it never opens the destination page. For the authoritative summary of data practices, see the privacy label on the app&#x27;s App Store page.</p>
+        <p>Cleaning links works offline and keeps no link history. Check destination contacts supported shorteners for up to three redirects, with at most six requests including retries. It doesn’t load the destination page. The shortener may log your IP address and the time.</p>
       </section>
     </div>
 
@@ -245,19 +245,19 @@
         </details>
         <details>
           <summary>Does it remove every possible tracking parameter?</summary>
-          <p>No app can guarantee removal of every possible tracking mechanism. CleanURL Tap focuses on common URL clutter, and you can see exactly which parameters were removed. Review sensitive links before sending them.</p>
+          <p>No. It targets common tracking fields. You’ll see up to six distinct names and a count of the rest. Check the link before sending.</p>
         </details>
         <details>
-          <summary>Who is it for?</summary>
-          <p>It is for people who copy and share links often and want a quick way to clean them before sending, saving, or posting.</p>
+          <summary>What if a shared link breaks or loses my product choices?</summary>
+          <p>Paste the original into the main app and turn off categories in Clean Settings. Removing everything after “?” can clear color or size choices. The share sheet and Shortcuts always use standard settings.</p>
         </details>
         <details>
-          <summary>Does CleanURL Tap replace a browser?</summary>
-          <p>No. It is a small URL utility, not a browser replacement. You can use it from the share sheet and Shortcuts without opening the app.</p>
+          <summary>Why did the link change when it said “Nothing to remove”?</summary>
+          <p>No tracking fields were removed with your settings. The app may still have extracted the destination from a redirect link.</p>
         </details>
         <details>
-          <summary>Are my links sent anywhere?</summary>
-          <p>No. Cleanup happens on your device, with no account, analytics, link history, or network request for cleanup. The App Store privacy label remains the source for current data disclosure details.</p>
+          <summary>Does cleaning a link require an internet connection?</summary>
+          <p>No. Only the optional Check destination step contacts supported shorteners. It checks up to three redirects with at most six requests including retries. The destination page stays closed, but the shortener may log your IP address and the time.</p>
         </details>
         <details>
           <summary>Where can I download it?</summary>

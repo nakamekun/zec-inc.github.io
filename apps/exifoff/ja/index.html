@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>写真の位置情報を消す - ExifOff | ZEC Apps</title>
-  <meta name="description" content="ExifOffは、写真の位置情報やEXIFなどのメタデータを消してから送れるiPhone・iPadアプリ。撮影場所を地図で確認し、最大50枚をまとめて処理。無料・端末内で完結。">
+  <meta name="description" content="ExifOffは写真の位置情報やEXIFを端末内で外し、元の写真を残す無料アプリです。最大50枚に対応。座標が読めれば地図で場所を確認できます。">
   <link rel="canonical" href="https://zec-inc.jp/apps/exifoff/ja/">
   <link rel="alternate" hreflang="en" href="https://zec-inc.jp/apps/exifoff/">
   <link rel="alternate" hreflang="ja" href="https://zec-inc.jp/apps/exifoff/ja/">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ZEC Apps">
   <meta property="og:title" content="写真の位置情報を消す - ExifOff | ZEC Apps">
-  <meta property="og:description" content="ExifOffは、写真の位置情報やEXIFなどのメタデータを消してから送れるiPhone・iPadアプリ。撮影場所を地図で確認し、最大50枚をまとめて処理。無料・端末内で完結。">
+  <meta property="og:description" content="ExifOffは写真の位置情報やEXIFを端末内で外し、元の写真を残す無料アプリです。最大50枚に対応。座標が読めれば地図で場所を確認できます。">
   <meta property="og:url" content="https://zec-inc.jp/apps/exifoff/ja/">
   <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/5e/bc/045ebc8e-9cfc-121f-72ce-3d614d266994/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg">
   <script type="application/ld+json">
@@ -26,7 +26,7 @@
     {
       "@type": "SoftwareApplication",
       "name": "写真の位置情報を消す - ExifOff",
-      "description": "ExifOffは、写真の位置情報やEXIFなどのメタデータを消してから送れるiPhone・iPadアプリ。撮影場所を地図で確認し、最大50枚をまとめて処理。無料・端末内で完結。",
+      "description": "ExifOffは写真の位置情報やEXIFを端末内で外し、元の写真を残す無料アプリです。最大50枚に対応。座標が読めれば地図で場所を確認できます。",
       "operatingSystem": "iOS",
       "offers": {
         "@type": "Offer",
@@ -58,7 +58,7 @@
           "name": "写真はサーバーにアップロードされますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "されません。メタデータの確認も除去もすべて端末内で行われます。アカウントもアップロードもトラッキングもありません。"
+            "text": "写真は送りません。地図を開いたときに、地名を調べるため座標をAppleに送る場合があります。"
           }
         },
         {
@@ -66,7 +66,7 @@
           "name": "元の写真は削除・変更されますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "いいえ。ExifOffは常に新しいコピーを作って保存・共有します。元の写真が編集されたり削除されたりすることはありません。"
+            "text": "元の写真は変更も削除もしません。保存・共有するのは別のコピーです。"
           }
         },
         {
@@ -74,7 +74,7 @@
           "name": "どんなメタデータが除去されますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "新しいコピーは、位置情報を含む元写真のメタデータを引き継がない形で作られます。HEIC・PNG・JPEGは元の形式のままです。除去の前に、位置情報の有無（撮影場所は地図でも確認できます）や撮影日時・カメラ・サイズ・ファイル形式を確認できます。"
+            "text": "位置情報、撮影日時、カメラなどの情報を外します。写真はJPEG・PNG・HEICの形式を保ち、HEICは高画質で保存し直します。"
           }
         },
         {
@@ -90,15 +90,15 @@
           "name": "アプリを開かずに使えますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。写真アプリなどの共有シートからExifOffを選べば、そのままコピーを共有できます。ショートカットにも対応しています。"
+            "text": "写真アプリの共有からExifOffを選ぶと、地図を開かずにコピーを作れます。このコピーは本体の「作ったもの」には残りません。ショートカットにも対応しています。"
           }
         },
         {
           "@type": "Question",
-          "name": "なぜ共有前にEXIFを消したほうがよいのですか？",
+          "name": "写真や動画から位置情報が消えたか確認できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "写真には撮影場所の座標や撮影状況の情報が埋め込まれていることがあります。投稿や送信の前にメタデータを取り除いておけば、撮影場所を第三者に知られる心配がなくなります。"
+            "text": "ExifOffがコピーを読み直して確認します。確認を通ったコピーだけを保存・共有できます。表札など、写っているものも確認してください。"
           }
         }
       ]
@@ -162,7 +162,7 @@
       <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/5e/bc/045ebc8e-9cfc-121f-72ce-3d614d266994/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" alt="写真の位置情報を消す - ExifOff のアプリアイコン" width="96" height="96">
       <div>
         <h1>写真の位置情報を消す - ExifOff</h1>
-        <p class="tagline">写真の位置情報やEXIFなどの撮影情報を消してから共有。撮影場所を地図で確認し、何が入っているかを見て、撮影情報を外したコピーを作れます。</p>
+        <p class="tagline">写真の位置情報やEXIFなどの撮影情報を消してから共有。座標が読めれば地図で場所を確認でき、元の写真を残してコピーを作れます。</p>
         <div class="actions">
           <a class="button primary" href="https://apps.apple.com/jp/app/remove-photo-location-exifoff/id6789844259?uo=4">App Storeで見る</a>
           <a class="button" href="/guides/remove-photo-location/ja/">iPhone の写真から位置情報を消す3つの方法</a>
@@ -195,28 +195,29 @@
 
     <section class="block prose">
       <h2>概要</h2>
-      <p class="lead-para">ExifOffは、写真がどんな情報を含んでいるかを確認し、安心して共有できるコピーを作るアプリです。写真を選ぶと、位置情報が含まれているかどうか（撮影場所は地図でも確認できます）に加えて、撮影日時・カメラ・画像サイズ・元のファイル形式・ファイルサイズを確認でき、投稿や送信の前に、メタデータを外した新しいコピーを作成できます。HEIC・PNG・JPEGは、元の形式のまま撮影情報だけを外します。</p>
-      <p>写真エディタでも本格的なEXIFビューアでもなく、共有前の判断に必要な項目だけを見せる、プライバシーに特化した単機能の道具です。元の写真の書き換えも削除もしません。処理はすべて端末内で行われ、アカウント不要・アップロードなし・トラッキングなし。無料で、広告もサブスクリプションもありません。</p>
-      <p>最大50枚の一括処理に対応しているほか、共有シートからも使えます。写真アプリなどで写真をExifOffに共有すれば、そのままコピーを共有できます。iPadとショートカットにも対応しています。</p>
+      <p class="lead-para">ExifOffは、写真に含まれる情報を確認し、撮影情報を外したコピーを作るアプリです。元の写真は残ります。写真を1枚開くと、撮影日時やカメラを確認できます。座標が読めれば「位置情報」から地図を開けます。</p>
+      <p>撮影情報を外す処理は端末内で行います。地図を開くと、地名を調べるために座標をAppleに送る場合があります。写真そのものは送りません。</p>
+      <p>写真は最大50枚までまとめて処理できます。写真アプリの共有からExifOffを選ぶと、地図を開かずにコピーの作成が始まります。動画はExifOff本体で選んでください。</p>
     </section>
 
     <section class="block">
       <h2>主な機能</h2>
       <ul class="feature-grid">
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>写真に位置情報（GPS）が含まれているかを表示し、撮影場所を地図で確認</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>写真の位置情報を確認</strong>。座標が読めるときだけ地図を開けます。</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>撮影日時・カメラ・画像サイズ・元のファイル形式・ファイルサイズなどの主要メタデータを確認</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>メタデータを外したコピーを作成</strong>。HEIC・PNG・JPEGは元の形式のまま、元の写真には手を加えません</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>JPEG・PNG・HEICは同じ形式でコピーを作ります。HEICは高画質で保存し直します。</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>最大50枚を一度に処理して、まとめて保存・共有</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>共有シートから直接利用可能</strong>。写真アプリなどで写真を共有し、そのままコピーを共有できます</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>iPadとショートカットにも対応</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>処理はすべて端末内</strong>。アカウント不要・アップロードなし・トラッキングなし。無料で、広告もサブスクリプションもなし</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>動画の映像と音声は再圧縮しません</strong>。コピーに位置情報、撮影日時、カメラ、ソフトウェアの情報などが残っていないか確認します。</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>撮影情報の削除は端末内</strong>。無料で、アカウント、広告、トラッキング、サブスクリプションはありません。</span></li>
       </ul>
     </section>
 
     <section class="block">
       <h2>こんな方に</h2>
       <ul class="audience-grid">
-        <li>撮影場所を知られずにSNSへ写真を投稿したい方</li>
+        <li>位置情報を外してからSNSに写真を投稿したい方</li>
         <li>自宅で撮った写真をフリマやマーケットプレイスに載せる方</li>
         <li>子どもの写真に位置情報が埋め込まれていないか気になる保護者の方</li>
         <li>フリマ・掲示板・チャットなどで面識のない相手に写真を送る方</li>
@@ -227,11 +228,10 @@
     <section class="block">
       <h2>使い方</h2>
       <ol class="steps">
-        <li><span>ExifOffを開き、写真を選びます（最大50枚まで一括選択できます）。</span></li>
-        <li><span>位置情報の有無（撮影場所は地図でも確認できます）と、撮影日時・カメラ・サイズ・ファイル形式を確認します。</span></li>
-        <li><span>タップすると、元のメタデータを引き継がない新しいコピーが元の形式のまま作成されます。</span></li>
-        <li><span>コピーを保存するか、アプリからそのまま共有します。</span></li>
-        <li><span>アプリを開かずに使う場合は、写真アプリなどの共有シートから写真をExifOffに送り、そのままコピーを共有します。</span></li>
+        <li><span>ExifOffで写真を1枚、または動画を選びます。</span></li>
+        <li><span>撮影情報を確認します。写真の座標が読めれば、「位置情報」を開くと地図で場所を確認できます。</span></li>
+        <li><span>外す情報があればコピーを作ります。対象が見つからないと、詳細画面に作成ボタンは出ません。「確認できません」の場合は、位置情報がないとは限りません。</span></li>
+        <li><span>再確認を通ったコピーを保存または共有します。看板や表札など、場所が分かるものが写っていないかも確認してください。</span></li>
       </ol>
     </section>
 
@@ -243,7 +243,7 @@
       </section>
       <section class="info-card">
         <h2>プライバシー</h2>
-        <p>処理はすべて端末内で行われ、写真がアップロードされることはありません。アカウントもトラッキングもありません。ExifOffは共有用の新しいコピーを作るだけで、元の写真の編集や削除は行いません。最新の情報はApp Storeのプライバシー表示をご確認ください。</p>
+        <p>撮影情報を外す処理は端末内で行います。地図を開くと、地名を調べるために座標をAppleに送る場合があります。写真そのものは送りません。アカウント登録もトラッキングもありません。元の写真や動画は変更も削除もしません。</p>
       </section>
     </div>
 
@@ -255,15 +255,15 @@
         </details>
         <details>
           <summary>写真はサーバーにアップロードされますか？</summary>
-          <p>されません。メタデータの確認も除去もすべて端末内で行われます。アカウントもアップロードもトラッキングもありません。</p>
+          <p>写真は送りません。地図を開いたときに、地名を調べるため座標をAppleに送る場合があります。</p>
         </details>
         <details>
           <summary>元の写真は削除・変更されますか？</summary>
-          <p>いいえ。ExifOffは常に新しいコピーを作って保存・共有します。元の写真が編集されたり削除されたりすることはありません。</p>
+          <p>元の写真は変更も削除もしません。保存・共有するのは別のコピーです。</p>
         </details>
         <details>
           <summary>どんなメタデータが除去されますか？</summary>
-          <p>新しいコピーは、位置情報を含む元写真のメタデータを引き継がない形で作られます。HEIC・PNG・JPEGは元の形式のままです。除去の前に、位置情報の有無（撮影場所は地図でも確認できます）や撮影日時・カメラ・サイズ・ファイル形式を確認できます。</p>
+          <p>位置情報、撮影日時、カメラなどの情報を外します。写真はJPEG・PNG・HEICの形式を保ち、HEICは高画質で保存し直します。</p>
         </details>
         <details>
           <summary>複数の写真をまとめて処理できますか？</summary>
@@ -271,11 +271,11 @@
         </details>
         <details>
           <summary>アプリを開かずに使えますか？</summary>
-          <p>はい。写真アプリなどの共有シートからExifOffを選べば、そのままコピーを共有できます。ショートカットにも対応しています。</p>
+          <p>写真アプリの共有からExifOffを選ぶと、地図を開かずにコピーを作れます。このコピーは本体の「作ったもの」には残りません。ショートカットにも対応しています。</p>
         </details>
         <details>
-          <summary>なぜ共有前にEXIFを消したほうがよいのですか？</summary>
-          <p>写真には撮影場所の座標や撮影状況の情報が埋め込まれていることがあります。投稿や送信の前にメタデータを取り除いておけば、撮影場所を第三者に知られる心配がなくなります。</p>
+          <summary>写真や動画から位置情報が消えたか確認できますか？</summary>
+          <p>ExifOffがコピーを読み直して確認します。確認を通ったコピーだけを保存・共有できます。表札など、写っているものも確認してください。</p>
         </details>
     </section>
     <section class="block app-guide" aria-labelledby="guide-heading">

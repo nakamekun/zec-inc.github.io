@@ -1152,8 +1152,8 @@
     ],
     "overview": [
       "CleanURL Tap is a focused link-cleaning utility for moments when a copied URL contains tracking parameters, campaign tags, or other clutter you do not want to keep. iOS blocks some known tracking, but copied links can still carry UTM campaign tags, affiliate tags, ad click IDs, and long shop parameters.",
-      "Paste a URL or a whole block of text and CleanURL Tap cleans every link while leaving the rest of the text unchanged. Removed parameter names are shown as crossed-out tags, and product choices such as variant, size, color, and quantity are kept. You can also clean links from the share sheet and Shortcuts without opening the app.",
-      "Cleanup happens on your device, and everything is free and ad-free. The app does not promise perfect removal of every possible parameter, so review sensitive links before sending them."
+      "Paste a block of text to clean all its links and keep the surrounding text and line breaks. Standard settings keep choices like color, size and quantity. Removing everything after “?” can clear those choices.",
+      "Cleaning works offline. Tapping Check destination on a supported short link contacts the shortener. The app is free with no ads."
     ],
     "target_users": [
       "People who copy and share links often",
@@ -1164,21 +1164,21 @@
     "features": [
       "Removes tracking parameters such as UTM tags, affiliate tags, and ad click IDs from links",
       "Cleans every URL inside a block of text at once, leaving the rest of the text unchanged",
-      "Shows removed parameter names as crossed-out tags",
-      "Works from the share sheet and Shortcuts without opening the app",
-      "Handles Amazon, Rakuten, eBay, Etsy, AliExpress, social, and general links, and keeps choices like variant, size, color, and quantity",
-      "Lets you choose which cleanup categories are enabled",
-      "Cleanup runs on your device, with no account, ads, analytics, or link history"
+      "Shows up to six distinct removed field names with a strikethrough and a count of the rest.",
+      "The share sheet and Shortcuts use standard settings.",
+      "Supports Amazon, Rakuten, eBay, Etsy, AliExpress and social links. Standard settings keep choices like color and size.",
+      "Choose categories in Clean Settings in the main app.",
+      "On-device cleaning with no account, ads, analytics or link history."
     ],
     "how_to_use": [
       "Install CleanURL Tap from the App Store.",
       "Copy a link (or a block of text containing links) from Safari or another app.",
-      "Paste it into CleanURL Tap, or use the share sheet or Shortcuts to clean it without opening the app.",
-      "Review the cleaned link and the removed parameter tags before sharing or saving it.",
-      "Choose which cleanup categories are enabled in the app's settings."
+      "Paste it into the app and choose categories in Clean Settings. For standard settings, you can also use the share sheet or Shortcuts.",
+      "To preview a supported short link, tap Check destination in the app. This contacts the shortener and doesn’t assess site safety.",
+      "Check the cleaned link and any product choices before sharing or saving."
     ],
     "pricing": "CleanURL Tap is free on the App Store, with no ads. App Store pricing can change, so check the store listing for current details.",
-    "privacy": "Cleanup happens on your device. According to the App Store listing, there is no account, advertising, analytics, link history, or network request for cleanup. From version 1.5, only when you tap \"Check destination\" on a short link, the app asks that well-known short-link service once over HTTPS for the redirect address; it never opens the destination page. For the authoritative summary of data practices, see the privacy label on the app's App Store page.",
+    "privacy": "Cleaning links works offline and keeps no link history. Check destination contacts supported shorteners for up to three redirects, with at most six requests including retries. It doesn’t load the destination page. The shortener may log your IP address and the time.",
     "faq": [
       {
         "question": "What does CleanURL Tap do?",
@@ -1186,19 +1186,19 @@
       },
       {
         "question": "Does it remove every possible tracking parameter?",
-        "answer": "No app can guarantee removal of every possible tracking mechanism. CleanURL Tap focuses on common URL clutter, and you can see exactly which parameters were removed. Review sensitive links before sending them."
+        "answer": "No. It targets common tracking fields. You’ll see up to six distinct names and a count of the rest. Check the link before sending."
       },
       {
-        "question": "Who is it for?",
-        "answer": "It is for people who copy and share links often and want a quick way to clean them before sending, saving, or posting."
+        "question": "What if a shared link breaks or loses my product choices?",
+        "answer": "Paste the original into the main app and turn off categories in Clean Settings. Removing everything after “?” can clear color or size choices. The share sheet and Shortcuts always use standard settings."
       },
       {
-        "question": "Does CleanURL Tap replace a browser?",
-        "answer": "No. It is a small URL utility, not a browser replacement. You can use it from the share sheet and Shortcuts without opening the app."
+        "question": "Why did the link change when it said “Nothing to remove”?",
+        "answer": "No tracking fields were removed with your settings. The app may still have extracted the destination from a redirect link."
       },
       {
-        "question": "Are my links sent anywhere?",
-        "answer": "No. Cleanup happens on your device, with no account, analytics, link history, or network request for cleanup. The App Store privacy label remains the source for current data disclosure details."
+        "question": "Does cleaning a link require an internet connection?",
+        "answer": "No. Only the optional Check destination step contacts supported shorteners. It checks up to three redirects with at most six requests including retries. The destination page stays closed, but the shortener may log your IP address and the time."
       },
       {
         "question": "Where can I download it?",
@@ -1212,8 +1212,8 @@
         "meta_description": "CleanURL Tapは、UTM・アフィリエイトタグ・広告クリックIDなどの追跡パラメータをリンクから消すiPhoneアプリ。共有や保存の前に整理できます。無料・広告なし・端末内で処理。",
         "overview": [
           "CleanURL Tapは、コピーしたURLに付いている追跡パラメータやキャンペーンタグなどの「余計な部分」を取り除く、リンク整理専用アプリです。iOSの追跡防止で消えないUTM、アフィリエイトタグ、広告クリックID、ショップの長い引数は、コピーしたリンクに残ることがあります。",
-          "URLだけでなく文章をまるごと貼り付けても、中のリンクをすべてきれいにし、URL以外の文字はそのまま残します。消したパラメータ名は取り消し線つきの札で確認でき、色・サイズ・数量など商品の選択情報は残します。共有メニューやショートカットから、アプリを開かずに整理することもできます。",
-          "処理は端末内で完結し、無料で広告もありません。あらゆるパラメータを完全に除去できると約束するものではないため、機密性の高いリンクを送る前には、整理後のURLをご自身でも確認することをおすすめします。"
+          "文章を貼ると、本文や改行は残してリンクをまとめて整理します。標準設定では色・サイズ・数量などを残します。「?」以降をすべて消すと、商品の選択も消えることがあります。",
+          "リンクの整理は端末内で行います。対応する短縮リンクで「行き先を確かめる」を押すと、短縮サービスに問い合わせます。無料で広告はありません。"
         ],
         "target_users": [
           "リンクをコピーして共有する機会が多い方",
@@ -1224,21 +1224,21 @@
         "features": [
           "リンクからUTM・アフィリエイトタグ・広告クリックIDなどの追跡パラメータを削除",
           "文章内の複数URLをまとめて整理（URL以外の文字と改行はそのまま）",
-          "消したパラメータ名を、取り消し線つきの札で確認",
-          "共有メニューとショートカットから、アプリを開かずに実行",
-          "Amazon、楽天、eBay、Etsy、AliExpress、SNS、一般的なリンクに対応。色・サイズ・数量など商品の選択情報は保持",
-          "消す種類を自分でON・OFF",
-          "処理は端末内で完結。アカウント、広告、解析、URL履歴はありません"
+          "消した項目名は取り消し線付きで6種類まで表示。残りは件数で表示します。",
+          "共有メニューとショートカットは標準設定で実行",
+          "Amazon、楽天、eBay、Etsy、AliExpress、SNSなどのリンクに対応。標準設定では色やサイズなどを残します。",
+          "本体の「クリーニング設定」で消す種類を選択",
+          "整理は端末内。アカウント、広告、解析、URL履歴はありません。"
         ],
         "how_to_use": [
           "App StoreからCleanURL Tapをインストールします。",
           "Safariや他のアプリで、リンク（またはリンクを含む文章）をコピーします。",
-          "CleanURL Tapに貼り付けるか、共有メニューやショートカットから、アプリを開かずに整理します。",
-          "整理後のリンクと、消したパラメータの札を確認してから、共有または保存します。",
-          "消す種類は、アプリの設定でON・OFFを選べます。"
+          "本体に貼り付け、「クリーニング設定」で消す種類を選びます。標準設定なら共有メニューやショートカットからも使えます。",
+          "短縮リンクの行き先を知りたいときは、本体で「行き先を確かめる」を押します。対応する短縮サービスと通信します。安全性の判定はしません。",
+          "整理後のリンクと、商品の色やサイズなどの選択を確認してから共有・保存します。"
         ],
         "pricing": "CleanURL TapはApp Storeで無料で、広告もありません。最新の価格・提供状況はApp Storeでご確認ください。",
-        "privacy": "処理は端末内で完結します。App Storeの説明のとおり、アカウント、広告、解析、URL履歴、クリーン処理のための通信はありません。1.5 からは、短縮リンクで「行き先を確かめる」を押したときだけ、そのよく知られた短縮サービスに HTTPS で 1 回問い合わせて転送先の住所を読み取ります。行き先のページは開きません。データの取り扱いの正式な内容は、App Storeページのプライバシーラベルをご確認ください。",
+        "privacy": "リンクの整理だけなら通信はなく、履歴も残しません。「行き先を確かめる」を押すと、対応する短縮リンクを最大3段までたどります。短縮サービスへの問い合わせは再試行を含めて計6回までです。行き先のページは開きません。短縮サービスにIPアドレスや時刻が記録されることがあります。",
         "faq": [
           {
             "question": "CleanURL Tapは何をするアプリですか？",
@@ -1246,24 +1246,48 @@
           },
           {
             "question": "すべての追跡パラメータを削除できますか？",
-            "answer": "あらゆる追跡の仕組みを完全に除去できると保証できるアプリはありません。CleanURL Tapはよく使われるURLのノイズを対象としていて、どのパラメータを消したかも確認できます。機密性の高いリンクは、送る前にご自身でも確認してください。"
+            "answer": "すべては消せません。よく使われる追跡項目を対象にします。消した項目名は6種類まで、残りは件数で表示します。"
           },
           {
-            "question": "どんな人に向いていますか？",
-            "answer": "リンクをコピーして共有する機会が多く、送る・保存する・投稿する前にサッとURLを整えたい方に向いています。"
+            "question": "共有したリンクで商品の色が変わったら、どう直せますか？",
+            "answer": "元のリンクを本体に貼り、「クリーニング設定」で消す種類を減らしてください。ページが開かないときも同じです。「?」以降をすべて消すと、色やサイズも消えることがあります。共有メニューとショートカットでは常に標準設定を使います。"
           },
           {
-            "question": "ブラウザの代わりになりますか？",
-            "answer": "いいえ。CleanURL TapはURLを整理するための小さなユーティリティで、ブラウザを置き換えるものではありません。共有メニューやショートカットから、アプリを開かずに使えます。"
+            "question": "「消すものはありませんでした」と出たのに、なぜURLが変わったの？",
+            "answer": "この表示は、今の設定で消した追跡項目が0件という意味です。転送用リンクから行き先だけを取り出すと、項目を消さなくてもURLが変わります。"
           },
           {
-            "question": "リンクはどこかに送信されますか？",
-            "answer": "いいえ。処理は端末内で完結し、アカウント、解析、URL履歴、クリーン処理のための通信はありません。データの取り扱いの正式な情報は、App Storeのプライバシーラベルをご確認ください。"
+            "question": "リンクの整理に通信は必要ですか？",
+            "answer": "整理だけなら通信しません。「行き先を確かめる」を押すと、短縮リンクを最大3段までたどります。再試行を含めて通信は計6回までです。行き先のページは開きませんが、短縮サービスにIPアドレスや時刻が残ることがあります。"
           },
           {
             "question": "どこからダウンロードできますか？",
             "answer": "このページのApp Storeリンクから、CleanURL Tapの公式ページを開けます。無料でダウンロードできます。"
           }
+        ]
+      },
+      "ko": {
+        "overview": [
+          "CleanURL Tap은 링크를 보내거나 저장하거나 게시하기 전에 추적 매개변수를 제거합니다.",
+          "글을 붙여 넣으면 본문과 줄바꿈은 그대로 두고 여러 링크를 한꺼번에 정리합니다. 지운 항목 이름은 최대 6개까지 표시하고 나머지는 개수로 보여 줍니다.",
+          "공유 메뉴와 단축어는 색상, 크기, 수량 등을 남기는 기본 설정을 사용합니다. 앱에서 물음표 뒤를 모두 지우면 선택한 옵션도 사라질 수 있습니다. 이때는 원래 링크를 앱에 붙여 넣고 삭제할 항목의 종류를 줄이세요.",
+          "링크 정리는 오프라인으로 진행됩니다. 단축 링크의 목적지 확인을 선택하면 지원되는 단축 서비스에 최대 3단계까지, 재시도를 포함해 총 6회까지 요청합니다. 목적지 페이지는 열지 않지만 단축 서비스에 IP 주소와 시각이 기록될 수 있습니다."
+        ]
+      },
+      "zh-hans": {
+        "overview": [
+          "CleanURL Tap 可在发送、保存或发布链接前移除跟踪参数。",
+          "粘贴整段文字可一次清理多个链接，并保留其他文字和换行。已移除的参数名最多显示 6 种，其余只显示数量。",
+          "共享菜单和快捷指令使用默认设置，保留颜色、尺寸、数量等选项。在 App 中删除问号后的全部内容可能会清掉这些选项。请粘贴原链接，减少要删除的参数类别。",
+          "清理链接无需联网。主动查看短链接去向时，App 会向支持的短链接服务查询最多 3 次跳转，含重试共计最多 6 次请求。不会打开目标网页，但短链接服务可能记录 IP 地址和时间。"
+        ]
+      },
+      "zh-hant": {
+        "overview": [
+          "CleanURL Tap 可在傳送、儲存或發佈連結前移除追蹤參數。",
+          "貼上整段文字即可一次清理多個連結，保留其他文字和換行。已移除的參數名稱最多顯示 6 種，其餘只顯示數量。",
+          "分享選單和捷徑使用預設設定，保留顏色、尺寸、數量等選項。在 App 中刪除問號後的所有內容可能會清除這些選項。請貼上原始連結，減少要刪除的參數類別。",
+          "清理連結無須連網。主動查看短網址的目的地時，App 會向支援的短網址服務查詢最多 3 次轉址，含重試共計最多 6 次請求。不會開啟目標網頁，但短網址服務可能記錄 IP 位址和時間。"
         ]
       }
     }
@@ -5069,8 +5093,8 @@
       "tap-tools"
     ],
     "overview": [
-      "Animal Face Hide covers faces in your photos with cute animal stamps. Open a photo and the app finds the faces and places a cat, bear, bunny and more on each one. Tap a face you want to show to remove its stamp, then save or share the covered photo.",
-      "Unlike blur or mosaic tools, animal stamps keep the photo cheerful - especially handy before you post kids' photos to social media, a family album, or a school group. Choose from cat, bear, bunny, squirrel, dog, panda, and chick, or let \"Mix\" give each face a different animal. You can also use headwear such as cat ears, bunny ears, bear ears, and a knit hat, or subtle covers like frosted glass and a patch for name tags and addresses.",
+      "Animal Face Hide covers faces in your photos with cute animal stamps. It places a cat, bear or bunny on each face it finds. If it finds several faces, choose whom to show in the list before saving or sharing.",
+      "Choose an animal before sharing a photo with family or a school group. Mix picks a design for each face. You can also cover name tags with a patch.",
       "Everything happens on your device. Nothing is uploaded, your original photo stays as it is, and the covered photo is saved as a new image with no location data from the original. Face detection can miss faces in profile or very small faces, so check the whole photo before you save or share."
     ],
     "target_users": [
@@ -5081,30 +5105,32 @@
       "Privacy-conscious users who don't want photos uploaded to a server for editing"
     ],
     "features": [
-      "Faces turn into 15 free animals automatically, including cat, bear and bunny; Mix gives each face a different animal",
-      "Tap a face to remove its stamp; place stamps by hand if no faces are found",
-      "Headwear: cat ears, bunny ears, bear ears, and a knit hat, with faces kept frosted underneath",
-      "Subtle covers: blend into the background, frosted glass, soft circle, and a patch for name tags and addresses",
+      "16 free designs including Santa Cat. Mix picks an animal for each face.",
+      "In the editor, select a person and tap Show this person to uncover their face.",
+      "Headwear adds a frosted cover only to faces detected by the app.",
+      "Open a single photo, choose Patch and drag across a name tag or address to cover it.",
       "Move, resize, and turn stamps with your fingers",
       "Undo one step or clear everything",
-      "Hide faces in videos up to 3 minutes on device; audio, length and orientation are kept, while location and capture metadata are removed",
-      "Animal Face Hide Pro subscription: 8 more animals, a puffy sticker finish for photos and videos, no small app mark, and all 23 animals in Mix",
+      "Choose up to three minutes from a longer video. Processing stays on your device and removes location and capture metadata. You can keep or mute the audio.",
+      "If a stamp slips, tap a Could be visible thumbnail to jump back. Adjust the stamp, replay the edit at half speed and check the export sound setting.",
+      "Pro adds eight animals and seven seasonal designs, giving Mix 31 choices. It also adds a puffy sticker finish and removes the app mark from photos and videos.",
       "The original photo stays unchanged; the covered photo is saved as a new image with no location data from the original",
       "On-device processing, no account, no ads"
     ],
     "how_to_use": [
       "Open the app and pick a photo.",
-      "The app finds the faces and places an animal stamp on each one. Choose a different animal, headwear, or cover style if you like.",
-      "Tap a face you want to show to remove its stamp, or place a stamp by hand where you need one.",
+      "If several faces are detected, tap only the people you want to show in Choose people to hide. Expand the group of other faces too.",
+      "To change one design in the editor, tap the person’s stamp and choose an animal. Select Everyone to change all the faces you’re still covering.",
+      "For a missed face, choose an animal and press and hold on the face. A hat or ears placed by hand won’t cover it.",
       "Move, resize, and turn stamps with your fingers; undo one step or clear everything if you change your mind.",
       "Check the whole photo, then save it as a new image or share it. Your original photo is untouched."
     ],
-    "pricing": "Animal Face Hide is free with no ads. All 15 existing animals, headwear, subtle covers, and unlimited photo and video exports are free; free exports carry a small app mark. Animal Face Hide Pro is an optional monthly or yearly subscription that adds 8 animals, a puffy sticker finish, removes the mark, and lets Mix use all 23 animals. Eligible yearly subscribers may receive a one-week trial. People who used the app before version 1.6 keep mark-free photos without Pro. Check the App Store for current terms.",
+    "pricing": "The free app includes 16 animals, headwear, subtle covers and unlimited exports without ads. Free videos carry a small app mark. Free photos carry it too, except for people who used the app before version 1.6. The optional monthly or yearly Pro subscription adds eight animals and seven seasonal designs, giving Mix 31 choices. It also includes batch editing for up to 10 photos, a puffy sticker finish and mark-free exports. Eligible yearly subscribers may receive a one-week trial. Check the App Store for current terms.",
     "privacy": "Everything happens on your device and nothing is uploaded. There is no account and no ads. Your original photo is never modified; the covered photo is saved as a new image, and saved images contain no location data from the original. For the authoritative summary of data practices, see the privacy label on the app's App Store page.",
     "faq": [
       {
         "question": "Is Animal Face Hide free?",
-        "answer": "The app is free with 15 animals, headwear, subtle covers, and unlimited exports. Free exports include a small app mark. The optional Pro subscription adds 8 animals and a puffy finish and removes the mark. Check the App Store for current terms."
+        "answer": "Yes. You get 16 animals including Santa Cat and unlimited exports. Free videos carry a mark. Only people who used the app before 1.6 keep mark-free photos without Pro. Pro includes all 31 designs."
       },
       {
         "question": "Are my photos uploaded anywhere?",
@@ -5116,23 +5142,23 @@
       },
       {
         "question": "Does the saved photo include my location?",
-        "answer": "No. Saved images contain no location data from the original photo, so you can share them without exposing where they were taken."
+        "answer": "The copy omits the original location data. Check the picture itself for clues such as signs and house numbers."
       },
       {
         "question": "How is this different from blur or mosaic apps?",
         "answer": "Instead of blurring, the app covers faces with cute animal stamps - cat, bear, bunny, and more - so the photo stays cheerful, which is especially nice for kids' photos."
       },
       {
-        "question": "Can I adjust a stamp after placing it?",
-        "answer": "Yes. Move, resize, and turn stamps with your fingers. You can undo one step or clear everything, and you can place stamps by hand if no faces are found."
+        "question": "Will changing the design across several photos undo my edits?",
+        "answer": "Your stamp positions and the faces you chose to show stay as you set them. Pro lets you open up to 10 photos together. Review each one before saving."
       },
       {
-        "question": "Does it catch every face?",
-        "answer": "Not always. Face detection can miss faces in profile or very small faces, so check the whole photo before you save or share it."
+        "question": "How do I cover a missed face?",
+        "answer": "Choose an animal, press and hold on the face and check that it’s fully covered. Ears or hats placed by hand don’t add a frosted cover."
       },
       {
-        "question": "Can it hide faces in videos?",
-        "answer": "Yes. Videos up to 3 minutes are processed on your device. Audio, length and orientation are kept, while location and capture metadata are removed. Check the tracking before sharing."
+        "question": "Can I share part of a longer video without voices?",
+        "answer": "Choose up to three minutes and select No sound beside Make Video. The speaker button only mutes the preview. Check the faces and audio before sharing."
       },
       {
         "question": "Do I need an account?",
@@ -5145,8 +5171,8 @@
         "short_description": "写真の顔を、ねこ・くま・うさぎなどのかわいいどうぶつスタンプで隠すアプリ。顔を自動で見つけて貼ります。処理はすべて端末内。",
         "meta_description": "どうぶつかくしは、写真の顔をかわいいどうぶつのスタンプで隠すiPhoneアプリ。顔を自動検出、処理は端末内で完結。アカウント不要・広告なし、位置情報も保存されません。",
         "overview": [
-          "どうぶつかくしは、写真の顔をかわいいどうぶつのスタンプで隠すアプリです。写真を開くと、写っている顔を見つけて、ねこ・くま・うさぎなどのどうぶつを自動で貼ります。出したい顔はタップして外すだけ。隠した写真は保存・共有できます。",
-          "ぼかしやモザイクとちがって、どうぶつのスタンプなら写真の楽しい雰囲気を壊しません。子どもの写真をSNSや家族のアルバム、園や学校の連絡に出す前に特にぴったりです。ねこ・くま・うさぎ・りす・いぬ・パンダ・ひよこから選べるほか、顔ごとに違うどうぶつにする「おまかせ」も。ねこ耳・うさ耳・くま耳・ニット帽のかぶりものや、すりガラス、名札や宛名にはパッチなど、さりげなく隠す方法も選べます。",
+          "どうぶつかくしは、写真の顔をかわいいどうぶつのスタンプで隠すアプリです。写真を開くと、写っている顔を見つけて、ねこ・くま・うさぎなどのどうぶつを自動で貼ります。複数の顔が見つかると、一覧で顔を出したい人を選べます。隠した写真は保存・共有できます。",
+          "子どもの写真をSNSや家族のアルバムに載せる前に、好きなどうぶつを選べます。「おまかせ」なら、アプリが顔ごとに柄を選びます。名札にはパッチも使えます。",
           "処理はすべて端末内で完結し、アップロードはしません。元の写真はそのままで、隠した写真は新しい画像として保存され、元の写真の位置情報は含まれません。顔の自動検出は、横顔や小さく写った顔を見落とすことがあるので、保存や共有の前に写真全体を確かめてください。"
         ],
         "target_users": [
@@ -5157,30 +5183,32 @@
           "写真を編集のためにサーバーへ送りたくない、プライバシー重視の方"
         ],
         "features": [
-          "顔を自動でどうぶつに。ねこ・くま・うさぎなど従来の15種は無料で、「おまかせ」は顔ごとに違うどうぶつを選択",
-          "出したい顔はタップして外せます。顔が見つからない写真も、手でペタッと貼れます",
-          "かぶりもの: ねこ耳・うさ耳・くま耳・ニット帽。顔はすりガラスでぼかしたまま",
-          "さりげなく隠す: まわりの色になじむ・すりガラス・うすい丸。名札や宛名にはパッチ",
+          "サンタ帽のねこを含む16種が無料。「おまかせ」ならアプリが顔ごとに柄を選びます。",
+          "編集画面では人物を選び、「この人は隠さない」で顔を出せます。",
+          "かぶりものですりガラスが付くのは、自動で見つけた顔だけです。",
+          "名札や宛名を隠すには、写真を1枚だけ開き、「パッチ」を選んで隠す範囲をドラッグします。",
           "スタンプは指で動かして、大きさや向きを調整",
           "ひとつ戻す・ぜんぶ消すもかんたん",
-          "3分までの動画も端末内で処理。音声・長さ・向きを保ち、位置情報と撮影メタデータを削除",
-          "どうぶつかくし Pro（任意のサブスクリプション）：8種追加、写真・動画のぷっくりシール仕上げ、保存時の小さなマークなし、「おまかせ」は全23種",
+          "長い動画から最長3分を選び、端末内で処理します。位置情報と撮影情報を外し、音声を残すか選べます。",
+          "動く顔からスタンプがずれたら、「見えてるかも」の画像からその場面に戻れます。位置を直し、前後を0.5倍で見直してから、書き出す音声も確認してください。",
+          "Proはどうぶつ8種と季節の柄7種を追加。「おまかせ」は全31種。写真と動画をぷっくりシール仕上げにでき、マークも外せます。",
           "元の写真はそのまま。隠した写真は新しい画像として保存され、元の写真の位置情報は含まれません",
           "処理は端末内で完結・アカウント不要・広告なし"
         ],
         "how_to_use": [
           "アプリを開き、写真を選びます。",
-          "顔を自動で見つけて、どうぶつのスタンプを貼ります。お好みでどうぶつやかぶりもの、隠し方を変えられます。",
-          "出したい顔はタップしてスタンプを外します。顔が見つからないときは、手でスタンプを貼ります。",
+          "複数の顔が見つかったら、「隠す人を選ぶ」で顔を出したい人だけをタップします。「ほか○人」も開いて確認します。",
+          "編集画面で1人だけ柄を替えるには、その人のスタンプをタップしてから柄を選びます。隠している人の柄をまとめて替えるには、人物欄の「全員」に戻します。",
+          "見つからなかった顔には、どうぶつを選んでから顔の上を長押しします。手で貼った耳や帽子だけでは顔は隠れません。",
           "スタンプは指で動かして、大きさや向きを調整します。ひとつ戻す・ぜんぶ消すもできます。",
           "写真全体を確かめてから、新しい画像として保存するか、共有します。元の写真は変更されません。"
         ],
-        "pricing": "広告なしで無料です。従来のどうぶつ15種、かぶりもの、さりげなく隠す機能、写真・動画の書き出しは無料で、無料版の書き出しには小さなアプリのマークが入ります。任意の「どうぶつかくし Pro」は月額・年額のサブスクリプションで、どうぶつ8種、ぷっくりシール仕上げ、マークなし、全23種のおまかせを追加します。対象者は年額を1週間無料で試せます。バージョン1.6より前からの利用者は、Proなしでも写真のマークなしを維持します。最新条件はApp Storeでご確認ください。",
+        "pricing": "広告なしで、どうぶつ16種、かぶりもの、すりガラスなどが無料です。写真も動画も何度でも書き出せます。無料版では動画に小さなマークが入ります。写真も、1.6より前からの利用者を除いてマークが入ります。任意の「どうぶつかくし Pro」は月額・年額制です。どうぶつ8種と季節の柄7種が加わり、「おまかせ」は全31種から選びます。最大10枚の一括編集、ぷっくりシール仕上げ、マークなしの書き出しも使えます。対象者は年額を1週間無料で試せます。最新条件はApp Storeでご確認ください。",
         "privacy": "写真の加工はすべて端末の中で行い、アップロードはしません。アカウント不要・広告なしです。元の写真は変更されず、隠した写真は新しい画像として保存されます。保存した画像には、元の写真の位置情報は含まれません。データの取り扱いの正式な内容は、App Storeページのプライバシーラベルをご確認ください。",
         "faq": [
           {
             "question": "どうぶつかくしは無料ですか？",
-            "answer": "従来の15種、かぶりもの、さりげなく隠す機能、書き出しは無料です。無料版の書き出しには小さなマークが入り、任意のProで追加8種・ぷっくり仕上げ・マークなしを使えます。最新条件はApp Storeでご確認ください。"
+            "answer": "サンタ帽のねこを含む16種と書き出しは無料です。無料版の動画にはマークが入ります。写真は1.6より前からの利用者に限り無料でもマークなしです。Proでは全31種を使えます。"
           },
           {
             "question": "写真はどこかにアップロードされますか？",
@@ -5192,23 +5220,23 @@
           },
           {
             "question": "保存した写真に位置情報は残りますか？",
-            "answer": "残りません。保存した画像には元の写真の位置情報は含まれないため、撮影場所を知られずに共有できます。"
+            "answer": "元の写真の位置情報はコピーに残りません。看板や表札など、場所が分かるものが写っていないかも確認してください。"
           },
           {
             "question": "ぼかしやモザイクのアプリと何がちがいますか？",
             "answer": "ぼかす代わりに、ねこ・くま・うさぎなどのかわいいどうぶつスタンプで顔を隠すので、写真の明るい雰囲気がそのまま残ります。子どもの写真には特に相性がよい方法です。"
           },
           {
-            "question": "スタンプを置いたあとで調整できますか？",
-            "answer": "できます。指で動かして、大きさや向きを変えられます。ひとつ戻す・ぜんぶ消すもでき、顔が見つからない写真では手でスタンプを貼れます。"
+            "question": "まとめて柄を替えると、スタンプの位置も元に戻りますか？",
+            "answer": "調整した位置も、顔を出す選択も残ります。Proなら最大10枚をまとめて開けます。保存前に1枚ずつ確認してください。"
           },
           {
-            "question": "すべての顔を見つけてくれますか？",
-            "answer": "いつもとは限りません。顔の自動検出は、横顔や小さく写った顔を見落とすことがあります。保存や共有の前に、写真全体を見て確かめてください。"
+            "question": "見つからなかった顔はどう隠せばいいですか？",
+            "answer": "どうぶつを選んで顔の上を長押しし、顔全体を覆ってください。手で貼った耳や帽子にはすりガラスが付きません。"
           },
           {
-            "question": "動画の顔も隠せますか？",
-            "answer": "はい。3分までの動画を端末内で処理します。音声・長さ・向きを保ち、位置情報と撮影メタデータを削除します。共有前に追従結果を確認してください。"
+            "question": "長い動画の一部だけ、声を消して送れますか？",
+            "answer": "最長3分を選び、「動画を作る」のそばで「音声なし」にします。プレビューのスピーカーは確認用です。共有前に顔の隠れ方と音声を確かめてください。"
           },
           {
             "question": "アカウント登録は必要ですか？",
@@ -5221,23 +5249,23 @@
           "items": [
             {
               "title": "顔を見つけて、自動でペタッ",
-              "text": "写真を開くと顔を探して、1人ずつどうぶつをのせます。なぞったり大きさを合わせたりする手間はありません。"
+              "text": "写真を開くと、見つけた顔にどうぶつを貼ります。横顔や小さな顔は見落とすことがあります。"
             },
             {
-              "title": "見せたい顔はタップで外す",
-              "text": "自分の顔は出したい、という時はタップするだけ。見つからなかった顔には、手でペタッと貼れます。"
+              "title": "わが子だけ顔を出すには？",
+              "text": "「隠す人を選ぶ」で、その子だけをタップして「そのまま」にします。複数の顔が見つかると、この一覧が開きます。"
             },
             {
-              "title": "みんな違うどうぶつに",
-              "text": "「おまかせ」なら顔ごとに違うどうぶつ。集合写真が、ぼかしの列ではなく小さな動物園になります。"
+              "title": "柄は「おまかせ」でも",
+              "text": "顔ごとにどうぶつを選びます。人数が柄の数を超えると、同じ柄も出ます。"
             },
             {
               "title": "ねこ耳や帽子も",
-              "text": "ねこ耳・うさ耳・くま耳・ニット帽をのせて、顔はすりガラスでやわらかく隠せます。"
+              "text": "自動で見つけた顔にかぶりものを選ぶと、顔にすりガラスが付きます。手で貼った耳や帽子だけでは顔は隠れません。"
             },
             {
-              "title": "3分までの動画も",
-              "text": "動画でもどうぶつが顔についていきます。音声・長さ・向きはそのままです。"
+              "title": "長い動画からも最長3分",
+              "text": "使いたい場面を選ぶと、どうぶつが顔を追います。声を入れたくないときは、書き出しで「音声なし」を選びます。"
             },
             {
               "title": "iPhoneの中だけで",
@@ -5247,7 +5275,7 @@
         },
         "why": [
           "子どもの写真をSNSや学校・園のグループ、家族のアルバムに出す前には、顔を隠したいことがよくあります。ぼかしや黒塗りでも隠せますが、楽しい写真が事件の報道のような見た目になってしまいます。",
-          "どうぶつかくしは、顔を自動で見つけて、かわいいどうぶつでかくします。思い出の写真らしさを残したまま、共有の直前に「開く・タップ・保存」で終わるように作りました。",
+          "どうぶつかくしは、見つけた顔にかわいいどうぶつを貼ります。集合写真でわが子の顔が一覧にないときは、「ほか○人」を開いてみてください。写真の端も見て、隠し忘れがないか確認しましょう。",
           "処理はすべてiPhoneの中で、アカウントも広告もありません。保存した写真には位置情報が残りません。"
         ],
         "best_for": [
@@ -5257,7 +5285,7 @@
         ],
         "not_for": [
           "ふつうのぼかしやモザイク、名前や住所など文字を細かく隠したい場合は、同じ会社の Blur Before Share が合います。",
-          "3分を超える動画には、その長さに対応した動画アプリを使ってください。"
+          "3分を超える動画は、使う場面を選べますが、丸ごと1本には書き出せません。"
         ],
         "comparison": {
           "intro": "何で隠したいか(どうぶつ・絵文字・ぼかし)、顔を自動で見つけるか、動画も扱うかで選べます。",
@@ -5294,8 +5322,32 @@
               "trade_off": "隠す場所は主に指でなぞって指定します。"
             }
           ],
-          "summary": "1枚をさっと塗るならマークアップ、絵文字で隠すなら絵文字ボックス、ぼかし・モザイクならモザイク系のアプリが合います。かわいいどうぶつで写真の楽しい雰囲気を残し、3分までの動画も同じアプリで隠したい人にはどうぶつかくしが向いています。"
+          "summary": "1枚を手で塗るならマークアップ、絵文字で隠すなら絵文字ボックスが使えます。どうぶつかくしは写真の雰囲気を残して顔を隠したいときに向いています。長い動画からも最長3分を選んで加工できます。"
         }
+      },
+      "ko": {
+        "overview": [
+          "동물 얼굴 가리기는 사진 속 얼굴을 귀여운 동물 스탬프로 가려 주는 앱이에요.",
+          "여러 얼굴을 찾으면 ‘가릴 사람 선택’에서 얼굴을 보여 줄 사람만 탭하세요. 접힌 목록과 사진 가장자리도 확인하세요. 편집 중에는 사람을 고르고 ‘이 사람은 가리지 않기’를 누르세요.",
+          "자동으로 찾은 얼굴에 머리 장식을 씌우면 얼굴에 반투명 유리 효과가 적용돼요. 직접 붙인 귀나 모자만으로는 얼굴이 가려지지 않아요. 놓친 얼굴은 동물을 고른 뒤 얼굴을 길게 눌러 덮어 주세요.",
+          "산타 모자 쓴 고양이를 포함해 16종이 무료예요. Pro에서는 동물 8종과 계절 디자인 7종이 추가돼 ‘랜덤’으로 총 31종 중에서 고를 수 있어요. 사람 수가 디자인 수보다 많으면 같은 동물이 나올 수 있어요."
+        ]
+      },
+      "zh-hans": {
+        "overview": [
+          "动物遮脸可以用可爱的动物贴纸遮住照片里的脸。",
+          "检测到多张脸时，在“选择要遮住的人”中只轻点想露脸的人。记得展开其余人脸，也检查照片边缘。编辑时可选中人物，再轻点“不遮住此人”。",
+          "给自动检测到的人脸加头饰时，脸上会有毛玻璃遮挡。手动贴上的耳朵或帽子不会遮脸。遇到漏掉的脸，先选动物，再长按那张脸，确认整张脸都被遮住。",
+          "戴圣诞帽的小猫等 16 款免费。Pro 增加 8 款动物和 7 款季节贴纸，随机选择时共有 31 款。人数超过款式数时，图案会重复。"
+        ]
+      },
+      "zh-hant": {
+        "overview": [
+          "動物遮臉可以用可愛的動物貼圖遮住照片裡的臉。",
+          "偵測到多張臉時，在「選擇要遮住的人」中只點選想露臉的人。記得展開其餘人臉，也檢查照片邊緣。編輯時可選取人物，再點「不遮住此人」。",
+          "替自動偵測到的臉加上頭飾時，臉部會有霧面玻璃遮擋。手動貼上的耳朵或帽子不會遮臉。若有遺漏，先選動物，再長按那張臉，確認整張臉都已遮住。",
+          "戴聖誕帽的貓咪等 16 款免費。Pro 新增 8 款動物和 7 款季節貼圖，隨機選取時共有 31 款。人數超過款式數時，圖案會重複。"
+        ]
       }
     },
     "showcase": {
@@ -5305,27 +5357,27 @@
         {
           "image": "assets/img/showcase/cute-privacy-stamp/cat.png",
           "title": "Finds faces and stamps them",
-          "text": "Open a photo and the app finds each face and places an animal on it. No tracing or sizing by hand."
+          "text": "The app adds an animal to each face it detects. It can miss small faces or faces in profile."
         },
         {
           "image": "assets/img/showcase/cute-privacy-stamp/bear.png",
-          "title": "Tap to keep a face visible",
-          "text": "Want your own face to show? Tap it and the stamp comes off. Missed a face? Drop a stamp on it yourself."
+          "title": "How do I show just my child?",
+          "text": "Tap only your child in Choose people to hide. The list opens when the app finds several faces."
         },
         {
           "image": "assets/img/showcase/cute-privacy-stamp/rabbit.png",
-          "title": "Every face a different animal",
-          "text": "\"Mix\" gives each person their own animal, so a group photo becomes a little zoo instead of a row of blurs."
+          "title": "Let Mix choose",
+          "text": "Mix picks an animal for each face. Designs repeat if there are more people than animals."
         },
         {
           "image": "assets/img/showcase/cute-privacy-stamp/panda.png",
           "title": "Ears and hats, too",
-          "text": "Cat ears, bunny ears, bear ears or a knit hat sit on top while the face stays softly frosted."
+          "text": "Headwear adds a frosted cover to detected faces. Ears or hats placed by hand leave the face visible."
         },
         {
           "image": "assets/img/showcase/cute-privacy-stamp/shiba.png",
-          "title": "Videos up to 3 minutes",
-          "text": "The animal follows the face through short clips, keeping the sound, length and orientation."
+          "title": "Up to three minutes at a time",
+          "text": "Pick a clip from a longer video and the stamps follow moving faces. Choose No sound when exporting to leave voices out."
         },
         {
           "image": "assets/img/showcase/cute-privacy-stamp/capybara.png",
@@ -5336,7 +5388,7 @@
     },
     "why": [
       "Before posting kids' photos to social media, a school group or a family album, you usually have to hide faces. Blur and black boxes do the job, but they make a happy photo look like a news report.",
-      "Animal Face Hide finds the faces for you and covers them with friendly animal stamps, so the photo still feels like a memory. It is built for the moment right before you share: open, tap, save.",
+      "Animal Face Hide puts an animal stamp on each face it finds. If your child is missing from the list, expand the group of other faces. Check the edges of the photo for anyone the app missed.",
       "Everything runs on your iPhone with no account and no ads, and the saved copy drops location data."
     ],
     "best_for": [
@@ -5346,7 +5398,7 @@
     ],
     "not_for": [
       "If you need plain blur or mosaic, or want to cover text such as names and addresses in detail, our Blur Before Share is a better fit.",
-      "Clips longer than three minutes need a video editor that supports that length."
+      "You can trim a longer recording, but you can’t export more than three minutes in one video."
     ],
     "comparison": {
       "intro": "Choose by how you want faces covered (animals, emoji or blur), whether faces are found for you, and whether you also need video.",
@@ -5377,47 +5429,47 @@
           "trade_off": "The result is blur rather than a sticker, and it is offered as a paid plan."
         }
       ],
-      "summary": "Markup is enough for an occasional cover, EmojiBox suits people who want emoji, and Watermarkly suits batch blurring. Choose Animal Face Hide when you want friendly animal stamps that keep the photo cheerful, with short videos handled in the same app."
+      "summary": "Markup is enough for an occasional cover, EmojiBox suits people who want emoji, and Watermarkly suits batch blurring. Choose Animal Face Hide when you want friendly animal stamps that keep the photo cheerful, or want to cover faces in up to three minutes of a longer video."
     }
   },
   "6789844259": {
     "slug": "exifoff",
-    "short_description": "Remove photo location and other EXIF metadata. See where a photo was taken on a map, check what it reveals, then share a clean copy.",
-    "meta_description": "ExifOff removes location and EXIF metadata from photos on iPhone and iPad. See where a photo was taken on a map, then share a clean copy. Free, on-device.",
+    "short_description": "Remove photo location and EXIF data. If GPS data is available, check the map before sharing a copy.",
+    "meta_description": "ExifOff removes location and EXIF data on your iPhone or iPad. Check a photo’s GPS coordinates on a map when available. Share a verified copy for free.",
     "categories": [
       "photo-memory",
       "tap-tools"
     ],
     "overview": [
-      "ExifOff checks what a photo reveals and creates a clean copy for safer sharing. Pick a photo to see whether it contains location data (and where it was taken, on a map), along with basics like date taken, camera, image size, original file type, and file size - then create a new copy with the metadata removed before you post or send it. HEIC, PNG, and JPEG keep their original format; only the photo info is removed.",
-      "It is a single-purpose privacy tool, not a photo editor or a full EXIF browser: it shows only the fields that matter for a sharing decision, and it never edits or deletes your originals. Everything runs on your device with no account, no upload, and no tracking. It is free, with no ads and no subscription.",
-      "You can clean up to 50 photos at once, and even clean straight from the share sheet - share photos from Photos or another app to ExifOff and share the copies right away. It also works on iPad and in Shortcuts."
+      "ExifOff checks what a photo reveals and makes a copy without the capture details. The original stays untouched. Open one photo to check the date and camera. If ExifOff can read the coordinates, tap Location to open a map.",
+      "Metadata removal happens on your device. Opening the map may send coordinates to Apple for a place name. The photo itself isn’t sent.",
+      "Clean up to 50 photos at once. Choosing ExifOff in the Photos share sheet starts making copies without opening a map. For video, use the main app."
     ],
     "target_users": [
-      "Anyone posting photos to social media who doesn't want to reveal where they were taken",
+      "Anyone who wants to remove GPS data before posting photos online",
       "People selling items online who share photos taken at home",
       "Parents sharing kids' photos and worried about embedded location data",
       "Users sending photos to strangers via marketplaces, forums, or chat apps",
       "Privacy-conscious users who want metadata stripped on-device, not by a web service"
     ],
     "features": [
-      "See whether location (GPS) data is found in a photo, and see where it was taken on a map",
+      "Check for GPS data and open the map when coordinates are available.",
       "Check key metadata: date taken, camera, image size, original file type, and file size",
-      "Create a copy without the metadata - HEIC, PNG, and JPEG keep their original format, and originals stay untouched",
+      "Copies keep their JPEG, PNG or HEIC format. HEIC is encoded again at high quality.",
       "Clean up to 50 photos at once, then save or share them together",
       "Clean straight from the share sheet: share photos from Photos or another app and share the copies right away",
       "Works on iPad and in Shortcuts",
-      "Everything runs on your device - no account, no upload, no tracking; free, with no ads and no subscription"
+      "Video and audio aren’t re-encoded. ExifOff rechecks the copy for location, recording date, camera and software details.",
+      "On-device metadata removal. Free, with no account, ads, tracking or subscription."
     ],
     "how_to_use": [
-      "Open ExifOff and pick a photo (or select up to 50 at once).",
-      "Review what the photo reveals: whether location data was found (and where it was taken on a map), plus date taken, camera, size, and file type.",
-      "Tap to create a clean copy - a new file without the source metadata, in the original format.",
-      "Save the clean copy or share it straight from the app.",
-      "Alternatively, share photos to ExifOff from the share sheet of Photos or another app and share the copies right away."
+      "Open a photo or video in ExifOff.",
+      "Review the capture details. If the photo has readable coordinates, tap Location to see the map.",
+      "Make a copy if there are details to remove. If none are found, the detail screen won’t show the copy button. “Could not verify” doesn’t mean the location is absent.",
+      "Save or share the copy once it passes the second check. Look for visible clues such as signs and house numbers too."
     ],
     "pricing": "ExifOff is free on the App Store, with no ads and no subscription. App Store pricing and availability can change, so check the store listing for current details.",
-    "privacy": "All processing happens on your device - photos are never uploaded, and there is no account and no tracking. ExifOff creates new clean copies for sharing; it does not edit or delete your original photos. See the App Store privacy label for the current details.",
+    "privacy": "Metadata removal happens on your device. Opening the map may send coordinates to Apple for a place name. The photo itself isn’t sent. There’s no account or tracking. Original photos and videos are never edited or deleted.",
     "faq": [
       {
         "question": "Is ExifOff free?",
@@ -5425,15 +5477,15 @@
       },
       {
         "question": "Are my photos uploaded to a server?",
-        "answer": "No. Metadata checking and cleaning run entirely on your device. There is no account, no upload, and no tracking."
+        "answer": "No. Opening the map may send coordinates to Apple to look up a place name, but the photo stays on your device."
       },
       {
         "question": "Does it delete or change my original photos?",
-        "answer": "No. ExifOff always creates a new copy for saving or sharing. Your originals are never edited or deleted."
+        "answer": "No. ExifOff leaves originals untouched and makes a separate copy for sharing."
       },
       {
         "question": "What metadata does it remove?",
-        "answer": "The new copy is created without the source photo's metadata, including location data. HEIC, PNG, and JPEG keep their original format. Before cleaning, the app shows whether location data was found (and where it was taken on a map) plus the date taken, camera, size, and file type."
+        "answer": "It removes capture details such as location, date and camera. Photos keep their JPEG, PNG or HEIC format. HEIC is encoded again at high quality."
       },
       {
         "question": "Can I clean multiple photos at once?",
@@ -5441,11 +5493,11 @@
       },
       {
         "question": "Can I use it without opening the app?",
-        "answer": "Yes. Share photos from Photos or another app to ExifOff via the share sheet and share the copies right away. It also works in Shortcuts."
+        "answer": "Yes. Choose ExifOff in the Photos share sheet to make copies without opening the map. These copies aren’t kept in Created in the main app. Shortcuts are also supported."
       },
       {
-        "question": "Why should I remove EXIF data before sharing?",
-        "answer": "Photos can carry embedded location coordinates and other details about when and how they were taken. Stripping that metadata before posting or sending prevents strangers from learning where a photo was taken."
+        "question": "How do I know the location is gone from a photo or video?",
+        "answer": "ExifOff reads the copy again and only offers it for saving or sharing if it passes the metadata check. The original stays untouched. Check the picture for visible clues too."
       }
     ],
     "locales": {
@@ -5457,38 +5509,38 @@
           }
         ],
         "name": "写真の位置情報を消す - ExifOff",
-        "short_description": "写真の位置情報やEXIFなどの撮影情報を消してから共有。撮影場所を地図で確認し、何が入っているかを見て、撮影情報を外したコピーを作れます。",
-        "meta_description": "ExifOffは、写真の位置情報やEXIFなどのメタデータを消してから送れるiPhone・iPadアプリ。撮影場所を地図で確認し、最大50枚をまとめて処理。無料・端末内で完結。",
+        "short_description": "写真の位置情報やEXIFなどの撮影情報を消してから共有。座標が読めれば地図で場所を確認でき、元の写真を残してコピーを作れます。",
+        "meta_description": "ExifOffは写真の位置情報やEXIFを端末内で外し、元の写真を残す無料アプリです。最大50枚に対応。座標が読めれば地図で場所を確認できます。",
         "overview": [
-          "ExifOffは、写真がどんな情報を含んでいるかを確認し、安心して共有できるコピーを作るアプリです。写真を選ぶと、位置情報が含まれているかどうか（撮影場所は地図でも確認できます）に加えて、撮影日時・カメラ・画像サイズ・元のファイル形式・ファイルサイズを確認でき、投稿や送信の前に、メタデータを外した新しいコピーを作成できます。HEIC・PNG・JPEGは、元の形式のまま撮影情報だけを外します。",
-          "写真エディタでも本格的なEXIFビューアでもなく、共有前の判断に必要な項目だけを見せる、プライバシーに特化した単機能の道具です。元の写真の書き換えも削除もしません。処理はすべて端末内で行われ、アカウント不要・アップロードなし・トラッキングなし。無料で、広告もサブスクリプションもありません。",
-          "最大50枚の一括処理に対応しているほか、共有シートからも使えます。写真アプリなどで写真をExifOffに共有すれば、そのままコピーを共有できます。iPadとショートカットにも対応しています。"
+          "ExifOffは、写真に含まれる情報を確認し、撮影情報を外したコピーを作るアプリです。元の写真は残ります。写真を1枚開くと、撮影日時やカメラを確認できます。座標が読めれば「位置情報」から地図を開けます。",
+          "撮影情報を外す処理は端末内で行います。地図を開くと、地名を調べるために座標をAppleに送る場合があります。写真そのものは送りません。",
+          "写真は最大50枚までまとめて処理できます。写真アプリの共有からExifOffを選ぶと、地図を開かずにコピーの作成が始まります。動画はExifOff本体で選んでください。"
         ],
         "target_users": [
-          "撮影場所を知られずにSNSへ写真を投稿したい方",
+          "位置情報を外してからSNSに写真を投稿したい方",
           "自宅で撮った写真をフリマやマーケットプレイスに載せる方",
           "子どもの写真に位置情報が埋め込まれていないか気になる保護者の方",
           "フリマ・掲示板・チャットなどで面識のない相手に写真を送る方",
           "メタデータの除去をWebサービスではなく端末内で済ませたい方"
         ],
         "features": [
-          "写真に位置情報（GPS）が含まれているかを表示し、撮影場所を地図で確認",
+          "写真の位置情報を確認。座標が読めるときだけ地図を開けます。",
           "撮影日時・カメラ・画像サイズ・元のファイル形式・ファイルサイズなどの主要メタデータを確認",
-          "メタデータを外したコピーを作成。HEIC・PNG・JPEGは元の形式のまま、元の写真には手を加えません",
+          "JPEG・PNG・HEICは同じ形式でコピーを作ります。HEICは高画質で保存し直します。",
           "最大50枚を一度に処理して、まとめて保存・共有",
           "共有シートから直接利用可能。写真アプリなどで写真を共有し、そのままコピーを共有できます",
           "iPadとショートカットにも対応",
-          "処理はすべて端末内。アカウント不要・アップロードなし・トラッキングなし。無料で、広告もサブスクリプションもなし"
+          "動画の映像と音声は再圧縮しません。コピーに位置情報、撮影日時、カメラ、ソフトウェアの情報などが残っていないか確認します。",
+          "撮影情報の削除は端末内。無料で、アカウント、広告、トラッキング、サブスクリプションはありません。"
         ],
         "how_to_use": [
-          "ExifOffを開き、写真を選びます（最大50枚まで一括選択できます）。",
-          "位置情報の有無（撮影場所は地図でも確認できます）と、撮影日時・カメラ・サイズ・ファイル形式を確認します。",
-          "タップすると、元のメタデータを引き継がない新しいコピーが元の形式のまま作成されます。",
-          "コピーを保存するか、アプリからそのまま共有します。",
-          "アプリを開かずに使う場合は、写真アプリなどの共有シートから写真をExifOffに送り、そのままコピーを共有します。"
+          "ExifOffで写真を1枚、または動画を選びます。",
+          "撮影情報を確認します。写真の座標が読めれば、「位置情報」を開くと地図で場所を確認できます。",
+          "外す情報があればコピーを作ります。対象が見つからないと、詳細画面に作成ボタンは出ません。「確認できません」の場合は、位置情報がないとは限りません。",
+          "再確認を通ったコピーを保存または共有します。看板や表札など、場所が分かるものが写っていないかも確認してください。"
         ],
         "pricing": "App Storeで無料で提供されており、広告もサブスクリプションもありません。最新の価格・提供状況はApp Storeでご確認ください。",
-        "privacy": "処理はすべて端末内で行われ、写真がアップロードされることはありません。アカウントもトラッキングもありません。ExifOffは共有用の新しいコピーを作るだけで、元の写真の編集や削除は行いません。最新の情報はApp Storeのプライバシー表示をご確認ください。",
+        "privacy": "撮影情報を外す処理は端末内で行います。地図を開くと、地名を調べるために座標をAppleに送る場合があります。写真そのものは送りません。アカウント登録もトラッキングもありません。元の写真や動画は変更も削除もしません。",
         "faq": [
           {
             "question": "ExifOffは無料ですか？",
@@ -5496,15 +5548,15 @@
           },
           {
             "question": "写真はサーバーにアップロードされますか？",
-            "answer": "されません。メタデータの確認も除去もすべて端末内で行われます。アカウントもアップロードもトラッキングもありません。"
+            "answer": "写真は送りません。地図を開いたときに、地名を調べるため座標をAppleに送る場合があります。"
           },
           {
             "question": "元の写真は削除・変更されますか？",
-            "answer": "いいえ。ExifOffは常に新しいコピーを作って保存・共有します。元の写真が編集されたり削除されたりすることはありません。"
+            "answer": "元の写真は変更も削除もしません。保存・共有するのは別のコピーです。"
           },
           {
             "question": "どんなメタデータが除去されますか？",
-            "answer": "新しいコピーは、位置情報を含む元写真のメタデータを引き継がない形で作られます。HEIC・PNG・JPEGは元の形式のままです。除去の前に、位置情報の有無（撮影場所は地図でも確認できます）や撮影日時・カメラ・サイズ・ファイル形式を確認できます。"
+            "answer": "位置情報、撮影日時、カメラなどの情報を外します。写真はJPEG・PNG・HEICの形式を保ち、HEICは高画質で保存し直します。"
           },
           {
             "question": "複数の写真をまとめて処理できますか？",
@@ -5512,12 +5564,33 @@
           },
           {
             "question": "アプリを開かずに使えますか？",
-            "answer": "はい。写真アプリなどの共有シートからExifOffを選べば、そのままコピーを共有できます。ショートカットにも対応しています。"
+            "answer": "写真アプリの共有からExifOffを選ぶと、地図を開かずにコピーを作れます。このコピーは本体の「作ったもの」には残りません。ショートカットにも対応しています。"
           },
           {
-            "question": "なぜ共有前にEXIFを消したほうがよいのですか？",
-            "answer": "写真には撮影場所の座標や撮影状況の情報が埋め込まれていることがあります。投稿や送信の前にメタデータを取り除いておけば、撮影場所を第三者に知られる心配がなくなります。"
+            "question": "写真や動画から位置情報が消えたか確認できますか？",
+            "answer": "ExifOffがコピーを読み直して確認します。確認を通ったコピーだけを保存・共有できます。表札など、写っているものも確認してください。"
           }
+        ]
+      },
+      "ko": {
+        "overview": [
+          "동영상 사본은 저장하거나 공유하기 전에 위치 정보, 촬영 일시, 카메라, 소프트웨어 정보가 남아 있는지 다시 확인합니다. 영상과 소리는 다시 압축하지 않습니다.",
+          "사진은 원본을 그대로 두고 촬영 정보를 뺀 사본을 만듭니다. JPEG, PNG, HEIC 형식은 유지하며 HEIC는 고화질로 다시 저장합니다. 사진 앱의 공유 메뉴에서는 지도를 거치지 않고 사본을 만듭니다.",
+          "촬영 정보는 기기에서 삭제합니다. 사진의 좌표를 읽을 수 있으면 지도를 열 수 있습니다. 이때 지명을 찾기 위해 좌표를 Apple에 보낼 수 있지만 사진은 보내지 않습니다."
+        ]
+      },
+      "zh-hans": {
+        "overview": [
+          "视频副本在保存或分享前会再次检查位置、拍摄时间、相机和软件信息。画面和声音不会重新压缩。",
+          "原照片保持不变，副本会移除拍摄信息。JPEG、PNG 和 HEIC 保留原格式，HEIC 会以高画质重新编码。从“照片”的共享菜单选择 ExifOff 会直接制作副本，跳过地图。",
+          "拍摄信息在设备上移除。能读取坐标时才可打开地图。打开地图后，App 可能会将坐标发送给 Apple 查询地名，不会发送照片。"
+        ]
+      },
+      "zh-hant": {
+        "overview": [
+          "影片副本在儲存或分享前會再次檢查位置、拍攝時間、相機和軟體資訊。畫面和聲音不會重新壓縮。",
+          "原始照片保持不變，副本會移除拍攝資訊。JPEG、PNG 和 HEIC 保留原格式，HEIC 會以高畫質重新編碼。從「照片」的分享選單選取 ExifOff 會直接製作副本，略過地圖。",
+          "拍攝資訊會在裝置上移除。能讀取座標時才可開啟地圖。開啟地圖後，App 可能會將座標傳給 Apple 查詢地名，不會傳送照片。"
         ]
       }
     }
@@ -6884,35 +6957,39 @@
       "tap-tools"
     ],
     "overview": [
-      "Photo Resize prepares a photo for forms and uploads by adjusting its file-size limit, pixel dimensions, and crop. Choose HEIC, PNG, or JPG, then verify the finished JPG's actual file size and dimensions before saving; the original remains unchanged.",
-      "Choose a preset or custom size limit, keep dimensions, set the long edge, or enter width and height. Crop freely or use common ratios, then save to Photos or Files, share, or drag the JPG into another app. Location is removed and capture date is kept unless you turn that off.",
-      "One photo at a time and one named preset are free. Photo Resize Pro adds batch processing with the same settings and more than one preset. The interface is available in 25 languages and photos can open from the share sheet or an action."
+      "Photo Resize prepares JPG photos for forms and uploads. Choose a HEIC, PNG or JPG photo and set a file limit and crop. Check the actual file size and dimensions before saving. The original stays untouched.",
+      "Choose a long edge or enter a width and height to set the crop ratio. The app won’t enlarge the cropped area. It adjusts JPG quality first and may reduce the dimensions to meet the file limit.",
+      "Videos have a separate limit from 1 to 1,000 MB. Copies keep the audio and are compressed only when needed. Processing one photo or video at a time is free."
     ],
     "target_users": [
       "People uploading photos to forms with file-size limits",
       "Users converting HEIC or PNG to JPG",
-      "Anyone who needs exact pixel dimensions or a crop ratio",
+      "Anyone preparing a photo for a particular aspect ratio or pixel limit",
       "People processing several photos with the same settings (Pro)"
     ],
     "features": [
       "Preset or custom file-size limit with actual result size shown",
-      "Keep dimensions, set long edge, or specify width and height",
+      "Set a long edge or target width and height. Photos aren’t enlarged and may end up smaller to meet the file limit.",
       "Free crop and 1:1, 3:4, 4:3, 16:9, or specified-dimension ratio",
       "JPG export to Photos, Files, sharing, or drag and drop",
-      "Original unchanged; location removed and optional capture-date removal",
-      "One photo and one preset free",
+      "JPG copies omit location. You can also remove the capture date in Settings.",
+      "One photo or video at a time and one saved preset are free.",
       "Pro subscription for batch processing and multiple presets",
       "On-device processing, no ads; interface available in 25 languages"
     ],
     "how_to_use": [
-      "Choose a HEIC, PNG, or JPG photo.",
-      "Set the size limit, pixel dimensions, and crop.",
-      "Check the actual finished file size and dimensions.",
-      "Save or share the new JPG."
+      "Choose a HEIC, PNG or JPG photo.",
+      "For a 2 MB limit, choose 2 MB. For 200 KB, open Custom… in the main app.",
+      "Set a target width and height and crop if needed. The file limit takes priority, so the result may be smaller.",
+      "Check the file size and pixel dimensions before saving or sharing the JPG."
     ],
-    "pricing": "All size, dimension, crop, JPG export, save, and share tools are free for one photo at a time, with one named preset and no ads. Photo Resize Pro is an optional monthly or yearly auto-renewing subscription for batch processing and multiple presets. Any trial terms appear on the purchase screen. Check the App Store for current terms.",
-    "privacy": "Photos are processed on the device and are not sent to a server. Originals remain unchanged. Export removes location information and keeps capture date unless you choose to remove it in Settings.",
+    "pricing": "All size, dimension, crop, JPG export, save, and share tools are free for one photo at a time. One video at a time and one saved preset are also free. There are no ads. Photo Resize Pro is an optional monthly or yearly auto-renewing subscription for batch processing and multiple presets. Any trial terms appear on the purchase screen. Check the App Store for current terms.",
+    "privacy": "Photos are processed on the device and are not sent to a server. Originals remain unchanged. JPG export removes location information and keeps capture date unless you choose to remove it in Settings.",
     "faq": [
+      {
+        "question": "How do I get a photo under 2 MB?",
+        "answer": "Choose 2 MB, check the final size and dimensions, then save the JPG. Photo Resize never enlarges the cropped area and may shrink it further to fit."
+      },
       {
         "question": "Can it guarantee an upload will be accepted?",
         "answer": "No. It shows the finished size and pixels, but you must compare them with the receiving service's requirements."
@@ -6922,8 +6999,8 @@
         "answer": "No. It does not assess requirements such as face size."
       },
       {
-        "question": "What is free?",
-        "answer": "All tools for one photo at a time and one named preset are free. Pro adds batch processing and multiple presets."
+        "question": "Can I reduce video size for free too?",
+        "answer": "Yes. Process one video at a time for free with a limit from 1 to 1,000 MB. Single photos and one saved preset are also free. Pro adds batch processing and multiple presets."
       }
     ],
     "locales": {
@@ -6933,7 +7010,8 @@
         "meta_description": "写真サイズ変換は、KB/MBの上限、長辺や幅×高さ、縦横比を指定し、HEIC・PNG・JPGから新しいJPGを端末内で作るアプリです。",
         "overview": [
           "提出用の写真を、容量上限・ピクセル・切り抜きで整えます。仕上がりの実容量とピクセルを保存前に確認でき、元写真は変更しません。",
-          "1枚ずつとプリセット1件は無料です。Proでは複数枚を同じ設定で処理し、プリセットを複数保存できます。位置情報は削除し、撮影日は設定で削除できます。"
+          "幅と高さを指定すると、その比率で切り抜けます。元の範囲より大きくはしません。容量に収めるため、まずJPGの画質を調整し、必要なら縦横も縮めます。",
+          "動画の上限は写真とは別に1〜1000MBで指定できます。音声を残し、必要なときだけ圧縮してコピーを作ります。写真は1枚ずつ、動画は1本ずつ無料です。"
         ],
         "target_users": [
           "フォームの容量・ピクセル条件に写真を合わせたい方",
@@ -6942,31 +7020,63 @@
         ],
         "features": [
           "容量上限と仕上がり実容量の確認",
-          "長辺または幅×高さの指定",
+          "長辺や幅と高さを指定。拡大はせず、容量によっては指定より小さくなります。",
           "自由切り抜きと複数の縦横比",
           "JPGで写真・ファイルへ保存、共有、ドラッグ",
-          "位置情報を削除し、撮影日は任意で削除",
-          "1枚とプリセット1件は無料",
+          "JPGから位置情報を削除。撮影日も設定で削除できます。",
+          "写真は1枚ずつ、動画は1本ずつ無料。プリセットは1件まで無料。",
           "Proで複数枚処理・複数プリセット",
           "端末内処理・広告なし・25言語対応"
         ],
         "how_to_use": [
-          "写真を選びます。",
-          "容量上限・ピクセル・切り抜きを設定します。",
-          "実容量とピクセルを確認し、新しいJPGを保存・共有します。"
+          "HEIC・PNG・JPGの写真を選びます。",
+          "提出条件が2MB以下なら「2 MB」を選びます。200KBなら本体の「指定…」から選べます。",
+          "必要に応じて幅と高さを指定し、切り抜きます。容量を優先するため、指定より小さくなることがあります。",
+          "仕上がりの容量と縦横のピクセル数を確かめてから、JPGを保存・共有します。"
         ],
-        "pricing": "1枚ずつの全機能とプリセット1件は無料で、広告はありません。任意のPhoto Resize Proは月額・年額の自動更新サブスクリプションで、複数枚処理と複数プリセットを追加します。無料体験がある場合の条件は購入画面に表示されます。最新条件はApp Storeでご確認ください。",
-        "privacy": "写真は端末内で処理し、サーバーへ送りません。元写真は変更せず、書き出しでは位置情報を削除し、撮影日は設定に応じて保持または削除します。",
+        "pricing": "写真は1枚ずつ、動画は1本ずつ無料です。プリセットも1件保存できます。広告はありません。任意のPhoto Resize Proは月額・年額の自動更新サブスクリプションです。一括処理と複数のプリセットを使えます。無料体験の条件は購入画面で、最新の料金はApp Storeでご確認ください。",
+        "privacy": "写真は端末内で処理し、サーバーへ送りません。元写真は変更せず、JPGの書き出しでは位置情報を削除し、撮影日は設定に応じて保持または削除します。",
         "faq": [
+          {
+            "question": "写真を2MB以下にするには？",
+            "answer": "「2 MB」を選び、仕上がりの容量と縦横を確認してJPGを保存します。元の写真や切り抜いた範囲より大きくはせず、容量に合わせてさらに縮める場合があります。"
+          },
           {
             "question": "提出条件を自動判定しますか？",
             "answer": "いいえ。仕上がりの容量とピクセルを確認し、提出先の条件と比べてください。"
           },
           {
-            "question": "無料の範囲は？",
-            "answer": "1枚ずつの全機能とプリセット1件です。Proで複数枚と複数プリセットを使えます。"
+            "question": "動画も無料で小さくできますか？",
+            "answer": "動画は1本ずつ無料で、上限は1〜1000MBです。写真も1枚ずつ無料で、プリセットを1件保存できます。一括処理と複数のプリセットにはProが必要です。"
           }
         ]
+      },
+      "ko": {
+        "overview": [
+          "사진과 비디오를 업로드 용량에 맞게 줄일 수 있습니다. 비디오는 1~1000 MB로 상한을 정합니다. 필요한 경우에만 압축하고 오디오는 유지합니다. 한 번에 한 편씩 무료로 처리할 수 있으며 일괄 처리는 Pro에 포함됩니다.",
+          "HEIC, PNG, JPG 사진을 고르고 용량과 가로·세로 크기를 설정해 새 JPG 사본을 만드세요. 원본은 그대로 유지됩니다. 2 MB를 선택하거나 앱의 ‘사용자 지정…’에서 200 KB를 고를 수 있습니다.",
+          "자른 영역을 원래보다 확대하지 않습니다. 용량에 맞춰 JPG 화질을 먼저 조절하고 필요하면 가로와 세로도 더 줄입니다. 제출하기 전에 최종 용량과 픽셀 크기를 모두 확인하세요."
+        ],
+        "tagline": "사진과 비디오를 업로드 용량에 맞게 줄일 수 있습니다.",
+        "short_description": "사진과 비디오를 업로드 용량에 맞게 줄일 수 있습니다."
+      },
+      "zh-hans": {
+        "overview": [
+          "照片和视频都能按上传大小限制调整。视频上限可设为 1 至 1000 MB。仅在需要时压缩，保留声音和原视频。逐个处理视频免费，批量处理需 Pro。",
+          "选择 HEIC、PNG 或 JPG 照片，设置文件大小和宽高，另存为 JPG 副本。可选 2 MB，也可在 App 的“自定义…”中选 200 KB。",
+          "裁剪后不会放大。为满足文件大小限制，App 会先调整 JPG 画质，必要时进一步缩小宽高。提交前请核对实际文件大小和像素尺寸。"
+        ],
+        "tagline": "照片和视频都能按上传大小限制调整。",
+        "short_description": "照片和视频都能按上传大小限制调整。"
+      },
+      "zh-hant": {
+        "overview": [
+          "照片和影片都能配合上傳大小限制調整。影片上限可設為 1 至 1000 MB。只在需要時壓縮，保留聲音和原始影片。一次處理一部影片免費，批次處理需 Pro。",
+          "選取 HEIC、PNG 或 JPG 照片，設定檔案大小和寬高，另存為 JPG 副本。可選 2 MB，也可在 App 的「自訂…」中選 200 KB。",
+          "裁切後不會放大。為了符合檔案大小限制，App 會先調整 JPG 畫質，必要時再縮小寬高。提交前請核對實際檔案大小和像素尺寸。"
+        ],
+        "tagline": "照片和影片都能配合上傳大小限制調整。",
+        "short_description": "照片和影片都能配合上傳大小限制調整。"
       }
     }
   },
@@ -7650,13 +7760,13 @@
       "family"
     ],
     "why": [
-      "Monitor Cam lets you keep an eye on a nap in the next room while you cook, or check on a dog or cat in another room, using two iPhones or iPads you already have. An old iPhone can get a new job as the camera.",
-      "There is no account, no cloud and no relay server. Video and sound travel directly between your two devices over an encrypted connection on your home Wi-Fi, and recordings stay on your paired devices.",
-      "Setup is one QR scan. Live video and sound for one viewer, night enhancement and automatic reconnection are free with no time limit."
+      "Monitor Cam lets you keep an eye on a nap in the next room while you cook, or check on a dog or cat in another room, using two iPhones or iPads you already have. A spare iPhone running iOS 17 or later can get a new job as the camera.",
+      "Video and sound travel directly between paired devices over an encrypted connection on the same Wi-Fi. Recordings stay on the devices. There’s no account, cloud or relay server.",
+      "Connect one viewer for free or up to four with Pro. Live video, audio and night enhancement have no time limit. If the connection drops, the viewer tries to reconnect while the app is open."
     ],
     "best_for": [
       "Parents who want to see and hear a sleeping baby from the next room.",
-      "People who want to reuse an old iPhone or iPad as a camera at home.",
+      "People with a spare iPhone or iPad running iOS or iPadOS 17 or later.",
       "People who do not want video from their home to go through a cloud service."
     ],
     "not_for": [
@@ -7664,8 +7774,9 @@
       "This is not a medical device and does not guarantee anyone's safety. It is not a substitute for an adult checking in person."
     ],
     "overview": [
-      "Monitor Cam uses two iPhones or iPads on the same Wi-Fi: one as the camera, one as the viewer. Choose Camera on one device and Viewer on the other, scan the QR code once, and live video and sound start. If the connection drops, it reconnects automatically.",
-      "Free: live video and sound for one viewer, night enhancement for dark rooms and automatic reconnection, with no time limit. Monitor Cam Pro (monthly or yearly) adds cry and motion detection with notifications, automatic clips starting a few seconds before the event, up to four viewers and talk back to the camera. Pro on either device works on both paired devices.",
+      "Monitor Cam uses iPhones or iPads on the same Wi-Fi as a camera and a viewer. Scan the camera’s QR code with the viewer.",
+      "Video and sound travel directly between paired devices over an encrypted connection on the same Wi-Fi. Recordings stay on the devices. There’s no account, cloud or relay server.",
+      "Connect one viewer for free or up to four with Pro. Live video, audio and night enhancement have no time limit. If the connection drops, the viewer tries to reconnect while the app is open.",
       "Keep the camera app open; locking it stops capture. Guest Wi-Fi or network isolation can block the connection, and detection can miss events or react to other sounds and movement."
     ],
     "target_users": [
@@ -7675,34 +7786,52 @@
       "People with a spare iPhone or iPad"
     ],
     "features": [
-      "Live video and sound between two devices on the same Wi-Fi",
-      "One-time QR pairing and automatic reconnection",
+      "Live video and audio for paired devices on the same Wi-Fi",
+      "Pair by QR code. The viewer tries to reconnect while the app is open.",
       "Night enhancement for dark rooms",
       "Direct encrypted (TLS) connection; no account, cloud or relay server",
-      "Pro: cry and motion detection with notifications on the viewer",
-      "Pro: automatic clips kept on the device for 1, 3 or 7 days",
-      "Pro: up to four viewers and talk back to the camera"
+      "Pro can alert the viewer to cries or movement when notifications are allowed.",
+      "Pro saves short clips around detected events. Remaining clips can transfer when you reconnect. Choose 1, 3 or 7 days of storage. Each device holds up to 100 clips or 500 MB, so older clips may be removed sooner.",
+      "Connect one viewer for free or up to four with Pro. Pro also lets you talk back to the camera."
     ],
     "how_to_use": [
-      "Connect both devices to the same Wi-Fi.",
-      "Choose Camera on one device and Viewer on the other.",
-      "Scan the QR code shown on the camera with the viewer.",
-      "Keep the camera app open; live video and sound appear on the viewer."
+      "Connect two devices running iOS or iPadOS 17 or later to the same Wi-Fi. Guest networks may block connections between devices.",
+      "Choose Use as camera on one device and Use as viewer on the other. Tap Continue on each.",
+      "Allow Local Network access on both devices. Allow camera and microphone access on the camera device too.",
+      "Scan the camera’s QR code with the viewer.",
+      "Keep the camera app open and use Dim screen if needed. Locking the camera or switching apps stops capture.",
+      "Before locking the viewer, turn up the volume and check that live audio is playing. If it stops on the Lock Screen or Home Screen, reopen the viewer and check the live picture and sound."
     ],
-    "pricing": "Monitor Cam is free to download. Live video and sound for one viewer, night enhancement and automatic reconnection are free with no time limit. Monitor Cam Pro is an optional monthly or yearly auto-renewing subscription for detection and notifications, automatic clips, up to four viewers and talk back. Prices vary by region; check the App Store.",
+    "pricing": "Monitor Cam is free to download. Live video and sound for one viewer and night enhancement are free with no time limit. Monitor Cam Pro is an optional monthly or yearly auto-renewing subscription for cry and motion alerts, automatic clips, up to four viewers and talk back. Pro on either device works on both paired devices. Check the App Store for local prices.",
     "privacy": "Video, sound and clips stay on your paired devices. There is no account, cloud, relay server, advertising or analytics. Recording files contain no location or capture-date metadata, and the pairing key is stored only in the device's Keychain.",
     "faq": [
       {
         "question": "Can I watch from outside my home?",
-        "answer": "No. Monitor Cam works only when both devices are on the same Wi-Fi. There is no remote viewing."
+        "answer": "No. The camera and viewers must be on the same Wi-Fi network."
       },
       {
         "question": "Does video go through a cloud service?",
-        "answer": "No. Video and sound travel directly between your two devices over an encrypted (TLS) connection, with no account and no relay server."
+        "answer": "No. Video and sound travel directly between paired devices over an encrypted connection."
       },
       {
         "question": "Can I lock the camera device?",
-        "answer": "Keep the camera app open; locking it stops capture. Heat or a low battery can also stop monitoring."
+        "answer": "Locking the camera stops capture. Keep the app open and use Dim screen. Heat or a low battery can also stop monitoring."
+      },
+      {
+        "question": "Can I hear the room with my viewer locked?",
+        "answer": "Yes, if the viewer is connected, live audio is playing and the volume is above zero. Quitting the viewer app stops audio and detection alerts."
+      },
+      {
+        "question": "What if the sound cuts out?",
+        "answer": "Reopen the viewer and check the live picture and sound. The viewer tries to reconnect while open. If audio stops on the Lock Screen or Home Screen, it won’t keep retrying in the background."
+      },
+      {
+        "question": "Does it record all night?",
+        "answer": "Pro records only short clips around detected cries or movement. Detection may miss events or trigger false alerts."
+      },
+      {
+        "question": "If my viewer has Pro, can I close it and still record?",
+        "answer": "Yes, for up to seven days after Pro was last confirmed if the camera app stays open. Clip retention is separate. Access ends if you reset pairing or the camera confirms that the original viewer no longer has Pro. Reconnect the Pro viewer after restarting the camera app."
       },
       {
         "question": "Is it a baby safety device?",
@@ -7715,13 +7844,13 @@
         "short_description": "同じWi-FiのiPhone/iPad 2台を、カメラと見る側に。隣の部屋で眠る赤ちゃんや別の部屋のペットを、映像と音で見られます。アカウントもクラウドも不要です。",
         "meta_description": "見守りカメラ - Monitor Cam は、同じWi-FiのiPhone/iPad 2台で使う家の中の見守りカメラ。ライブの映像と音を端末間で直接暗号化して届け、クラウドを使いません。",
         "why": [
-          "家事をしながら隣の部屋でお昼寝中のようすを見たい、別の部屋にいる犬や猫を確かめたい。手元の iPhone や iPad 2台でできます。使わなくなった古い iPhone を、見守りカメラとしてもう一度使えます。",
-          "アカウント登録もクラウドも中継サーバーもありません。映像と音は、家の Wi-Fi の中であなたの2台の端末の間だけを、暗号化した接続で直接通ります。録画もつないだ端末の中だけに残ります。",
-          "設定は QR コードを一度読み取るだけ。見る側1台へのライブの映像と音、夜間補正、自動再接続は無料で、時間制限もありません。"
+          "家事をしながら隣の部屋でお昼寝中のようすを見たい、別の部屋にいる犬や猫を確かめたい。手元の iPhone や iPad 2台でできます。使わなくなったiOS 17以降の iPhone を、見守りカメラとしてもう一度使えます。",
+          "映像と音は同じWi-Fiでペアにした端末間を、暗号化して直接送ります。録画は端末に残ります。アカウントもクラウドも中継サーバーも使いません。",
+          "見る側は無料で1台、Proで最大4台です。ライブの映像と音、夜間補正に時間制限はありません。接続が切れると、見る側はアプリを開いている間に再接続を試みます。"
         ],
         "best_for": [
           "隣の部屋で眠る赤ちゃんのようすを、映像と音で見たい保護者。",
-          "使わなくなった iPhone や iPad を家の中のカメラにしたい人。",
+          "iOS・iPadOS 17以降の予備の端末を家の中のカメラにしたい人。",
           "家の中の映像をクラウドに通したくない人。"
         ],
         "not_for": [
@@ -7729,8 +7858,9 @@
           "医療機器ではなく、安全を保証するものでもありません。大人が直接ようすを見ることの代わりにはなりません。"
         ],
         "overview": [
-          "見守りカメラ - Monitor Cam は、同じ Wi-Fi につないだ iPhone/iPad を2台使い、1台をカメラ、もう1台を見る側にするアプリです。カメラにする端末で「カメラ」、見る端末で「見る側」を選び、カメラに出る QR コードを一度読み取れば、ライブの映像と音が届きます。切れても自動でつなぎ直します。",
-          "無料で、見る側1台へのライブの映像と音、暗い部屋を見やすくする夜間補正、自動再接続が使えます。時間制限はありません。Pro（月額・年額）では、泣き声や動きの検知と通知、検知した瞬間の自動録画（直前の数秒から）、見る側を最大4台に、カメラ側へ話しかける、が加わります。どちらか1台を Pro にすれば、つないだ2台で使えます。",
+          "見守りカメラは、同じWi-FiにつないだiPhoneやiPadをカメラと見る側にするアプリです。カメラに表示されたQRコードを、見る側で読み取ります。",
+          "映像と音は同じWi-Fiでペアにした端末間を、暗号化して直接送ります。録画は端末に残ります。アカウントもクラウドも中継サーバーも使いません。",
+          "見る側は無料で1台、Proで最大4台です。ライブの映像と音、夜間補正に時間制限はありません。接続が切れると、見る側はアプリを開いている間に再接続を試みます。",
           "カメラ側はアプリを開いたままにしてください。ロックすると撮影が止まります。ゲスト用 Wi-Fi やネットワーク隔離ではつながらないことがあり、検知は見逃すことも、ほかの音や動きに反応することもあります。"
         ],
         "target_users": [
@@ -7740,39 +7870,81 @@
           "使っていない iPhone や iPad がある方"
         ],
         "features": [
-          "同じ Wi-Fi の2台の間でライブの映像と音",
-          "QR コードを一度読み取るだけのペアリングと自動再接続",
+          "同じWi-Fiでペアにした端末にライブ映像と音声を送信",
+          "QRコードでペアリング。見る側のアプリを開いている間は再接続を試みます。",
           "暗い部屋を見やすくする夜間補正",
           "端末間の直接の暗号化（TLS）接続、アカウント・クラウド・中継サーバーなし",
-          "Pro：泣き声や動きの検知と見る側への通知",
-          "Pro：検知した瞬間の自動録画（1日・3日・7日から保存日数を選択）",
-          "Pro：見る側を最大4台に、カメラ側へ話しかける"
+          "Proでは泣き声や動きを検知し、通知を許可した見る側に知らせます。",
+          "Proは検知前後の短い動画を残し、再接続時に残っている分を転送します。保存期間は1・3・7日。端末ごとに100件または500MBが上限で、古い録画から早めに消えることがあります。",
+          "見る側は無料で1台、Proで最大4台。Proではカメラ側に話しかけられます。"
         ],
         "how_to_use": [
-          "2台の端末を同じ Wi-Fi につなぎます。",
-          "1台で「カメラ」、もう1台で「見る側」を選びます。",
-          "カメラに出る QR コードを見る側で読み取ります。",
-          "カメラ側はアプリを開いたままにします。見る側にライブの映像と音が届きます。"
+          "iOS・iPadOS 17以降の2台を同じWi-Fiにつなぎます。ゲスト用Wi-Fiでは端末同士がつながらないことがあります。",
+          "1台で「カメラにする」、もう1台で「見る側にする」を選び、それぞれ「続ける」を押します。",
+          "両方でローカルネットワークへのアクセスを許可します。カメラ側ではカメラとマイクの使用も許可します。",
+          "カメラに出たQRコードを、見る側で読み取ります。",
+          "カメラ側のアプリは開いたままにします。暗くしたいときは「画面を暗くする」を使います。ロックや別のアプリへの切り替えで撮影は止まります。",
+          "見る側をロックする前に、音量を上げて音声が流れていることを確認します。ロック中やホーム画面で音が止まったら、見る側を開き直して映像と音を確認してください。"
         ],
-        "pricing": "ダウンロードは無料です。見る側1台へのライブの映像と音、夜間補正、自動再接続は無料で、時間制限はありません。任意の Pro は月額・年額の自動更新サブスクリプションで、検知と通知、自動録画、見る側最大4台、話しかけを追加します。料金は地域により異なります。App Store でご確認ください。",
+        "pricing": "見る側1台へのライブ映像と音声、夜間補正は時間制限なく無料です。Proでは見る側を最大4台までつなげます。泣き声や動きの検知と通知、自動録画、カメラ側への話しかけも使えます。どちらか1台にProがあれば、ペアにした2台で使えます。Proは月額・年額の自動更新制です。料金はApp Storeでご確認ください。",
         "privacy": "映像・音・録画は、つないだ端末の中だけに残ります。アカウント・クラウド・中継サーバー・広告・解析はありません。録画ファイルに位置情報や撮影日時のメタデータを付けず、ペアリングの鍵は端末の Keychain にだけ保存します。",
         "faq": [
           {
             "question": "外出先から見られますか？",
-            "answer": "いいえ。つながるのは2台が同じ Wi-Fi にあるときだけです。外出先から見る機能はありません。"
+            "answer": "同じWi-Fiにつないだ端末間でのみ使えます。外出先の別の回線からは見られません。"
           },
           {
             "question": "映像はクラウドを通りますか？",
-            "answer": "いいえ。映像と音は2台の端末の間を暗号化（TLS）した接続で直接通ります。アカウントも中継サーバーもありません。"
+            "answer": "通りません。映像と音はペアにした端末間で暗号化して直接送ります。"
           },
           {
             "question": "カメラ側の端末をロックしてもいいですか？",
-            "answer": "カメラ側はアプリを開いたままにしてください。ロックすると撮影が止まります。発熱や電池切れでも止まります。"
+            "answer": "ロックすると撮影が止まります。アプリを開いたまま「画面を暗くする」を使ってください。発熱や電池切れでも止まることがあります。"
+          },
+          {
+            "question": "見る側をロックしても音は聞こえますか？",
+            "answer": "接続中で音声を再生していて、音量がゼロでなければ、ロック中も聞けます。見る側のアプリを終了すると、音声も検知の通知も止まります。"
+          },
+          {
+            "question": "途中で音が切れたらどうすればいい？",
+            "answer": "見る側を開き直し、ライブ映像と音を確認してください。アプリを開いている間は再接続を試みます。ロック中やホーム画面で音が途切れると、裏で再接続は続けません。"
+          },
+          {
+            "question": "一晩中ずっと録画しますか？",
+            "answer": "Proで録画するのは、泣き声や動きを検知した前後の短い動画です。検知には見逃しや誤反応があります。"
+          },
+          {
+            "question": "Proを契約した見る側を閉じても録画できますか？",
+            "answer": "カメラ側のアプリを開いたままなら、Proの最終確認から最長7日間は録画できます。録画の保存日数とは別です。ペアを設定し直すか、契約した見る側でProが使えなくなったと確認すると、引き継ぎは終わります。カメラ側のアプリを再起動したら、Proの見る側をつなぎ直してください。"
           },
           {
             "question": "赤ちゃんの安全を守る機器ですか？",
             "answer": "いいえ。医療機器ではなく、安全を保証するものでもありません。大人が直接ようすを見ることの代わりにはなりません。"
           }
+        ]
+      },
+      "ko": {
+        "overview": [
+          "같은 Wi-Fi에 연결된 iPhone이나 iPad 두 대로 옆방에서 자는 아기나 반려동물의 모습을 보고 소리를 듣습니다. iOS 또는 iPadOS 17 이상이 필요합니다.",
+          "영상과 소리는 페어링한 기기 간에 암호화되어 직접 전송됩니다. 계정이나 클라우드는 필요 없습니다. 보는 기기는 무료로 1대, Pro로 최대 4대까지 연결할 수 있습니다.",
+          "한 기기에서 ‘카메라로 사용’, 다른 기기에서 ‘보는 기기로 사용’을 선택하고 각각 ‘계속’을 누르세요. 두 기기에서 로컬 네트워크 접근을 허용하고 카메라 쪽에서는 카메라와 마이크도 허용하세요. 보는 기기로 카메라의 QR 코드를 스캔하세요.",
+          "카메라를 잠그면 촬영이 멈춥니다. 앱에서 ‘화면 어둡게’를 사용하세요. 보는 기기는 앱이 열려 있을 때 다시 연결을 시도합니다. 잠금 화면이나 홈 화면에서 소리가 끊기면 앱을 다시 열어 실시간 영상과 소리를 확인하세요."
+        ]
+      },
+      "zh-hans": {
+        "overview": [
+          "两台连在同一 Wi-Fi 的 iPhone 或 iPad，一台当摄像头，一台用来观看。你可以看到隔壁房间的宝宝或宠物，也能听到声音。两台设备都需要 iOS 或 iPadOS 17 及以上版本。",
+          "画面和声音在配对设备之间加密直传，无需账号或云服务。免费版可连接 1 台观看设备，Pro 最多可连接 4 台。",
+          "一台选“用作摄像设备”，另一台选“用作观看设备”，分别轻点“继续”。两台都要允许访问本地网络，摄像端还要允许使用相机和麦克风。用观看端扫描摄像端显示的二维码。",
+          "锁定摄像端会停止拍摄。需要时请在 App 内选择“调暗屏幕”。观看端在 App 打开时会尝试重连。如果锁屏或回到主屏幕后声音中断，请重新打开观看端，确认实时画面和声音。"
+        ]
+      },
+      "zh-hant": {
+        "overview": [
+          "兩台連上同一個 Wi-Fi 的 iPhone 或 iPad，一台當攝影機，一台用來觀看。你可以看到隔壁房間的寶寶或寵物，也能聽到聲音。兩台裝置都需要 iOS 或 iPadOS 17 以上版本。",
+          "畫面和聲音在配對的裝置之間加密直傳，不需要帳號或雲端服務。免費版可連接 1 台觀看裝置，Pro 最多可連接 4 台。",
+          "一台選「作為攝影裝置」，另一台選「作為觀看裝置」，各自點「繼續」。兩台都要允許取用區域網路，攝影端還要允許使用相機和麥克風。用觀看端掃描攝影端顯示的 QR Code。",
+          "鎖定攝影端會停止拍攝。需要時請在 App 內選「調暗螢幕」。觀看端在 App 開啟時會嘗試重新連線。若鎖定螢幕或回到主畫面後聲音中斷，請重新開啟觀看端，確認即時畫面和聲音。"
         ]
       }
     }

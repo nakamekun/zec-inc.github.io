@@ -27,7 +27,7 @@ Canonical app index: https://zec-inc.jp/apps/
 - Pill Reminder Alarm - PillTap: A daily medication reminder with one-tap logging from the notification, a Lock Screen widget, and Live... https://zec-inc.jp/apps/pilltap/
 - Sheep to Sleep: Listen to a voice counting sheep with the screen locked. Prefer words to numbers? Try Sheep Shuffle. https://zec-inc.jp/apps/sheep-to-sleep/
 - Access Lens: Senior Magnifier: A private camera magnifier for small print, with zoom, light, freeze, and high-contrast reading modes.... https://zec-inc.jp/apps/accesslens/
-- Remove Photo Location: ExifOff: Remove photo location and other EXIF metadata. See where a photo was taken on a map, check what it... https://zec-inc.jp/apps/exifoff/
+- Remove Photo Location: ExifOff: Remove photo location and EXIF data. If GPS data is available, check the map before sharing a copy. https://zec-inc.jp/apps/exifoff/
 - PinLog Text Notes: Save text, links, and photos as pins from the share sheet or clipboard, and let them come back through... https://zec-inc.jp/apps/pinlog-text-notes/
 - One Daily Habit: DoneToday: Mark your one daily habit done with a single tap - from the Home Screen, Lock Screen, Control Center, or... https://zec-inc.jp/apps/donetoday-daily-log/
 - Resize Photo & Video to KB/MB: Prepare JPG photos for forms and uploads by setting a file-size limit, pixel dimensions, and crop, then... https://zec-inc.jp/apps/resize-photo-to-kb-jpg/

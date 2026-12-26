@@ -50,7 +50,7 @@
           "name": "Can I watch from outside my home?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Monitor Cam works only when both devices are on the same Wi-Fi. There is no remote viewing."
+            "text": "No. The camera and viewers must be on the same Wi-Fi network."
           }
         },
         {
@@ -58,7 +58,7 @@
           "name": "Does video go through a cloud service?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Video and sound travel directly between your two devices over an encrypted (TLS) connection, with no account and no relay server."
+            "text": "No. Video and sound travel directly between paired devices over an encrypted connection."
           }
         },
         {
@@ -66,7 +66,39 @@
           "name": "Can I lock the camera device?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Keep the camera app open; locking it stops capture. Heat or a low battery can also stop monitoring."
+            "text": "Locking the camera stops capture. Keep the app open and use Dim screen. Heat or a low battery can also stop monitoring."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I hear the room with my viewer locked?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if the viewer is connected, live audio is playing and the volume is above zero. Quitting the viewer app stops audio and detection alerts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the sound cuts out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Reopen the viewer and check the live picture and sound. The viewer tries to reconnect while open. If audio stops on the Lock Screen or Home Screen, it won’t keep retrying in the background."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it record all night?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pro records only short clips around detected cries or movement. Detection may miss events or trigger false alerts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "If my viewer has Pro, can I close it and still record?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for up to seven days after Pro was last confirmed if the camera app stays open. Clip retention is separate. Access ends if you reset pairing or the camera confirms that the original viewer no longer has Pro. Reconnect the Pro viewer after restarting the camera app."
           }
         },
         {
@@ -170,21 +202,21 @@
 
     <section class="block prose" aria-labelledby="why-heading">
       <h2 id="why-heading">Why This App</h2>
-          <p>Monitor Cam lets you keep an eye on a nap in the next room while you cook, or check on a dog or cat in another room, using two iPhones or iPads you already have. An old iPhone can get a new job as the camera.</p>
-          <p>There is no account, no cloud and no relay server. Video and sound travel directly between your two devices over an encrypted connection on your home Wi-Fi, and recordings stay on your paired devices.</p>
-          <p>Setup is one QR scan. Live video and sound for one viewer, night enhancement and automatic reconnection are free with no time limit.</p>
+          <p>Monitor Cam lets you keep an eye on a nap in the next room while you cook, or check on a dog or cat in another room, using two iPhones or iPads you already have. A spare iPhone running iOS 17 or later can get a new job as the camera.</p>
+          <p>Video and sound travel directly between paired devices over an encrypted connection on the same Wi-Fi. Recordings stay on the devices. There’s no account, cloud or relay server.</p>
+          <p>Connect one viewer for free or up to four with Pro. Live video, audio and night enhancement have no time limit. If the connection drops, the viewer tries to reconnect while the app is open.</p>
     </section>
 
     <section class="block">
       <h2>Main Features</h2>
       <ul class="feature-grid">
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Live video and sound between two devices on the same Wi-Fi</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>One-time QR pairing and automatic reconnection</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Live video and audio for paired devices on the same Wi-Fi</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pair by QR code. The viewer tries to reconnect while the app is open.</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Night enhancement for dark rooms</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Direct encrypted (TLS) connection; no account, cloud or relay server</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pro: cry and motion detection with notifications on the viewer</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pro: automatic clips kept on the device for 1, 3 or 7 days</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pro: up to four viewers and talk back to the camera</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pro can alert the viewer to cries or movement when notifications are allowed.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pro saves short clips around detected events. Remaining clips can transfer when you reconnect. Choose 1, 3 or 7 days of storage. Each device holds up to 100 clips or 500 MB, so older clips may be removed sooner.</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Connect one viewer for free or up to four with Pro. Pro also lets you talk back to the camera.</span></li>
       </ul>
     </section>
 
@@ -192,10 +224,12 @@
     <section class="block">
       <h2>How to Use</h2>
       <ol class="steps">
-        <li><span>Connect both devices to the same Wi-Fi.</span></li>
-        <li><span>Choose Camera on one device and Viewer on the other.</span></li>
-        <li><span>Scan the QR code shown on the camera with the viewer.</span></li>
-        <li><span>Keep the camera app open; live video and sound appear on the viewer.</span></li>
+        <li><span>Connect two devices running iOS or iPadOS 17 or later to the same Wi-Fi. Guest networks may block connections between devices.</span></li>
+        <li><span>Choose Use as camera on one device and Use as viewer on the other. Tap Continue on each.</span></li>
+        <li><span>Allow Local Network access on both devices. Allow camera and microphone access on the camera device too.</span></li>
+        <li><span>Scan the camera’s QR code with the viewer.</span></li>
+        <li><span>Keep the camera app open and use Dim screen if needed. Locking the camera or switching apps stops capture.</span></li>
+        <li><span>Before locking the viewer, turn up the volume and check that live audio is playing. If it stops on the Lock Screen or Home Screen, reopen the viewer and check the live picture and sound.</span></li>
       </ol>
     </section>
 
@@ -204,7 +238,7 @@
       <h3>Best for</h3>
       <ul class="audience-grid">
             <li>Parents who want to see and hear a sleeping baby from the next room.</li>
-            <li>People who want to reuse an old iPhone or iPad as a camera at home.</li>
+            <li>People with a spare iPhone or iPad running iOS or iPadOS 17 or later.</li>
             <li>People who do not want video from their home to go through a cloud service.</li>
       </ul>
       <h3>Not for</h3>
@@ -217,7 +251,7 @@
     <div class="info-pair">
       <section class="info-card">
         <h2>Pricing</h2>
-        <p>Monitor Cam is free to download. Live video and sound for one viewer, night enhancement and automatic reconnection are free with no time limit. Monitor Cam Pro is an optional monthly or yearly auto-renewing subscription for detection and notifications, automatic clips, up to four viewers and talk back. Prices vary by region; check the App Store.</p>
+        <p>Monitor Cam is free to download. Live video and sound for one viewer and night enhancement are free with no time limit. Monitor Cam Pro is an optional monthly or yearly auto-renewing subscription for cry and motion alerts, automatic clips, up to four viewers and talk back. Pro on either device works on both paired devices. Check the App Store for local prices.</p>
         <p class="meta">Pricing and availability can vary by country and may change on the App Store.</p>
       </section>
       <section class="info-card">
@@ -230,15 +264,31 @@
       <h2>FAQ</h2>
         <details>
           <summary>Can I watch from outside my home?</summary>
-          <p>No. Monitor Cam works only when both devices are on the same Wi-Fi. There is no remote viewing.</p>
+          <p>No. The camera and viewers must be on the same Wi-Fi network.</p>
         </details>
         <details>
           <summary>Does video go through a cloud service?</summary>
-          <p>No. Video and sound travel directly between your two devices over an encrypted (TLS) connection, with no account and no relay server.</p>
+          <p>No. Video and sound travel directly between paired devices over an encrypted connection.</p>
         </details>
         <details>
           <summary>Can I lock the camera device?</summary>
-          <p>Keep the camera app open; locking it stops capture. Heat or a low battery can also stop monitoring.</p>
+          <p>Locking the camera stops capture. Keep the app open and use Dim screen. Heat or a low battery can also stop monitoring.</p>
+        </details>
+        <details>
+          <summary>Can I hear the room with my viewer locked?</summary>
+          <p>Yes, if the viewer is connected, live audio is playing and the volume is above zero. Quitting the viewer app stops audio and detection alerts.</p>
+        </details>
+        <details>
+          <summary>What if the sound cuts out?</summary>
+          <p>Reopen the viewer and check the live picture and sound. The viewer tries to reconnect while open. If audio stops on the Lock Screen or Home Screen, it won’t keep retrying in the background.</p>
+        </details>
+        <details>
+          <summary>Does it record all night?</summary>
+          <p>Pro records only short clips around detected cries or movement. Detection may miss events or trigger false alerts.</p>
+        </details>
+        <details>
+          <summary>If my viewer has Pro, can I close it and still record?</summary>
+          <p>Yes, for up to seven days after Pro was last confirmed if the camera app stays open. Clip retention is separate. Access ends if you reset pairing or the camera confirms that the original viewer no longer has Pro. Reconnect the Pro viewer after restarting the camera app.</p>
         </details>
         <details>
           <summary>Is it a baby safety device?</summary>
