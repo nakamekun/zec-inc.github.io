@@ -71,10 +71,10 @@
         },
         {
           "@type": "Question",
-          "name": "ウィジェットはありますか？",
+          "name": "ウィジェットの気圧はいつの値？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。ホーム画面とロック画面のウィジェットで、現在の気圧と傾向を確認できます。"
+            "text": "最後に保存した測定値です。傾向が表示されるのは測定から30分未満のときだけです。"
           }
         },
         {
@@ -87,10 +87,18 @@
         },
         {
           "@type": "Question",
-          "name": "記録にはどんな項目がありますか？",
+          "name": "頭痛があった日の気圧を見返せる？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "気分と体調（よい/ふつう/よくない）、頭痛・眠い・疲れ・集中できない・肩こりなどの症状タグ、ひとことメモを記録できます。そのときの気圧も一緒に保存されます。"
+            "text": "はい。頭痛のタグを付けた記録を24時間・7日間の気圧グラフと見比べられます。気分や体調、薬の名前も残せます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "履歴に気圧の差が出ないのはなぜ？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "記録に気圧がないか、約6時間前の測定値がないためです。比較には、記録の6時間前を基準に前後30分以内の測定値が必要です。"
           }
         },
         {
@@ -194,10 +202,10 @@
 
     <section class="block prose">
       <h2>概要</h2>
-      <p class="lead-para">BaroNoteは、iPhoneの内蔵気圧センサーで測った「今の気圧」と、そのときの体調・気分を1画面で記録するシンプルな気圧計＆メモアプリです。気圧が上がっているのか、横ばいか、下がっているのかの傾向も合わせて表示します。</p>
+      <p class="lead-para">BaroNoteは、iPhoneの内蔵センサーで今の気圧を測り、同じ画面で体調や気分をメモできる気圧計アプリです。測定値がそろうと、上昇・横ばい・下降の傾向もわかります。</p>
       <p>多くの天気アプリでは、気圧の数字は予報や広告の奥に埋もれがちです。BaroNoteはその逆で、実測値とシンプルな傾向、そして軽い記録だけに絞りました。予報はせず、アカウントも追跡も広告もサーバーへのアップロードもなく、記録は端末の中にだけ残ります。医療的な助言・診断・治療・予報は行わず、あくまで個人の記録のためのアプリです。</p>
-      <p>履歴では、記録までの6時間の気圧の変化を各記録のそばに並べて表示します（原因の判断はしません）。ヘルスケア連携は任意で、初期設定ではオフです。オンにしたときだけ、頭痛・疲れと気分（iOS 18以降）をAppleヘルスケアにも記録します。ヘルスケアのデータは読み込みません。</p>
-      <p>ホーム画面・ロック画面のウィジェットで現在の気圧と傾向をひと目で確認でき、アプリを開かなくても気圧をチェックできます。</p>
+      <p>頭痛を記録した日の気圧を、24時間・7日間のグラフで見返せます。ヘルスケア連携は任意で、初期設定ではオフです。オンにしたときだけ、頭痛・疲れと気分（iOS 18以降）をAppleヘルスケアにも記録します。ヘルスケアのデータは読み込みません。</p>
+      <p>ホーム画面とロック画面のウィジェットには、最後に保存した気圧が表示されます。</p>
     </section>
 
     <section class="block">
@@ -206,7 +214,7 @@
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>iPhoneの気圧センサーによる実測値の表示（対応機種）</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>上昇・横ばい・下降の傾向表示</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>気分・体調（よい/ふつう/よくない）</strong>、頭痛・眠い・疲れなどの症状タグ、ひとことメモの記録</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>記録のそばに</strong>、記録までの6時間の気圧の変化を並べて見られる履歴</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>測定値がそろうと</strong>、履歴に約6時間前との気圧差を表示</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>任意のAppleヘルスケア連携（初期設定はオフ）</strong>。頭痛・疲れと、iOS 18以降は気分を書き込みます。読み込みはしません</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>hPa / mb / inHg / mmHg の単位切り替え</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>ホーム画面ウィジェットとロック画面ウィジェット</span></li>
@@ -228,12 +236,12 @@
     <section class="block">
       <h2>使い方</h2>
       <ol class="steps">
-        <li><span>アプリを開くと、ホーム画面に現在の気圧と傾向が表示されます。</span></li>
+        <li><span>アプリを開いて、ホームで気圧の測定値を確認します。</span></li>
         <li><span>記録ボタンをタップして、今日の記録を追加します。</span></li>
         <li><span>気分・体調（よい/ふつう/よくない）を選び、症状タグを付け、必要ならメモを入力します。</span></li>
-        <li><span>履歴で過去の記録と気圧の変化を見返します。</span></li>
+        <li><span>中サイズのウィジェットから入力した体調は、次にアプリを開いたときに取り込まれます。</span></li>
         <li><span>必要に応じて、設定で気圧の単位（hPa / mb / inHg / mmHg）を変更します。</span></li>
-        <li><span>ウィジェットをホーム画面やロック画面に追加すると、アプリを開かずに気圧を確認できます。</span></li>
+        <li><span>薬の名前を含む体調記録と、気圧の実測値は別々のCSVに書き出せます。</span></li>
       </ol>
     </section>
 
@@ -264,16 +272,20 @@
           <p>気圧の表示にはiPhone内蔵の気圧センサーを使用します。センサーを搭載していない端末では、測定できない旨が表示されます。iOS 17以降が必要です。</p>
         </details>
         <details>
-          <summary>ウィジェットはありますか？</summary>
-          <p>はい。ホーム画面とロック画面のウィジェットで、現在の気圧と傾向を確認できます。</p>
+          <summary>ウィジェットの気圧はいつの値？</summary>
+          <p>最後に保存した測定値です。傾向が表示されるのは測定から30分未満のときだけです。</p>
         </details>
         <details>
           <summary>天気予報や頭痛の予測はできますか？</summary>
           <p>いいえ。表示するのは実測した気圧と、上昇・横ばい・下降のシンプルな傾向だけです。予報や診断、医療的な助言は行いません。個人の記録と振り返りのためのアプリです。</p>
         </details>
         <details>
-          <summary>記録にはどんな項目がありますか？</summary>
-          <p>気分と体調（よい/ふつう/よくない）、頭痛・眠い・疲れ・集中できない・肩こりなどの症状タグ、ひとことメモを記録できます。そのときの気圧も一緒に保存されます。</p>
+          <summary>頭痛があった日の気圧を見返せる？</summary>
+          <p>はい。頭痛のタグを付けた記録を24時間・7日間の気圧グラフと見比べられます。気分や体調、薬の名前も残せます。</p>
+        </details>
+        <details>
+          <summary>履歴に気圧の差が出ないのはなぜ？</summary>
+          <p>記録に気圧がないか、約6時間前の測定値がないためです。比較には、記録の6時間前を基準に前後30分以内の測定値が必要です。</p>
         </details>
         <details>
           <summary>Appleヘルスケアと連携できますか？</summary>

@@ -9,7 +9,7 @@ Canonical app index: https://zec-inc.jp/apps/
 - Study Buddy: Memorize & Focus: Cover words on a photo, review flashcards and time your study sessions. https://zec-inc.jp/apps/study-buddy-timer/
 - Food Photo Diary: Meal Tracker: Log meal photos in batches for free. No calorie counting required. https://zec-inc.jp/apps/foodsnapquest/
 - Image to Text: OCR Copy: Copy text from photos, screenshots, documents, and PDFs. Read many images and export detected tables. Select screenshots of a long conversation in order and choose Combine into One. https://zec-inc.jp/apps/ocr-copy/
-- PoopTap: Poop Log & Calendar: A one-tap poop tracker and bowel movement log with no ads and no account. Pick shape and color on the... https://zec-inc.jp/apps/pooptap-daily-tracker/
+- PoopTap: Poop Log & Calendar: A one-tap poop tracker with no ads or account. Add a missed entry or log several visits on the same day. https://zec-inc.jp/apps/pooptap-daily-tracker/
 - VoiceCopy: Audio to Text: Transcribe any 10 minutes of a long video free, 3 times a day. No sign-up. Pick just the last question in an hour-long lecture without trimming the video. https://zec-inc.jp/apps/voicecopy-audio-to-text/
 - Big Text Note: Show one note in large, easy-to-read text to the person in front of you, and let your iPhone read it... https://zec-inc.jp/apps/big-text-note/
 - Slow Motion & Speed Up Video: Edit video speed for free from 0.25× to 4×. All free exports have a watermark. https://zec-inc.jp/apps/slow-motion-speed-up-video/
@@ -19,7 +19,7 @@ Canonical app index: https://zec-inc.jp/apps/
 - Laundry Tap: Washer Timer: A wash and dry timer with a Lock Screen countdown and reminders, plus a one-tap log of when you last did... https://zec-inc.jp/apps/laundrytap/
 - Pregnancy Caffeine Tracker: A pregnancy and breastfeeding caffeine tracker: log a drink in one tap and see today's total and how much... https://zec-inc.jp/apps/caffeinetap/
 - DailyAlbum: One Photo a Day: Keep one photo a day as a simple photo diary and memory calendar, then hang it in a frame: a spare... https://zec-inc.jp/apps/photo-day/
-- Water Reminder - WaterDone: The lightest water tracker: tap once after a sip, from the Lock Screen or Home Screen widget, and get a... https://zec-inc.jp/apps/waterdone/
+- Water Reminder - WaterDone: A one-tap water tracker with Lock Screen and Home Screen widgets and reminders at intervals you choose. https://zec-inc.jp/apps/waterdone/
 - Mute Video Before Share: Mute a video from the share sheet. In the app, mute up to 20 short clips at once or beep out a word. https://zec-inc.jp/apps/mute-video-before-share/
 - Monitor Cam: Video & Audio: Turn two iPhones or iPads on the same Wi-Fi into a camera and a viewer. See and hear a sleeping baby, a... Monitor Cam lets you keep an eye on a nap in the next room while you cook, or check on a dog or cat in... https://zec-inc.jp/apps/monitor-cam/
 - Face Blur Video: Before Share: Cover faces in photos and videos on your device. Free exports have no watermark. Blur Before Share is for people who want to cover faces and personal information in photos or short... https://zec-inc.jp/apps/blur-before-share/

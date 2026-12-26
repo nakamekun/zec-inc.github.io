@@ -437,15 +437,15 @@
   },
   "6762576578": {
     "slug": "pooptap-daily-tracker",
-    "short_description": "A one-tap poop tracker and bowel movement log with no ads and no account. Pick shape and color on the home screen, tap once, and watch your poop buddy grow.",
+    "short_description": "A one-tap poop tracker with no ads or account. Add a missed entry or log several visits on the same day.",
     "meta_description": "PoopTap is a one-tap poop tracker and stool log: shape and color on the home screen, a private calendar, and a poop buddy that grows. No ads, no account.",
     "categories": [
       "tap-tools"
     ],
     "overview": [
-      "PoopTap is a one-tap poop tracker with no ads and no account. Pick the shape and color right on the home screen, then tap Record Log once. Tapped by mistake? Undo within 8 seconds. Your log lands on a private calendar on your device, your streak grows, and your poop buddy evolves through stages from Tiny Poop to Legendary, while the Throne Keeper comments on your progress, whether you asked or not.",
-      "Growth fits on one screen, and tapping your buddy brings a bit of toilet trivia once a day. In Dress up, every look shows how to unlock it, and the empty throne is a look you can keep; future forms stay a surprise until you earn them. Only a limited daily growth bonus counts toward evolution, so consistency is rewarded, not spam.",
-      "Under the humor is a useful bowel movement log: shape and color, optional symptom marks, a short note per entry, a monthly calendar view, and optional reminders when your record goes quiet. A Home Screen and Lock Screen widget lets you log without opening the app, and the large inner display on iPhone Duo is supported. PoopTap is for personal tracking and entertainment. It is not a medical app and does not provide medical advice, diagnosis, or treatment."
+      "PoopTap is a one-tap poop tracker with no ads and no account. When did you last go? Tap a date on the calendar to see each bowel movement that day. You can add a missed entry or log several visits on the same day.",
+      "Choose a shape and color, add symptom marks or leave a short note. You can also log from a Home Screen or Lock Screen widget. Turn on reminders in Settings if you want a nudge after a gap.",
+      "Up to three entries per day count toward your buddy’s growth. PoopTap is for personal tracking and entertainment."
     ],
     "target_users": [
       "People who want a simple daily bowel movement tracker or stool log",
@@ -454,57 +454,62 @@
       "Users who prefer a playful, habit-building log over a medical-style app"
     ],
     "features": [
-      "One-tap logging: pick shape and color on the home screen, then tap Record Log; undo within 8 seconds",
+      "Pick a shape and color on Home and log with one tap",
       "Log from a Home Screen or Lock Screen widget without opening the app",
-      "Log on Apple Watch and get a quick reply from the Throne Keeper",
+      "Log from Apple Watch",
       "Optional symptom marks and a short note per entry",
       "Monthly calendar view of your history and a growing streak",
-      "A poop buddy that evolves from Tiny Poop to Legendary, watched over by the Throne Keeper; it keeps its look even after a break, with growth on one screen and daily trivia when you tap your buddy",
+      "A buddy that grows as you log, with daily trivia",
       "Dress up: see how to unlock each look, and keep the empty throne as a look",
       "Optional reminders when your record goes quiet",
       "Optional Apple Health linking that writes only the constipation, diarrhea, and bloating marks you choose",
-      "Free backup: export your logs and settings to a place you choose, and restore from the Files app",
+      "Free backup of logs and selected settings, with restore from Files",
       "Optional PoopTap Plus subscription: extra evolution forms, premium trivia, extra achievements, premium share cards, Annoying reminder mode, themes, and discreet app icons"
     ],
     "how_to_use": [
-      "Install PoopTap from the App Store.",
-      "After you go, pick the shape and color on the home screen and tap Record Log, or log from the Home Screen or Lock Screen widget.",
-      "Tapped by mistake? Tap Undo within 8 seconds.",
-      "Add optional symptom marks or a short note when useful.",
-      "Review your history on the monthly calendar, check your buddy's growth, and change its look in Dress up.",
-      "Optionally turn on reminders or Apple Health linking, and export a backup, in settings.",
-      "Use PoopTap as a personal log, not as medical advice or analysis."
+      "Choose a shape and color on Home and tap Record Log. For another visit that day, tap Log Another.",
+      "Open the date in History and tap an entry to add notes or symptom marks.",
+      "In Settings, choose Export as CSV for a spreadsheet. Choose Backup on the same screen to move to a new phone.",
+      "Open Dress up to see the different looks and how to unlock them."
     ],
     "pricing": "Free to download and use, with no ads. Backup is free. PoopTap Plus is optional: a monthly or yearly subscription for new customers. If you bought Plus earlier as a one-time purchase, you keep every Plus feature. See the App Store for current pricing and availability.",
     "privacy": "Your logs stay on your device. PoopTap has no accounts, no ads, and no analytics. If you turn on Apple Health linking, PoopTap writes only the constipation, diarrhea, and bloating marks you choose; it does not infer symptoms or read Health data. A backup is created only when you export one, and you choose where to save it with the share sheet. Check the App Store product page for Apple's current privacy label.",
     "faq": [
       {
-        "question": "What is PoopTap?",
-        "answer": "PoopTap is a one-tap poop tracker and bowel movement log with a private calendar and a poop buddy that grows and evolves as you log. It has no ads and no account, and logging is free."
+        "question": "I forgot to log yesterday. Can I add it now?",
+        "answer": "Yes. Open yesterday in History, tap + at the top right, choose the time and save. You can select a blank date too."
       },
       {
-        "question": "Is PoopTap a medical app?",
-        "answer": "No. PoopTap is for personal tracking and entertainment. It does not provide medical advice, diagnosis, treatment, analysis, or recommendations."
+        "question": "Can I change the time or stool shape later?",
+        "answer": "Open the date in History and tap the entry to edit the time, shape, color or notes. If the date is wrong, add the entry on the correct day and check that it saved before deleting the old one."
       },
       {
-        "question": "How do I log?",
-        "answer": "Pick the shape and color on the home screen, then tap Record Log once. If you tapped by mistake, tap Undo within 8 seconds. You can also log from the Home Screen or Lock Screen widget."
+        "question": "Does a blank day mean I didn’t go?",
+        "answer": "A blank day means there’s no entry. The calendar can’t tell whether you didn’t go or forgot to log."
       },
       {
-        "question": "What can I track with PoopTap?",
-        "answer": "You can log each bowel movement with shape and color, optional symptom marks, and a short note, then review your history on a monthly calendar."
+        "question": "How do I undo a mistaken tap?",
+        "answer": "On the app’s Home screen, tap Undo before logging again, normally within 8 seconds. On Apple Watch, you have 8 seconds. Widgets have no Undo button. Open the date in History on your iPhone and swipe left on the entry to delete it."
       },
       {
-        "question": "Is my data private?",
-        "answer": "Your logs stay on your device. There are no accounts, no ads, and no analytics. A backup is made only when you export one yourself."
+        "question": "Why do I see a shape and color I didn’t choose?",
+        "answer": "Widget and Apple Watch entries start with Normal and Brown. To change them, tap the entry in History on your iPhone."
       },
       {
-        "question": "Does PoopTap connect to Apple Health?",
-        "answer": "Optionally. If you turn it on, PoopTap writes only the constipation, diarrhea, and bloating marks you choose. It does not infer symptoms or read Health data."
+        "question": "Can I make the widget discreet?",
+        "answer": "Turn on Discreet widget in Settings to hide the character. The widget still shows whether you’ve logged today. Changing the app icon is a separate setting."
       },
       {
-        "question": "How do I back up my logs?",
-        "answer": "Backup is free. Export a copy of your logs and settings, choose where to save it using the share sheet, and restore it later by selecting the backup in the Files app."
+        "question": "Does Apple Health get the shape and color too?",
+        "answer": "No. If you turn on the link, PoopTap writes only the constipation, diarrhea and bloating marks you choose. It doesn’t read Health data."
+      },
+      {
+        "question": "How do I move my logs to a new phone?",
+        "answer": "Choose Settings → Backup → Export Backup. On the new phone, choose Restore from Backup and select the file in Files. Restoring replaces existing logs on that phone and may change marks in Apple Health if linked."
+      },
+      {
+        "question": "What’s in the CSV?",
+        "answer": "It includes the date, time, shape, color, symptom marks, notes and source for all confirmed entries. Source can’t reliably identify Watch or restored entries. Check your notes before sharing. You can’t restore logs from a CSV."
       },
       {
         "question": "What is Dress up?",
@@ -515,19 +520,19 @@
         "answer": "PoopTap Plus is an optional monthly or yearly subscription for new customers. If you bought Plus earlier as a one-time purchase, you keep every Plus feature. It unlocks extra evolution forms, premium trivia, extra achievements, premium share cards, Annoying reminder mode, themes, and discreet app icons."
       },
       {
-        "question": "Does logging many times make my poop evolve faster?",
-        "answer": "Not really. Only a limited daily growth bonus counts toward evolution, so steady daily logging is rewarded, not spam."
+        "question": "Is PoopTap a medical app?",
+        "answer": "No. PoopTap is for personal tracking and entertainment. It does not provide medical advice, diagnosis, treatment, analysis, or recommendations."
       }
     ],
     "locales": {
       "ja": {
         "name": "PoopTap うんち記録・便通カレンダー",
-        "short_description": "広告なし・アカウント不要。ホームで形と色を選んで、ワンタップで記録できるうんち記録アプリ。記録するたびにうんまゆが話し、育って進化します。",
-        "meta_description": "PoopTapは、ホームで形と色を選んでワンタップで記録できるうんち記録・便通カレンダー。広告なし・アカウント不要で、うんまゆが話して育つ排便日記アプリです。",
+        "short_description": "広告なし・アカウント不要。ホームで形と色を選んで、ワンタップで記録できるうんち記録アプリ。昨日の分も、同じ日の2回目もカレンダーに残せます。",
+        "meta_description": "PoopTapは、ホームで形と色を選んでワンタップで記録できるうんち記録・便通カレンダー。広告なし・アカウント不要で、昨日の分も追加できます。",
         "overview": [
-          "PoopTapは、広告もアカウント登録もない、ワンタップのうんち記録アプリです。トイレのあとは、ホームで形と色を選んで「記録する」をひとタップ。押し間違えても「取り消す」で8秒以内なら戻せます。記録は端末内のカレンダーに残り、連続記録が伸び、うんまゆは「ちいさなうんち」から「伝説のうんち」まで進化します。記録するたびに、うんまゆ本人が「どうも、本日のうんちです」のような口ぶりでひとこと。少しとぼけた、ゆかいな相棒です。",
-          "成長は1画面にまとまっていて、うんまゆを押すと1日1回の豆知識が出ます。「着替え」には全部の姿と解放条件が並び、便座も選べます。先の姿は、育ててからのお楽しみです。進化に数えられるのは1日3回までの「成長ボーナス」だけなので、連投ではなく毎日の継続が報われます。",
-          "ふざけた見た目の下には、実用的な記録機能がそろっています。形と色の記録、任意の症状の印、ひとことメモ、月ごとのカレンダー表示、記録が途切れたときのリマインダー。ホーム画面・ロック画面のウィジェットから、アプリを開かずに記録することもでき、iPhone Duoの大きな内側画面にも対応しています。PoopTapは個人の記録と娯楽のためのアプリであり、医療上の助言、診断、治療は提供しません。"
+          "PoopTapは、広告もアカウント登録もない、ワンタップのうんち記録アプリです。最後に出たのはいつ？　カレンダーで日付を押すと、その日の記録を1件ずつ見返せます。昨日の分も追加でき、同じ日に何回でも記録できます。",
+          "形や色を選び、症状の印やひとことメモを残せます。ホーム画面やロック画面のウィジェットからも記録できます。記録が途切れたときのお知らせは設定でオンにできます。",
+          "記録を続けるとキャラクターが育ちます。成長に数えるのは1日3件までです。PoopTapは個人の記録と娯楽のためのアプリです。"
         ],
         "target_users": [
           "毎日のお通じ・便通をかんたんに記録したい方",
@@ -536,87 +541,121 @@
           "医療っぽいアプリよりも、遊び心のある習慣づくりの記録を続けたい方"
         ],
         "features": [
-          "ホームで形と色を選んで「記録する」をひとタップ。押し間違えても8秒以内なら「取り消す」で戻せる",
+          "ホームで形と色を選んでワンタップで記録",
           "ホーム画面・ロック画面のウィジェットから、アプリを開かずに記録",
-          "Apple Watchで記録すると、うんまゆの顔とひとことの返事",
+          "Apple Watchからも記録",
           "任意の症状の印と、ひとことメモ",
           "月ごとのカレンダー表示と、伸びていく連続記録",
-          "「ちいさなうんち」から「伝説のうんち」へ進化し、本人の口ぶりで話すうんまゆ。記録が途切れても姿はそのまま。成長は1画面、押すと1日1回の豆知識",
+          "記録を続けると成長するキャラクターと、1日1回の豆知識",
           "「着替え」で全部の姿と解放条件を確認。便座も選べる",
           "記録が途切れたときのリマインダー（任意）",
           "Appleヘルスケア連携（任意）：自分で選んだ便秘・下痢・おなかの張りの印だけを書き込み",
-          "無料のバックアップ。記録と設定を書き出して好きな保存先へ、復元は「ファイル」から",
+          "無料のバックアップで記録と一部の設定を書き出し、「ファイル」から復元",
           "月額または年額の「PoopTap Plus」（任意）：追加の進化フォーム、プレミアムトリビア、追加実績、プレミアムシェアカード、「おせっかい」リマインダー、テーマ、目立たないアプリアイコン"
         ],
         "how_to_use": [
-          "App StoreからPoopTapをインストールします。",
-          "トイレのあとに、ホームで形と色を選んで「記録する」をタップします。ホーム画面・ロック画面のウィジェットからも記録できます。",
-          "押し間違えたときは、8秒以内に「取り消す」をタップします。",
-          "必要に応じて症状の印やひとことメモを添えます。",
-          "月ごとのカレンダーで履歴をふりかえり、うんまゆの成長を見て、「着替え」で姿を選びます。",
-          "必要なら設定で、リマインダーやAppleヘルスケア連携をオンにし、バックアップを書き出します。",
-          "医療上の判断には使わず、自分用の記録として活用します。"
+          "ホームで形と色を選んで「記録する」を押します。同じ日の2回目からは「もう1件記録」を押します。",
+          "「履歴」で日付を開き、記録を押してメモや症状の印を付けます。",
+          "表で見るには、設定で「CSVで書き出す」を選びます。機種変更には同じ設定画面の「バックアップ」を使います。",
+          "「着替え」でキャラクターの姿と解放条件を確認できます。"
         ],
         "pricing": "無料でダウンロード・利用でき、広告はありません。バックアップは無料です。追加の姿などが使える「PoopTap Plus」は任意で、月額または年額です。以前に買い切りで購入した方は、これまでどおり全部使えます。最新の価格・提供状況はApp Storeでご確認ください。",
         "privacy": "記録は端末の中に保存されます。アカウント登録も広告も解析もありません。Appleヘルスケア連携をオンにした場合は、自分で選んだ便秘・下痢・おなかの張りの印だけを書き込み、症状の推定やヘルスケアデータの読み込みはしません。バックアップは自分で書き出したときだけ作られ、保存先は共有画面から自分で選びます。最新のプライバシーラベルはApp Storeでご確認ください。",
         "faq": [
           {
-            "question": "PoopTapとはどんなアプリですか？",
-            "answer": "ワンタップで記録できるうんち記録・便通カレンダーのアプリです。記録するたびにうんまゆが話し、育って進化します。広告もアカウント登録もなく、記録は無料で使えます。"
+            "question": "昨日の分を忘れた。今から足せる？",
+            "answer": "はい。「履歴」で昨日の日付を開き、右上の＋で時刻を選んで保存します。空白の日も選べます。"
           },
           {
-            "question": "PoopTapは医療アプリですか？",
-            "answer": "いいえ。個人の記録と娯楽のためのアプリで、医療上の助言、診断、治療、分析、おすすめの提示は行いません。"
+            "question": "後から時刻や形を直せる？",
+            "answer": "「履歴」で日付を開き、記録を押すと時刻や形、色、メモを変えられます。日付を間違えたら、正しい日に追加します。保存を確認してから元の記録を削除してください。"
           },
           {
-            "question": "どうやって記録しますか？",
-            "answer": "ホームで形と色を選んで「記録する」をひとタップするだけです。押し間違えたときは、8秒以内に「取り消す」で戻せます。ホーム画面・ロック画面のウィジェットからも記録できます。"
+            "question": "空白の日は出なかった日？",
+            "answer": "空白はその日の記録がないという意味です。出なかった日と記録を忘れた日は区別できません。"
           },
           {
-            "question": "何を記録できますか？",
-            "answer": "排便のたびに、形・色の記録、任意の症状の印、ひとことメモを残せます。月ごとのカレンダーで毎日の習慣をふりかえれます。"
+            "question": "押し間違えたらどうやって戻す？",
+            "answer": "アプリのホームでは次の記録の前に「取り消す」を押します（通常8秒以内）。Apple Watchでは8秒以内です。ウィジェットには取り消しがありません。iPhoneの「履歴」で日付を開き、行を左にスワイプして削除します。"
           },
           {
-            "question": "記録は他の人に見られませんか？",
-            "answer": "記録は端末の中に保存されます。アカウント登録も広告も解析もありません。バックアップも、自分で書き出したときだけ作られます。"
+            "question": "選んでいない形や色が入っているのはなぜ？",
+            "answer": "ウィジェットやApple Watchでは最初に「いつもの形」「茶色」が入ります。違うときはiPhoneの「履歴」でその記録を押して直せます。"
           },
           {
-            "question": "Appleヘルスケアと連携できますか？",
-            "answer": "任意で連携できます。オンにすると、自分で選んだ便秘・下痢・おなかの張りの印だけを書き込みます。症状の推定やヘルスケアデータの読み込みはしません。"
+            "question": "ウィジェットを目立たなくできる？",
+            "answer": "設定の「目立たないウィジェット」でキャラクターの絵を隠せます。記録済みかどうかは表示されます。アプリアイコンの変更とは別の設定です。"
           },
           {
-            "question": "バックアップはできますか？",
-            "answer": "はい、無料でできます。記録と設定を書き出し、共有画面から好きな保存先を選びます。復元するときは「ファイル」からバックアップを選びます。"
+            "question": "ヘルスケアには形や色も送られる？",
+            "answer": "いいえ。連携をオンにすると、自分で選んだ便秘・下痢・おなかの張りの印だけを書き込みます。ヘルスケアのデータは読み込みません。"
+          },
+          {
+            "question": "機種変更で記録を移すには？",
+            "answer": "「設定」→「バックアップ」→「バックアップを書き出す」で保存します。新しい端末で「バックアップから復元」を押し、「ファイル」から選びます。復元先の記録は入れ替わります。連携中はヘルスケアの印も変わることがあります。"
+          },
+          {
+            "question": "CSVには何が入る？",
+            "answer": "確定した全記録の日時、形、色、症状の印、メモ、記録元が入ります。記録元だけではWatchや復元前の入力方法を見分けられません。共有前にメモを確認してください。CSVからは復元できません。"
           },
           {
             "question": "「着替え」とは何ですか？",
-            "answer": "うんまゆの全部の姿と、その解放条件が並ぶ画面です。便座も選べます。先の進化の姿は、育ててからのお楽しみです。"
+            "answer": "キャラクターの姿と解放条件を確認し、着替えられる画面です。便座も選べます。"
           },
           {
             "question": "PoopTap Plusとは何ですか？",
             "answer": "新しく利用する方には、月額または年額のサブスクで提供します。以前に買い切りで購入した方は、これまでどおり全部使えます。追加の進化フォーム、プレミアムトリビア、追加実績、プレミアムシェアカード、「おせっかい」リマインダー、テーマ、目立たないアプリアイコンが解放されます。"
           },
           {
-            "question": "たくさん記録すればどんどん進化しますか？",
-            "answer": "進化に数えられる「成長ボーナス」は1日3回までです。連投ではなく、毎日の継続が報われる設計になっています。"
+            "question": "PoopTapは医療アプリですか？",
+            "answer": "いいえ。個人の記録と娯楽のためのアプリで、医療上の助言、診断、治療、分析、おすすめの提示は行いません。"
           }
         ]
+      },
+      "ko": {
+        "overview": [
+          "한 번 탭하면 배변 기록이 기기에 저장돼요. 광고도 회원 가입도 없어요. 달력에서 어제 날짜를 눌러 빠진 기록을 추가하거나 같은 날 여러 번 기록할 수 있어요. 캐릭터 성장에는 하루 최대 3건만 반영돼요.",
+          "앱 홈에서는 다음 기록을 남기기 전에 보통 8초 안에 취소할 수 있어요. Apple Watch에서는 8초 안에 취소하세요. 위젯에서 남긴 기록은 iPhone의 기록 화면에서 날짜를 열고 해당 항목을 왼쪽으로 쓸어 삭제하세요.",
+          "위젯과 Apple Watch로 기록하면 처음에는 ‘보통’과 ‘갈색’으로 저장돼요. iPhone에서 기록을 눌러 수정할 수 있어요. 설정에서 위젯의 캐릭터를 숨겨도 오늘 기록했는지는 보여요. 앱 아이콘은 따로 바꿔요.",
+          "기기를 바꿀 때는 설정의 백업 메뉴에서 백업을 내보내세요. 복원하면 현재 기록이 대체되고 Apple 건강 앱과 연동한 경우 증상 표시도 달라질 수 있어요. CSV는 스프레드시트에서 기록을 볼 때 사용해요."
+        ],
+        "tagline": "광고 없이 한 번 탭해 배변을 기록하고 달력에서 확인하세요.",
+        "short_description": "광고 없이 한 번 탭해 배변을 기록하고 달력에서 확인하세요."
+      },
+      "zh-hans": {
+        "overview": [
+          "轻点一下就能记录排便，记录保存在设备上。没有广告，无需注册。点开日历中的日期可以补记昨天的情况，同一天也能记多次。每天最多有3条记录计入角色成长。",
+          "在 App 首页误点后，通常可在8秒内、下一次记录前撤销。在 Apple Watch 上可在8秒内撤销。小组件没有撤销按钮。请在 iPhone 的历史记录中打开对应日期，向左轻扫该条记录即可删除。",
+          "通过小组件或 Apple Watch 记录时，形状默认为“普通”，颜色默认为“棕色”。可在 iPhone 上点开记录修改。在设置中隐藏小组件里的角色后，今天是否已记录仍然可见。App 图标需单独更改。",
+          "换手机时，请在设置的备份菜单中导出备份。恢复备份会替换现有记录，已关联的 Apple 健康中的症状标记也可能改变。CSV 供查看表格用，不能用于恢复。"
+        ],
+        "tagline": "轻点一下记录排便，随时在日历中回顾。无广告，无需注册。",
+        "short_description": "轻点一下记录排便，随时在日历中回顾。无广告，无需注册。"
+      },
+      "zh-hant": {
+        "overview": [
+          "輕點一下就能記錄排便，記錄儲存在裝置上。沒有廣告，無需註冊。點開日曆中的日期可以補記昨天的情況，同一天也能記多次。每天最多有3筆記錄計入角色成長。",
+          "在 App 首頁誤觸後，通常可在8秒內、下一次記錄前復原。在 Apple Watch 上可在8秒內復原。小工具沒有復原按鈕。請在 iPhone 的歷史記錄中打開對應日期，向左滑動該筆記錄即可刪除。",
+          "透過小工具或 Apple Watch 記錄時，形狀預設為「一般」，顏色預設為「棕色」。可在 iPhone 上點開記錄修改。在設定中隱藏小工具的角色後，今天是否已記錄仍然看得到。App 圖示需另外更改。",
+          "換手機時，請在設定的備份選單中匯出備份。回復備份會取代現有記錄，若已連結 Apple「健康」，症狀標記也可能改變。CSV 供試算表檢視用，無法用來回復記錄。"
+        ],
+        "tagline": "輕點一下記錄排便，隨時在日曆中回顧。無廣告，無需註冊。",
+        "short_description": "輕點一下記錄排便，隨時在日曆中回顧。無廣告，無需註冊。"
       }
     }
   },
   "6762545903": {
     "slug": "pilltap",
     "short_description": "A daily medication reminder with one-tap logging from the notification, a Lock Screen widget, and Live Activity.",
-    "meta_description": "PillTap is a simple daily medication reminder for iPhone: morning, noon, night and bedtime alerts, one-tap taken from the notification, Lock Screen widget.",
+    "meta_description": "PillTap is a daily medication reminder for iPhone. Log from notifications, check your next dose on the Lock Screen and compare scheduled and logged times.",
     "categories": [
       "tap-tools",
       "widgets",
       "family"
     ],
     "overview": [
-      "PillTap helps you avoid missed doses with simple daily medication reminders. Set your medication times once, and PillTap will remind you every day at the times you choose — morning, noon, night, and bedtime. It is built for medicines and supplements you take at the same times every day.",
-      "Marking a dose as taken is optional and used only for your own record. You can tap Taken right from the notification without opening the app. Reminders continue to repeat unless you turn off a scheduled time or delete the medication. An optional follow-up reminder can sound 15 minutes later.",
-      "On iOS 26, an optional medication alarm can ring even in Silent or Focus, and Taken can be tapped from the alarm or notification. A Lock Screen widget shows your next dose, and a Live Activity appears shortly before it is time. PillTap does not provide medical advice, assess conditions, or recommend how to take medication; always follow professional instructions."
+      "PillTap helps you remember daily medicines and supplements. Did you log your morning pill? On Home, you can see the scheduled time and the time you logged each dose side by side.",
+      "Set daily reminders for each medication and log from the notification. Logging a dose keeps daily reminders on. Check your next dose on a Lock Screen widget or in a Live Activity."
     ],
     "target_users": [
       "People who tend to forget daily medicines or supplements",
@@ -627,53 +666,66 @@
     ],
     "features": [
       "Daily medication reminders at morning, noon, night, and bedtime, set per medication",
-      "Optional follow-up reminder 15 minutes later (can be turned off in settings)",
+      "Optional follow-up 15 minutes after a regular notification, except for doses covered by an alarm",
       "One tap to mark a dose as taken, right from the notification",
       "Lock Screen widget showing your next dose",
-      "Live Activity shortly before it is time (choose 5, 15, or 30 minutes before)",
+      "Choose a 5, 15 or 30 minute lead time for the Live Activity. It may appear later, for example when you open the app.",
       "Time Sensitive reminders that can appear during Sleep or other Focus modes, based on your iOS settings",
-      "Optional medication alarm on iOS 26 that can ring in Silent or Focus, with Taken available from the alarm",
-      "Recent history: today, yesterday, and the last 7 days",
-      "Daily schedule only: no weekday or every-few-days schedules, medication calendar, remaining-supply tracking, or family sharing",
+      "Optional iOS 26 alarm that can ring in Silent mode or during Focus and lets you log a dose",
+      "Seven days of history including today",
+      "Each dose you log reduces your tablet count by the amount you set per dose. The count stops at zero.",
+      "PillTap estimates days left from your daily schedule. It can alert you when the estimate falls below the number of days you set. This requires notification permission and an available notification slot.",
       "No account and no cloud; your medications and records stay on your device"
     ],
     "how_to_use": [
-      "Add a medication and choose its times: morning, noon, night, and bedtime.",
-      "Optionally turn on the follow-up reminder and the Live Activity lead time.",
-      "When the notification arrives, take your medication as directed by your doctor or pharmacist, then tap Taken if you want to record it.",
-      "Add the Lock Screen widget to see your next dose at a glance.",
-      "Check the recent history for today, yesterday, and the last 7 days. To stop reminders, turn off that time or delete the medication."
+      "Add a medication and set times for morning, noon, night or bedtime. To keep it on your list without reminders, save it with all times off.",
+      "When a notification arrives, check the medication name and today’s log first. To log a dose, choose Mark as taken on the notification.",
+      "Check today’s times on each medication card on Home. History covers seven days including today. For earlier days it shows only logged doses.",
+      "To stop reminders, edit the medication and turn off the relevant times. This hides those rows on Home and keeps your records. Deleting the medication also deletes its dose records and any photos attached to it.",
+      "At an appointment, open Settings → My Medications to show your list or share it as a PDF. You can also save prescription photos here."
     ],
-    "pricing": "PillTap is free to download. App Store pricing and availability may vary by country and can change over time, so check the listing for current details.",
+    "pricing": "The download, tablet tracking and medication list PDF are free. Exporting a date range of dose records as PDF or CSV requires Pro. Check the App Store for current prices.",
     "privacy": "PillTap needs no account and has no cloud. According to the App Store listing, your medications and records stay on your device. Reminders are notifications on your device. PillTap is a reminder and personal record aid, not a substitute for medical records kept by a healthcare provider. See the App Store page for Apple's current privacy label.",
     "faq": [
       {
-        "question": "Is PillTap medical advice?",
-        "answer": "No. PillTap does not provide medical advice, diagnosis, treatment recommendations, or medication instructions. Always follow instructions from your doctor, pharmacist, or healthcare provider."
+        "question": "Did I take my morning pill?",
+        "answer": "The morning row on Home shows whether you logged the dose. The left side shows the scheduled time. The time next to Taken is when you logged it. A missing entry can’t tell you whether you took it."
       },
       {
-        "question": "Does PillTap guarantee that I take medicine correctly?",
-        "answer": "No. PillTap is a reminder and personal record aid and cannot guarantee medication adherence or safety."
+        "question": "I marked the wrong medication as taken. Can I undo it?",
+        "answer": "For today, tap the row showing Taken and the time on that medication’s card again. If you’ve kept tablet tracking on, this adds the deducted tablets back. You can’t edit earlier days in History."
       },
       {
-        "question": "What do I do if I do not tap Taken?",
-        "answer": "Nothing. Tapping Taken is optional and only for your own record. Reminders repeat the next day anyway."
+        "question": "Why did I get another alert after logging?",
+        "answer": "An optional follow-up can arrive 15 minutes after a regular notification even if you already logged the dose. Doses covered by an alarm have no follow-up."
       },
       {
-        "question": "Can I use it on a schedule other than every day?",
-        "answer": "No. The schedule is a fixed daily one: morning, noon, night, and bedtime. There are no weekday or every-few-days schedules."
+        "question": "What if I skip Mark as taken?",
+        "answer": "No dose is logged and your tablet count stays the same. Your daily reminder settings stay in place."
+      },
+      {
+        "question": "Can I set specific weekdays or every other day?",
+        "answer": "No. Reminders repeat daily at the times you set for each medication."
       },
       {
         "question": "Can reminders appear during Sleep or Focus modes?",
         "answer": "Time Sensitive notifications depend on your iOS settings. On iOS 26, PillTap can also use an optional medication alarm that rings even in Silent or Focus."
       },
       {
+        "question": "How do I add a refill?",
+        "answer": "Open the medication card menu (…), choose Add tablets and enter only the number you added. If the option is missing, edit the medication to set Current count and Tablets per dose."
+      },
+      {
+        "question": "Can my family see my log?",
+        "answer": "PillTap doesn’t automatically sync dose records with family members. You can send them a PDF of your medication list."
+      },
+      {
         "question": "Where is my data stored?",
         "answer": "There is no account and no cloud. According to the App Store listing, your medications and records stay on your device."
       },
       {
-        "question": "Should I use PillTap instead of talking to a doctor or pharmacist?",
-        "answer": "No. Always follow guidance from qualified healthcare professionals for medication questions."
+        "question": "What if I can’t remember taking a dose?",
+        "answer": "The log can’t establish whether you took a dose. PillTap doesn’t give medical advice. Ask your doctor or pharmacist if you’re unsure what to do."
       }
     ],
     "locales": {
@@ -682,9 +734,8 @@
         "short_description": "毎日の飲み忘れ防止に。通知から「飲んだ」を1タップで記録できる、シンプルなお薬リマインダーです。ロック画面ウィジェットにも対応。",
         "meta_description": "おくすりタップは、朝・昼・夜・就寝前に毎日通知する飲み忘れ防止のお薬リマインダー。通知から「飲んだ」を1タップで記録でき、ロック画面ウィジェットにも対応します。",
         "overview": [
-          "おくすりタップ（PillTap）は、薬やサプリの飲み忘れを減らす手助けをする、毎日鳴るリマインダーです。薬ごとに朝・昼・夜・就寝前の時刻を決めるだけで、毎日同じ時刻に通知が届きます。",
-          "「飲んだ」を押すのは記録のためで、押さなくても翌日また鳴ります。通知のボタンから、アプリを開かずに記録できます。止めたいときは、その時間帯をオフにするか薬を削除します。15分後にもう一度通知する設定（オフにもできます）もあります。",
-          "iOS 26では、消音モードや集中モード中でも鳴る任意のおくすりアラームを使え、アラームや通知から「飲んだ」を押せます。ロック画面ウィジェットと服用時刻前のライブアクティビティにも対応します。医療アドバイスや服用指導は行わないため、医師や薬剤師の指示に従ってください。"
+          "おくすりタップ（PillTap）は、薬やサプリの飲み忘れを減らすための毎日のリマインダーです。今朝の薬を記録したか迷ったら、ホームで薬ごとに予定時刻と「飲んだ」を押した時刻を見比べられます。",
+          "薬ごとに通知の時刻を決めて、通知から記録できます。「飲んだ」を押しても毎日の通知は続きます。ロック画面のウィジェットやライブアクティビティでも次の予定を確認できます。"
         ],
         "target_users": [
           "毎日の薬やサプリをつい飲み忘れてしまう方",
@@ -695,54 +746,94 @@
         ],
         "features": [
           "薬ごとに朝・昼・夜・就寝前の4つの時間帯で、毎日リマインダー通知",
-          "15分後にもう一度通知（設定でオフにできます）",
+          "通常通知の15分後に再通知する設定（アラームで知らせる回は対象外）",
           "通知のボタンから、アプリを開かずに「飲んだ」を記録",
           "ロック画面ウィジェットで次の服用を確認",
-          "服用時刻の少し前にライブアクティビティで表示（5・15・30分前を選択）",
+          "ライブアクティビティは予定の5・15・30分前から表示の対象になります。アプリを開くタイミングなどで表示が遅れることがあります。",
           "集中モードや睡眠中でも、iOSの設定で許可していれば通知を表示（時間の指定が重要な通知）",
           "iOS 26では、消音モード・集中モード中でも鳴る任意のおくすりアラームと、アラームからの「飲んだ」記録",
-          "今日・昨日・過去7日の履歴",
-          "スケジュールは毎日固定のみ。曜日指定、数日おき、服薬カレンダー、残薬管理、家族との共有はありません",
+          "今日を含む7日間の履歴",
+          "「飲んだ」を記録すると、設定した1回分だけ残りの錠数が減ります。残りはゼロを下回りません。",
+          "オンにした時間帯の数から残り日数を見積もります。設定した日数を下回ると通知できます。通知には許可と登録枠の空きが必要です。",
           "アカウント登録なし・クラウド送信なし。データは端末の中だけに保存"
         ],
         "how_to_use": [
-          "薬を追加して、朝・昼・夜・就寝前の時間帯を選びます。",
-          "必要に応じて、15分後の再通知やライブアクティビティの表示タイミングを設定します。",
-          "通知が届いたら、医師や薬剤師の指示どおりに服用し、記録したいときは「飲んだ」をタップします。",
-          "ロック画面にウィジェットを追加すると、次の服用をひと目で確認できます。",
-          "今日・昨日・過去7日の履歴を確認できます。通知を止めたいときは、その時間帯をオフにするか薬を削除します。"
+          "薬を追加し、朝・昼・夜・就寝前から時間帯を選んで時刻を決めます。一覧にだけ残すなら、すべてオフで保存できます。",
+          "通知が来たら、まず薬の名前と今日の記録を確認します。記録するには通知の「飲んだ」を押します。",
+          "今日の記録時刻はホームで薬ごとに確認します。履歴は今日を含む7日間で、昨日以前は記録した分だけが表示されます。",
+          "通知だけ止めるには、薬の編集で該当する時間帯をオフにします。ホームからその行が消えても記録は残ります。薬を削除すると、その薬の記録と薬に付けた写真も消えます。",
+          "受診時は設定の「飲んでいる薬」で一覧を見せたり、PDFで渡したりできます。処方箋の写真もここから保存できます。"
         ],
-        "pricing": "ダウンロードは無料です。国や時期によって価格・提供状況が変わることがあるため、最新の情報はApp Storeでご確認ください。",
+        "pricing": "ダウンロード、錠数管理、薬の一覧のPDFは無料です。期間を選んで服用記録をPDF・CSVに書き出すにはProが必要です。最新の価格はApp Storeでご確認ください。",
         "privacy": "アカウント登録なし、クラウド送信なし。App Storeの説明のとおり、薬の情報と記録は端末の中だけに保存されます。通知は端末内で行われます。リマインダーと個人の記録のためのアプリで、医療機関が管理する正式な服薬記録の代わりにはなりません。最新のプライバシーラベルはApp Storeでご確認ください。",
         "faq": [
           {
-            "question": "おくすりタップは医療上の助言を提供しますか？",
-            "answer": "いいえ。診断、治療のすすめ、服薬指示は提供しません。薬の服用は、医師や薬剤師の指示に従ってください。"
+            "question": "今朝の薬、もう飲んだっけ？",
+            "answer": "ホームの「朝」の行で確認できるのは、記録の有無と時刻です。左は予定時刻、右の「飲んだ」の横は記録時刻です。記録がなくても、飲んでいないとは限りません。"
           },
           {
-            "question": "正しく薬を飲めることを保証してくれますか？",
-            "answer": "いいえ。あくまでリマインダーと個人の記録の補助であり、服薬遵守や安全性を保証するものではありません。"
+            "question": "別の薬に「飲んだ」を付けてしまったら？",
+            "answer": "今日の分は、間違えた薬の「飲んだ」と時刻が出ている行をホームでもう一度押すと取り消せます。錠数管理を続けていれば、引いた分も戻ります。昨日以前の履歴は編集できません。"
           },
           {
-            "question": "「飲んだ」を押さなかったらどうなりますか？",
-            "answer": "何も起きません。「飲んだ」を押すのは自分の記録のためで、任意です。押さなくても翌日また通知が鳴ります。"
+            "question": "記録したのにまた鳴るのはなぜ？",
+            "answer": "再通知がオンだと、記録後でも通常通知の15分後にもう一度届くことがあります。アラームで知らせる回には再通知は付きません。"
           },
           {
-            "question": "毎日以外のスケジュールにできますか？",
-            "answer": "できません。朝・昼・夜・就寝前の毎日固定のスケジュールです。曜日指定や数日おきには対応していません。"
+            "question": "「飲んだ」を押さないとどうなる？",
+            "answer": "記録は付かず、管理中の錠数も減りません。翌日以降の通知設定は変わりません。"
+          },
+          {
+            "question": "月曜と木曜だけ、または1日おきにできる？",
+            "answer": "できません。薬ごとに選んだ時刻に毎日繰り返す設定です。"
           },
           {
             "question": "睡眠中や集中モードでも通知は届きますか？",
             "answer": "時間の指定が重要な通知はiOSの設定に従います。iOS 26では、消音モード・集中モード中でも鳴る任意のおくすりアラームも使えます。"
           },
           {
+            "question": "薬をもらい足したら、どこで増やす？",
+            "answer": "薬のカードの「…」から「残りを足す」を選び、増えた分だけ入力します。項目がなければ、薬の編集で「いまの残り数」と「1回に飲む数」を設定します。"
+          },
+          {
+            "question": "家族と同じ記録を見られる？",
+            "answer": "家族の端末と記録を自動で同期する機能はありません。薬の一覧はPDFで渡せます。"
+          },
+          {
             "question": "データはどこに保存されますか？",
             "answer": "アカウント登録もクラウド送信もなく、App Storeの説明のとおり、薬の情報と記録は端末の中だけに保存されます。"
           },
           {
-            "question": "医師や薬剤師への相談の代わりになりますか？",
-            "answer": "なりません。薬に関する疑問は、必ず資格を持つ医療の専門家の指示に従ってください。"
+            "question": "飲んだかどうかわからないときは？",
+            "answer": "記録だけでは実際に飲んだかどうかはわかりません。アプリは服用の指示をしません。迷うときは医師や薬剤師にご相談ください。"
           }
+        ]
+      },
+      "ko": {
+        "overview": [
+          "PillTap은 매일 약을 잊지 않도록 알려 주는 앱이에요. 홈에서 약마다 예정 시각과 복용을 기록한 시각을 나란히 볼 수 있어요. 기록이 없다고 해서 약을 안 먹었다는 뜻은 아니에요.",
+          "알림이 오면 약 이름과 오늘 기록을 먼저 확인하세요. 알림에서 복용을 기록해도 매일 알림은 계속돼요. 요일을 지정하거나 격일로 설정할 수는 없어요.",
+          "기록을 남기고 알림만 끄려면 약을 편집해 해당 시간대를 끄세요. 약을 삭제하면 그 약의 복용 기록과 첨부한 사진도 사라져요.",
+          "추가 알림을 켜면 기록한 뒤에도 일반 알림 15분 후에 다시 알림이 올 수 있어요. 알람으로 알려 주는 경우에는 추가 알림이 없어요.",
+          "남은 알약 수와 한 번에 먹는 수를 입력하면 복용을 기록할 때마다 남은 수가 줄어요. 수량 관리와 약 목록 PDF는 무료예요. 기간을 선택해 복용 기록을 PDF나 CSV로 내보내려면 Pro가 필요해요."
+        ]
+      },
+      "zh-hans": {
+        "overview": [
+          "PillTap 每天提醒你按时服药，帮助减少漏服。首页会并排显示每种药的计划时间和标记已服用的时间。没有记录也不能确定你没吃药。",
+          "收到通知后，先核对药名和今天的记录。通过通知标记已服用后，每日提醒仍会继续。暂不支持指定星期几或隔天提醒。",
+          "要保留记录，只关闭提醒，请编辑药物并关闭相应时段。删除药物会一并删除该药的服用记录和附加照片。",
+          "开启再次提醒后，即使已经记录，普通通知发出15分钟后仍可能再次提醒。使用闹钟提醒的那次不会有再次提醒。",
+          "输入剩余片数和每次服用的片数后，每次记录都会扣减余量。管理片数和导出用药清单 PDF 都免费。按日期范围导出服药记录为 PDF 或 CSV 需要 Pro。"
+        ]
+      },
+      "zh-hant": {
+        "overview": [
+          "PillTap 每天提醒你按時服藥，幫助減少漏服。首頁會並列每種藥的預定時間和標示已服用的時間。沒有記錄也無法確定你沒吃藥。",
+          "收到通知後，先核對藥名和今天的記錄。從通知標示已服用後，每日提醒仍會繼續。目前無法指定星期幾或隔天提醒。",
+          "若要保留記錄，只關閉提醒，請編輯藥物並關閉對應時段。刪除藥物也會刪除該藥的服用記錄和附加的照片。",
+          "開啟再次提醒後，即使已經記錄，一般通知發出15分鐘後仍可能再次提醒。使用鬧鐘提醒的那次不會有再次提醒。",
+          "輸入剩餘錠數和每次服用的錠數後，每次記錄都會扣減剩餘錠數。管理錠數和匯出用藥清單 PDF 都免費。選擇日期範圍將服藥記錄匯出為 PDF 或 CSV 需要 Pro。"
         ]
       }
     }
@@ -1644,16 +1735,16 @@
   },
   "6763200921": {
     "slug": "waterdone",
-    "short_description": "The lightest water tracker: tap once after a sip, from the Lock Screen or Home Screen widget, and get a gentle reminder before you dry out.",
-    "meta_description": "WaterDone is a one-tap water tracker for iPhone. Log a sip from the Lock Screen or Home Screen widget and get a gentle reminder before you dry out.",
+    "short_description": "A one-tap water tracker with Lock Screen and Home Screen widgets and reminders at intervals you choose.",
+    "meta_description": "WaterDone is a one-tap water tracker for iPhone. Log a sip from the Lock Screen or Home Screen widget and get a gentle reminder at the interval you choose.",
     "categories": [
       "tap-tools",
       "widgets"
     ],
     "overview": [
-      "WaterDone is the lightest way to keep sipping before you get thirsty. Had a sip? Tap once. There are no amounts to type and no daily target — the goal is a rhythm: another sip within the interval you choose. A little drop dries out as time passes and fills up when you drink, and a gentle word tells you how you are doing, like \"Hydrated\" or \"Time for a sip\".",
-      "The home screen shows when your next sip is due. You can log from a Lock Screen or Home Screen widget, postpone the next nudge with I just ate without counting a sip, optionally get one cue after a workout, or run the After my bath Shortcut. A streak and calendar keep your history, and the larger iPhone Duo display is supported.",
-      "A gentle nudge arrives before you dry out, at the interval and hours you choose. Logging, reminders, I just ate, widgets, and optional Apple Health writing are free. WaterDone Pro adds Apple Watch logging and complications, plus an optional Hot Days setting that uses the forecast to make reminders arrive a little earlier. WaterDone is not medical advice and does not calculate how much water you need."
+      "WaterDone helps you get into the habit of sipping before you get thirsty. Tap once after a sip. There are no amounts to enter or daily targets. The drop shows how much time has passed since your last log and refills when you log again.",
+      "Home shows a suggested time for your next sip. You can log from a Lock Screen or Home Screen widget. A meal can delay the next reminder without counting as a sip. You can also use workout reminders or the After my bath Shortcut.",
+      "Logging water and meals, reminders, widgets and saving water to Apple Health are free. WaterDone Pro adds Apple Watch logging and complications. Its optional Hot Days setting uses the forecast to bring reminders forward. WaterDone doesn’t give medical advice or calculate how much water you need."
     ],
     "target_users": [
       "People who want a simple water log without typing amounts or chasing a daily target",
@@ -1664,34 +1755,34 @@
     ],
     "features": [
       "One-tap logging, including from a Lock Screen or Home Screen widget without opening the app",
-      "A drop that dries out over time and fills when you drink, with a gentle status word",
+      "A drop that gradually empties as time passes since your last log",
       "Next sip due time on the home screen, plus a streak and calendar history",
-      "A gentle reminder before you dry out: choose the interval (2–4 hours) and the hours it can reach you",
-      "I just ate postpones the next reminder without counting a sip; optional post-workout cue and After my bath Shortcut",
+      "Choose a reminder interval of 2–4 hours and set active hours",
+      "Meal logging, optional post-workout reminders and the After my bath Shortcut",
       "Undo a mistaken tap in one tap",
       "A streak and a simple calendar of every sip",
-      "Optional writing to Apple Health; logging, reminders, I just ate, and widgets stay free",
+      "Option to save sips to Apple Health for free",
       "WaterDone Pro subscription: log from Apple Watch with count and next-time complications, and optionally bring reminders forward on hot days",
       "No amounts to type and no daily target; no account, with records stored on your device; supports iPhone Duo"
     ],
     "how_to_use": [
       "Open WaterDone, or use the Lock Screen or Home Screen widget, and tap once when you have a sip.",
-      "Check on the home screen when your next sip is due and how hydrated you are.",
-      "Tapped by mistake? Undo it in one tap.",
-      "Open today's timeline to see your sips, and the calendar to see past days and your streak.",
+      "Check Home for the next suggested time. To log a meal, tap Just ate · next nudge later.",
+      "In Today’s flow, tap + to add a missed sip or tap a sip to edit its time.",
+      "Open the calendar to review past days and your streak.",
       "Choose your reminder interval (2–4 hours), the hours it can reach you, and the daily cap in settings, or leave notifications off.",
       "Optionally turn on logging to Apple Health."
     ],
-    "pricing": "WaterDone is free to download. Logging, rhythm reminders, I just ate, widgets, and writing to Apple Health are free. WaterDone Pro is an optional monthly or yearly auto-renewing subscription for Apple Watch logging and complications and the Hot Days reminder adjustment. An eligible free trial may be shown by the App Store. Existing records remain visible if Pro ends. Check the App Store for current terms.",
-    "privacy": "Water records and settings are stored on your device with no account. If you enable Hot Days, your approximate location is sent to a weather service for the forecast; otherwise the core log does not need that service. Notifications and Apple Health writing are optional. The app does not claim to calculate your required water intake.",
+    "pricing": "WaterDone is free to download. WaterDone Pro is an optional monthly or yearly auto-renewing subscription for Apple Watch features and Hot Days reminder adjustments. The App Store may offer a free trial if you’re eligible. Existing records remain visible if Pro ends. Check the App Store for current terms.",
+    "privacy": "WaterDone saves logs and settings on your iPhone. No account is needed. It sends your approximate location to Apple Weather for a forecast only if you turn on Hot Days. Notifications and Apple Health integration are optional.",
     "faq": [
       {
         "question": "Is WaterDone free?",
-        "answer": "It is free to download, and logging, rhythm reminders, I just ate, widgets, and Apple Health writing are free. The optional WaterDone Pro subscription adds Apple Watch features and Hot Days reminder adjustment. Check the App Store for current terms."
+        "answer": "Yes. Logging water and meals, reminders, widgets and saving water to Apple Health are free. The optional Pro subscription adds Apple Watch features and Hot Days reminder adjustments."
       },
       {
         "question": "Where are my water logs stored?",
-        "answer": "On your device. WaterDone stores logs, reminder preferences, and widget state locally, with no account, no analytics, and no external server storage."
+        "answer": "Logs are stored on your iPhone. If you use Apple Watch, your paired watch also receives today’s count and the next suggested time."
       },
       {
         "question": "Does WaterDone have a widget?",
@@ -1699,19 +1790,23 @@
       },
       {
         "question": "Can it remind me to drink water?",
-        "answer": "Yes. A gentle nudge arrives before you dry out. You choose the interval (2–4 hours) and the hours it can reach you, and you can set quiet hours and a daily reminder cap. The app works fine without notifications if you prefer."
+        "answer": "Yes. You choose the interval (2–4 hours) and the hours it can reach you, and you can set quiet hours and a daily reminder cap. The app works fine without notifications if you prefer."
       },
       {
         "question": "Does it calculate how much water I should drink?",
         "answer": "No. There are no amounts to type and no daily target. WaterDone is a lightweight rhythm tracker, not medical advice — it deliberately does not calculate how much water you need."
       },
       {
-        "question": "What if I tapped by mistake?",
-        "answer": "You can undo it in one tap."
+        "question": "What if I missed a sip or tapped by mistake?",
+        "answer": "In Today’s flow, tap + to add a missed sip, tap a row to edit its time or swipe left to undo an extra sip."
       },
       {
-        "question": "Does it connect to Apple Health?",
-        "answer": "Optionally. Logging to Apple Health is off by default; when you turn it on, WaterDone writes each sip to Water and never reads your Health data."
+        "question": "Does WaterDone read water amounts from Apple Health?",
+        "answer": "When you edit a time, WaterDone may look up the matching Water entry it saved in Health if the original amount is missing on your phone. Writing to Health is off by default. WaterDone doesn’t add up water logged by other apps."
+      },
+      {
+        "question": "When will I get a workout reminder?",
+        "answer": "The reminder is scheduled for about 10 minutes after your workout ends. This option uses the workout ID and end time from Apple Health. The reminder can be skipped if you already logged a sip after the workout, during quiet hours or near another reminder."
       },
       {
         "question": "Does it work offline?",
@@ -1721,12 +1816,12 @@
     "locales": {
       "ja": {
         "name": "水飲んだ？ - 水分補給の記録・リマインダー",
-        "short_description": "のどが乾く前に飲む習慣を、いちばん軽く。飲んだらワンタップで記録、ロック画面やウィジェットからも。乾く前にそっとお知らせします。",
-        "meta_description": "「水飲んだ？」（WaterDone）は、飲んだらワンタップで記録する水分補給アプリ。ロック画面やホーム画面のウィジェットから記録でき、乾く前にそっとリマインダーでお知らせします。",
+        "short_description": "のどが乾く前に飲む習慣を、いちばん軽く。飲んだらワンタップで記録、ロック画面やウィジェットからも。選んだ間隔に合わせてお知らせします。",
+        "meta_description": "「水飲んだ？」（WaterDone）は、飲んだらワンタップで記録する水分補給アプリ。ロック画面やホーム画面のウィジェットから記録でき、選んだ間隔に合わせてお知らせします。",
         "overview": [
-          "「水飲んだ？」（WaterDone）は、のどが乾く前に飲む習慣をいちばん軽く続けるためのアプリです。飲んだら「飲んだよ」をタップするだけ。量は入力しません。目標は「何ml」でも「何回」でもなく、「最後に飲んでから、決めた時間以内にまた飲む」というリズム。しずくの水位が時間とともに乾いていき、飲むとまた満ちます。「そろそろ飲もう」のひとことで、いまのうるおいがわかります。",
-          "ホームでは「次に飲むまでの時間」を確認できます。ロック画面・ホーム画面のウィジェットから記録でき、「ご飯を食べた」で回数を増やさず次のお知らせを後ろへ送れます。運動後の通知やショートカット「お風呂を出た」も任意で使え、続いた日数とカレンダーで履歴を見返せます。iPhone Duoの大きな画面にも対応します。",
-          "記録・リズムのお知らせ・「ご飯を食べた」・ウィジェット・ヘルスケアへの書き込みは無料です。任意のProサブスクリプションでは、Apple Watchからの記録と文字盤での確認、暑い日に天気予報に合わせて通知を少し早める機能を使えます。このアプリは医療上の助言を行わず、必要な水分量を計算しません。"
+          "「水飲んだ？」（WaterDone）は、のどが乾く前に飲む習慣を続けるためのアプリです。飲んだら「飲んだよ」をタップするだけ。量の入力や1日の目標は不要です。しずくは前回の記録からの時間を表し、記録するとまた満ちます。",
+          "ホームで次に飲む時刻の目安を確認できます。ロック画面やホーム画面のウィジェットからも記録できます。食事を記録しても水分の回数には入らず、次の通知が遅くなることがあります。運動後の通知やショートカット「お風呂を出た」も使えます。",
+          "記録・リズムのお知らせ・食事の記録・ウィジェット・ヘルスケアへの書き込みは無料です。任意のProサブスクリプションでは、Apple Watchからの記録と文字盤での確認、暑い日に天気予報に合わせて通知を少し早める機能を使えます。このアプリは医療上の助言を行わず、必要な水分量を計算しません。"
         ],
         "target_users": [
           "量を入力したり、毎日の目標を追いかけたりせず、気軽に水分補給を記録したい方",
@@ -1737,10 +1832,10 @@
         ],
         "features": [
           "ワンタップで記録。ロック画面・ホーム画面のウィジェットからアプリを開かずに記録できる",
-          "時間とともに乾き、飲むと満ちるしずくと、いまの状態を伝えるひとこと",
+          "前回の記録から時間がたつと水位が下がるしずく",
           "ホームに次に飲むまでの時間を表示。続いた日数とカレンダーで履歴を確認",
-          "乾く前のお知らせ：間隔（2〜4時間）と時間帯を選択",
-          "「ご飯を食べた」で回数を増やさず次のお知らせを延期。運動後の通知と「お風呂を出た」ショートカットも任意",
+          "お知らせの間隔（2〜4時間）と時間帯を選択",
+          "食事の記録、運動後の通知、「お風呂を出た」ショートカット",
           "間違えて押してもワンタップで取り消し",
           "続いた日数と、毎日の記録を残すカレンダー",
           "Appleヘルスケアへの書き込みは任意。記録・お知らせ・ウィジェットは無料",
@@ -1749,22 +1844,22 @@
         ],
         "how_to_use": [
           "「水飲んだ？」を開くか、ロック画面・ホーム画面のウィジェットから、飲んだらワンタップで記録します。",
-          "ホームで、次に飲むまでの時間と、いまのうるおいを確認します。",
-          "間違えて押したら、ワンタップで取り消します。",
-          "今日のタイムラインで記録を確認し、カレンダーで過去の日や続いた日数を見返します。",
+          "ホームで次に飲む時刻の目安を確認します。食事は「ごはん食べた・次はあとで」で記録します。",
+          "「今日の流れ」の＋で押し忘れた分を足せます。飲んだ記録の行を押すと時刻を直せます。",
+          "カレンダーで過去の記録や続いた日数を見返します。",
           "設定でお知らせの間隔（2〜4時間）、時間帯、1日の通知回数の上限を決めます。通知なしでも使えます。",
           "必要なら、Appleヘルスケアへの記録をオンにします。"
         ],
-        "pricing": "無料でダウンロードでき、記録・リズムのお知らせ・「ご飯を食べた」・ウィジェット・ヘルスケアへの書き込みは無料です。任意のProは月額または年額の自動更新サブスクリプションで、Apple Watch機能と暑い日の通知調整を追加します。対象者にはApp Storeが無料体験を表示する場合があります。Pro終了後も既存の記録は表示できます。最新条件はApp Storeでご確認ください。",
-        "privacy": "水の記録と設定は端末内に保存され、アカウントは不要です。「暑い日」をオンにした場合だけ、おおよその位置を天気サービスへ送信します。通知とAppleヘルスケアへの書き込みは任意です。必要な水分量を計算・断定する機能ではありません。",
+        "pricing": "無料でダウンロードでき、記録・リズムのお知らせ・食事の記録・ウィジェット・ヘルスケアへの書き込みは無料です。任意のProは月額または年額の自動更新サブスクリプションで、Apple Watch機能と暑い日の通知調整を追加します。対象者にはApp Storeが無料体験を表示する場合があります。Pro終了後も既存の記録は表示できます。最新条件はApp Storeでご確認ください。",
+        "privacy": "記録と設定はiPhoneに保存します。アカウントは不要です。「暑い日」をオンにした場合だけ、天気予報のためにおおよその位置をApple Weatherに送ります。通知とヘルスケア連携は任意です。",
         "faq": [
           {
             "question": "「水飲んだ？」は無料ですか？",
-            "answer": "無料でダウンロードでき、記録・お知らせ・「ご飯を食べた」・ウィジェット・ヘルスケアへの書き込みは無料です。任意のProサブスクリプションでApple Watch機能と暑い日の通知調整が加わります。最新条件はApp Storeでご確認ください。"
+            "answer": "無料でダウンロードでき、記録・お知らせ・食事の記録・ウィジェット・ヘルスケアへの書き込みは無料です。任意のProサブスクリプションでApple Watch機能と暑い日の通知調整が加わります。最新条件はApp Storeでご確認ください。"
           },
           {
-            "question": "記録はどこに保存されますか？",
-            "answer": "端末内に保存されます。記録、お知らせの設定、ウィジェットの状態はすべて端末の中だけで、アカウント不要、解析や外部サーバーへの保存もありません。"
+            "question": "記録はどこに保存される？",
+            "answer": "記録はiPhoneに保存します。Apple Watchを使うと、今日の回数と次の時刻の目安もペアリングした時計に送ります。"
           },
           {
             "question": "ウィジェットはありますか？",
@@ -1772,25 +1867,57 @@
           },
           {
             "question": "水を飲むのをリマインドしてもらえますか？",
-            "answer": "はい。乾く前にそっとお知らせします。間隔（2〜4時間）と時間帯を決められ、おやすみ時間や1日の通知回数の上限も設定できます。通知なしでも問題なく使えます。"
+            "answer": "はい。間隔（2〜4時間）、時間帯、おやすみ時間、1日の通知回数の上限を決められます。通知なしでも使えます。"
           },
           {
             "question": "必要な水分量を計算してくれますか？",
             "answer": "いいえ。量の入力も1日の目標もなく、「決めた時間以内にまた飲む」というリズムを続けるためのアプリです。医療上の助言ではなく、必要な水分量の計算はあえて行いません。"
           },
           {
-            "question": "間違えて押してしまったら？",
-            "answer": "ワンタップですぐ取り消せます。"
+            "question": "押し忘れたり、間違えて押したりしたら？",
+            "answer": "「今日の流れ」の＋で押し忘れた分を足せます。飲んだ記録の行を押すと時刻を直せます。余分な記録は行を左にスワイプして取り消せます。"
           },
           {
-            "question": "Appleヘルスケアと連携できますか？",
-            "answer": "任意で連携できます。初期設定はオフで、オンにすると飲んだ記録を「水分」に書き込みます。ヘルスケアのデータを読み取ることはありません。"
+            "question": "ヘルスケアの水分量を読み取る？",
+            "answer": "時刻を直す際に元の量が端末でわからないときは、ヘルスケアの水分量を確認します。対象はこのアプリが保存した該当の記録だけです。水分の書き込みは初期設定でオフです。"
+          },
+          {
+            "question": "運動後の通知はいつ届く？",
+            "answer": "運動終了の約10分後が目安です。オンにすると、ヘルスケアにある運動の識別子と終了時刻を使います。運動後に水分を記録したときや、おやすみ時間、ほかの通知と近いときなどは届きません。"
           },
           {
             "question": "オフラインでも使えますか？",
             "answer": "はい。記録と履歴は端末内に保存され、アカウントや外部サーバーへの保存もないため、インターネット接続がなくても記録・確認できます。"
           }
         ]
+      },
+      "ko": {
+        "overview": [
+          "물을 마셨다면 한 번 탭하세요. WaterDone은 양이나 하루 목표를 입력할 필요가 없어요. 물방울은 마지막 기록 후 얼마나 지났는지 보여 줘요. 알림 간격은 2~4시간 중에서 정할 수 있어요.",
+          "잠금 화면과 홈 화면 위젯에서도 기록할 수 있어요. 오늘 기록에서 +를 누르면 빠진 기록을 추가하고, 항목을 누르면 시간을 고칠 수 있어요. 식사는 물을 마신 횟수에 포함되지 않으며 다음 알림이 늦어질 수 있어요.",
+          "시간을 고칠 때 기기에서 원래 양을 알 수 없으면 WaterDone이 Apple 건강 앱에 저장한 해당 수분량을 확인해요. 운동 후 알림을 켜면 운동 식별자와 종료 시각을 사용해요. 종료 약 10분 후에 알림을 보내지만 이미 기록했거나 방해 금지 시간대이거나 다른 알림과 가까우면 건너뛸 수 있어요.",
+          "기록은 iPhone에 저장돼요. Apple Watch를 쓰면 오늘 횟수와 다음 권장 시각도 페어링된 시계로 보내요. 더운 날 기능을 켰을 때만 일기 예보를 위해 대략적인 위치를 Apple 날씨로 보내요."
+        ]
+      },
+      "zh-hans": {
+        "overview": [
+          "喝过水，轻点一下就记好了。WaterDone 无需填写水量或设置每日目标。提醒间隔可选2到4小时。水滴显示距上次记录过了多久。",
+          "锁定屏幕和主屏幕小组件都能记录。打开今天的记录，点＋补记，点某条记录可修改时间。用餐不计入饮水次数，但可能推迟下一次提醒。",
+          "修改时间时，如果设备上查不到原来的水量，WaterDone 会核对自己保存在 Apple 健康中的对应水量。开启运动后提醒会用到运动标识符和结束时间。提醒通常安排在结束约10分钟后。若已记录饮水、正值免打扰时段或与其他提醒太接近，可能会跳过。",
+          "记录保存在 iPhone 上。使用 Apple Watch 时，今天的次数和下次建议时间也会发送到配对的手表。只有开启“炎热天气”时，才会将大致位置发送给 Apple 天气以获取预报。"
+        ],
+        "tagline": "喝水后轻点一下即可记录。水滴显示距上次记录过了多久，提醒间隔可选2到4小时。",
+        "short_description": "喝水后轻点一下即可记录。水滴显示距上次记录过了多久，提醒间隔可选2到4小时。"
+      },
+      "zh-hant": {
+        "overview": [
+          "喝過水，輕點一下就記好了。WaterDone 無需填寫水量或設定每日目標。提醒間隔可選2到4小時。水滴顯示距離上次記錄過了多久。",
+          "鎖定畫面與主畫面小工具都能記錄。打開今天的記錄，點＋補記，點選某筆記錄可修改時間。用餐不計入喝水次數，但可能延後下一次提醒。",
+          "修改時間時，如果裝置上查不到原本的水量，WaterDone 會核對自己儲存在 Apple「健康」中的對應水量。開啟運動後提醒會用到運動識別碼和結束時間。提醒通常安排在結束約10分鐘後。若已記錄喝水、正值靜音時段或與其他提醒太接近，可能會略過。",
+          "記錄儲存在 iPhone 上。使用 Apple Watch 時，今天的次數和下次建議時間也會傳送到配對的手錶。只有開啟「炎熱天氣」時，才會將大致位置傳送給 Apple「天氣」以取得預報。"
+        ],
+        "tagline": "喝水後輕點一下即可記錄。水滴顯示距離上次記錄過了多久，提醒間隔可選2到4小時。",
+        "short_description": "喝水後輕點一下即可記錄。水滴顯示距離上次記錄過了多久，提醒間隔可選2到4小時。"
       }
     }
   },
@@ -2971,10 +3098,10 @@
       "widgets"
     ],
     "overview": [
-      "BaroNote is a simple barometer and personal log for iPhone. It reads the current air pressure from your iPhone's built-in pressure sensor, shows whether pressure is rising, steady, or falling, and lets you save a quick private note about your mood and physical condition alongside the reading.",
+      "BaroNote is a simple barometer and personal log for iPhone. Check air pressure with the built-in sensor and note how you feel on the same screen. With enough readings, you can see whether pressure is rising, steady or falling.",
       "Many weather apps bury pressure data under forecasts and ads. BaroNote does the opposite: one clear pressure reading, a simple trend, and a lightweight log, with no forecast, no account, no tracking, no ads, and no server upload. Your records stay on your device, and the app deliberately avoids medical claims: it is for personal logging only and does not provide medical advice, diagnosis, treatment, or forecasts.",
-      "In History, BaroNote places the available six-hour pressure movement beside each log without judging the cause. Health linking is optional and off by default: when you turn it on, BaroNote writes your headache, fatigue, and (on iOS 18 or later) mood records to Apple Health. It does not read Health data.",
-      "Home Screen and Lock Screen widgets show the current pressure and trend at a glance, so you can check pressure without opening the app."
+      "Review headache logs alongside a 24-hour or 7-day pressure graph. Health linking is optional and off by default: when you turn it on, BaroNote writes your headache, fatigue, and (on iOS 18 or later) mood records to Apple Health. It does not read Health data.",
+      "Home Screen and Lock Screen widgets show the last saved pressure reading."
     ],
     "target_users": [
       "People who like to note how they feel when the weather and air pressure change",
@@ -2987,19 +3114,19 @@
       "Current air pressure from the iPhone pressure sensor (when available)",
       "Rising, steady, and falling trend display",
       "Quick logs: mood, condition, symptom tags (headache, sleepy, tired, low focus, stiff shoulders), and an optional note",
-      "History showing each log with the available six-hour pressure movement beside it",
+      "A six-hour pressure change in History when both readings are available",
       "Optional Apple Health link (off by default) that writes headache, fatigue, and mood on iOS 18 or later; it does not read Health data",
       "Unit switching between hPa, mb, inHg, and mmHg",
       "Home Screen and Lock Screen widgets",
       "Records stay on this device, with a delete-all-data option in Settings"
     ],
     "how_to_use": [
-      "Open BaroNote to see the current air pressure and its trend on the Home screen.",
+      "Open BaroNote and check the pressure reading on Home.",
       "Tap the add-log button to record today's entry.",
       "Pick your mood and condition (good / normal / bad), add symptom tags, and optionally type a note.",
-      "Review past entries in the History list.",
+      "If you log how you feel from the medium widget, open the app to import the entry.",
       "Change the pressure unit (hPa, mb, inHg, mmHg) in Settings if needed.",
-      "Add a Home Screen or Lock Screen widget to check pressure and trend at a glance."
+      "Export two separate CSV files, one for condition logs including medication names and one for pressure readings."
     ],
     "pricing": "BaroNote is free on the App Store, with no ads. App Store pricing and availability can change, so check the store listing for current details.",
     "privacy": "Your BaroNote records stay on this device: pressure readings, mood and condition logs, symptom tags, notes, and settings are stored locally and never uploaded to a server. There is no account, no cloud sync, no tracking, no ads, and no analytics SDKs. Widgets read a local snapshot shared only between the app and its widget extension. Apple Health linking is optional and off by default; it only writes the supported items (headache, fatigue, and mood on iOS 18 or later) and never reads Health data. You can delete all local data from Settings at any time.",
@@ -3017,16 +3144,20 @@
         "answer": "The pressure reading uses the iPhone's built-in barometric sensor. On devices without a pressure sensor, the app shows an unavailable state. BaroNote requires iOS 17 or later."
       },
       {
-        "question": "Does it have widgets?",
-        "answer": "Yes. Home Screen and Lock Screen widgets show the current pressure and trend."
+        "question": "How recent is the pressure on the widget?",
+        "answer": "The widget shows the last saved reading. It can show a trend only when that reading is less than 30 minutes old."
       },
       {
         "question": "Does BaroNote forecast the weather or predict headaches?",
         "answer": "No. BaroNote shows measured pressure and a simple rising/steady/falling trend. It provides no forecasts, no diagnosis, and no medical advice. It is for personal logging only."
       },
       {
-        "question": "What can I record in a log?",
-        "answer": "Each entry can include mood and condition (good/normal/bad), symptom tags such as headache, sleepy, tired, low focus, and stiff shoulders, plus an optional note. The current pressure is saved with the entry."
+        "question": "Can I look back at the pressure when I had a headache?",
+        "answer": "Yes. Compare entries tagged with a headache against the 24-hour or 7-day pressure graph. You can also log mood, physical condition and medication names."
+      },
+      {
+        "question": "Why is the pressure change missing in History?",
+        "answer": "One or both readings are missing. The log needs a pressure reading and there must be another reading within 30 minutes of the point six hours before the log."
       },
       {
         "question": "Does BaroNote connect to Apple Health?",
@@ -3039,10 +3170,10 @@
         "short_description": "iPhoneの気圧センサーで今の気圧と変化の傾向を確認し、そのときの体調・気分をメモできるアプリ。記録はすべて端末内に保存されます。",
         "meta_description": "BaroNoteは、iPhoneの気圧センサーで今の気圧と変化を表示し、体調・気分を1画面で記録するシンプルなメモアプリ。ウィジェット対応。無料・広告なし。",
         "overview": [
-          "BaroNoteは、iPhoneの内蔵気圧センサーで測った「今の気圧」と、そのときの体調・気分を1画面で記録するシンプルな気圧計＆メモアプリです。気圧が上がっているのか、横ばいか、下がっているのかの傾向も合わせて表示します。",
+          "BaroNoteは、iPhoneの内蔵センサーで今の気圧を測り、同じ画面で体調や気分をメモできる気圧計アプリです。測定値がそろうと、上昇・横ばい・下降の傾向もわかります。",
           "多くの天気アプリでは、気圧の数字は予報や広告の奥に埋もれがちです。BaroNoteはその逆で、実測値とシンプルな傾向、そして軽い記録だけに絞りました。予報はせず、アカウントも追跡も広告もサーバーへのアップロードもなく、記録は端末の中にだけ残ります。医療的な助言・診断・治療・予報は行わず、あくまで個人の記録のためのアプリです。",
-          "履歴では、記録までの6時間の気圧の変化を各記録のそばに並べて表示します（原因の判断はしません）。ヘルスケア連携は任意で、初期設定ではオフです。オンにしたときだけ、頭痛・疲れと気分（iOS 18以降）をAppleヘルスケアにも記録します。ヘルスケアのデータは読み込みません。",
-          "ホーム画面・ロック画面のウィジェットで現在の気圧と傾向をひと目で確認でき、アプリを開かなくても気圧をチェックできます。"
+          "頭痛を記録した日の気圧を、24時間・7日間のグラフで見返せます。ヘルスケア連携は任意で、初期設定ではオフです。オンにしたときだけ、頭痛・疲れと気分（iOS 18以降）をAppleヘルスケアにも記録します。ヘルスケアのデータは読み込みません。",
+          "ホーム画面とロック画面のウィジェットには、最後に保存した気圧が表示されます。"
         ],
         "target_users": [
           "天気や気圧が変わるときの自分の調子をメモしておきたい方",
@@ -3055,19 +3186,19 @@
           "iPhoneの気圧センサーによる実測値の表示（対応機種）",
           "上昇・横ばい・下降の傾向表示",
           "気分・体調（よい/ふつう/よくない）、頭痛・眠い・疲れなどの症状タグ、ひとことメモの記録",
-          "記録のそばに、記録までの6時間の気圧の変化を並べて見られる履歴",
+          "測定値がそろうと、履歴に約6時間前との気圧差を表示",
           "任意のAppleヘルスケア連携（初期設定はオフ）。頭痛・疲れと、iOS 18以降は気分を書き込みます。読み込みはしません",
           "hPa / mb / inHg / mmHg の単位切り替え",
           "ホーム画面ウィジェットとロック画面ウィジェット",
           "記録は端末内に保存。設定から全データ削除も可能"
         ],
         "how_to_use": [
-          "アプリを開くと、ホーム画面に現在の気圧と傾向が表示されます。",
+          "アプリを開いて、ホームで気圧の測定値を確認します。",
           "記録ボタンをタップして、今日の記録を追加します。",
           "気分・体調（よい/ふつう/よくない）を選び、症状タグを付け、必要ならメモを入力します。",
-          "履歴で過去の記録と気圧の変化を見返します。",
+          "中サイズのウィジェットから入力した体調は、次にアプリを開いたときに取り込まれます。",
           "必要に応じて、設定で気圧の単位（hPa / mb / inHg / mmHg）を変更します。",
-          "ウィジェットをホーム画面やロック画面に追加すると、アプリを開かずに気圧を確認できます。"
+          "薬の名前を含む体調記録と、気圧の実測値は別々のCSVに書き出せます。"
         ],
         "pricing": "BaroNoteは無料で、広告もありません。最新の価格・提供状況はApp Storeでご確認ください。",
         "privacy": "気圧の記録、体調・気分のメモ、症状タグ、設定はすべて端末内に保存され、サーバーへアップロードされることはありません。アカウント・クラウド同期・トラッキング・広告・解析SDKもありません。ウィジェットは、アプリとウィジェットの間だけで共有する端末内のデータを読み取ります。ヘルスケア連携は任意で初期設定はオフ。オンにしても書き込むのは対応項目（頭痛・疲れ、iOS 18以降は気分）だけで、ヘルスケアのデータは読み込みません。設定からすべてのデータをいつでも削除できます。",
@@ -3085,21 +3216,49 @@
             "answer": "気圧の表示にはiPhone内蔵の気圧センサーを使用します。センサーを搭載していない端末では、測定できない旨が表示されます。iOS 17以降が必要です。"
           },
           {
-            "question": "ウィジェットはありますか？",
-            "answer": "はい。ホーム画面とロック画面のウィジェットで、現在の気圧と傾向を確認できます。"
+            "question": "ウィジェットの気圧はいつの値？",
+            "answer": "最後に保存した測定値です。傾向が表示されるのは測定から30分未満のときだけです。"
           },
           {
             "question": "天気予報や頭痛の予測はできますか？",
             "answer": "いいえ。表示するのは実測した気圧と、上昇・横ばい・下降のシンプルな傾向だけです。予報や診断、医療的な助言は行いません。個人の記録と振り返りのためのアプリです。"
           },
           {
-            "question": "記録にはどんな項目がありますか？",
-            "answer": "気分と体調（よい/ふつう/よくない）、頭痛・眠い・疲れ・集中できない・肩こりなどの症状タグ、ひとことメモを記録できます。そのときの気圧も一緒に保存されます。"
+            "question": "頭痛があった日の気圧を見返せる？",
+            "answer": "はい。頭痛のタグを付けた記録を24時間・7日間の気圧グラフと見比べられます。気分や体調、薬の名前も残せます。"
+          },
+          {
+            "question": "履歴に気圧の差が出ないのはなぜ？",
+            "answer": "記録に気圧がないか、約6時間前の測定値がないためです。比較には、記録の6時間前を基準に前後30分以内の測定値が必要です。"
           },
           {
             "question": "Appleヘルスケアと連携できますか？",
             "answer": "任意で連携できます。初期設定はオフです。オンにすると、頭痛と疲れ、iOS 18以降は気分をヘルスケアに書き込みます。ヘルスケアのデータは読み込まず、眠気・集中できない・肩こり・気圧・メモは書き込みません。"
           }
+        ]
+      },
+      "ko": {
+        "overview": [
+          "BaroNote는 간단한 기압계이자 개인 기록 앱입니다.",
+          "iPhone 센서로 기압을 확인하고 기분과 몸 상태를 기록하세요. 두통 기록을 24시간 또는 7일 기압 그래프와 함께 볼 수 있습니다. 날씨나 두통을 예측하거나 원인을 판단하지 않습니다.",
+          "위젯에는 마지막으로 저장한 기압이 표시됩니다. 측정 후 30분이 지나기 전까지만 추세를 볼 수 있습니다. 중간 크기 위젯에서 입력한 몸 상태는 다음에 앱을 열 때 가져옵니다.",
+          "기압 차이를 보려면 기록에 기압이 있어야 하고, 기록 시각보다 6시간 전을 기준으로 앞뒤 30분 이내의 측정값도 필요합니다. 약 이름을 포함한 몸 상태 기록과 기압 측정값은 별도의 CSV 파일로 내보낼 수 있습니다."
+        ]
+      },
+      "zh-hans": {
+        "overview": [
+          "BaroNote 是一款简单的气压计和个人记录工具。",
+          "通过 iPhone 的传感器查看气压，记录心情和身体状况。可以对照24小时或7天的气压图表回顾头痛记录。应用不做预测，也不判断原因。",
+          "小组件显示上次保存的气压。只有测量后不到30分钟时才会显示趋势。在中号小组件中记录的身体状况会在下次打开 App 时导入。",
+          "历史记录显示气压差需要两个读数。该条记录要有气压值，记录时间往前推6小时的前后30分钟内也要有测量值。含药名的身体状况记录和气压测量值可以分别导出为两个 CSV 文件。"
+        ]
+      },
+      "zh-hant": {
+        "overview": [
+          "BaroNote 是一款簡單的氣壓計與個人記錄工具。",
+          "透過 iPhone 的感測器查看氣壓，記錄心情與身體狀況。可以對照24小時或7天的氣壓圖表回顧頭痛記錄。App 不做預測，也不判斷原因。",
+          "小工具顯示上次儲存的氣壓。只有測量後不到30分鐘時才會顯示趨勢。在中型小工具記錄的身體狀況會在下次開啟 App 時匯入。",
+          "歷史記錄顯示氣壓差需要兩個讀數。該筆記錄要有氣壓值，記錄時間往前推6小時的前後30分鐘內也要有測量值。含藥名的身體狀況記錄和氣壓測量值可分別匯出為兩個 CSV 檔案。"
         ]
       }
     }
@@ -3270,8 +3429,8 @@
     ],
     "how_to_use": [
       "Choose pregnant, breastfeeding, or neither. For pregnancy and breastfeeding, check the guide the app sets for your region, or change it.",
-      "When you drink something, tap its preset to log it, or record half a cup, one and a half cups, or two cups and set the time.",
-      "Check Home for today's total and how much is left before your guide.",
+      "Tap a drink to log one cup. Press and hold it to choose half a cup, one and a half cups, two cups or a different time.",
+      "Check today’s total on Home. Remaining means how much is left under your daily guide. The app doesn’t calculate how much caffeine is still in your body.",
       "Review your 7-day and 30-day averages and the calendar, and edit or undo entries if needed.",
       "Optionally add a widget, use Siri and Shortcuts, log from Apple Watch, or turn on Apple Health in Settings."
     ],
@@ -3303,8 +3462,8 @@
         "answer": "Amounts are standard estimates and vary by product and brewing method. You can adjust the caffeine amount for each of up to 12 presets. The app is for recording caffeine and displaying reference amounts, not for diagnosis or treatment; if you have concerns, consult a doctor or midwife."
       },
       {
-        "question": "Can I see past days?",
-        "answer": "Yes. Review your 7-day and 30-day averages, days above your guide, and your most logged drinks, and browse daily entries in the calendar."
+        "question": "Why can’t I see the sleep comparison?",
+        "answer": "You need Apple Health linked and at least five nights of sleep data in each group over the last 30 days. One group follows days when you logged caffeine at or after your chosen time. The other follows all other days. Only days from your first log onward count. The averages don’t show cause and effect."
       }
     ],
     "locales": {
@@ -3337,8 +3496,8 @@
         ],
         "how_to_use": [
           "「妊娠中・授乳中・どちらでもない」を選びます。妊娠中・授乳中は、地域に応じて設定された目安を確認し、必要なら変更します。",
-          "飲んだらプリセットをタップして記録するか、½・1½・2杯や飲んだ時刻を指定して記録します。",
-          "ホームで、今日の合計と目安までの残りを確認します。",
+          "飲み物をタップして1杯を記録します。半杯・1杯半・2杯や飲んだ時刻を選ぶには、飲み物を長押しします。",
+          "ホームで今日の合計を確認します。「残り」は選んだ1日の目安までの量です。体内に残る量は計算しません。",
           "7日・30日の平均やカレンダーで振り返り、必要なら記録を修正・取り消します。",
           "必要に応じて、ウィジェットの追加、Siri・ショートカット、Apple Watchでの記録、設定でのヘルスケア連携を使います。"
         ],
@@ -3370,8 +3529,8 @@
             "answer": "量は標準的な値で、商品や淹れ方によって変わります。最大12個のプリセットは、カフェイン量を変更できます。記録と目安の表示のためのもので、診断や治療を目的としていません。気になることは医師・助産師にご相談ください。"
           },
           {
-            "question": "過去の記録は見られますか？",
-            "answer": "はい。7日・30日の平均、目安を超えた日、よく飲んだものを確認でき、カレンダーで日々の記録を振り返れます。"
+            "question": "睡眠の比較が出ないのはなぜ？",
+            "answer": "ヘルスケア連携と、直近30日間に各グループで5晩以上の睡眠記録が必要です。設定時刻以降にカフェインを記録した日と、それ以外の日に分けます。最初の記録日から集計し、平均睡眠時間を並べます。カフェインの影響は判定しません。"
           }
         ]
       }

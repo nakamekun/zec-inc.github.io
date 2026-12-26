@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Water Reminder - WaterDone | ZEC Apps</title>
-  <meta name="description" content="WaterDone is a one-tap water tracker for iPhone. Log a sip from the Lock Screen or Home Screen widget and get a gentle reminder before you dry out.">
+  <meta name="description" content="WaterDone is a one-tap water tracker for iPhone. Log a sip from the Lock Screen or Home Screen widget and get a gentle reminder at the interval you choose.">
   <link rel="canonical" href="https://zec-inc.jp/apps/waterdone/">
   <link rel="alternate" hreflang="en" href="https://zec-inc.jp/apps/waterdone/">
   <link rel="alternate" hreflang="ja" href="https://zec-inc.jp/apps/waterdone/ja/">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ZEC Apps">
   <meta property="og:title" content="Water Reminder - WaterDone | ZEC Apps">
-  <meta property="og:description" content="WaterDone is a one-tap water tracker for iPhone. Log a sip from the Lock Screen or Home Screen widget and get a gentle reminder before you dry out.">
+  <meta property="og:description" content="WaterDone is a one-tap water tracker for iPhone. Log a sip from the Lock Screen or Home Screen widget and get a gentle reminder at the interval you choose.">
   <meta property="og:url" content="https://zec-inc.jp/apps/waterdone/">
   <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/20/99/e5/2099e548-718f-3943-62bf-1be38ae5a8d8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg">
   <script type="application/ld+json">
@@ -26,7 +26,7 @@
     {
       "@type": "SoftwareApplication",
       "name": "Water Reminder - WaterDone",
-      "description": "WaterDone is a one-tap water tracker for iPhone. Log a sip from the Lock Screen or Home Screen widget and get a gentle reminder before you dry out.",
+      "description": "WaterDone is a one-tap water tracker for iPhone. Log a sip from the Lock Screen or Home Screen widget and get a gentle reminder at the interval you choose.",
       "operatingSystem": "iOS",
       "offers": {
         "@type": "Offer",
@@ -50,7 +50,7 @@
           "name": "Is WaterDone free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is free to download, and logging, rhythm reminders, I just ate, widgets, and Apple Health writing are free. The optional WaterDone Pro subscription adds Apple Watch features and Hot Days reminder adjustment. Check the App Store for current terms."
+            "text": "Yes. Logging water and meals, reminders, widgets and saving water to Apple Health are free. The optional Pro subscription adds Apple Watch features and Hot Days reminder adjustments."
           }
         },
         {
@@ -58,7 +58,7 @@
           "name": "Where are my water logs stored?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "On your device. WaterDone stores logs, reminder preferences, and widget state locally, with no account, no analytics, and no external server storage."
+            "text": "Logs are stored on your iPhone. If you use Apple Watch, your paired watch also receives today’s count and the next suggested time."
           }
         },
         {
@@ -74,7 +74,7 @@
           "name": "Can it remind me to drink water?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. A gentle nudge arrives before you dry out. You choose the interval (2–4 hours) and the hours it can reach you, and you can set quiet hours and a daily reminder cap. The app works fine without notifications if you prefer."
+            "text": "Yes. You choose the interval (2–4 hours) and the hours it can reach you, and you can set quiet hours and a daily reminder cap. The app works fine without notifications if you prefer."
           }
         },
         {
@@ -87,18 +87,26 @@
         },
         {
           "@type": "Question",
-          "name": "What if I tapped by mistake?",
+          "name": "What if I missed a sip or tapped by mistake?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can undo it in one tap."
+            "text": "In Today’s flow, tap + to add a missed sip, tap a row to edit its time or swipe left to undo an extra sip."
           }
         },
         {
           "@type": "Question",
-          "name": "Does it connect to Apple Health?",
+          "name": "Does WaterDone read water amounts from Apple Health?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Optionally. Logging to Apple Health is off by default; when you turn it on, WaterDone writes each sip to Water and never reads your Health data."
+            "text": "When you edit a time, WaterDone may look up the matching Water entry it saved in Health if the original amount is missing on your phone. Writing to Health is off by default. WaterDone doesn’t add up water logged by other apps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When will I get a workout reminder?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The reminder is scheduled for about 10 minutes after your workout ends. This option uses the workout ID and end time from Apple Health. The reminder can be skipped if you already logged a sip after the workout, during quiet hours or near another reminder."
           }
         },
         {
@@ -170,7 +178,7 @@
       <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/20/99/e5/2099e548-718f-3943-62bf-1be38ae5a8d8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="Water Reminder - WaterDone app icon" width="96" height="96">
       <div>
         <h1>Water Reminder - WaterDone</h1>
-        <p class="tagline">The lightest water tracker: tap once after a sip, from the Lock Screen or Home Screen widget, and get a gentle reminder before you dry out.</p>
+        <p class="tagline">A one-tap water tracker with Lock Screen and Home Screen widgets and reminders at intervals you choose.</p>
         <div class="actions">
           <a class="button primary" href="https://apps.apple.com/us/app/water-reminder-waterdone/id6763200921?uo=4">View on the App Store</a>
           <a class="button" href="/apps/">All ZEC Apps</a>
@@ -202,22 +210,22 @@
 
     <section class="block prose">
       <h2>Overview</h2>
-      <p class="lead-para">WaterDone is the lightest way to keep sipping before you get thirsty. Had a sip? Tap once. There are no amounts to type and no daily target — the goal is a rhythm: another sip within the interval you choose. A little drop dries out as time passes and fills up when you drink, and a gentle word tells you how you are doing, like &quot;Hydrated&quot; or &quot;Time for a sip&quot;.</p>
-      <p>The home screen shows when your next sip is due. You can log from a Lock Screen or Home Screen widget, postpone the next nudge with I just ate without counting a sip, optionally get one cue after a workout, or run the After my bath Shortcut. A streak and calendar keep your history, and the larger iPhone Duo display is supported.</p>
-      <p>A gentle nudge arrives before you dry out, at the interval and hours you choose. Logging, reminders, I just ate, widgets, and optional Apple Health writing are free. WaterDone Pro adds Apple Watch logging and complications, plus an optional Hot Days setting that uses the forecast to make reminders arrive a little earlier. WaterDone is not medical advice and does not calculate how much water you need.</p>
+      <p class="lead-para">WaterDone helps you get into the habit of sipping before you get thirsty. Tap once after a sip. There are no amounts to enter or daily targets. The drop shows how much time has passed since your last log and refills when you log again.</p>
+      <p>Home shows a suggested time for your next sip. You can log from a Lock Screen or Home Screen widget. A meal can delay the next reminder without counting as a sip. You can also use workout reminders or the After my bath Shortcut.</p>
+      <p>Logging water and meals, reminders, widgets and saving water to Apple Health are free. WaterDone Pro adds Apple Watch logging and complications. Its optional Hot Days setting uses the forecast to bring reminders forward. WaterDone doesn’t give medical advice or calculate how much water you need.</p>
     </section>
 
     <section class="block">
       <h2>Main Features</h2>
       <ul class="feature-grid">
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>One-tap logging</strong>, including from a Lock Screen or Home Screen widget without opening the app</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A drop that dries out over time and fills when you drink, with a gentle status word</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A drop that gradually empties as time passes since your last log</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Next sip due time on the home screen, plus a streak and calendar history</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>A gentle reminder before you dry out</strong>: choose the interval (2–4 hours) and the hours it can reach you</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>I just ate postpones the next reminder without counting a sip; optional post-workout cue and After my bath Shortcut</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Choose a reminder interval of 2–4 hours and set active hours</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Meal logging</strong>, optional post-workout reminders and the After my bath Shortcut</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Undo a mistaken tap in one tap</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A streak and a simple calendar of every sip</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Optional writing to Apple Health; logging, reminders, I just ate, and widgets stay free</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Option to save sips to Apple Health for free</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>WaterDone Pro subscription</strong>: log from Apple Watch with count and next-time complications, and optionally bring reminders forward on hot days</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>No amounts to type and no daily target; no account, with records stored on your device; supports iPhone Duo</span></li>
       </ul>
@@ -238,9 +246,9 @@
       <h2>How to Use</h2>
       <ol class="steps">
         <li><span>Open WaterDone, or use the Lock Screen or Home Screen widget, and tap once when you have a sip.</span></li>
-        <li><span>Check on the home screen when your next sip is due and how hydrated you are.</span></li>
-        <li><span>Tapped by mistake? Undo it in one tap.</span></li>
-        <li><span>Open today&#x27;s timeline to see your sips, and the calendar to see past days and your streak.</span></li>
+        <li><span>Check Home for the next suggested time. To log a meal, tap Just ate · next nudge later.</span></li>
+        <li><span>In Today’s flow, tap + to add a missed sip or tap a sip to edit its time.</span></li>
+        <li><span>Open the calendar to review past days and your streak.</span></li>
         <li><span>Choose your reminder interval (2–4 hours), the hours it can reach you, and the daily cap in settings, or leave notifications off.</span></li>
         <li><span>Optionally turn on logging to Apple Health.</span></li>
       </ol>
@@ -249,12 +257,12 @@
     <div class="info-pair">
       <section class="info-card">
         <h2>Pricing</h2>
-        <p>WaterDone is free to download. Logging, rhythm reminders, I just ate, widgets, and writing to Apple Health are free. WaterDone Pro is an optional monthly or yearly auto-renewing subscription for Apple Watch logging and complications and the Hot Days reminder adjustment. An eligible free trial may be shown by the App Store. Existing records remain visible if Pro ends. Check the App Store for current terms.</p>
+        <p>WaterDone is free to download. WaterDone Pro is an optional monthly or yearly auto-renewing subscription for Apple Watch features and Hot Days reminder adjustments. The App Store may offer a free trial if you’re eligible. Existing records remain visible if Pro ends. Check the App Store for current terms.</p>
         <p class="meta">Pricing and availability can vary by country and may change on the App Store.</p>
       </section>
       <section class="info-card">
         <h2>Privacy</h2>
-        <p>Water records and settings are stored on your device with no account. If you enable Hot Days, your approximate location is sent to a weather service for the forecast; otherwise the core log does not need that service. Notifications and Apple Health writing are optional. The app does not claim to calculate your required water intake.</p>
+        <p>WaterDone saves logs and settings on your iPhone. No account is needed. It sends your approximate location to Apple Weather for a forecast only if you turn on Hot Days. Notifications and Apple Health integration are optional.</p>
       </section>
     </div>
 
@@ -262,11 +270,11 @@
       <h2>FAQ</h2>
         <details>
           <summary>Is WaterDone free?</summary>
-          <p>It is free to download, and logging, rhythm reminders, I just ate, widgets, and Apple Health writing are free. The optional WaterDone Pro subscription adds Apple Watch features and Hot Days reminder adjustment. Check the App Store for current terms.</p>
+          <p>Yes. Logging water and meals, reminders, widgets and saving water to Apple Health are free. The optional Pro subscription adds Apple Watch features and Hot Days reminder adjustments.</p>
         </details>
         <details>
           <summary>Where are my water logs stored?</summary>
-          <p>On your device. WaterDone stores logs, reminder preferences, and widget state locally, with no account, no analytics, and no external server storage.</p>
+          <p>Logs are stored on your iPhone. If you use Apple Watch, your paired watch also receives today’s count and the next suggested time.</p>
         </details>
         <details>
           <summary>Does WaterDone have a widget?</summary>
@@ -274,19 +282,23 @@
         </details>
         <details>
           <summary>Can it remind me to drink water?</summary>
-          <p>Yes. A gentle nudge arrives before you dry out. You choose the interval (2–4 hours) and the hours it can reach you, and you can set quiet hours and a daily reminder cap. The app works fine without notifications if you prefer.</p>
+          <p>Yes. You choose the interval (2–4 hours) and the hours it can reach you, and you can set quiet hours and a daily reminder cap. The app works fine without notifications if you prefer.</p>
         </details>
         <details>
           <summary>Does it calculate how much water I should drink?</summary>
           <p>No. There are no amounts to type and no daily target. WaterDone is a lightweight rhythm tracker, not medical advice — it deliberately does not calculate how much water you need.</p>
         </details>
         <details>
-          <summary>What if I tapped by mistake?</summary>
-          <p>You can undo it in one tap.</p>
+          <summary>What if I missed a sip or tapped by mistake?</summary>
+          <p>In Today’s flow, tap + to add a missed sip, tap a row to edit its time or swipe left to undo an extra sip.</p>
         </details>
         <details>
-          <summary>Does it connect to Apple Health?</summary>
-          <p>Optionally. Logging to Apple Health is off by default; when you turn it on, WaterDone writes each sip to Water and never reads your Health data.</p>
+          <summary>Does WaterDone read water amounts from Apple Health?</summary>
+          <p>When you edit a time, WaterDone may look up the matching Water entry it saved in Health if the original amount is missing on your phone. Writing to Health is off by default. WaterDone doesn’t add up water logged by other apps.</p>
+        </details>
+        <details>
+          <summary>When will I get a workout reminder?</summary>
+          <p>The reminder is scheduled for about 10 minutes after your workout ends. This option uses the workout ID and end time from Apple Health. The reminder can be skipped if you already logged a sip after the workout, during quiet hours or near another reminder.</p>
         </details>
         <details>
           <summary>Does it work offline?</summary>

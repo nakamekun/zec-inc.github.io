@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>水飲んだ？ - 水分補給の記録・リマインダー | ZEC Apps</title>
-  <meta name="description" content="「水飲んだ？」（WaterDone）は、飲んだらワンタップで記録する水分補給アプリ。ロック画面やホーム画面のウィジェットから記録でき、乾く前にそっとリマインダーでお知らせします。">
+  <meta name="description" content="「水飲んだ？」（WaterDone）は、飲んだらワンタップで記録する水分補給アプリ。ロック画面やホーム画面のウィジェットから記録でき、選んだ間隔に合わせてお知らせします。">
   <link rel="canonical" href="https://zec-inc.jp/apps/waterdone/ja/">
   <link rel="alternate" hreflang="en" href="https://zec-inc.jp/apps/waterdone/">
   <link rel="alternate" hreflang="ja" href="https://zec-inc.jp/apps/waterdone/ja/">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ZEC Apps">
   <meta property="og:title" content="水飲んだ？ - 水分補給の記録・リマインダー | ZEC Apps">
-  <meta property="og:description" content="「水飲んだ？」（WaterDone）は、飲んだらワンタップで記録する水分補給アプリ。ロック画面やホーム画面のウィジェットから記録でき、乾く前にそっとリマインダーでお知らせします。">
+  <meta property="og:description" content="「水飲んだ？」（WaterDone）は、飲んだらワンタップで記録する水分補給アプリ。ロック画面やホーム画面のウィジェットから記録でき、選んだ間隔に合わせてお知らせします。">
   <meta property="og:url" content="https://zec-inc.jp/apps/waterdone/ja/">
   <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/20/99/e5/2099e548-718f-3943-62bf-1be38ae5a8d8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg">
   <script type="application/ld+json">
@@ -26,7 +26,7 @@
     {
       "@type": "SoftwareApplication",
       "name": "水飲んだ？ - 水分補給の記録・リマインダー",
-      "description": "「水飲んだ？」（WaterDone）は、飲んだらワンタップで記録する水分補給アプリ。ロック画面やホーム画面のウィジェットから記録でき、乾く前にそっとリマインダーでお知らせします。",
+      "description": "「水飲んだ？」（WaterDone）は、飲んだらワンタップで記録する水分補給アプリ。ロック画面やホーム画面のウィジェットから記録でき、選んだ間隔に合わせてお知らせします。",
       "operatingSystem": "iOS",
       "offers": {
         "@type": "Offer",
@@ -50,15 +50,15 @@
           "name": "「水飲んだ？」は無料ですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "無料でダウンロードでき、記録・お知らせ・「ご飯を食べた」・ウィジェット・ヘルスケアへの書き込みは無料です。任意のProサブスクリプションでApple Watch機能と暑い日の通知調整が加わります。最新条件はApp Storeでご確認ください。"
+            "text": "無料でダウンロードでき、記録・お知らせ・食事の記録・ウィジェット・ヘルスケアへの書き込みは無料です。任意のProサブスクリプションでApple Watch機能と暑い日の通知調整が加わります。最新条件はApp Storeでご確認ください。"
           }
         },
         {
           "@type": "Question",
-          "name": "記録はどこに保存されますか？",
+          "name": "記録はどこに保存される？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "端末内に保存されます。記録、お知らせの設定、ウィジェットの状態はすべて端末の中だけで、アカウント不要、解析や外部サーバーへの保存もありません。"
+            "text": "記録はiPhoneに保存します。Apple Watchを使うと、今日の回数と次の時刻の目安もペアリングした時計に送ります。"
           }
         },
         {
@@ -74,7 +74,7 @@
           "name": "水を飲むのをリマインドしてもらえますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。乾く前にそっとお知らせします。間隔（2〜4時間）と時間帯を決められ、おやすみ時間や1日の通知回数の上限も設定できます。通知なしでも問題なく使えます。"
+            "text": "はい。間隔（2〜4時間）、時間帯、おやすみ時間、1日の通知回数の上限を決められます。通知なしでも使えます。"
           }
         },
         {
@@ -87,18 +87,26 @@
         },
         {
           "@type": "Question",
-          "name": "間違えて押してしまったら？",
+          "name": "押し忘れたり、間違えて押したりしたら？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ワンタップですぐ取り消せます。"
+            "text": "「今日の流れ」の＋で押し忘れた分を足せます。飲んだ記録の行を押すと時刻を直せます。余分な記録は行を左にスワイプして取り消せます。"
           }
         },
         {
           "@type": "Question",
-          "name": "Appleヘルスケアと連携できますか？",
+          "name": "ヘルスケアの水分量を読み取る？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "任意で連携できます。初期設定はオフで、オンにすると飲んだ記録を「水分」に書き込みます。ヘルスケアのデータを読み取ることはありません。"
+            "text": "時刻を直す際に元の量が端末でわからないときは、ヘルスケアの水分量を確認します。対象はこのアプリが保存した該当の記録だけです。水分の書き込みは初期設定でオフです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "運動後の通知はいつ届く？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "運動終了の約10分後が目安です。オンにすると、ヘルスケアにある運動の識別子と終了時刻を使います。運動後に水分を記録したときや、おやすみ時間、ほかの通知と近いときなどは届きません。"
           }
         },
         {
@@ -170,7 +178,7 @@
       <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/20/99/e5/2099e548-718f-3943-62bf-1be38ae5a8d8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="水飲んだ？ - 水分補給の記録・リマインダー のアプリアイコン" width="96" height="96">
       <div>
         <h1>水飲んだ？ - 水分補給の記録・リマインダー</h1>
-        <p class="tagline">のどが乾く前に飲む習慣を、いちばん軽く。飲んだらワンタップで記録、ロック画面やウィジェットからも。乾く前にそっとお知らせします。</p>
+        <p class="tagline">のどが乾く前に飲む習慣を、いちばん軽く。飲んだらワンタップで記録、ロック画面やウィジェットからも。選んだ間隔に合わせてお知らせします。</p>
         <div class="actions">
           <a class="button primary" href="https://apps.apple.com/jp/app/water-reminder-waterdone/id6763200921?uo=4">App Storeで見る</a>
           <a class="button" href="/apps/ja/">ZECアプリ一覧</a>
@@ -202,19 +210,19 @@
 
     <section class="block prose">
       <h2>概要</h2>
-      <p class="lead-para">「水飲んだ？」（WaterDone）は、のどが乾く前に飲む習慣をいちばん軽く続けるためのアプリです。飲んだら「飲んだよ」をタップするだけ。量は入力しません。目標は「何ml」でも「何回」でもなく、「最後に飲んでから、決めた時間以内にまた飲む」というリズム。しずくの水位が時間とともに乾いていき、飲むとまた満ちます。「そろそろ飲もう」のひとことで、いまのうるおいがわかります。</p>
-      <p>ホームでは「次に飲むまでの時間」を確認できます。ロック画面・ホーム画面のウィジェットから記録でき、「ご飯を食べた」で回数を増やさず次のお知らせを後ろへ送れます。運動後の通知やショートカット「お風呂を出た」も任意で使え、続いた日数とカレンダーで履歴を見返せます。iPhone Duoの大きな画面にも対応します。</p>
-      <p>記録・リズムのお知らせ・「ご飯を食べた」・ウィジェット・ヘルスケアへの書き込みは無料です。任意のProサブスクリプションでは、Apple Watchからの記録と文字盤での確認、暑い日に天気予報に合わせて通知を少し早める機能を使えます。このアプリは医療上の助言を行わず、必要な水分量を計算しません。</p>
+      <p class="lead-para">「水飲んだ？」（WaterDone）は、のどが乾く前に飲む習慣を続けるためのアプリです。飲んだら「飲んだよ」をタップするだけ。量の入力や1日の目標は不要です。しずくは前回の記録からの時間を表し、記録するとまた満ちます。</p>
+      <p>ホームで次に飲む時刻の目安を確認できます。ロック画面やホーム画面のウィジェットからも記録できます。食事を記録しても水分の回数には入らず、次の通知が遅くなることがあります。運動後の通知やショートカット「お風呂を出た」も使えます。</p>
+      <p>記録・リズムのお知らせ・食事の記録・ウィジェット・ヘルスケアへの書き込みは無料です。任意のProサブスクリプションでは、Apple Watchからの記録と文字盤での確認、暑い日に天気予報に合わせて通知を少し早める機能を使えます。このアプリは医療上の助言を行わず、必要な水分量を計算しません。</p>
     </section>
 
     <section class="block">
       <h2>主な機能</h2>
       <ul class="feature-grid">
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>ワンタップで記録</strong>。ロック画面・ホーム画面のウィジェットからアプリを開かずに記録できる</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>時間とともに乾き</strong>、飲むと満ちるしずくと、いまの状態を伝えるひとこと</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>前回の記録から時間がたつと水位が下がるしずく</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>ホームに次に飲むまでの時間を表示。続いた日数とカレンダーで履歴を確認</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>乾く前のお知らせ</strong>：間隔（2〜4時間）と時間帯を選択</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>「ご飯を食べた」で回数を増やさず次のお知らせを延期。運動後の通知と「お風呂を出た」ショートカットも任意</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>お知らせの間隔（2〜4時間）と時間帯を選択</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>食事の記録</strong>、運動後の通知、「お風呂を出た」ショートカット</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>間違えて押してもワンタップで取り消し</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>続いた日数と</strong>、毎日の記録を残すカレンダー</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Appleヘルスケアへの書き込みは任意。記録・お知らせ・ウィジェットは無料</span></li>
@@ -238,9 +246,9 @@
       <h2>使い方</h2>
       <ol class="steps">
         <li><span>「水飲んだ？」を開くか、ロック画面・ホーム画面のウィジェットから、飲んだらワンタップで記録します。</span></li>
-        <li><span>ホームで、次に飲むまでの時間と、いまのうるおいを確認します。</span></li>
-        <li><span>間違えて押したら、ワンタップで取り消します。</span></li>
-        <li><span>今日のタイムラインで記録を確認し、カレンダーで過去の日や続いた日数を見返します。</span></li>
+        <li><span>ホームで次に飲む時刻の目安を確認します。食事は「ごはん食べた・次はあとで」で記録します。</span></li>
+        <li><span>「今日の流れ」の＋で押し忘れた分を足せます。飲んだ記録の行を押すと時刻を直せます。</span></li>
+        <li><span>カレンダーで過去の記録や続いた日数を見返します。</span></li>
         <li><span>設定でお知らせの間隔（2〜4時間）、時間帯、1日の通知回数の上限を決めます。通知なしでも使えます。</span></li>
         <li><span>必要なら、Appleヘルスケアへの記録をオンにします。</span></li>
       </ol>
@@ -249,12 +257,12 @@
     <div class="info-pair">
       <section class="info-card">
         <h2>価格</h2>
-        <p>無料でダウンロードでき、記録・リズムのお知らせ・「ご飯を食べた」・ウィジェット・ヘルスケアへの書き込みは無料です。任意のProは月額または年額の自動更新サブスクリプションで、Apple Watch機能と暑い日の通知調整を追加します。対象者にはApp Storeが無料体験を表示する場合があります。Pro終了後も既存の記録は表示できます。最新条件はApp Storeでご確認ください。</p>
+        <p>無料でダウンロードでき、記録・リズムのお知らせ・食事の記録・ウィジェット・ヘルスケアへの書き込みは無料です。任意のProは月額または年額の自動更新サブスクリプションで、Apple Watch機能と暑い日の通知調整を追加します。対象者にはApp Storeが無料体験を表示する場合があります。Pro終了後も既存の記録は表示できます。最新条件はApp Storeでご確認ください。</p>
         <p class="meta">価格・提供状況は国や地域によって異なり、App Store上で変更される場合があります。</p>
       </section>
       <section class="info-card">
         <h2>プライバシー</h2>
-        <p>水の記録と設定は端末内に保存され、アカウントは不要です。「暑い日」をオンにした場合だけ、おおよその位置を天気サービスへ送信します。通知とAppleヘルスケアへの書き込みは任意です。必要な水分量を計算・断定する機能ではありません。</p>
+        <p>記録と設定はiPhoneに保存します。アカウントは不要です。「暑い日」をオンにした場合だけ、天気予報のためにおおよその位置をApple Weatherに送ります。通知とヘルスケア連携は任意です。</p>
       </section>
     </div>
 
@@ -262,11 +270,11 @@
       <h2>よくある質問</h2>
         <details>
           <summary>「水飲んだ？」は無料ですか？</summary>
-          <p>無料でダウンロードでき、記録・お知らせ・「ご飯を食べた」・ウィジェット・ヘルスケアへの書き込みは無料です。任意のProサブスクリプションでApple Watch機能と暑い日の通知調整が加わります。最新条件はApp Storeでご確認ください。</p>
+          <p>無料でダウンロードでき、記録・お知らせ・食事の記録・ウィジェット・ヘルスケアへの書き込みは無料です。任意のProサブスクリプションでApple Watch機能と暑い日の通知調整が加わります。最新条件はApp Storeでご確認ください。</p>
         </details>
         <details>
-          <summary>記録はどこに保存されますか？</summary>
-          <p>端末内に保存されます。記録、お知らせの設定、ウィジェットの状態はすべて端末の中だけで、アカウント不要、解析や外部サーバーへの保存もありません。</p>
+          <summary>記録はどこに保存される？</summary>
+          <p>記録はiPhoneに保存します。Apple Watchを使うと、今日の回数と次の時刻の目安もペアリングした時計に送ります。</p>
         </details>
         <details>
           <summary>ウィジェットはありますか？</summary>
@@ -274,19 +282,23 @@
         </details>
         <details>
           <summary>水を飲むのをリマインドしてもらえますか？</summary>
-          <p>はい。乾く前にそっとお知らせします。間隔（2〜4時間）と時間帯を決められ、おやすみ時間や1日の通知回数の上限も設定できます。通知なしでも問題なく使えます。</p>
+          <p>はい。間隔（2〜4時間）、時間帯、おやすみ時間、1日の通知回数の上限を決められます。通知なしでも使えます。</p>
         </details>
         <details>
           <summary>必要な水分量を計算してくれますか？</summary>
           <p>いいえ。量の入力も1日の目標もなく、「決めた時間以内にまた飲む」というリズムを続けるためのアプリです。医療上の助言ではなく、必要な水分量の計算はあえて行いません。</p>
         </details>
         <details>
-          <summary>間違えて押してしまったら？</summary>
-          <p>ワンタップですぐ取り消せます。</p>
+          <summary>押し忘れたり、間違えて押したりしたら？</summary>
+          <p>「今日の流れ」の＋で押し忘れた分を足せます。飲んだ記録の行を押すと時刻を直せます。余分な記録は行を左にスワイプして取り消せます。</p>
         </details>
         <details>
-          <summary>Appleヘルスケアと連携できますか？</summary>
-          <p>任意で連携できます。初期設定はオフで、オンにすると飲んだ記録を「水分」に書き込みます。ヘルスケアのデータを読み取ることはありません。</p>
+          <summary>ヘルスケアの水分量を読み取る？</summary>
+          <p>時刻を直す際に元の量が端末でわからないときは、ヘルスケアの水分量を確認します。対象はこのアプリが保存した該当の記録だけです。水分の書き込みは初期設定でオフです。</p>
+        </details>
+        <details>
+          <summary>運動後の通知はいつ届く？</summary>
+          <p>運動終了の約10分後が目安です。オンにすると、ヘルスケアにある運動の識別子と終了時刻を使います。運動後に水分を記録したときや、おやすみ時間、ほかの通知と近いときなどは届きません。</p>
         </details>
         <details>
           <summary>オフラインでも使えますか？</summary>

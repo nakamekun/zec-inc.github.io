@@ -71,10 +71,10 @@
         },
         {
           "@type": "Question",
-          "name": "Does it have widgets?",
+          "name": "How recent is the pressure on the widget?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Home Screen and Lock Screen widgets show the current pressure and trend."
+            "text": "The widget shows the last saved reading. It can show a trend only when that reading is less than 30 minutes old."
           }
         },
         {
@@ -87,10 +87,18 @@
         },
         {
           "@type": "Question",
-          "name": "What can I record in a log?",
+          "name": "Can I look back at the pressure when I had a headache?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Each entry can include mood and condition (good/normal/bad), symptom tags such as headache, sleepy, tired, low focus, and stiff shoulders, plus an optional note. The current pressure is saved with the entry."
+            "text": "Yes. Compare entries tagged with a headache against the 24-hour or 7-day pressure graph. You can also log mood, physical condition and medication names."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the pressure change missing in History?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "One or both readings are missing. The log needs a pressure reading and there must be another reading within 30 minutes of the point six hours before the log."
           }
         },
         {
@@ -194,10 +202,10 @@
 
     <section class="block prose">
       <h2>Overview</h2>
-      <p class="lead-para">BaroNote is a simple barometer and personal log for iPhone. It reads the current air pressure from your iPhone&#x27;s built-in pressure sensor, shows whether pressure is rising, steady, or falling, and lets you save a quick private note about your mood and physical condition alongside the reading.</p>
+      <p class="lead-para">BaroNote is a simple barometer and personal log for iPhone. Check air pressure with the built-in sensor and note how you feel on the same screen. With enough readings, you can see whether pressure is rising, steady or falling.</p>
       <p>Many weather apps bury pressure data under forecasts and ads. BaroNote does the opposite: one clear pressure reading, a simple trend, and a lightweight log, with no forecast, no account, no tracking, no ads, and no server upload. Your records stay on your device, and the app deliberately avoids medical claims: it is for personal logging only and does not provide medical advice, diagnosis, treatment, or forecasts.</p>
-      <p>In History, BaroNote places the available six-hour pressure movement beside each log without judging the cause. Health linking is optional and off by default: when you turn it on, BaroNote writes your headache, fatigue, and (on iOS 18 or later) mood records to Apple Health. It does not read Health data.</p>
-      <p>Home Screen and Lock Screen widgets show the current pressure and trend at a glance, so you can check pressure without opening the app.</p>
+      <p>Review headache logs alongside a 24-hour or 7-day pressure graph. Health linking is optional and off by default: when you turn it on, BaroNote writes your headache, fatigue, and (on iOS 18 or later) mood records to Apple Health. It does not read Health data.</p>
+      <p>Home Screen and Lock Screen widgets show the last saved pressure reading.</p>
     </section>
 
     <section class="block">
@@ -206,7 +214,7 @@
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Current air pressure from the iPhone pressure sensor (when available)</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Rising</strong>, steady, and falling trend display</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Quick logs</strong>: mood, condition, symptom tags (headache, sleepy, tired, low focus, stiff shoulders), and an optional note</span></li>
-        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>History showing each log with the available six-hour pressure movement beside it</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A six-hour pressure change in History when both readings are available</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Optional Apple Health link (off by default) that writes headache, fatigue, and mood on iOS 18 or later; it does not read Health data</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Unit switching between hPa, mb, inHg, and mmHg</span></li>
         <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Home Screen and Lock Screen widgets</span></li>
@@ -228,12 +236,12 @@
     <section class="block">
       <h2>How to Use</h2>
       <ol class="steps">
-        <li><span>Open BaroNote to see the current air pressure and its trend on the Home screen.</span></li>
+        <li><span>Open BaroNote and check the pressure reading on Home.</span></li>
         <li><span>Tap the add-log button to record today&#x27;s entry.</span></li>
         <li><span>Pick your mood and condition (good / normal / bad), add symptom tags, and optionally type a note.</span></li>
-        <li><span>Review past entries in the History list.</span></li>
+        <li><span>If you log how you feel from the medium widget, open the app to import the entry.</span></li>
         <li><span>Change the pressure unit (hPa, mb, inHg, mmHg) in Settings if needed.</span></li>
-        <li><span>Add a Home Screen or Lock Screen widget to check pressure and trend at a glance.</span></li>
+        <li><span>Export two separate CSV files, one for condition logs including medication names and one for pressure readings.</span></li>
       </ol>
     </section>
 
@@ -264,16 +272,20 @@
           <p>The pressure reading uses the iPhone&#x27;s built-in barometric sensor. On devices without a pressure sensor, the app shows an unavailable state. BaroNote requires iOS 17 or later.</p>
         </details>
         <details>
-          <summary>Does it have widgets?</summary>
-          <p>Yes. Home Screen and Lock Screen widgets show the current pressure and trend.</p>
+          <summary>How recent is the pressure on the widget?</summary>
+          <p>The widget shows the last saved reading. It can show a trend only when that reading is less than 30 minutes old.</p>
         </details>
         <details>
           <summary>Does BaroNote forecast the weather or predict headaches?</summary>
           <p>No. BaroNote shows measured pressure and a simple rising/steady/falling trend. It provides no forecasts, no diagnosis, and no medical advice. It is for personal logging only.</p>
         </details>
         <details>
-          <summary>What can I record in a log?</summary>
-          <p>Each entry can include mood and condition (good/normal/bad), symptom tags such as headache, sleepy, tired, low focus, and stiff shoulders, plus an optional note. The current pressure is saved with the entry.</p>
+          <summary>Can I look back at the pressure when I had a headache?</summary>
+          <p>Yes. Compare entries tagged with a headache against the 24-hour or 7-day pressure graph. You can also log mood, physical condition and medication names.</p>
+        </details>
+        <details>
+          <summary>Why is the pressure change missing in History?</summary>
+          <p>One or both readings are missing. The log needs a pressure reading and there must be another reading within 30 minutes of the point six hours before the log.</p>
         </details>
         <details>
           <summary>Does BaroNote connect to Apple Health?</summary>
