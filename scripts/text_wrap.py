@@ -12,7 +12,7 @@ PHRASES = {
 }
 CJK = re.compile(r"[一-鿿ぁ-んァ-ヺー]")
 NAMES = re.compile(
-    r"Adobe Document Cloud|PoopTap Plus|Study Buddy|Foot Size Check|OCR Copy|Access Lens|Body Rhythm Log|Big Text Note|"
+    r"Dr\. Martens|La Sportiva|Adobe Document Cloud|PoopTap Plus|Study Buddy|Foot Size Check|OCR Copy|Access Lens|Body Rhythm Log|Big Text Note|"
     r"Blur Before Share|CleanURL Tap|Caffeine Tap|Expiry Catch|Laundry Tap|Monitor Cam|"
     r"Plant Tap|Sheep to Sleep|Today Ready|Silly Word Beat|Photo Stamp Cutout|"
     r"Baby Teeth Log|Food Photo Diary|Face Blur Video|Animal Face Hide|Help Screen SOS|"

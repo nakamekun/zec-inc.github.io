@@ -6105,6 +6105,22 @@
       {
         "url": "/guides/child-foot-size/",
         "title": "How to measure your child's foot size"
+      },
+      {
+        "url": "/guides/international-shoe-sizes/",
+        "title": "UK, US and EU shoe sizes by foot length"
+      },
+      {
+        "url": "/guides/japanese-shoe-size/",
+        "title": "Japanese shoe size to US, EU and UK"
+      },
+      {
+        "url": "/guides/dr-martens-size/",
+        "title": "Dr. Martens shoe sizes"
+      },
+      {
+        "url": "/guides/la-sportiva-size/",
+        "title": "La Sportiva hiking boot sizes"
       }
     ],
     "short_description": "Trace each foot with a pen on paper. Measure length and width with your iPhone.",
@@ -6213,6 +6229,14 @@
           {
             "url": "/guides/child-shoe-sizes/ja/",
             "title": "サイズ別に探す子ども靴"
+          },
+          {
+            "url": "/guides/international-shoe-sizes/ja/",
+            "title": "海外の靴サイズの見方"
+          },
+          {
+            "url": "/guides/dr-martens-size/ja/",
+            "title": "ドクターマーチンのサイズ選び"
           }
         ],
         "name": "足はかる",
