@@ -28,7 +28,7 @@
   --mono:"DM Mono",ui-monospace,Menlo,monospace;
 }
 *{box-sizing:border-box}
-body{overflow-wrap:anywhere;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.8;margin:0;padding-inline:20px}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.8;margin:0;padding-inline:20px}
 a{color:inherit}
 .wrap{max-width:1040px;margin-inline:auto}
 .draft{font-family:var(--mono);font-size:12px;color:var(--muted);text-align:center;padding-block:8px;border-bottom:1px dashed var(--line)}
@@ -171,6 +171,19 @@ h2,.bubble{text-spacing-trim:trim-start}
   .way{padding:20px}
   section{margin-bottom:72px}
 }
+body{line-break:strict;text-wrap:pretty;overflow-wrap:break-word}
+.ln,.keep,.phrase{max-width:100%}
+.phrase{display:inline-block}
+.unit{white-space:nowrap}
+.answer span{min-width:0}
+h1,h2,h3,.work b{text-wrap:balance}
+@media(max-width:480px){
+  h1{font-size:clamp(24px,7.6vw,30px)}
+  h2{font-size:clamp(22px,7.2vw,26px)}
+  .hero,.company{grid-template-columns:minmax(0,1fr)}
+  .work{grid-template-columns:56px minmax(0,1fr)}
+  dl{grid-template-columns:auto minmax(0,1fr)}
+}
 </style>
   <script src="/assets/theme.js?v=20261226c"></script>
 </head>
@@ -212,7 +225,7 @@ h2,.bubble{text-spacing-trim:trim-start}
       <article class="work"><img alt="" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/dd/da/a6ddda8b-fede-a419-155f-0042ca84bcfe/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/128x128bb.jpg" width="64" height="64" loading="lazy"><q>ノートを読み返しても、なかなか覚えられない。</q><b>Study Buddy</b><p>写真の言葉を隠して穴埋め問題に。ちょうどいい日に、バディと復習。</p><div class="work-actions"><a href="/apps/study-buddy-timer/ja/">詳しく見る</a><a href="https://apps.apple.com/jp/app/study-buddy-memorize-focus/id6764601072?uo=4" target="_blank" rel="noopener">App Store ↗</a></div></article>
       <article class="work"><img alt="" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/f9/1b/c5f91b54-2740-40d8-c39a-171a3fb4414d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg" width="64" height="64" loading="lazy"><q>長い録音を、聞き返す時間がない。</q><b>こえこぴ</b><p>動画や音声を、iPhone の中だけで文字にしてコピー。</p><div class="work-actions"><a href="/apps/voicecopy-audio-to-text/ja/">詳しく見る</a><a href="https://apps.apple.com/jp/app/voicecopy-audio-to-text/id6832801085?uo=4" target="_blank" rel="noopener">App Store ↗</a></div></article>
       <article class="work"><img alt="" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/5f/0f/055f0fb9-996d-79e3-6d19-840016160dc6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg" width="64" height="64" loading="lazy"><q>食べた写真、かんたんに記録しておきたい。</q><b>ごはんスナップ</b><p>写真を撮って保存すると、食事のカレンダーに。</p><div class="work-actions"><a href="/apps/foodsnapquest/ja/">詳しく見る</a><a href="https://apps.apple.com/jp/app/food-photo-diary-meal-tracker/id6789844298?uo=4" target="_blank" rel="noopener">App Store ↗</a></div></article>
-      <article class="work"><img alt="" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/82/d7/0482d78f-8cb0-beeb-cb5c-b8daf79eadbf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg" width="64" height="64" loading="lazy"><q>スマホの写真、増えるばかりで見返さない。</q><b>1枚かざる</b><p>1日1枚だけ選んで、カレンダーに飾る写真日記。</p><div class="work-actions"><a href="/apps/photo-day/ja/">詳しく見る</a><a href="https://apps.apple.com/jp/app/dailyalbum-one-photo-a-day/id6761641437?uo=4" target="_blank" rel="noopener">App Store ↗</a></div></article>
+      <article class="work"><img alt="" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/82/d7/0482d78f-8cb0-beeb-cb5c-b8daf79eadbf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg" width="64" height="64" loading="lazy"><q>スマホの写真、増えるばかりで見返さない。</q><b><span class="unit">1枚</span>かざる</b><p>1日1枚だけ選んで、カレンダーに飾る写真日記。</p><div class="work-actions"><a href="/apps/photo-day/ja/">詳しく見る</a><a href="https://apps.apple.com/jp/app/dailyalbum-one-photo-a-day/id6761641437?uo=4" target="_blank" rel="noopener">App Store ↗</a></div></article>
       <article class="work"><img alt="" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/e4/7c/79e47c9c-2660-3f29-dc45-7a7bbe2450cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg" width="64" height="64" loading="lazy"><q>騒がしい場所で、声が届かない。</q><b>大きい文字メモ</b><p>打った言葉を画面いっぱいの文字で見せる筆談メモ。</p><div class="work-actions"><a href="/apps/big-text-note/ja/">詳しく見る</a><a href="https://apps.apple.com/jp/app/big-text-note/id6767796126?uo=4" target="_blank" rel="noopener">App Store ↗</a></div></article>
       <article class="work"><img alt="" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/63/0a/f6630a7d-761c-f71d-5d7c-e88dbb693b9c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg" width="64" height="64" loading="lazy"><q>この動画、もっとゆっくり見せたい。</q><b>動画のスロー・倍速</b><p>動画をスローや倍速にして、そのまま保存。</p><div class="work-actions"><a href="/apps/slow-motion-speed-up-video/ja/">詳しく見る</a><a href="https://apps.apple.com/jp/app/slow-motion-speed-up-video/id6829111009?uo=4" target="_blank" rel="noopener">App Store ↗</a></div></article>
     </div>

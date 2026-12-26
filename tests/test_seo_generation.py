@@ -13,6 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import update_apps_page as gen
 import check_overrides_drift as drift
 from validate_apps_pages import PageParser
+from validate_wrap import Labels
 
 
 class SeoGenerationTests(unittest.TestCase):
@@ -118,14 +119,16 @@ class SeoGenerationTests(unittest.TestCase):
         overrides = {'1': {'short_description': 'Copy text from photos.',
                            'locales': {'ja': {'name': 'テスト', 'short_description': '写真の文字をコピー。'}}}}
         for page in [gen.render_cards([app], overrides), gen.render_app_mini_card(app, overrides)]:
-            self.assertRegex(page, r'class="app-link primary"[^>]*>Test &amp; App — Copy text from photos\.</a>')
+            self.assertEqual([l.text for l in Labels(page).labels if 'primary' in l.context],
+                             ['Test & App — Copy text from photos.'])
         ja = gen.render_app_mini_card(app, overrides, 'ja')
         self.assertEqual(ja.count('href="/apps/test/ja/"'), 1)
         self.assertEqual(ja.count('>テスト</a>'), 1)
         self.assertEqual(ja.count('写真の文字をコピー。'), 1)
         self.assertIn('aria-label="App Storeで価格を確認　テスト"', ja)
         ko = gen.render_app_mini_card(app, overrides, 'ko')
-        self.assertRegex(ko, r'class="app-link primary"[^>]*>테스트 — 사진과 스크린샷에서 글자를 복사합니다\.</a>')
+        self.assertEqual([l.text for l in Labels(ko).labels if 'primary' in l.context],
+                         ['테스트 — 사진과 스크린샷에서 글자를 복사합니다.'])
 
     def test_online_failure_never_uses_old_cache(self):
         with tempfile.TemporaryDirectory() as directory:

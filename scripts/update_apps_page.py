@@ -27,6 +27,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from text_wrap import render_label, render_units
+
 DEVELOPER_ID = "1889726396"
 DEVELOPER_NAME = "ZEC Inc."
 LOOKUP_URL = (
@@ -1781,7 +1783,9 @@ def render_shell(
             if languages:
                 nav_items.append(f'<details><summary>{strings["language"]}</summary>' + " ".join(languages) + '</details>')
         else:
-            nav_items.extend(languages)
+            if languages:
+                label = {"zh-hans": "语言", "zh-hant": "語言", "ko": "언어"}.get(lang, "Language")
+                nav_items.append(f'<details><summary>{label}</summary>' + " ".join(languages) + '</details>')
     nav_html = "\n        ".join(nav_items)
     theme_version = "20261226d" if lang in MANUAL_LOCALES else "20261226c"
     return f"""<!DOCTYPE html>
@@ -1790,7 +1794,7 @@ def render_shell(
 {render_head(title, description, canonical, og_image, alternates)}{json_block}  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="{FONTS_CSS}">
-  <link rel="stylesheet" href="/assets/site.css?v=20261226c">
+  <link rel="stylesheet" href="/assets/site.css?v=20261226x">
   <script src="/assets/theme.js?v={theme_version}"></script>
 </head>
 <body>
@@ -1811,7 +1815,7 @@ def detail_link_label(app: dict[str, Any], overrides: dict[str, Any], locale: st
 def render_cards(apps: list[dict[str, Any]], overrides: dict[str, Any]) -> str:
     lines = [START_MARKER]
     for app in listing_apps(apps, overrides, DEFAULT_LOCALE):
-        name = html.escape(display_name(app, overrides))
+        name = render_label(display_name(app, overrides))
         alt = html.escape(f"{display_name(app, overrides)} app icon", quote=True)
         desc = html.escape(short_description(app, overrides))
         url = html.escape(app_store_url(app), quote=True)
@@ -1831,7 +1835,7 @@ def render_cards(apps: list[dict[str, Any]], overrides: dict[str, Any]) -> str:
                 "            </div>",
                 "          </div>",
                 '          <div class="app-actions">',
-                f'            <a class="app-link primary" href="{detail_url}">{html.escape(detail_link_label(app, overrides))}</a>',
+                f'            <a class="app-link primary" href="{detail_url}">{render_label(detail_link_label(app, overrides))}</a>',
                 f'            <a class="app-link" href="{url}">App Store →</a>',
                 "          </div>",
                 "        </article>",
@@ -1996,11 +2000,11 @@ def render_guides(guides: list[dict[str, str]], strings: dict[str, Any]) -> str:
     if not guides:
         return ""
     items = "\n".join(
-        f'        <li><a href="{html.escape(item["url"], quote=True)}">{html.escape(item["title"])}</a></li>'
+        f'        <li><a href="{html.escape(item["url"], quote=True)}">{render_label(item["title"])}</a></li>'
         for item in guides
     )
     return f'''    <section class="block app-guide" aria-labelledby="guide-heading">
-      <h2 id="guide-heading">{html.escape(str(strings["guides"]))}</h2>
+      <h2 id="guide-heading">{render_label(str(strings["guides"]))}</h2>
       <ul class="guide-list">
 {items}
       </ul>
@@ -2033,11 +2037,11 @@ def render_related(app: dict[str, Any], overrides: dict[str, Any], locale: str, 
         desc = short_description(other, overrides, locale)
         cards.append(
             f'        <a class="related-card" href="{html.escape(page_href(other, locale), quote=True)}">{small_picture(img, icon)}'
-            f'<span><h3>{html.escape(name)}</h3><p>{html.escape(truncate_text(desc, 80))}</p></span></a>'
+            f'<span><h3>{render_label(name)}</h3><p>{html.escape(truncate_text(desc, 80))}</p></span></a>'
         )
     return f"""
     <section class="block">
-      <h2>{html.escape(str(strings['related']))}</h2>
+      <h2>{render_label(str(strings['related']))}</h2>
       <div class="related">
 {chr(10).join(cards)}
       </div>
@@ -2056,12 +2060,12 @@ def render_showcase(content: dict[str, Any]) -> str:
             src = "/" + item["image"].lstrip("/")
             image = f'<img src="{html.escape(src, quote=True)}" alt="" loading="lazy" decoding="async">'
         cards.append(
-            f'        <li class="show-card">{image}<h3>{html.escape(item["title"])}</h3><p>{html.escape(item["text"])}</p></li>'
+            f'        <li class="show-card">{image}<h3>{render_label(item["title"])}</h3><p>{html.escape(item["text"])}</p></li>'
         )
     lead = f'      <p class="lead">{html.escape(showcase["lead"])}</p>\n' if showcase.get("lead") else ""
     return f'''
     <section class="block showcase" aria-labelledby="showcase-heading">
-      <h2 id="showcase-heading">{html.escape(showcase['title'])}</h2>
+      <h2 id="showcase-heading">{render_label(showcase['title'])}</h2>
 {lead}      <ul class="show-grid">
 {chr(10).join(cards)}
       </ul>
@@ -2073,7 +2077,7 @@ def render_why(content: dict[str, Any], strings: dict[str, Any]) -> str:
     if not content["why"]:
         return ""
     return f'''    <section class="block prose" aria-labelledby="why-heading">
-      <h2 id="why-heading">{html.escape(strings['why'])}</h2>
+      <h2 id="why-heading">{render_label(strings['why'])}</h2>
 {html_paragraphs(content['why'])}
     </section>
 '''
@@ -2085,11 +2089,11 @@ def render_comparison(content: dict[str, Any], strings: dict[str, Any]) -> str:
         return ""
     rows = []
     for row in comparison["rows"]:
-        cells = [f'          <th scope="row" role="rowheader">{html.escape(row["option"])}</th>']
+        cells = [f'          <th scope="row" role="rowheader">{render_label(row["option"])}</th>']
         for key in ("good_at", "trade_off"):
             cells.append(
                 f'          <td role="cell"><span class="comparison-label" aria-hidden="true">'
-                f'{html.escape(strings[key])}</span>{html.escape(row[key])}</td>'
+                f'{render_label(strings[key])}</span>{render_label(row[key])}</td>'
             )
         rows.append('        <tr role="row">\n' + '\n'.join(cells) + '\n        </tr>')
     date = datetime.strptime(comparison["checked_on"], "%Y-%m-%d")
@@ -2097,7 +2101,7 @@ def render_comparison(content: dict[str, Any], strings: dict[str, Any]) -> str:
     headings = ''.join(f'<th scope="col" role="columnheader">{html.escape(strings[key])}</th>' for key in ("option", "good_at", "trade_off"))
     return f'''
     <section class="block comparison" aria-labelledby="comparison-heading">
-      <h2 id="comparison-heading">{html.escape(strings['comparison'])}</h2>
+      <h2 id="comparison-heading">{render_label(strings['comparison'])}</h2>
       <p>{html.escape(comparison['intro'])}</p>
       <table class="comparison-table" role="table" aria-labelledby="comparison-heading">
         <thead role="rowgroup"><tr role="row">{headings}</tr></thead>
@@ -2115,7 +2119,7 @@ def render_suitability(content: dict[str, Any], strings: dict[str, Any]) -> str:
     groups = []
     for key in ("best_for", "not_for"):
         if content[key]:
-            groups.append(f'''      <h3>{html.escape(strings[key])}</h3>
+            groups.append(f'''      <h3>{render_label(strings[key])}</h3>
       <ul class="audience-grid">
 {html_list(content[key])}
       </ul>''')
@@ -2123,7 +2127,7 @@ def render_suitability(content: dict[str, Any], strings: dict[str, Any]) -> str:
         return ""
     return f'''
     <section class="block suitability" aria-labelledby="suitability-heading">
-      <h2 id="suitability-heading">{html.escape(strings['suitability'])}</h2>
+      <h2 id="suitability-heading">{render_label(strings['suitability'])}</h2>
 {chr(10).join(groups)}
     </section>
 '''
@@ -2156,7 +2160,7 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
     if guides:
         site_button += (
             f'<a class="button" href="{html.escape(guides[0]["url"], quote=True)}">'
-            f'{html.escape(guides[0]["title"])}</a>\n          '
+            f'{render_label(guides[0]["title"])}</a>\n          '
         )
     guide_card = render_guides(guides, strings)
     locales = app_locales(app, overrides)
@@ -2182,14 +2186,14 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
             f"      <p>{html.escape(item)}</p>" for item in overview[1:]
         )
     intro_section = render_why(content, strings) if content["why"] else f'''    <section class="block prose">
-      <h2>{html.escape(str(strings['overview']))}</h2>
+      <h2>{render_label(str(strings['overview']))}</h2>
 {overview_html}
     </section>
 '''
     features_html = "\n".join(f'        <li>{CHECK_SVG}<span>{emphasize_lead(item)}</span></li>' for item in content["features"])
     audience_html = "\n".join(f"        <li>{html.escape(item)}</li>" for item in content["audience"])
     audience_section = f'''    <section class="block">
-      <h2>{html.escape(str(strings['audience']))}</h2>
+      <h2>{render_label(str(strings['audience']))}</h2>
       <ul class="audience-grid">
 {audience_html}
       </ul>
@@ -2200,7 +2204,7 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
     usage_html = "\n".join(f"        <li><span>{html.escape(item)}</span></li>" for item in content["usage"])
     faq_html = "\n".join(
         f"""        <details>
-          <summary>{html.escape(item['question'])}</summary>
+          <summary>{render_label(item['question'])}</summary>
           <p>{html.escape(item['answer'])}</p>
         </details>"""
         for item in content["faq"]
@@ -2214,8 +2218,8 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
     <section class="hero">
       {f'<img class="app-icon" src="{html.escape(img, quote=True)}" alt="{html.escape(icon_alt, quote=True)}" width="96" height="96">' if img else ''}
       <div>
-        <h1>{html.escape(heading)}</h1>
-        <p class="tagline">{html.escape(tagline)}</p>
+        <h1>{render_label(heading)}</h1>
+        <p class="tagline">{render_units(tagline)}</p>
         <div class="actions">
           <a class="button primary" href="{store}">{html.escape(jp_store_label(app) if locale == "ja" else strings['view_on_app_store'])}</a>
           {site_button}<a class="button" href="{html.escape(apps_index_href(locale), quote=True)}">{html.escape(str(strings['all_apps']))}</a>
@@ -2226,7 +2230,7 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
 {render_screenshot_strip(content['screenshots'], screenshot_alt, locale)}
 {render_showcase(content)}{intro_section}
     <section class="block">
-      <h2>{html.escape(str(strings['features']))}</h2>
+      <h2>{render_label(str(strings['features']))}</h2>
       <ul class="feature-grid">
 {features_html}
       </ul>
@@ -2234,7 +2238,7 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
 
 {'' if new_sections else audience_section}
     <section class="block">
-      <h2>{html.escape(str(strings['usage']))}</h2>
+      <h2>{render_label(str(strings['usage']))}</h2>
       <ol class="steps">
 {usage_html}
       </ol>
@@ -2242,24 +2246,24 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
 {render_comparison(content, strings)}{(suitability_section or audience_section) if new_sections else ''}
     <div class="info-pair">
       <section class="info-card">
-        <h2>{html.escape(str(strings['pricing']))}</h2>
-        <p>{html.escape(content['pricing'])}</p>
-        <p class="meta">{html.escape(str(strings['pricing_note']))}</p>
+        <h2>{render_label(str(strings['pricing']))}</h2>
+        <p>{render_label(content['pricing'])}</p>
+        <p class="meta">{render_label(str(strings['pricing_note']))}</p>
       </section>
       <section class="info-card">
-        <h2>{html.escape(str(strings['privacy']))}</h2>
+        <h2>{render_label(str(strings['privacy']))}</h2>
         <p>{html.escape(content['privacy'])}</p>
       </section>
     </div>
 
     <section class="block faq">
-      <h2>{html.escape(str(strings['faq']))}</h2>
+      <h2>{render_label(str(strings['faq']))}</h2>
 {faq_html}
     </section>
 {guide_card}{render_related(app, overrides, locale, all_categories)}
     <section class="cta">
-      <h2>{html.escape(str(strings['app_store']))}</h2>
-      <a class="button primary big" href="{store}">{html.escape(open_label)}</a>
+      <h2>{render_label(str(strings['app_store']))}</h2>
+      <a class="button primary big" href="{store}">{render_label(open_label)}</a>
 {updated}
     </section>
   </main>
@@ -2324,8 +2328,8 @@ def render_light_detail_page(app: dict[str, Any], overrides: dict[str, Any], loc
     <section class="hero">
       {f'<img class="app-icon" src="{html.escape(img, quote=True)}" alt="{html.escape(icon_alt, quote=True)}" width="96" height="96">' if img else ''}
       <div>
-        <h1>{html.escape(heading)}</h1>
-        <p class="tagline">{html.escape(tagline)}</p>
+        <h1>{render_label(heading)}</h1>
+        <p class="tagline">{render_units(tagline)}</p>
         <div class="actions">
           <a class="button primary" href="{html.escape(store_url, quote=True)}">{html.escape(jp_store_label(app) if locale == "ja" else strings['view_on_app_store'])}</a>
           <a class="button" href="{html.escape(apps_index_href(locale), quote=True)}">{html.escape(str(strings['all_apps']))}</a>
@@ -2335,14 +2339,14 @@ def render_light_detail_page(app: dict[str, Any], overrides: dict[str, Any], loc
     </section>
 {render_screenshot_strip(screenshots, screenshot_alt, locale)}
     <section class="block prose">
-      <h2>{html.escape(str(strings['overview']))}</h2>
+      <h2>{render_label(str(strings['overview']))}</h2>
 {overview_html}
     </section>
 {render_guides(app_guides(app, overrides, locale), strings)}
     <section class="cta">
-      <h2>{html.escape(str(strings['store_note_heading']))}</h2>
-      <p>{html.escape(str(store_note))}</p>
-      <a class="button primary big" href="{html.escape(store_url, quote=True)}">{html.escape(str(strings['open_on_app_store']).format(name=name))}</a>
+      <h2>{render_label(str(strings['store_note_heading']))}</h2>
+      <p>{render_label(str(store_note))}</p>
+      <a class="button primary big" href="{html.escape(store_url, quote=True)}">{render_label(str(strings['open_on_app_store']).format(name=name))}</a>
       {render_updated(app, locale)}
     </section>
   </main>
@@ -2373,25 +2377,25 @@ def render_app_mini_card(app: dict[str, Any], overrides: dict[str, Any], locale:
     link_locale = locale if locale in app_locales(app, overrides) else DEFAULT_LOCALE
     detail_href = html.escape(page_href(app, link_locale), quote=True)
     if locale == "ja":
-        name = html.escape(localized_name)
+        name = render_label(localized_name)
         label = html.escape(jp_store_label(app))
         lang_attr = ' hreflang="en"' if link_locale == "en" else ""
         desc_lang = ' lang="en"' if link_locale == "en" else ""
-        title = f'<span lang="en">{name}</span>（英語）' if link_locale == "en" else name
+        title = f'<span lang="en">{name}</span><span class="phrase">（英語）</span>' if link_locale == "en" else name
         return f"""        <article class="app-mini-card">
           {icon}
           <h3><a href="{detail_href}"{lang_attr}>{title}</a></h3>
           <p{desc_lang}>{html.escape(short_description(app, overrides, locale))}</p>
           <div class="app-actions">
-            <a class="app-link" href="{html.escape(app_store_url(app, locale))}" aria-label="{label}　{name}">{label}</a>
+            <a class="app-link" href="{html.escape(app_store_url(app, locale))}" aria-label="{label}　{html.escape(localized_name)}">{label}</a>
           </div>
         </article>"""
     return f"""        <article class="app-mini-card">
           {icon}
-          <h2><a href="{detail_href}">{html.escape(localized_name)}</a></h2>
+          <h2><a href="{detail_href}">{render_label(localized_name)}</a></h2>
           <p>{html.escape(short_description(app, overrides, locale))}</p>
           <div class="app-actions">
-            <a class="app-link primary" href="{detail_href}">{html.escape(detail_link_label(app, overrides, link_locale))}</a>
+            <a class="app-link primary" href="{detail_href}">{render_label(detail_link_label(app, overrides, link_locale))}</a>
             <a class="app-link" href="{html.escape(app_store_url(app, locale), quote=True)}">{html.escape(str(strings['app_store_link']))}</a>
           </div>
         </article>"""
@@ -2421,7 +2425,7 @@ def render_category_page(
   <main>
     <section class="hero">
       <div>
-        <h1>{html.escape(definition['title'])}</h1>
+        <h1>{render_label(definition['title'])}</h1>
         <p class="tagline">{html.escape(description)}</p>
         <div class="actions">
           <a class="button" href="{html.escape(apps_index_href(locale), quote=True)}">{html.escape(str(strings['all_apps']))}</a>
@@ -2430,7 +2434,7 @@ def render_category_page(
     </section>
 
     <section class="section">
-      <h2>{html.escape(str(strings['apps_heading']))}</h2>
+      <h2>{render_label(str(strings['apps_heading']))}</h2>
       <div class="app-grid">
 {cards}
       </div>
@@ -2504,7 +2508,7 @@ def render_ja_directory(apps: list[dict[str, Any]], overrides: dict[str, Any]) -
     </section>""")
     return f"""
   <main>
-    <h1>{html.escape(ui_strings("ja")["apps_index_title"])}</h1>
+    <h1>{render_label(ui_strings("ja")["apps_index_title"])}</h1>
     <nav class="category-links" aria-label="目的別">{"".join(links)}</nav>
 {chr(10).join(sections)}
 {render_guides_section("ja")}
@@ -2531,13 +2535,13 @@ def render_locale_apps_index(
   <main>
     <section class="hero">
       <div>
-        <h1>{html.escape(title)}</h1>
+        <h1>{render_label(title)}</h1>
         <p class="tagline">{html.escape(description)}</p>
       </div>
     </section>
 
     <section class="section">
-      <h2>{html.escape(str(strings['apps_heading']))}</h2>
+      <h2>{render_label(str(strings['apps_heading']))}</h2>
       <div class="app-grid">
 {cards}
       </div>
@@ -2595,7 +2599,7 @@ def render_ja_redirect(app: dict[str, Any], overrides: dict[str, Any]) -> str:
 <head>
 {render_head(title, title, page_url(app, "ja"))}  <meta name="robots" content="noindex">
   <meta http-equiv="refresh" content="0; url={href}">
-  <link rel="stylesheet" href="/assets/site.css?v=20261226c">
+  <link rel="stylesheet" href="/assets/site.css?v=20261226x">
 </head>
 <body>
   <main><p><a href="{href}">{html.escape(title)}</a></p></main>
@@ -2787,7 +2791,7 @@ def update_home_featured(apps: list[dict[str, Any]], ctx: "BuildContext") -> Non
             cards.append(
                 f'      <article class="work">'
                 f'<img alt="" src="{e["icon"]}" width="64" height="64" loading="lazy">'
-                f'<q>{e["q"]}</q><b>{e["name"]}</b><p>{e["d"]}</p>'
+                f'<q>{e["q"]}</q><b>{render_label(it["name"])}</b><p>{e["d"]}</p>'
                 f'<div class="work-actions"><a href="{e["detail_url"]}">{"詳しく見る" if locale == "ja" else "Learn more"}</a>'
                 f'<a href="{e["url"]}" target="_blank" rel="noopener">App Store ↗</a></div></article>'
             )

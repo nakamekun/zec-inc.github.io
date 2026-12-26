@@ -43,7 +43,7 @@ ul,ol{margin:0;padding-left:1.25em}
 
 /* buttons / links */
 .actions,.app-actions,.category-links{display:flex;gap:10px;flex-wrap:wrap}
-.button,.app-link,.category-link{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);text-decoration:none;font-weight:700;font-size:14px}
+.button,.app-link,.category-link{display:inline-block;align-content:center;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);text-decoration:none;font-weight:700;font-size:14px}
 .button.primary,.app-link.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .button:hover,.app-link:hover,.category-link:hover{border-color:var(--accent)}
 .category-link{min-height:36px;font-weight:500;color:var(--accent)}
@@ -61,7 +61,7 @@ ul,ol{margin:0;padding-left:1.25em}
 .app-card p,.app-mini-card p{color:var(--muted);font-size:14px;line-height:1.6;margin:0}
 .app-card .app-actions,.app-mini-card .app-actions{margin-top:auto}
 .app-card .app-link,.app-mini-card .app-link{min-height:34px;padding:0 12px;font-size:13px}
-.app-card .app-link.primary,.app-mini-card .app-link.primary{max-width:100%;padding:8px 12px;border-radius:16px;overflow-wrap:anywhere}
+.app-card .app-link.primary,.app-mini-card .app-link.primary{max-width:100%;padding:8px 12px;border-radius:16px;overflow-wrap:break-word}
 
 /* screenshots / faq */
 .screenshots{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
@@ -86,7 +86,11 @@ summary{cursor:pointer;font-weight:700}
 
 /* ---- app detail pages ---- */
 .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.crumbs ol{list-style:none;margin:0 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:6px;font-size:13px;color:var(--muted)}
+.crumbs ol{list-style:none;margin:0 0 8px;padding:0;display:flex;white-space:nowrap;gap:6px;font-size:13px;color:var(--muted)}
+.crumbs li{flex:none}
+.crumbs li:nth-child(n+2){flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.crumbs li:last-child{flex:1 1 0;min-width:4em;overflow:hidden;text-overflow:ellipsis}
+.crumbs li a:focus-visible{outline-offset:-3px}
 .crumbs li+li::before{content:"›";margin-right:6px;color:var(--line)}
 .crumbs a{color:var(--muted);text-decoration:none}
 .crumbs a:hover{color:var(--accent);text-decoration:underline}
@@ -137,8 +141,9 @@ summary{cursor:pointer;font-weight:700}
 @media (prefers-reduced-motion:reduce){.shot-slide{transition:none}}
 
 .block{margin:0 0 44px}
-.block>h2,.info-card>h2,.cta>h2{font-size:22px;margin-bottom:16px;display:flex;align-items:center;gap:10px}
-.block>h2::before{content:"";width:6px;height:22px;border-radius:3px;background:var(--accent)}
+.block>h2,.info-card>h2,.cta>h2{font-size:22px;margin-bottom:16px}
+.block>h2{position:relative;padding-left:16px}
+.block>h2::before{content:"";position:absolute;left:0;top:.2em;width:6px;height:22px;border-radius:3px;background:var(--accent)}
 .prose{max-width:42em}
 .prose p{font-size:16px;line-height:1.95}
 .prose .lead-para{font-size:19px;line-height:1.8;font-weight:500;color:var(--text)}
@@ -158,7 +163,7 @@ summary{cursor:pointer;font-weight:700}
 .info-card p{font-size:15px;line-height:1.85}
 .faq details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:0 18px;margin-bottom:10px}
 .faq details:first-of-type{border-top:1px solid var(--line)}
-.faq summary{padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary{padding:16px 28px 16px 0;list-style:none;display:block;position:relative}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";color:var(--accent);font-family:var(--mono);font-size:20px;line-height:1}
 .faq details[open] summary::after{content:"−"}
@@ -170,17 +175,16 @@ summary{cursor:pointer;font-weight:700}
 .related-card h3{font-size:15px;margin:0 0 4px;line-height:1.4}
 .related-card p{font-size:13px;color:var(--muted);margin:0;line-height:1.6}
 .guide-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;max-width:46em}
-.guide-list a{display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 18px;text-decoration:none;color:var(--text);font-weight:700;font-size:15px;line-height:1.6;transition:border-color .2s}
+.guide-list a{display:block;position:relative;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 46px 14px 18px;text-decoration:none;color:var(--text);font-weight:700;font-size:15px;line-height:1.6;transition:border-color .2s}
 .guide-list a::after{content:"→";flex:none;color:var(--accent);font-family:var(--mono)}
 .guide-list a:hover{border-color:var(--accent)}
 .cta{background:var(--accent-soft);border-radius:26px;padding:32px;text-align:center;margin:8px 0 0}
-.cta>h2{justify-content:center}
 .cta p{max-width:40em;margin-inline:auto}
 .button.big{min-height:52px;padding:0 28px;font-size:16px;margin:4px 0 12px}
 /* Optional app comparison: table on desktop, one card per option on phones. */
-.comparison,.suitability{overflow-wrap:anywhere}
+.comparison,.suitability{overflow-wrap:break-word}
 .comparison-table{width:100%;table-layout:fixed;border-collapse:collapse;margin:16px 0}
-.comparison-table th,.comparison-table td{border:1px solid var(--line);padding:14px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.comparison-table th,.comparison-table td{border:1px solid var(--line);padding:14px;text-align:left;vertical-align:top;overflow-wrap:break-word}
 .comparison-table th{background:var(--soft)}
 .comparison-table td{background:var(--surface)}
 .comparison-label{display:none}
@@ -310,7 +314,23 @@ header.site nav a,footer.site-foot nav a,.crumbs a,main.guide .crumbs a,main.gui
 .chip-link a{display:inline-block;margin:-8px -12px;padding:8px 12px;border-radius:999px}
 
 /* 長い名前や文字拡大時にも、枠の中で折り返す */
-body{overflow-wrap:anywhere}
+body{overflow-wrap:break-word;line-break:strict;text-wrap:pretty}
+:lang(ko){word-break:keep-all}
+/* The Zen fonts lack Polish letters and many Chinese characters, which left single letters in a thinner fallback. */
+html:lang(pl){--display:ui-rounded,system-ui,-apple-system,"Segoe UI",sans-serif;--body:system-ui,-apple-system,"Segoe UI",sans-serif}
+html:lang(zh-Hant){--display:"PingFang TC",system-ui,"Noto Sans TC","Microsoft JhengHei",sans-serif;--body:"PingFang TC",system-ui,"Noto Sans TC","Microsoft JhengHei",sans-serif}
+html:lang(zh-Hans){--display:"PingFang SC",system-ui,"Noto Sans SC","Microsoft YaHei",sans-serif;--body:"PingFang SC",system-ui,"Noto Sans SC","Microsoft YaHei",sans-serif}
+:lang(de){-webkit-hyphens:auto;hyphens:auto}
+h3,h4,summary,.comparison-table :is(th,td),.info-card p,.cta p,.guide-list a{text-wrap:balance}
+:is(h1,h2,h3):is(:lang(ja),:lang(zh)){word-break:keep-all}
+.phrase{display:inline-block;max-width:100%;word-break:keep-all}
+.unit,.phrase{-webkit-hyphens:none;hyphens:none}
+.unit{white-space:nowrap}
+.hero>div,.related-card>span,.info-card,.app-card,.app-mini-card,.steps li span,.feature-grid li span{min-width:0}
+.chip{max-width:100%;line-height:1.25}
+.chip-link a{max-width:calc(100% + 24px)}
+.faq summary::after,.guide-list a::after{position:absolute;right:0;top:50%;transform:translateY(-50%)}
+.guide-list a::after{right:18px}
 .button,.app-link,.category-link{max-width:100%;text-align:center;text-wrap:balance}
 .button{padding-block:5px}
 .button.big{padding-block:8px}
@@ -325,13 +345,29 @@ header.site details{border:0;padding:0}
 header.site summary{min-height:44px;line-height:44px}
 header.site details a{display:inline-block;margin-right:10px}
 @media (max-width:640px){
-  html[lang="ja"] header.site .site-in{padding-block:10px;gap:6px}
-  html[lang="ja"] header.site nav{gap:10px}
-  html[lang="ja"] main.detail:not(.guide){padding-top:8px}
-  html[lang="ja"] .detail .hero{padding-top:4px;gap:8px}
-  html[lang="ja"] .hero .app-icon{width:56px;height:56px;border-radius:13px}
-  html[lang="ja"] .detail .tagline{font-size:16px;margin-bottom:10px}
-  html[lang="ja"] .hero .actions{gap:8px}
-  html[lang="ja"] .hero .button{padding-inline:12px}
-  html[lang="ja"] .hero .primary{min-height:44px}
+  header.site .site-in{padding-block:8px;gap:6px}
+  header.site nav{align-items:center;gap:8px;font-size:13px;max-width:100%}
+  header.site details{min-width:0;max-width:100%}
+  main.detail{padding-top:6px}
+  .crumbs ol{gap:4px}
+  .crumbs li+li::before{margin-right:4px}
+  h1{font-size:clamp(25px,8vw,28px)}
+  .detail .hero{grid-template-columns:minmax(0,1fr);padding-block:2px 0;gap:6px}
+  .hero .app-icon{width:48px;height:48px;border-radius:11px}
+  .detail .tagline{font-size:16px;line-height:1.65;margin-bottom:10px}
+  .hero .actions{gap:6px}
+  .hero .button{flex:1 1 auto;min-height:44px;padding-inline:10px;line-height:1.4;border-radius:18px}
+  .hero .actions:has(> :nth-child(3)) .primary{flex-basis:100%}
+  .hero .actions:has(> :nth-child(3)) .button:not(.primary,:last-child){flex:1 1 10em;font-size:13px;padding-inline:6px}
+  .hero .actions:has(> :nth-child(3)) .button:last-child{flex:0 0 auto;font-size:13px}
+  .chips{margin-top:10px;gap:5px}
+  .chip{padding:6px 9px;font-size:12px}
+  .chip-link a{padding:6px 9px;margin:-6px -9px;max-width:calc(100% + 18px)}
+  .shots{margin-top:12px}
+  .button.big{padding-inline:12px;border-radius:22px}
+  .faq details{padding-inline:14px}
+  .faq summary{padding-right:24px}
+}
+@media(max-width:359px){
+  .faq summary{font-size:15px}
 }

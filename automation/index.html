@@ -149,7 +149,11 @@
     @media (max-width: 600px) {
       header h1 { font-size: 1.3em; }
     }
-  </style>
+  body{line-break:strict;text-wrap:pretty;overflow-wrap:break-word}
+h1,h2,h3{word-break:keep-all;text-wrap:balance}
+.phrase,.price small{display:inline-block;max-width:100%}
+@media(max-width:360px){.grid,.plans{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 <body>
 
@@ -163,13 +167,13 @@
   <main>
 
     <section>
-      <h2>毎朝、定型業務が「終わっている」状態をつくります</h2>
+      <h2><span class="phrase">毎朝、定型業務が</span><span class="phrase">「終わっている」</span><span class="phrase">状態をつくります</span></h2>
       <p>集計、転記、価格チェック、レポート作成——毎日繰り返している手作業を、AIを活用した自動処理に置き換え、結果だけがメール・LINE・チャットに届く仕組みを構築・運用します。</p>
       <p>ツールのご紹介や研修ではなく、<strong>「動き続ける仕組み」そのもの</strong>を納品するサービスです。</p>
     </section>
 
     <section>
-      <h2>自社で毎日使っているものを、そのまま提供します</h2>
+      <h2><span class="phrase">自社で毎日</span><span class="phrase">使っているものを、</span><span class="phrase">そのまま提供します</span></h2>
       <p class="lede">当社は自社の業務をすべてこの方式で運営しています。以下はすべて、いま現在毎日動いている実物です。</p>
       <div class="stats">
         <div class="stat"><b>40本超</b><span>毎日自動実行される処理の本数</span></div>
@@ -185,7 +189,7 @@
       <div class="grid">
         <div class="card">
           <span class="tag">価格監視</span>
-          <h3>仕入価格×売却価格の自動照合</h3>
+          <h3><span class="phrase">仕入価格×売却価格の</span><span class="phrase">自動照合</span></h3>
           <p>複数のECサイトの販売価格と買取価格を毎日自動収集し、条件を満たした商品だけをチャットに通知。人間は通知を見て判断するだけ。</p>
         </div>
         <div class="card">
@@ -200,12 +204,12 @@
         </div>
         <div class="card">
           <span class="tag">転記・集計</span>
-          <h3>管理画面からの週次自動集計</h3>
+          <h3><span class="phrase">管理画面からの</span><span class="phrase">週次自動集計</span></h3>
           <p>複数サービスの管理画面から成果データを毎週自動取得し、集計してチャットに報告。ログインから転記まで人手ゼロ。</p>
         </div>
         <div class="card">
           <span class="tag">公的データ</span>
-          <h3>補助金・入札情報の自動スクリーニング</h3>
+          <h3><span class="phrase">補助金・入札情報の</span><span class="phrase">自動スクリーニング</span></h3>
           <p>国の公開APIから補助金・入札の新着を毎日取得し、条件に合うものだけを通知。「知らなかった」をなくす。</p>
         </div>
         <div class="card">

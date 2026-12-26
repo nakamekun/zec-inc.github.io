@@ -92,6 +92,23 @@ Guide indexes are `/guides/` (Japanese) and `/guides/en/` (English). Existing
 articles retain `/guides/<topic>/` and `/guides/<topic>/ja/`. Both indexes and
 articles are included in the sitemap by the guide-directory scan.
 
+## Mobile line breaks
+
+For a long Japanese or Chinese label, add the exact visible text to
+`data/wrap-phrases.txt`. Put `¦` at approved break points and keep the original
+spaces, as in `暗記・勉強タイマー¦ Study Buddy`. The generator uses those breaks
+only in visible HTML. Keep the source text in the overrides free of markup.
+For hand-written guides, use the same inline `span.phrase` markup in the page.
+Register new multiword names and measurements in `scripts/text_wrap.py`.
+
+Run `python3 scripts/update_apps_page.py --strict --offline` for a layout-only
+rebuild. The normal validator checks all HTML at 320, 375, 390 and 430 CSS
+pixels. Run `python3 scripts/validate_apps_pages.py --all-widths` to include
+360, 402 and 440. The offline check estimates line breaks with fallback font
+advances and mobile box sizes, with and without balanced wrapping. Keep
+`scripts/validate_wrap.py` in sync with changes to those sizes. Confirm the
+web fonts and text zoom on a phone.
+
 ## Localization
 
 English is the canonical language. Japanese pages are generated from

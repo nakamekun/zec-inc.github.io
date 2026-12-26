@@ -18,7 +18,7 @@
     }
     * { box-sizing:border-box; }
     body { margin:0; padding:var(--space); background:var(--canvas); color:var(--ink);
-      font:1rem/1.5 system-ui,sans-serif; overflow-wrap:anywhere; }
+      font:1rem/1.5 system-ui,sans-serif;  }
     main { max-width:740px; margin:auto; }
     #paper { display:flow-root; }
     h1 { font-size:2rem; line-height:1.2; margin:0 0 var(--space); white-space:pre-wrap; }
@@ -52,7 +52,12 @@
       input { width:14px; height:14px; }
       .item-note { font-size:9pt; }
     }
-  </style>
+  body{line-break:strict;text-wrap:pretty;overflow-wrap:break-word}
+h1{text-wrap:balance}
+:lang(ko){word-break:keep-all}
+:lang(de){-webkit-hyphens:auto;hyphens:auto}
+.item-text{min-width:0}
+</style>
 </head>
 <body>
   <main>

@@ -12,6 +12,8 @@ import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
 
+from validate_wrap import WIDTHS, validate_mobile
+
 ROOT_DIR = Path(__file__).resolve().parent.parent
 SITE_ORIGIN = "https://zec-inc.jp"
 APPS_DIR = ROOT_DIR / "apps"
@@ -213,7 +215,8 @@ def load_manifest(errors: list[str]) -> tuple[set[str], set[str], set[str]] | No
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.parse_args(argv)
+    parser.add_argument("--all-widths", action="store_true", help="also check 360, 402 and 440 CSS pixels")
+    args = parser.parse_args(argv)
 
     errors: list[str] = []
     detail_pages, category_pages, locale_pages = collect_pages()
@@ -271,6 +274,8 @@ def main(argv: list[str] | None = None) -> int:
 
     validate_sitemap(expected_sitemap_urls, errors, {f"{SITE_ORIGIN}/apps/{path.parent.name}/" for path in redirects})
     validate_guide_sections(errors, set(redirects))
+    widths = (320, 360, 375, 390, 402, 430, 440) if args.all_widths else WIDTHS
+    validate_mobile(ROOT_DIR, errors, widths)
 
     if errors:
         for error in errors:
@@ -279,7 +284,7 @@ def main(argv: list[str] | None = None) -> int:
 
     print(
         f"validated {len(detail_pages)} detail pages, {len(category_pages)} category pages, "
-        f"{len(locale_pages)} locale pages, {len(guide_pages)} guide pages, and home/privacy/support pages"
+        f"{len(locale_pages)} locale pages, {len(guide_pages)} guide pages, and home/privacy/support pages; checked mobile wrapping on all HTML pages"
     )
     return 0
 

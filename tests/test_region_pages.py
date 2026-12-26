@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import update_apps_page as gen
 import validate_apps_pages as validator
+from validate_wrap import Labels
 
 
 STORES = {
@@ -86,8 +87,12 @@ class RegionPageTests(unittest.TestCase):
                 for key in ("overview", "target_users", "features", "how_to_use", "pricing", "privacy"):
                     self.assertTrue(copy[key])
                 self.assertIn(f'<title>{html.escape(copy["page_title"])} | ZEC Apps</title>', page)
-                self.assertIn(f'<h1>{html.escape(copy["page_heading"])}</h1>', page)
-                self.assertIn(f'<p class="tagline">{html.escape(copy["tagline"])}</p>', page)
+                labels = Labels(page).labels
+                self.assertEqual([l.text for l in labels if l.kind == 'h1'], [copy["page_heading"]])
+                self.assertEqual([l.text for l in labels if l.kind == 'summary' and 'faq' in l.context],
+                                 [q['question'] for q in copy['faq']])
+                tagline = re.search(r'<p class="tagline">(.*?)</p>', page).group(1)
+                self.assertEqual(html.unescape(re.sub('<[^>]+>', '', tagline)), copy["tagline"])
                 self.assertEqual(len(re.split(r'(?<=\.)\s+', copy["tagline"])), 3)
                 self.assertIn(len(copy["faq"]), range(5, 9))
                 graph = json.loads(validator.parse_page(path).json_ld_blocks[0])["@graph"]
@@ -95,7 +100,6 @@ class RegionPageTests(unittest.TestCase):
                 self.assertEqual([(q["name"], q["acceptedAnswer"]["text"]) for q in questions],
                                  [(q["question"], q["answer"]) for q in copy["faq"]])
                 for q in copy["faq"]:
-                    self.assertIn(f'<summary>{html.escape(q["question"])}</summary>', page)
                     self.assertIn(f'<p>{html.escape(q["answer"])}</p>', page)
                 if slug == "voicecopy-audio-to-text":
                     self.assertNotRegex(page.lower(), r'\b(?:clases?|lecciones?|lezion[ei]|sbobinare)\b')
@@ -137,10 +141,11 @@ class RegionPageTests(unittest.TestCase):
             with self.subTest(slug=slug, code=code):
                 strings = gen.ui_strings(code)
                 page = path.read_text()
+                controls = re.sub(r'<span class="(?:unit|phrase)">([^<]*)</span>', r'\1', page)
                 self.assertEqual(gen.ui_strings("es").keys(), strings.keys())
                 for key in ("features", "usage", "pricing", "privacy", "faq", "all_apps", "language",
                             "enlarge", "close", "previous", "next", "light", "dark", "support", "works"):
-                    self.assertIn(html.escape(strings[key]), page)
+                    self.assertIn(html.escape(strings[key]), controls)
                 self.assertNotRegex(page, r'aria-label="(?:Primary|Footer|Enlarge|Close|Next|Previous)"')
                 images = re.findall(r'<figure class="shot"><a href="([^"]+)"', page)
                 self.assertEqual(len(images), 5)

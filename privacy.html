@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="/assets/site.css?v=20261226c">
+  <link rel="stylesheet" href="/assets/site.css?v=20261226x">
   <script src="/assets/theme.js?v=20261226c"></script>
   <style>
     main.wrap{max-width:46em}
@@ -49,7 +49,7 @@
       <p>アプリ内の「ご意見・お問い合わせ」から送られた内容（アプリ名・版・端末の種類・言語を含む）は Google フォームに保存され、アプリの改善とお問い合わせへの返信のためにだけ使います。お問い合わせの際に利用者から提供されたメールアドレス・本文も同様です。</p>
       <p class="en">Records, settings, photos and notes you create in our apps are, in principle, stored on your device and are not sent to our servers. Features that communicate externally do so only when you use them and only as needed (see the app-specific notes). Messages sent from "Feedback &amp; Contact" (including the app name, version, device type and language) are stored in Google Forms and used only to improve our apps and to reply to you.</p>
 
-      <h2>端末への保存とバックアップ</h2>
+      <h2><span class="phrase">端末への保存と</span><span class="phrase">バックアップ</span></h2>
       <p>端末の中に保存したデータは、アプリを削除すると消えます。また、iPhone のバックアップ（iCloud バックアップやパソコンへのバックアップ）の対象になることがあり、その扱いは利用者の端末の設定と Apple の方針に従います。一部のアプリは、端末がロックされている間は開けない方式でデータを保存します。</p>
       <p class="en">Data stored on your device is deleted when you delete the app. It may be included in your iPhone backup (iCloud Backup or a computer backup), which follows your device settings and Apple's policies. Some apps store data so that it cannot be opened while the device is locked.</p>
 
@@ -57,7 +57,7 @@
       <p>一部のアプリには、記録の同期・バックアップや、招待した相手との共有のために、Apple の iCloud（CloudKit）を使う機能があります。利用者がオンにした場合、データは利用者自身の iCloud アカウント（共有の場合は共有を作成した利用者の iCloud）に保存されます。当社のサーバーには送信されず、当社がその内容を閲覧することはできません。ただし、参加コードで相手とつながる機能（Study Buddy のスタディペア）は例外で、下の「アプリごとの補足」に書いたデータをアプリ用の公開領域に保存するため、当社も閲覧できます。iCloud でのデータの取り扱いには、Apple のプライバシーポリシーが適用されます。体調や健康に関わる記録は、アプリが iCloud に保存することはありません。</p>
       <p class="en">Some apps can use Apple's iCloud (CloudKit) to sync, back up, or share records with people you invite. When you turn this on, data is stored in your own iCloud account (for sharing, in the account of the person who created the share). It is not sent to our servers and we cannot view it. The exception is features that connect you with a partner by join code (Study Buddy's Study Pair): the data listed under the app notes below is stored in the app's public CloudKit area, so we can view it. Apple's privacy policy applies. Records about your health or condition are never stored in iCloud by our apps.</p>
 
-      <h2>ヘルスケア（Apple Health）を使う機能</h2>
+      <h2><span class="phrase">ヘルスケア</span><span class="phrase">（Apple Health）を</span><span class="phrase">使う機能</span></h2>
       <p>一部のアプリは Apple のヘルスケアと連携できます。初期状態ではオフで、利用者がオンにし、iPhone の画面で許可した種類のデータだけを読み書きします。読んだデータは端末の中で表示や記録の修正に使うだけで、当社のサーバーには送信せず、iCloud にも保存せず、広告や第三者への提供には使いません。許可は iPhone の「設定」→「ヘルスケア」→「データアクセスとデバイス」からいつでも取り消せます。</p>
       <p class="en">Some apps can connect to Apple Health. It is off by default and reads or writes only the data types you allow. Data read from Health is used on your device only; it is not sent to our servers, not stored in iCloud, and never used for advertising or shared with third parties. You can revoke access in Settings &gt; Health &gt; Data Access &amp; Devices.</p>
 
@@ -69,14 +69,14 @@
       <p>タップすると開きます。<span class="en">Tap to expand.</span></p>
 
       <details class="app">
-        <summary>OCR Copy（OCRコピー）</summary>
+        <summary><span class="unit">OCR Copy</span>（<span class="unit">OCRコピー</span>）</summary>
         <p>読み取った文字と画像は、アプリ内の「保管庫」に端末の中だけで保存し、外部のサーバーには送りません。保管庫の画像と記録は、端末がロックされている間は開けない方式で保存します。読み間違いの直し案は、対応する iPhone で Apple の端末内 AI を使い、利用者が確認して適用したものだけを反映します。</p>
         <p>「iPhone の検索に表示」を選んだ場合、保管庫のタイトル（「タイトルと本文」を選んだ場合は本文の先頭部分も検索の手がかりとして）を iPhone の中の検索索引に登録します。検索結果に本文は表示しません。Face ID のロックがオンの間はタイトルだけを使います。オフにすると索引を削除します。PDF の読み取り・書き出しも端末の中で行います。</p>
         <p class="en">Text and images you read are saved only on your device in the app's Library and are not sent to any server. Library images and records are stored so that they cannot be opened while the device is locked. Suggested fixes use Apple's on-device AI on supported iPhones and apply only after you review them. If you choose "Show in iPhone Search", titles (and, with "Title and Text", the beginning of the text as a search hint) are added to the on-device search index; body text is never shown in results, only titles are used while Face ID lock is on, and turning it off removes the index.</p>
       </details>
 
       <details class="app">
-        <summary>足はかる（Foot Size Check）</summary>
+        <summary><span class="phrase">足はかる</span><span class="phrase">（Foot Size Check）</span></summary>
         <p>足はかるは、靴や服のサイズを選ぶために足の寸法などを記録するアプリです。医療・健康管理の目的では作られていません。写真の解析・計測は端末の中で行います。</p>
         <p>保存する記録（足の寸法・左右・推奨サイズ・足型・計測日、計測に添えた思い出写真、名前・生年月日・性別・プロフィール写真、靴の記録）は端末に保存され、当社のサーバーには送信されません。iCloud 同期（無料・任意）をオンにしたときだけ、これらの記録（線を入れた計測写真を除く）をあなたの iCloud の非公開領域にも保存し、同じ Apple Account の端末で見られるようにします。当社はその内容を見ることができません。</p>
         <p>記録はアプリ内で個別に削除でき、アプリを削除すると端末内の記録は消えます。iCloud 上の記録は、アプリの設定から同期データを削除するか、iPhone の「設定」→「iCloud」から削除できます。</p>
@@ -85,55 +85,55 @@
       </details>
 
       <details class="app">
-        <summary>ペタスタンプ（Photo Stamp Cutout）</summary>
+        <summary><span class="phrase">ペタスタンプ</span><span class="phrase">（Photo Stamp Cutout）</span></summary>
         <p>作ったスタンプ（画像、作成日、テンプレート、文字、グループ名）は「スタンプ帳」として端末の中に保存します。保存場所は、このアプリと共有メニュー用の拡張だけが使える領域です。撮影日の表示のために写真の撮影日を端末の中で読みますが、外部には送りません。写真への保存は「追加のみ」の許可で行います。</p>
         <p class="en">Stickers you make (image, date, template, text and group names) are kept on your device in the Sticker Book, in storage shared only with the app's share extension. The photo's capture date is read on device for the optional date stamp and is not sent anywhere. Saving to Photos uses add-only access.</p>
       </details>
 
       <details class="app">
-        <summary>Access Lens（拡大鏡）</summary>
+        <summary><span class="unit">Access Lens</span>（拡大鏡）</summary>
         <p>拡大鏡のカメラ映像と、止めて読むための画像は、写真に保存せず、外部にも送りません。止めた画像は、閉じたりアプリを離れたりすると破棄します。「見え方を比べる」で利用者が保存・共有を選んだ場合だけ、比較した画像を写真に保存・共有します。</p>
         <p class="en">The magnifier's camera view and frozen images are never saved to Photos or sent anywhere; a frozen image is discarded when you close it or leave the app. Only when you choose Save or Share in Compare Views is the compared image saved or shared.</p>
       </details>
 
       <details class="app">
-        <summary>Study Buddy（スタディペア・参加コード方式）</summary>
+        <summary><span class="phrase">Study Buddy</span><span class="phrase">（スタディペア・</span><span class="phrase">参加コード方式）</span></summary>
         <p>参加コードでペアを作ったり参加したりした場合に限り、表示名（本名でなくてかまいません）、役割、バディの名前とレベル、勉強中かどうか、今日・今週の勉強時間、直近14日分の日ごとの勉強時間と応援の回数、相手に送る「勉強を始めた」「応援した」の知らせを、Apple の CloudKit のアプリ用公開領域に保存します。この領域は当社（開発者）が閲覧でき、部屋の ID を知る利用者も読み取れます。参加コードは平文では保存せず、24時間・1回限りで使えなくなります。「始めた」「応援した」の知らせは、1日たったあと、送った人のアプリが次につながったときに削除します。ペアを抜けると自分の共有データを削除し、解散すると部屋とコードと自分のデータを削除します（相手の分は相手のアプリが次につながったときに削除します）。個人の勉強記録そのものは端末と利用者自身の iCloud に保存し、この領域には送りません。以前からあるリンク方式の共有は、これまでどおり共有を作成した利用者の iCloud に保存されます。</p>
         <p class="en">Only if you create or join a pair by join code, your display name (need not be your real name), role, buddy name and level, whether you are studying, today's and this week's study time, the last 14 days of daily study time and cheers, and the "started studying" / "cheered" notices sent to your partner are stored in the app's public CloudKit area. We (the developer) can view this area, and anyone who knows the room ID can read it. Join codes are not stored in plain text and expire after 24 hours or one use. Start/cheer notices are deleted the next time the sender's app connects after a day has passed. Leaving deletes your shared data; dissolving the pair deletes the room, the code and your data (your partner's data is deleted the next time their app connects). Your personal study records stay on your device and in your own iCloud. Existing link-based pairs keep their data in the iCloud account of the person who created the share.</p>
       </details>
 
       <details class="app">
-        <summary>ごはんスナップ（見てもらう共有）</summary>
+        <summary><span class="phrase">ごはんスナップ</span><span class="phrase">（見てもらう共有）</span></summary>
         <p>「見てもらう共有」は、利用者が招待した人だけが食事の記録を見るだけの形で閲覧できる機能です（無料）。共有されるのは、食事の写真（位置情報などのメタデータを取り除いたもの）、日時、料理名、メモ、自炊／外食の区別だけで、カロリー欄・気分・ヘルスケアのデータ・場所・MYアイテムは共有しません。共有用のコピーは共有を作成した利用者の iCloud に保存されます。共有はいつでもやめられ、見る側はいつでも退出できます。相手が自分の端末に保存したスクリーンショットなどを、こちらから消すことはできません。</p>
         <p class="en">Meal sharing lets only people you invite view your meals, read-only (free). Only the photo (metadata removed), date and time, dish name, note and home-cooked/eating-out are shared; calories, mood, Health data, places and My Items are not. The shared copy lives in the iCloud account of the person who created the share. Sharing can be stopped and viewers can leave at any time. We cannot delete screenshots someone saved on their own device.</p>
       </details>
 
       <details class="app">
-        <summary>体調・健康の記録（PoopTap・PillTap・Body Rhythm Log・ごはんスナップのカロリー欄）</summary>
+        <summary><span class="phrase">体調・健康の記録</span><span class="phrase">（PoopTap・PillTap・</span><span class="phrase">Body Rhythm Log・</span><span class="phrase">ごはんスナップの</span><span class="phrase">カロリー欄）</span></summary>
         <p>排便・症状、服薬と処方箋などの写真、体のリズム、カロリーの記録は、アプリが iCloud に保存することはありません。端末の中に保存し、バックアップが必要な場合は、利用者が書き出したファイルを自分で選んだ場所に保存します。</p>
         <p class="en">Bowel and symptom logs, medication logs and prescription photos, body-rhythm logs and calorie entries are never stored in iCloud by our apps. They stay on your device; for a backup, export a file and save it wherever you choose.</p>
       </details>
 
       <details class="app">
-        <summary>ヘルスケア連携の詳細（Sheep to Sleep・Moodwash・WaterDone・Body Rhythm Log）</summary>
+        <summary><span class="phrase">ヘルスケア連携の詳細</span><span class="phrase">（Sheep to Sleep・</span><span class="phrase">Moodwash・</span><span class="phrase">WaterDone・</span><span class="phrase">Body Rhythm Log）</span></summary>
         <p>扱うデータの例は、マインドフルネスの時間、睡眠、歩数、心の状態、水分です。Body Rhythm Log は、オンにした場合に限り「周期の記録（月経のあった日）」を読んでカレンダーに表示し（保存も送信もしません）、「Save Intimacy to Health」をオンにした場合に限り Intimacy を記録した日を「性行為」として書き込みます。Release と Cycle、避妊に関する情報は書き込みません。オフにすると、まだ始まっていない書き込みはすぐに止まります（進行中の 1 件だけは完了して残ることがあります）。「Delete All Data」では、進行中の書き込みを待ってから、アプリが書き込んだ記録をヘルスケアからも削除します。削除に失敗した場合は、次に削除を試すために必要な管理情報だけを端末に残します。</p>
         <p class="en">Data types include mindful minutes, sleep, steps, state of mind and water. Body Rhythm Log reads cycle days only if you turn it on (not stored or sent) and writes Sexual Activity only if you turn on "Save Intimacy to Health"; Release, Cycle and contraceptive information are never written. Turning it off stops pending writes (one save in progress may finish), and Delete All Data waits for it, then also removes what the app wrote to Health; if Health rejects the deletion, only the tracking needed to retry is kept on the device.</p>
       </details>
 
       <details class="app">
-        <summary>写真・動画を加工するアプリ（どうぶつかくし・Blur Before Share など）</summary>
+        <summary><span class="phrase">写真・動画を加工するアプリ</span><span class="phrase">（どうぶつかくし・</span><span class="phrase">Blur Before Share など）</span></summary>
         <p>顔や文字の検出、動画の中で顔や範囲を追いかける処理の結果は、編集中だけ端末の中で使い、保存も送信もしません。元の写真・動画は変更せず、保存・共有のときに新しいコピーを作ります。コピーには位置情報、撮影日時、機種などの情報を残しません（動画の音・長さ・向きはそのまま残します）。</p>
         <p class="en">Face and text detection and tracking results are used on device only while you edit and are neither stored nor sent. Originals are not changed; saving or sharing creates a new copy without location, capture date or device details (a video keeps its sound, length and orientation).</p>
       </details>
 
       <details class="app">
-        <summary>CleanURL Tap（リンクの行き先を確かめる）</summary>
+        <summary><span class="phrase">CleanURL Tap</span><span class="phrase">（リンクの行き先を</span><span class="phrase">確かめる）</span></summary>
         <p>「行き先を確かめる」は、利用者がボタンを押したときだけ、bit.ly などのよく知られた短縮 URL サービスに HTTPS で問い合わせ（短縮が続く場合は最大 3 回）、転送先の住所だけを読み取ります。行き先のページは開かず、当社のサーバーには何も送りません。短縮サービス側には、通常どおりリンクを開いたときと同様にアクセスの記録が残ることがあります。追跡用の文字を外す処理は端末の中だけで行います。</p>
         <p class="en">"Check destination" contacts a well-known short-link service over HTTPS only when you tap it (up to three times for chained links) and reads only the redirect address, without opening the page. Nothing is sent to our servers; the short-link service may log the access as usual. Removing tracking parameters happens only on your device.</p>
       </details>
 
       <details class="app">
-        <summary>見守りカメラ ZEC（Monitor Camera ZEC）</summary>
+        <summary><span class="phrase">見守りカメラ ZEC</span><span class="phrase">（Monitor Camera ZEC）</span></summary>
         <p>同じ Wi-Fi につないだ利用者自身の 2 台の端末の間で、カメラの映像とマイクの音を直接やり取りするアプリです。アカウント登録はなく、映像・音・録画を当社や第三者のサーバーに送ることはありません。端末どうしの接続は暗号化（TLS）し、つなぐための鍵は端末のキーチェーンにだけ保存します。泣き声などの検知も端末の中で行います。</p>
         <p>録画（Pro の自動録画）は端末の中だけに保存し、設定した日数（1・3・7 日）または件数・容量の上限を過ぎると古いものから削除します。録画からは位置情報と撮影日時のメタデータを取り除き、録画は iCloud バックアップの対象外にしています。録画はカメラ側と見る側のそれぞれの端末に保存され、各端末のアプリ内でいつでも削除できます（削除はその端末だけに効くため、両方で削除してください）。アプリを削除すると録画も消えます。削除した録画をもう一度取り込まないよう、録画を見分ける短い記号（ハッシュ値）だけを端末内に残します。つなぐための鍵はキーチェーンに保存されるため、アプリを削除した後も端末に残ることがあります（ペアリングをやり直すと新しい鍵に置き換わります）。</p>
         <p>カメラとマイクは、見守りを始めている間だけ使います。撮影中はアプリの画面に「映しています」と表示します。人を映す場合は、映る人の同意を得て使ってください。</p>
@@ -159,7 +159,7 @@
         <p class="en">Tategaki Bunko Hiraku is a vertical reader for works published on Aozora Bunko. Works bundled with the app can be read offline. Only when you choose another work does the app download that work's file from the Aozora Bunko website (www.aozora.gr.jp); as with any web visit, their server receives connection details such as your IP address. Nothing is sent to our servers. Search and conversion to vertical text happen on your device. Reading positions, highlights, notes, saved passages and settings are stored on your device and are not synced through iCloud. Downloaded works are excluded from device backups. Looking up a word opens the iOS dictionary, and text is copied or shared only when you choose. Deleting the app removes this data (reading positions and similar data may remain in device backups). There are no accounts, ads, tracking or in-app purchases.</p>
       </details>
       <details class="app">
-        <summary>うたせん（Vocal Pitch Monitor - Utasen）</summary>
+        <summary><span class="phrase">うたせん</span><span class="phrase">（Vocal Pitch Monitor -</span> <span class="phrase">Utasen）</span></summary>
         <p>うたせんは、歌っている声の音程を表示し、声の高さの範囲（音域）を測るためにマイクを使います。マイクを使うのは「歌う」または「音域を測る」を押している間だけで、音声の解析は端末の中で行います。音声を保存するのは、利用者が録音を選んだときだけです。録音・音程の線・音域・設定は端末の中に保存し、当社のサーバーや外部には送りません。iCloud での同期はしません。アプリがバックグラウンドに移ると録音は止まります。録音は、アプリの中で削除するか、アプリを削除すると消えます（端末のバックアップに残っている場合があります）。アカウント登録・広告・トラッキング・アプリ内課金はありません。</p>
         <p class="en">Utasen uses the microphone to show the pitch of your singing voice and to measure your vocal range. It uses the microphone only while you are singing or measuring, and analyzes audio on your device. Audio is saved only when you choose to record. Recordings, pitch lines, your range and settings are stored on your device and are not sent to our servers or anywhere else. There is no iCloud sync. Recording stops when the app goes to the background. Recordings are removed when you delete them in the app or delete the app (device backups may still contain them). No account, ads, tracking or in-app purchases.</p>
       </details>

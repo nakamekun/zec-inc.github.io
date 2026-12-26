@@ -114,7 +114,7 @@ class AppPageTests(unittest.TestCase):
             directory = gen.render_ja_directory(apps, self.overrides)
         self.assertIn('new', str(err.write.call_args_list))
         self.assertIn('href="/apps/new/" hreflang="en"', directory)
-        self.assertIn('<span lang="en">New</span>（英語）', directory)
+        self.assertIn('<span lang="en">New</span><span class="phrase">（英語）</span>', directory)
         self.assertEqual(directory.count('class="app-mini-card"'), len(apps))
         self.assertEqual(directory.count('href="https://apps.apple.com/jp/'), len(apps))
         targets = re.findall(r'href="#([^"]+)"', directory)
@@ -124,7 +124,7 @@ class AppPageTests(unittest.TestCase):
     def test_sections_order_localization_and_escaping(self):
         for locale in ('en', 'ja', 'es', 'de', 'fr'):
             with self.subTest(locale=locale):
-                page = self.render(locale)
+                page = re.sub(r'<span class="(?:phrase|unit)">([^<]*)</span>', r'\1', self.render(locale))
                 strings = gen.ui_strings(locale)
                 headings = ['why', 'features', 'usage', 'comparison', 'suitability', 'pricing', 'privacy', 'faq']
                 positions = [page.index('>' + html.escape(strings[key]) + '</h2>') for key in headings]
@@ -144,7 +144,7 @@ class AppPageTests(unittest.TestCase):
         self.assertEqual(self.ctx.warnings, [])
 
     def test_no_new_fields_preserves_legacy_html(self):
-        # Legacy layout snapshots updated for ST-H4 category/publisher corrections.
+        # Snapshots include static phrase markup and the language menu.
         overrides = legacy_overrides()
         expected = load_fixture('app-detail-legacy-sha256.json')
         for app in self.apps:
