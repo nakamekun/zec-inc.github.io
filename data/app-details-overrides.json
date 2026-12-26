@@ -5668,9 +5668,9 @@
       "tap-tools"
     ],
     "overview": [
-      "Keep a free photo calendar of your meals without entering calories. Take a photo or choose several from your library. Each entry uses the time the photo was taken.",
-      "Save the restaurant name or place with a meal for free. The optional Pro map shows meals with a location, including takeout. It leaves out meals tagged as home cooking.",
-      "The free monthly summary shows when you ate and how often you cooked at home or ate out. The app does not rate meals or offer medical or nutritional advice."
+      "Keep a free photo calendar of your meals without entering calories. Take a photo or choose several from your library. If a photo has no timestamp, you can check and edit the date and time.",
+      "What did you cook last week? Open Look back → Grid and select Home cooking to see just those photos. If you’ve forgotten the dish name, search for a word you wrote in the note.",
+      "Open a day on the calendar to see meal times. The free Summary shows how many days you logged meals that month. If you used tags, you’ll see your most common tag and how often you used it. If you gave any meals three stars, you’ll see that count too."
     ],
     "target_users": [
       "People who want a photo diary without counting calories",
@@ -5678,66 +5678,67 @@
       "People who want to remember where they ate"
     ],
     "features": [
-      "Import Several finds meal photos on your device, going back up to a year. Choose the ones to log together.",
-      "The photo time determines breakfast, lunch, dinner or snack. You can change it later.",
-      "On supported devices, the app suggests dish names from photos. Batch imports fill only blank names. You can turn suggestions off.",
-      "Log a dish or note without a photo. Daily calorie totals include only the values you enter.",
-      "Save restaurants and places. Add tags for home cooking, eating out or takeout.",
-      "A page for each restaurant gathers your visits, what you ate, notes and photos. Badges by cuisine grow as you eat out.",
-      "Look back on each month as a short story of your meals, from the cover to the last photo.",
-      "See meal times and the share of home cooking and eating out in the free monthly summary.",
-      "Sync through your own iCloud or invite people to view meals without editing them. Both are free.",
-      "Prepare text for a summary or timeline and choose which AI app to send it to.",
-      "Back up entries and photos in one file. Restoring adds missing entries without duplicates.",
+      "Import Photos finds meal photos on your device from up to a year ago. Review the suggestions and save your selection in one batch.",
+      "You can also send photos to Food Photo Diary from the share menu in Photos. Open the app to check your selection before saving.",
+      "You can change breakfast, lunch, dinner or snack later. An imported photo may take the same meal type as an entry logged around the same time.",
+      "On supported devices, tap a suggested dish name when taking a photo. Import Photos fills in blank names automatically when suggestions are available.",
+      "Choose Eating out or Takeout to enter a place name. Takeout pins use the location of the restaurant you select in search.",
+      "Open a restaurant’s page to see past meals, photos and notes. The free list in Restaurant recap shows your three most visited places of all time.",
+      "Choose Eating out and save the restaurant name to earn badges by category. Each restaurant counts once per day.",
+      "Food recap in Pro counts breakfast, lunch, dinner and snack entries. Its percentage breakdown includes only entries marked Home cooking, Eating out or Takeout.",
+      "The basic monthly card is free. With Pro, go to Summary → Meal card studio → Flip through your month to browse that month’s photos.",
+      "Choose a question for an AI app, such as how to make a dish at home. You can also write and save your own. Before the share sheet opens, the app copies the question and records to the clipboard. These can include place names, notes and, if enabled, photos. You choose where to send them.",
+      "Back up entries and photos in one file. Restoring skips entries with IDs you already have.",
       "The Home Screen widget shows your latest meal photo."
     ],
     "how_to_use": [
-      "Take a photo or use Import Several to select meal photos from your library.",
-      "Check the meal type and change it if needed.",
-      "Open a photo to add a dish name, note, restaurant or place.",
-      "Browse the calendar or open the monthly summary to see meal times."
+      "Take a photo and tap Save. For photos already on your phone, open Import Photos. Uncheck any photos you want to skip, then tap Save at the bottom.",
+      "Check the date, time and meal type. Change them if needed.",
+      "Choose Home cooking for a meal you made. Add a note about what you’d change next time.",
+      "At an appointment, open a day, tap a photo and pinch to zoom in. To share a few days, choose dates for a photo PDF in Pro and check it before sharing.",
+      "For ongoing access to past and future entries, invite family for free under Settings → Share my meals."
     ],
-    "pricing": "Photo logging, the calendar, search, CSV export, backup, Apple Health integration and saving places are free. So are iCloud sync, invited sharing and the monthly summary. Food Snap Quest Pro adds monthly look-backs, photo PDF reports, extra month-card templates and the dining map. Monthly and yearly plans renew automatically. Eligible first-time subscribers can try the yearly plan free for one month.",
-    "privacy": "Optional iCloud sync saves photos, notes and previous meal suggestions to your own iCloud. Calorie fields, mood and Health data stay on your device. Sharing uses separate copies in your iCloud. It excludes calories, mood, Health data, places, previous meal suggestions, item IDs and takeout tags. Your current location goes to Apple Maps only when you choose “Pick from nearby places”.",
+    "pricing": "Logging photos, the calendar, Grid search, Summary, restaurant records and map pins are free. So are CSV export, backup, Apple Health integration, iCloud sync and sharing by invitation. Pro includes Food recap, photo PDFs, extra cards, Flip through your month and color themes. Pro also lets you search the map, filter pins by stars or tags and share the map as an image. Monthly and yearly plans renew automatically. Eligible first-time subscribers can try the yearly plan free for one month.",
+    "privacy": "Meal photos are identified on your device. Sync and sharing by invitation are separate options. Each saves copies of photos and notes in your iCloud. Place names, locations and past meal suggestions sync across your devices and are excluded from invitations. Both options exclude calorie fields, past mood entries and Health integration data. Manual backups include calories and past moods. CSV exports have fields for notes, calories you entered, place names, latitude and longitude. Place searches can send a name you type or the search location to Apple Maps.",
     "faq": [
       {
-        "question": "Is there a food diary app that doesn’t make me count calories?",
-        "answer": "Food Photo Diary keeps a calendar of your meals from photos alone. Calories are optional: nothing is estimated from the photo, and the daily total only adds numbers you type in yourself."
+        "question": "Can I keep a photo diary without counting calories?",
+        "answer": "Yes. You can leave the dish name and calories blank. The app won’t estimate calories from photos."
       },
       {
-        "question": "Can I keep a photo food journal for free?",
-        "answer": "Yes. Logging meal photos, the calendar, search, importing several past photos at once, saving the restaurant name and the monthly summary are free. Pro (an auto-renewing subscription) adds look-backs, photo PDF reports, extra monthly card templates, the dining map and color themes."
+        "question": "How do I find a dish I made before?",
+        "answer": "Open Look back → Grid and select Home cooking. You don’t need a dish name. Filter by tag or search dish names, places and notes."
       },
       {
-        "question": "I forgot to log my meals. Can I add old meal photos later, all at once?",
-        "answer": "Yes. Use Import Several to find meal photos on your device and choose the ones to add. Each entry uses the photo’s original time."
+        "question": "What can my family see if I invite them?",
+        "answer": "They can see past and future photos, dates, times, dish names, notes and Home cooking or Eating out labels. They can’t edit entries. Calorie fields and locations are excluded, but anything in a photo or note is visible."
       },
       {
-        "question": "How far back can I add meal photos from my camera roll?",
-        "answer": "Up to one year. You can search the last two weeks, one month, three months or a year."
+        "question": "Can I log several photos at once?",
+        "answer": "Yes. Open Import Photos, uncheck any photos you want to skip and tap Save at the bottom. To leave names blank on supported devices, turn off Suggest dish names in Settings."
       },
       {
-        "question": "Can I keep track of which restaurants I ate at, for free?",
-        "answer": "Yes. Open the photo and add the restaurant or place. Seeing them on the dining map requires Pro."
+        "question": "Can I add photos older than a year?",
+        "answer": "Yes. Use Choose Photo to pick older images yourself. Look further back searches the last two weeks, one month, three months or one year."
       },
       {
-        "question": "Can I see when I usually eat and how often I eat out?",
-        "answer": "Yes. The free monthly summary shows when you ate breakfast, lunch and dinner and how often you cooked at home or ate out."
+        "question": "What if I forgot to take a photo?",
+        "answer": "You can save just a dish name or note. Open the day on the calendar, tap + and select Record Without a Photo."
       },
       {
-        "question": "Does it calculate calories from a photo of my meal?",
+        "question": "How much of the diary can I use for free?",
+        "answer": "You can log and import photos, search the grid, open map pins and invite family for free. Open a day to see meal times or Summary to see how many days you logged. The breakdown of home cooking and dining out requires Pro."
+      },
+      {
+        "question": "Can I see restaurants on the map for free?",
+        "answer": "Yes. Open Look back → Map and tap a restaurant pin. Home-cooked meals stay off the restaurant list. Turn on Show home on the map to see one home marker based on home-cooked meals with a location. This setting is off by default."
+      },
+      {
+        "question": "Does the app calculate calories from photos?",
         "answer": "No. The daily total adds up only calories you enter. Dish name suggestions do not estimate calories."
       },
       {
-        "question": "Can I log a meal if I forgot to take a photo?",
-        "answer": "Yes. You can enter a dish name or a note on its own."
-      },
-      {
-        "question": "Can I show my meals to family, and can they change them?",
-        "answer": "You can share with people you invite, and they can only view. They can see past and future meal photos, dates, times, dish names, notes and home cooking or eating out tags. Sharing is free."
-      },
-      {
-        "question": "Does it work with Apple Health, and does it read my health data?",
+        "question": "Does the app read my Apple Health data?",
         "answer": "It never reads your Apple Health data. If you turn on Apple Health integration, it writes only the calories you enter as dietary energy. It is off by default."
       }
     ],
@@ -5754,9 +5755,9 @@
         "short_description": "カロリーを入力せずに、無料で食事の写真をカレンダーに残せます。撮りためた写真もまとめて記録できます。",
         "meta_description": "ごはんスナップは、食事の写真をまとめてカレンダーに記録できます。お店や場所の記録、月のまとめは無料です。写真からカロリーは推定しません。",
         "overview": [
-          "カロリーを入力せずに、無料で食事の写真をカレンダーに残せます。今撮った写真も、撮りためた写真も使えます。記録には写真を撮った時刻が入ります。",
-          "お店の名前や場所も無料で残せます。Proの外食マップには、場所を付けた食事が並びます。テイクアウトも表示し、「自炊」の記録は除きます。",
-          "無料の「月のまとめ」では、朝昼夜の食事の時間帯や、自炊と外食の割合が分かります。食べたものや量を評価したり、医療や栄養に関する助言をしたりしません。"
+          "カロリーを入力せずに、無料で食事の写真をカレンダーに残せます。今撮った写真も、撮りためた写真も使えます。撮影日時が分からない写真は、日付と時刻を確認して直せます。",
+          "先週、何を作ったっけ？ 「見返す」→「一覧」で「自炊」を選ぶと、家で作った料理の写真だけが並びます。料理名を忘れても、メモに書いた言葉で探せます。",
+          "食べた時刻はカレンダーで日付を開くと分かります。無料の「まとめ」には、その月に記録した日数が出ます。タグや星3つを付けた場合は、いちばん多いタグとその件数、星3つの件数も確認できます。"
         ],
         "target_users": [
           "カロリーを数えずに食事日記をつけたい方",
@@ -5764,68 +5765,96 @@
           "どのお店で何を食べたか残したい方"
         ],
         "features": [
-          "「写真からまとめて記録」で、端末内のごはん写真を探して一度に記録できます。1年前までさかのぼれます。",
-          "撮影時刻から朝・昼・夜・間食を自動で選びます。あとから変更できます。",
-          "対応端末では写真から料理名の候補を出します。まとめて取り込むときは空欄だけに入ります。候補は設定でオフにできます。",
-          "写真がなくても、料理名やメモだけで記録できます。カロリーは自分で入力した分だけを日ごとに合計します。",
-          "お店や場所を記録できます。自炊・外食・テイクアウトのタグも付けられます。",
-          "お店のページで、行った回数・前に食べたもの・メモ・写真をまとめて見返せます。外食の回数に応じて、ジャンルごとのバッジも集まります。",
-          "その月のごはんを「月の物語」として表紙から順に見返せます。",
-          "無料の「月のまとめ」で、食事の時間帯や自炊と外食の割合を確認できます。",
-          "自分のiCloudへの同期と、招待した人だけが閲覧できる共有は無料です。",
-          "記録を短くまとめたり、時刻順に並べたりするための文章を用意できます。送り先のAIは自分で選べます。",
-          "記録と写真を1つのファイルにバックアップできます。戻すときに同じ記録は重複しません。",
+          "「取り込む」で、端末内の食事写真を最長1年前まで探せます。候補を確認して、必要な写真だけをまとめて保存できます。",
+          "写真アプリの共有メニューから、ごはんスナップに写真を渡せます。次にアプリを開いたときに、写真を確認して保存します。",
+          "朝・昼・夜・間食の区分はあとから変更できます。取り込んだ写真は、時刻の近い食事と同じ区分になることがあります。",
+          "対応端末では、撮影画面で候補をタップすると料理名が入ります。「取り込む」では候補があれば空欄の料理名に自動で入ります。",
+          "店名は「外食」か「テイクアウト」を選ぶと入力できます。テイクアウトのピンには検索で選んだお店の位置を使います。",
+          "お店のページで過去の食事やメモ、写真を見返せます。「お店のふりかえり」では、全期間で訪問回数の多い上位3店を無料で見られます。",
+          "「外食」を選んで店名を保存すると、ジャンル別のバッジが集まります。同じお店は1日1回と数えます。",
+          "Proの「食べたもののふりかえり」では朝・昼・夜・間食の記録件数が分かります。自炊・外食・テイクアウトの割合は、この区分を選んだ記録だけで計算します。",
+          "基本の月カードは無料です。Proでは「まとめ」→「ごはんカード」→「月のごはんをめくる」で、その月の写真を順に見られます。",
+          "写真の料理を家で作る方法など、AIへの質問を選べます。自分で質問を書いて保存することもできます。質問を使うと、共有画面が開く前に店名やメモを含む記録がクリップボードにコピーされます。設定に応じて写真もコピーされます。渡す先は自分で選べます。",
+          "記録と写真を1つのファイルにバックアップできます。復元時に同じIDの記録は追加しません。",
           "ホーム画面のウィジェットで最新の食事写真を見られます。"
         ],
         "how_to_use": [
-          "食事の写真を撮ります。撮りためた写真は「写真からまとめて記録」で選びます。",
-          "朝・昼・夜・間食の区分を確認し、必要なら直します。",
-          "写真を開いて、料理名やメモ、お店や場所を必要に応じて書き足します。",
-          "カレンダーで写真を見返したり、「月のまとめ」で食事の時間帯を確認したりします。"
+          "写真を撮ったら「保存する」を押します。撮りためた写真は「取り込む」で必要な写真にだけチェックを残し、下の「○件を記録」を押します。",
+          "日付と時刻、朝・昼・夜・間食の区分を確認し、必要なら直します。",
+          "家で作った料理は「自炊」を選びます。次に試したいことをメモに残せます。",
+          "受診時は日付を開いて写真をタップし、指で広げて見せられます。数日分を渡すなら、Proの写真つきPDFで期間を選び、内容を確認してから渡します。",
+          "家族に過去と今後の記録を見せたいときは、設定の「見てもらう共有」から無料で招待できます。"
         ],
-        "pricing": "写真の記録、カレンダー、検索、CSV、バックアップ、ヘルスケア連携、お店や場所の記録は無料です。iCloud同期、招待した人への共有、月のまとめも無料です。ごはんスナップ Proでは、ふりかえり、写真つきPDFレポート、月カードの追加テンプレート、外食マップを使えます。月額・年額ともに自動更新です。対象の方は初回登録時に年額プランを1か月無料で試せます。",
-        "privacy": "iCloud同期をオンにすると、写真・メモ・以前の食事の候補データを自分のiCloudに保存します。カロリー欄・食後の気分・ヘルスケア連携の情報は端末内だけに残ります。共有用のコピーは自分のiCloud容量を使います。カロリー、気分、ヘルスケア、場所、候補データ、品目ID、テイクアウトのタグは共有しません。「近くのお店から選ぶ」を使うときだけ現在地をAppleマップに送ります。",
+        "pricing": "写真の記録、カレンダー、一覧の検索、まとめ、お店の記録と地図のピンは無料です。CSV書き出し、バックアップ、ヘルスケア連携、iCloud同期、招待共有も無料です。Proでは食べたもののふりかえり、写真つきPDF、追加のカード、「月のごはんをめくる」、色のテーマが使えます。地図上の文字検索、星やタグでの絞り込み、地図画像の共有もProの機能です。月額・年額ともに自動更新です。対象の方は初回登録時に年額プランを1か月無料で試せます。",
+        "privacy": "食事写真の判定は端末内で行います。同期と招待共有は別々に設定でき、それぞれ自分のiCloudに写真とメモのコピーを保存します。店名・位置・過去の食事の候補は自分の端末間で同期できますが、招待した人には共有しません。どちらもカロリー欄、以前の気分、ヘルスケア連携情報は含みません。手動バックアップにはカロリーと以前の気分も入ります。CSVにはメモ、入力したカロリー、店名、緯度・経度の欄があります。お店を探すときは、入力した店名や検索に使う位置をAppleマップに送ることがあります。",
         "faq": [
           {
-            "question": "カロリー計算をしない食事記録アプリはありますか？",
-            "answer": "ごはんスナップは、写真だけでごはんのカレンダーができます。カロリーは入れたい時だけ。写真からカロリーを推定することはなく、1日の合計は自分で入れた数字だけを足します。"
+            "question": "カロリーを数えずに、毎日写真だけで記録できる？",
+            "answer": "はい。料理名もカロリーも空欄で保存できます。写真からカロリーは推定しません。"
           },
           {
-            "question": "写真だけの食事記録は無料でできますか？",
-            "answer": "はい。写真での記録、カレンダー、検索、過去の写真のまとめ取り込み、お店の名前の保存、月のまとめは無料です。Pro(自動更新のサブスク)では、ふりかえり、写真つきPDFレポート、月カードの追加テンプレート、外食マップ、色のテーマが使えます。"
+            "question": "前に作ったおかずを探せる？",
+            "answer": "「見返す」→「一覧」で「自炊」を選びます。料理名がなくても探せます。タグで絞ったり、料理名・店名・メモの言葉で検索したりできます。"
           },
           {
-            "question": "記録し忘れた食事の写真を、あとからまとめて登録できますか？",
-            "answer": "はい。「写真からまとめて記録」で、端末内のごはん写真を探して選べます。時刻はそれぞれの写真を撮った時刻になります。"
+            "question": "離れて暮らす家族を招待すると、どこまで見える？",
+            "answer": "過去と今後の写真・日時・料理名・メモ・自炊と外食の区分が見えます。相手は編集できません。カロリー欄や位置は共有しませんが、写真やメモに残した内容は見えます。"
           },
           {
-            "question": "どのくらい前の写真まで取り込めますか？",
-            "answer": "最長で1年前までさかのぼって探せます。期間は2週間・1か月・3か月・1年から選べます。"
+            "question": "撮りためた写真をまとめて記録できる？",
+            "answer": "はい。「取り込む」で必要な写真にだけチェックを残し、下の「○件を記録」を押します。料理名を空欄にしたい場合は、対応端末で設定の「料理名の候補を出す」をオフにできます。"
           },
           {
-            "question": "行ったお店の名前も無料で残せますか？",
-            "answer": "はい。写真を開いて、お店や場所を書き足せます。地図で見る外食マップにはProが必要です。"
+            "question": "1年以上前の写真も入る？",
+            "answer": "はい。古い写真は「写真を選ぶ」で直接選べます。「もっと前の写真を探す」で選べる期間は2週間・1か月・3か月・1年です。"
           },
           {
-            "question": "いつ食べているか、外食がどのくらいかを見られますか？",
-            "answer": "はい。無料の「月のまとめ」で、朝昼夜に食べた時間帯と、自炊や外食の割合が分かります。"
+            "question": "写真を撮り忘れた日はどうすればいい？",
+            "answer": "料理名かメモだけで保存できます。カレンダーで日付を開き、＋を押して「写真なしで記録」を選びます。"
           },
           {
-            "question": "食事の写真からカロリーを計算してくれますか？",
+            "question": "写真での記録はどこまで無料？",
+            "answer": "写真の保存や取り込み、一覧の検索、地図のピン、招待共有は無料です。食べた時刻は日別に、記録した日数は「まとめ」で確認できます。自炊や外食の割合を見るにはProが必要です。"
+          },
+          {
+            "question": "行ったお店を地図で見るのは無料？",
+            "answer": "はい。「見返す」→「マップ」でお店のピンを無料で開けます。自炊の記録はお店の一覧に入りません。「自宅を地図に表示」をオンにすると、位置情報のある自炊の記録から家の印が1つ出ます。初期設定はオフです。"
+          },
+          {
+            "question": "写真からカロリーを計算してくれる？",
             "answer": "いいえ。料理名の候補が出ても、カロリーは推定しません。自分で入力した分だけを日ごとに合計します。"
           },
           {
-            "question": "写真を撮り忘れた食事も記録できますか？",
-            "answer": "はい。料理名やメモだけでも記録できます。"
-          },
-          {
-            "question": "家族に食事の記録を見せられますか？相手は編集できますか？",
-            "answer": "招待した人だけに見せられます。相手は見るだけで、編集はできません。過去と今後の食事の写真・日時・料理名・メモ・自炊や外食のタグが見えます。共有は無料です。"
-          },
-          {
-            "question": "ヘルスケアと連携できますか？データを読み取りますか？",
+            "question": "ヘルスケアのデータも読み取る？",
             "answer": "ヘルスケアのデータを読み取ることはありません。連携をオンにすると、入力したカロリーだけを「食事エネルギー」に書き込みます。初期設定はオフです。"
           }
+        ]
+      },
+      "ko": {
+        "overview": [
+          "사진 식단 일기는 먹은 음식을 사진으로 남기는 앱입니다. 사진을 찍고 저장하면 달력에 식사가 하나씩 쌓입니다. 메뉴와 칼로리는 원할 때만 적습니다.",
+          "사진을 찍은 뒤 ‘저장’을 누르세요. ‘사진 가져오기’에서 기기에 저장된 최근 1년간의 식사 사진을 찾을 수 있습니다. 더 오래된 사진은 ‘사진 선택’에서 직접 고르세요. 원하는 사진만 체크한 뒤 아래의 ‘○건 기록’을 누르세요.",
+          "촬영 날짜와 시간이 없는 사진은 날짜와 시간을 확인하고 수정하세요. 가져온 사진은 비슷한 시간에 기록한 식사와 같은 식사 유형으로 분류될 수 있습니다. 사진이 없다면 달력에서 날짜를 열고 +를 누른 뒤 ‘사진 없이 기록’을 선택하세요. 메뉴나 메모만 남길 수 있습니다.",
+          "지원 기기에서는 촬영 화면에서 추천 음식 이름을 눌러 입력할 수 있습니다. 사진을 가져올 때는 추천 이름이 있으면 빈칸만 자동으로 채웁니다. 설정에서 ‘음식 이름 추천’을 끌 수 있습니다. 사진으로 칼로리를 추정하지 않습니다. 하루 합계에는 직접 입력한 칼로리만 포함됩니다.",
+          "집에서 만든 음식을 찾으려면 ‘돌아보기’ → ‘그리드’에서 ‘집밥’을 선택하세요. 메모에 적은 단어로도 검색할 수 있습니다. ‘외식’이나 ‘포장’을 선택하면 가게 이름을 입력할 수 있습니다. ‘지도’에서 가게 핀을 무료로 열어 볼 수 있습니다."
+        ]
+      },
+      "zh-hans": {
+        "overview": [
+          "拍照饮食日记用照片留住你吃过的每一餐。拍张照片，保存后日历里就多了一条记录。菜品和热量，想记的时候再填。",
+          "拍照后，轻点“存储”。已有的照片可以用“导入照片”在设备上查找，最多可查找过去一年的餐食照片。更早的照片可以点“选择照片”手动选取。只勾选想保留的照片，再点底部的“记录○条”。",
+          "如果照片没有拍摄日期和时间，可以核对并修改。导入的照片可能会沿用相近时间的早餐、午餐、晚餐或加餐分类。忘了拍照？在日历中打开当天，轻点“+”，再选“不带照片记录”，只填菜名或备注就能保存。",
+          "在支持的设备上，轻点拍摄界面中的推荐菜名即可填入。导入照片时，如有推荐菜名，只会自动填写空白的菜名栏。你可以在设置中关闭“推荐菜名”。应用不会根据照片估算热量，每天只合计你填写的热量。",
+          "想找以前做过的菜？打开“回顾”→“网格”，选择“在家做饭”，也可以搜索备注里的词。选择“外出就餐”或“外带”后可以填写店名。在“地图”上轻点餐厅标记即可免费查看记录。"
+        ]
+      },
+      "zh-hant": {
+        "overview": [
+          "拍照飲食日記用照片留下你吃過的每一餐。拍張照片，儲存後行事曆裡就多了一筆紀錄。餐點名稱與熱量，想記的時候再填。",
+          "拍照後，點一下「儲存」。如果已經拍好照片，可用「匯入照片」在裝置上搜尋過去一年內的餐點照片。更早的照片可點「選擇照片」自行挑選。只勾選想保留的照片，再點下方的「記錄○筆」。",
+          "如果照片沒有拍攝日期和時間，可以核對並修改。匯入的照片可能會沿用相近時間的早餐、午餐、晚餐或點心分類。忘了拍照？在行事曆中開啟當天，點一下「+」，再選「不含照片記錄」，只填餐點名稱或備註就能儲存。",
+          "在支援的裝置上，點一下拍攝畫面中的建議名稱即可填入。匯入照片時，若有建議名稱，只會自動填入空白的餐點名稱欄。你可以在設定中關閉「建議料理名稱」。App 不會根據照片估算熱量，每天只加總你填寫的熱量。",
+          "想找以前做過的菜？開啟「回顧」→「格狀」，選擇「在家煮」，也可以搜尋備註裡的字詞。選擇「外食」或「外帶」後就能填寫店名。在「地圖」上點一下餐廳標記即可免費查看紀錄。"
         ]
       }
     },
