@@ -4299,16 +4299,16 @@
   },
   "6789844137": {
     "slug": "blur-before-share",
-    "short_description": "Hide faces, names, addresses, and license plates with blur, mosaic, or black before you share a photo. Everything runs on your device.",
-    "meta_description": "Blur Before Share hides faces, names and addresses in photos with blur, mosaic or black before you share. Auto face cover, no location data, all on-device.",
+    "short_description": "Cover faces in photos and videos on your device. Free exports have no watermark.",
+    "meta_description": "Blur faces in group photos and videos on your iPhone with Blur Before Share. Learn how to hide names, track a face and export without sound or a watermark.",
     "categories": [
       "tap-tools",
       "photo-memory"
     ],
     "overview": [
-      "Blur Before Share hides faces, names, addresses, license plates, and anything else you do not want to show, right before you share a photo. Draw with your finger over the parts to hide, pick an effect, and save or share the result. Your original photo is never changed.",
-      "Pick the effect that fits what you are hiding: blur to softly hide faces and backgrounds, mosaic with large pixel blocks that keep the photo looking natural, or a solid black cover, the surest choice for text. You can mix all three in one photo. When you open a photo, Cover Faces finds faces on your device and covers them automatically; tap the × to uncover any one of them.",
-      "The copy you save or share is re-rendered from scratch, so it carries no location (GPS) or camera metadata from the original. There is no account, no upload, and no ads. Every tool is free, and you can save or share up to 3 blurred photos a day for free. Blur Before Share Pro removes the daily limit. The app is available in 25 languages."
+      "Open a photo to blur detected faces on your device. To pixelate them, choose Mosaic and tap Cover Faces again. Then tap × on each face you want to show.",
+      "You can mix blur, mosaic and black in one photo. For names and addresses, choose Black and Box first, then draw around the text with a little room to spare. Your original photo stays unchanged.",
+      "Select up to 3 minutes of video for free or 10 minutes with Pro. Check the face covers and audio settings before exporting."
     ],
     "target_users": [
       "People posting screenshots that contain names, chats, or account details",
@@ -4317,65 +4317,62 @@
       "Sellers and social media users who want addresses, license plates, or bystanders hidden"
     ],
     "features": [
-      "Three effects: blur, mosaic, and black, mixed freely in one photo",
-      "Draw over the parts to hide with your finger",
-      "Cover Faces finds and covers faces automatically on your device; tap × to uncover any one, or search again",
-      "Undo and reset (Undo even brings everything back after a reset)",
-      "Touch and hold to compare with the original",
-      "Saved and shared copies contain no location or camera metadata",
-      "Your original photo is never modified",
-      "No account, no upload, no ads; everything runs on your device",
-      "Free to use up to 3 saved or shared photos a day, with an optional Pro subscription for no daily limit",
-      "Available in 25 languages"
+      "Mix blur, mosaic and black in a photo. In a video, all covers use the same effect.",
+      "Find Text highlights possible text, QR codes and barcodes. Select what to hide and tap Black Out Selected. Check printed ticket numbers too.",
+      "For a photo of your child, choose an effect and tap Hide Background. Use Black and Box for any names or signs still visible.",
+      "Tap a warning triangle on the video timeline to check the scene at half speed.",
+      "If you reset a photo by mistake, tap Undo right away to restore your edits.",
+      "Press and hold the eye button to compare your edits with the original photo.",
+      "No account or ads. Even free exports have no watermark."
     ],
     "how_to_use": [
-      "Open the app and pick a photo.",
-      "Faces are found on your device and covered automatically; tap × to uncover any you do not want hidden.",
-      "Draw with your finger over faces, names, addresses, or anything else to hide, and choose blur, mosaic, or black.",
-      "Mix effects, or use undo and reset until it looks right. Touch and hold to compare with the original.",
-      "Save the copy or share it directly."
+      "Open a photo or tap Choose a Screenshot.",
+      "To pixelate detected faces, choose Mosaic and tap Cover Faces again. Then tap × on each face you want to show.",
+      "Choose an effect before drawing over missed areas. For names or addresses, choose Black and Box and draw just outside the text.",
+      "For video, tap Cover a Video and select a clip. To track a moving face, select its cover and tap Follow Face.",
+      "Check the edges of the photo. For video, watch the whole clip, check the audio settings and tap Make Video. Save or share the copy."
     ],
-    "pricing": "Blur Before Share is free to download and has no ads. Every tool is free, and you can save or share up to 3 blurred photos a day for free. Blur Before Share Pro removes the daily limit, with a yearly subscription that includes a 1-week free trial or a monthly one; people who used the app before version 1.4 keep unlimited saving and sharing without Pro. Check the App Store listing for current prices and details.",
-    "privacy": "Everything runs on your device: no account, no upload, no ads. The copy you save or share is re-rendered from scratch, so it carries no location (GPS) or camera metadata from the original, and your original photo is never modified. Faces are found on your device.",
+    "pricing": "Free exports have no watermark. You can normally save or share up to 3 items a day across photos and videos. Export up to 3 minutes of video as MOV for free. Pro removes the daily limit and supports clips up to 10 minutes. You can also choose MP4 and Original resolution. Choose monthly or yearly. When offered, a one-week trial appears on the yearly plan for eligible users. If the app confirms you used it before version 1.4, you keep unlimited daily saves and shares. The same Pro requirements apply to video length and export options.",
+    "privacy": "Face detection and editing run on your device. Your original photo stays unchanged. Photo copies omit the original location and camera metadata. Video export requires at least one cover and omits the original location data.",
     "faq": [
       {
-        "question": "How do I blur a face in a video on iPhone?",
-        "answer": "Choose a video up to three minutes long in Blur Before Share, place an oval or rectangular cover on the face and tap Follow Face. Play through the result and check the coverage before exporting. The audio is retained."
+        "question": "How do I blur someone who walks into a video halfway through?",
+        "answer": "If their face is visible, pause there and tap Cover Faces. If the app misses them, use Add Area to cover the face. To track it, select the cover and tap Follow Face. Watch the whole clip before sharing."
       },
       {
-        "question": "How can I pixelate or black out personal information in a screenshot before sharing it?",
-        "answer": "Open the screenshot, draw over the information with your finger and choose mosaic or solid black. Use an opaque black cover for names, addresses and other sensitive text. Check the full image before saving a copy."
+        "question": "Can I save a video for free without a watermark?",
+        "answer": "Yes, you can save without a logo or watermark. You can normally save or share up to 3 items a day across photos and videos for free, with clips up to 3 minutes each. Pro removes the daily limit and supports clips up to 10 minutes, MP4 and Original resolution."
       },
       {
-        "question": "Is there a face blur app that works offline without uploading my photos?",
-        "answer": "Blur Before Share processes photos and videos on your device, without an account, upload or ads. Faces detected in photos are covered automatically; review the photo and cover anything else by hand."
+        "question": "How do I show only my child’s face in a group photo and hide name tags?",
+        "answer": "Choose Mosaic, tap Cover Faces again and then tap × on your child’s face. Draw over any missed faces. Choose Black and Box to cover name tags."
       },
       {
-        "question": "Can pixelated or blurred text be recovered, and how should I hide text in an image?",
-        "answer": "Do not treat blur or mosaic as a guarantee that text cannot be inferred. For sensitive text, use a solid black cover over the entire area and inspect the saved copy before sharing."
+        "question": "How do I hide a moving license plate in dashcam footage?",
+        "answer": "Tap Add Area, choose Box and cover the plate with a margin around all four corners. Tap Track from Here. Check the footage before and after that moment. If the box slips, reposition it there and track again."
       },
       {
-        "question": "How do I remove location data from a photo or video before posting it?",
-        "answer": "Blur Before Share creates a new photo copy without the original GPS or camera metadata and exports video without location data. The original photo is unchanged. Check for visible clues such as addresses as well."
+        "question": "Can someone still read blurred text in a screenshot or document photo?",
+        "answer": "Blur or mosaic can leave enough clues to guess the text. Tap Find Text, select what to hide and tap Black Out Selected. Choose Black and Box to cover missed or previously blurred text with a margin. Check the edges of the copy before sending it."
       },
       {
-        "question": "How do I pixelate a child’s face in a photo before sharing it?",
-        "answer": "Open the photo and review the automatic face covers. Choose mosaic, remove any unwanted cover with ×, and draw over any missed area before saving or sharing."
+        "question": "Does blurring faces also remove voices and location?",
+        "answer": "Edited copies omit the original location data, but voices can still be heard. Check for visible clues like name tags and street signs. To remove all sound, tap the gear next to Make Video, turn Audio off and check for No audio."
       },
       {
-        "question": "Is there a free app to blur faces in photos and videos on iPhone?",
-        "answer": "Every tool is free, with up to three saves or shares a day. The optional monthly or yearly Pro subscription removes that limit, and eligible annual subscribers may receive a one-week trial. Current conditions appear in the App Store."
+        "question": "Can I edit without uploading my photo?",
+        "answer": "Yes. Face detection and editing run on your device without uploading the photo for processing. When you share, the edited copy goes to the app or recipient you choose."
       }
     ],
     "locales": {
       "ja": {
         "name": "モザイク・ぼかし - Blur Before Share",
-        "short_description": "写真の顔・名前・住所・車のナンバーを、共有の前にぼかし・モザイク・黒塗りでサッと隠せます。処理はすべて端末内で行います。",
-        "meta_description": "Blur Before Shareで集合写真の顔をぼかす方法。見せたい顔だけ×でカバーを外せます。動画では顔にカバーを置いて追跡します。",
+        "short_description": "写真や動画の顔を端末内で隠せます。名前や住所は黒塗りに。無料でも透かしは付きません。",
+        "meta_description": "Blur Before Shareで集合写真の顔をぼかす方法。見せたい顔は×でカバーを外せます。動画で途中から映る人の隠し方や、声を消して保存する手順も紹介します。",
         "overview": [
-          "モザイク・ぼかし - Blur Before Shareは、写真に写った顔・名前・住所・車のナンバーなど、見せたくない部分を共有の前にサッと隠すアプリです。隠したい場所を指でなぞって効果を選び、保存または共有するだけ。元の写真は変更されません。",
-          "隠す対象に合わせて効果を選べます。顔や背景をやわらかく隠すぼかし、大きな四角で写真の雰囲気を残して隠すモザイク、完全に見えなくする黒塗り（文字を隠すならいちばん確実）の3種類で、1枚の中で自由に併用できます。写真を開くと「顔を隠す」が端末の中で顔を見つけて自動で隠し、隠さなくていい顔は×で外せます。",
-          "保存・共有するコピーは一から描き直すため、元の写真の位置情報（GPS）や撮影情報は含まれません。アカウント不要・アップロードなし・広告なしです。道具はすべて無料で、写真と動画の保存・共有は合わせて1日3件まで無料。Blur Before Share Proなら1日の保存・共有の回数制限がなくなります。25言語に対応しています。"
+          "写真を開くと、見つかった顔にぼかしが付きます。モザイクに変えるには「モザイク」を選び、もう一度「顔を隠す」を押します。最後に、見せたい顔の×を押します。",
+          "写真では、ぼかし・モザイク・黒塗りを併用できます。名前や住所は「黒塗り」と「四角」を選び、文字より少し広く囲みます。元の写真は変わりません。",
+          "動画は使う区間を無料で3分、Proで10分まで選べます。書き出す前に、顔の隠し漏れと音声の設定を確認してください。"
         ],
         "target_users": [
           "名前・チャット・アカウント情報が写ったスクリーンショットを投稿する方",
@@ -4384,60 +4381,57 @@
           "フリマやSNSで、住所・車のナンバー・写り込んだ人を隠したい方"
         ],
         "features": [
-          "ぼかし・モザイク・黒塗りを1枚の中で自由に併用",
-          "隠したい場所を指でなぞって隠せる",
-          "「顔を隠す」で端末内の顔を自動で見つけて隠す。×で外す、タップで探し直しもできる",
-          "ひとつ戻す・リセット（リセットしても「ひとつ戻す」で元どおり）",
-          "長押しで元の写真と見比べ",
-          "保存・共有するコピーに位置情報・撮影情報なし",
-          "元の写真は変更しない",
-          "アカウント不要・アップロードなし・広告なし。すべて端末内で処理",
-          "写真と動画の保存・共有は合わせて1日3件まで無料。制限をなくすPro（サブスクリプション）は任意",
-          "25言語に対応"
+          "写真ではぼかし・モザイク・黒塗りを併用できます。動画の効果はすべての枠に共通です。",
+          "「文字を見つける」で文字やQRコード、バーコードの候補が出ます。隠す所を選び、「選んだ所を黒塗り」を押します。チケットに印字された番号も確認してください。",
+          "子どもの写真は、効果を選んで「背景を隠す」を押します。名札や看板の文字が残ったら、黒塗りで囲みます。",
+          "動画の時間の目盛りに三角の印があれば、押して前後を0.5倍速で確認できます。",
+          "写真を誤ってリセットしたら、すぐに「ひとつ戻す」で元に戻せます。",
+          "目のボタンを長押しすると、元の写真と見比べられます。",
+          "登録不要で広告はありません。無料でも透かしは付きません。"
         ],
         "how_to_use": [
-          "アプリを開き、写真を選びます。",
-          "顔は端末の中で見つけて自動で隠されます。隠さなくていい顔は×で外します。",
-          "顔・名前・住所など隠したい部分を指でなぞり、ぼかし・モザイク・黒塗りから効果を選びます。",
-          "効果を併用したり、ひとつ戻す・リセットで整えます。長押しで元の写真と見比べられます。",
-          "コピーを保存するか、そのまま共有します。"
+          "写真を開きます。スクリーンショットは「スクショから選ぶ」で開けます。",
+          "顔をモザイクにするには「モザイク」を選び、もう一度「顔を隠す」を押します。最後に、見せたい顔の×を押します。",
+          "隠し漏れは効果を選んでから指でなぞります。名前や住所は「黒塗り」と「四角」で文字より少し広く囲みます。",
+          "動画なら「動画を隠す」で使う区間を選びます。動く顔を追うには、その顔の枠を選んで「顔を追いかける」を押します。",
+          "写真は端まで確認します。動画は最後まで再生し、音声の設定を確かめて「動画を作る」を押します。コピーを保存または共有します。"
         ],
-        "pricing": "Blur Before Shareは無料でダウンロードでき、広告もありません。道具はすべて無料で、写真と動画の保存・共有は合わせて1日3件まで無料です。Blur Before Share Proなら1日の保存・共有の回数制限がなくなります（年額は1週間の無料体験つき、または月額）。1.4より前からお使いの方は、Proなしでも制限なく保存・共有できます。最新の価格・内容はApp Storeでご確認ください。",
-        "privacy": "処理はすべて端末内で行い、アカウント登録・アップロード・広告はありません。保存・共有するコピーは一から描き直すため、元の写真の位置情報（GPS）や撮影情報は含まれず、元の写真も変更されません。顔の検出も端末の中で行います。",
+        "pricing": "無料でも透かしは付きません。写真と動画の保存・共有は通常、合わせて1日3件までです。動画は3分までの区間をMOVで書き出せます。Proは1日の件数制限がなく、動画は10分までです。MP4と「元のサイズ」も選べます。月額と年額があります。年額の1週間無料体験は、提供期間中に対象の方だけに表示されます。1.4より前からの利用が確認できた方は、Proなしでも1日の件数制限がありません。3分を超える区間やMP4、「元のサイズ」にはProが必要です。",
+        "privacy": "顔の検出と加工は端末内で行います。元の写真は変わりません。写真のコピーには元の位置情報や撮影情報が残りません。動画の書き出しには、少なくとも1か所を覆う必要があります。書き出した動画に元の位置情報は残りません。",
         "faq": [
           {
-            "question": "iPhoneで動画の顔にモザイクをかけて追跡するには？",
-            "answer": "顔に楕円か四角のカバーを置き、顔の追跡を始めます。動画は無料で3分、Proで10分までです。再生して隠れているか確かめてから書き出してください。音声は残ります。"
+            "question": "動画の途中から映る人の顔も隠せる？",
+            "answer": "顔が隠れていない場面で一時停止し、「顔を隠す」を押します。枠が付かなければ「範囲を追加」で顔を覆います。追跡するには、その枠を選んで「顔を追いかける」を押します。最後まで再生して確認してください。"
           },
           {
-            "question": "スクショの名前や住所を共有前に黒塗りするには？",
-            "answer": "画像を開いて、隠す部分を指でなぞり、黒塗りを選びます。文字全体を不透明な黒で覆い、全体を見直してからコピーを保存・共有してください。"
+            "question": "無料で動画を保存するとロゴが入る？",
+            "answer": "アプリのロゴも透かしも入りません。無料では通常、写真と動画を合わせて1日3件まで保存・共有できます。動画は1本3分までです。Proは1日の件数制限がなく、動画は10分までです。MP4と「元のサイズ」も選べます。"
           },
           {
-            "question": "写真をアップロードせずオフラインで顔をぼかせるアプリは？",
-            "answer": "Blur Before Shareは写真も動画も端末内で処理し、登録・アップロード・広告はありません。写真で見つかった顔は自動で覆われるので、漏れがないか確認し、残った部分は手で隠してください。"
+            "question": "集合写真でうちの子の顔だけ残して、名札も隠すには？",
+            "answer": "「モザイク」を選んで「顔を隠す」をもう一度押し、最後にお子さんの顔の×を押します。見落とした顔は指でなぞります。名札は「黒塗り」と「四角」で囲みます。"
           },
           {
-            "question": "モザイクやぼかしの文字は復元されますか？どう隠せばいいですか？",
-            "answer": "モザイクやぼかしなら文字を推定できない、とは言い切れません。名前や番号などの重要な文字は全体を黒塗りし、保存したコピーを共有前に確認してください。"
+            "question": "ドラレコの映像で、動く車のナンバーを隠すには？",
+            "answer": "「範囲を追加」で「四角」を選び、ナンバーを少し広めに覆います。四隅まで入ったら「ここから追いかける」を押します。前後を再生し、ずれたらその場面で枠を直してもう一度追いかけます。"
           },
           {
-            "question": "投稿する写真や動画から位置情報を消すには？",
-            "answer": "Blur Before Shareは写真を新しく描き直し、元のGPSや撮影情報を含まないコピーを作ります。動画も位置情報を付けずに書き出し、元の写真は変更しません。画像に写った住所なども確認してください。"
+            "question": "スクショや書類の文字は、ぼかしても読める？",
+            "answer": "ぼかしやモザイクでは文字を推測できることがあります。「文字を見つける」で隠す所を選び、「選んだ所を黒塗り」を押します。漏れた文字やぼかした文字は「黒塗り」と「四角」で余白ごと覆えます。送るコピーを端まで確認してください。"
           },
           {
-            "question": "子どもの写真をSNSに載せる前に顔をモザイクにするには？",
-            "answer": "写真を開き、自動で付いた顔のカバーを確認してモザイクを選びます。隠さなくてよい顔は×で外し、隠れていない部分は指でなぞってから保存・共有します。"
+            "question": "顔を隠せば、声や撮影場所も消える？",
+            "answer": "コピーに元の位置情報は残りませんが、顔を隠しても声は消えません。看板や名札、表札が写っていないかも確認してください。動画の音をすべて消すには「動画を作る」のそばの歯車で「音声」をオフにし、「音声なし」を確認します。"
           },
           {
-            "question": "写真と動画に無料でモザイクをかけられますか？",
-            "answer": "Blur Before Shareの道具はすべて無料で、保存・共有は1日3件まで無料です。任意のProは月額または年額で、年額には1週間の無料体験があります。価格と現在の条件はApp Storeに表示されます。"
+            "question": "写真をアップロードせずに加工できる？",
+            "answer": "はい。顔の検出も加工も端末内で行い、加工のために写真を送りません。共有すると、選んだアプリや相手に加工後のコピーを渡します。"
           }
         ],
         "why": [
           "Blur Before Shareは、写真や短い動画の顔・個人情報をiPhoneの中で隠してから共有したい人のためのアプリです。ぼかし・モザイク・黒塗りを1本で使えます。",
-          "動画では、顔に楕円か四角のカバーを置いて追跡を始めます。無料で3分、Proで10分までです。音声は残るので、書き出す前に最後まで再生して、映像と音を確認してください。",
-          "アカウント・アップロード・広告はありません。写真のコピーには元の位置情報や撮影情報を含めず、動画も位置情報を付けずに書き出します。道具はすべて無料、保存・共有は1日3件まで無料で、Proでは制限がなくなります。名前や番号などの文字には黒塗りを使い、共有前に全体を確認してください。"
+          "「動画を隠す」で、長い動画から使う区間を選べます。無料で3分、Proで10分までです。途中から映る人も含め、最後まで再生して顔が隠れているか確認してください。",
+          "動画の音声は初期設定でオンです。試し再生を消音しても、書き出す動画の音は消えません。声も消すには「動画を作る」のそばの歯車で「音声」をオフにし、「音声なし」を確認してください。"
         ],
         "comparison": {
           "intro": "写真を少し塗るのか、動画の動く顔を隠すのか、複数の写真をまとめて加工するのかで選べます。",
@@ -4465,7 +4459,7 @@
               "option": "TrackBlur",
               "kind": "app",
               "good_at": "端末内で動画の顔を追い、タイムラインで確認できます。声の変更、自動字幕、言葉の消音にも対応します。",
-              "trade_off": "無料の書き出しは1日3回、1080pまで、小さな透かし付きです。Proでこれらの制限がなくなり、写真は別アプリで扱います。"
+              "trade_off": "TrackBlurの無料版は小さな透かし付きで、書き出しは1日3回、1080pまでです。TrackBlur Proでこれらの制限がなくなります。写真は別アプリで扱います。"
             },
             {
               "option": "Facepixelizer",
@@ -4474,7 +4468,7 @@
               "trade_off": "対応形式としてJPG・PNGが記載されています。傾いた顔や横向きの顔を見逃す場合があるとサイトに明記されています。"
             }
           ],
-          "summary": "写真を一度だけ塗るならマークアップ、声や字幕も加工するならTrackBlur、パソコンならFacepixelizerが合います。iPhoneで写真と短い動画をまとめて扱い、登録・アップロード・広告なしで共有前に隠したい人にはBlur Before Shareが向いています。"
+          "summary": "写真を一度だけ塗るならマークアップ、声や字幕も加工するならTrackBlur、パソコンならFacepixelizerが合います。iPhoneで写真と短い動画の両方を扱い、無料でも透かしを付けずに共有したい人にはBlur Before Shareが向いています。"
         },
         "best_for": [
           "家族の写真や短い動画を共有する前に、顔を隠したい人。",
@@ -4495,11 +4489,11 @@
       "es": {
         "name": "Blur Before Share",
         "short_description": "Difumina caras en fotos y vídeos en tu iPhone sin subir los archivos.",
-        "meta_description": "Con Blur Before Share puedes difuminar caras en fotos de grupo y seguir una cara en movimiento en vídeos de hasta 3 minutos gratis o 10 con Pro.",
+        "meta_description": "Difumina caras en fotos de grupo y sigue una cara en movimiento con Blur Before Share. Elige un fragmento de hasta 3 minutos gratis o 10 con Pro.",
         "overview": [
-          "Blur Before Share permite ocultar caras, nombres, direcciones, matrículas o placas de vehículos y otros datos antes de compartir una foto. Pasa el dedo por la zona, elige el efecto y guarda o comparte una copia. La foto original no se modifica.",
-          "Puedes combinar desenfoque, mosaico y cobertura negra en una misma foto. Para datos escritos, usa una cobertura negra opaca. Al abrir una foto, la app detecta caras en el dispositivo y las cubre automáticamente; toca × para quitar las coberturas que no necesites.",
-          "También puedes cubrir caras en vídeos de hasta tres minutos gratis o diez con Pro y hacer que la cobertura siga el movimiento. Revisa la reproducción antes de exportar; se conserva el sonido y se elimina la ubicación. Las copias de fotos se crean de nuevo y no conservan los metadatos originales de ubicación o cámara. No hay cuenta, subidas ni anuncios. Todas las herramientas son gratuitas y puedes guardar o compartir hasta tres archivos al día; Pro elimina ese límite. La app está disponible en 25 idiomas."
+          "Al abrir una foto, la app difumina las caras que detecta en el dispositivo. Para pixelarlas, elige «Mosaico» y vuelve a tocar «Tapar caras». Después, toca la × en las caras que quieras mostrar.",
+          "Puedes combinar desenfoque, mosaico y negro en una foto. Para nombres y direcciones, elige «Negro» y «Rectángulo» antes de cubrir el texto. Deja un margen alrededor. La foto original no cambia.",
+          "Elige un fragmento de hasta 3 minutos gratis o 10 con Pro. Revisa las caras y los ajustes de audio antes de exportar."
         ],
         "target_users": [
           "Personas que comparten capturas con nombres, conversaciones o datos de cuentas.",
@@ -4508,31 +4502,27 @@
           "Personas que publican anuncios de venta o contenido en redes y quieren tapar direcciones, placas o personas que aparecen de fondo."
         ],
         "features": [
-          "Desenfoque, mosaico y cobertura negra que se pueden combinar en una foto.",
-          "Oculta cualquier zona de una foto pasando el dedo por encima.",
-          "Detección y cobertura automática de caras en fotos, dentro del dispositivo; toca × para quitar una cobertura.",
-          "Seguimiento de caras en vídeos de hasta 3 minutos en la versión gratuita y de hasta 10 minutos con Pro.",
-          "Revisa el vídeo antes de exportar; el sonido se conserva y la ubicación se elimina.",
-          "Deshacer y restablecer; también puedes deshacer un restablecimiento.",
-          "Mantén pulsado para comparar la foto con el original.",
-          "Copias de fotos sin los metadatos originales de ubicación o cámara; la foto original no cambia.",
-          "Sin cuenta, subidas ni anuncios; procesamiento en el dispositivo.",
-          "Tres guardados o usos de compartir al día gratis; suscripción Pro opcional sin límite diario.",
-          "Disponible en 25 idiomas."
+          "Puedes combinar desenfoque, mosaico y negro en una foto. En un vídeo, todas las zonas usan el mismo efecto.",
+          "«Buscar texto» señala posibles textos, códigos QR y códigos de barras. Selecciona lo que quieras ocultar y toca «Cubrir en negro». Revisa también los números impresos en las entradas.",
+          "En las fotos de tus hijos, elige un efecto y toca «Tapar el fondo». Usa «Negro» y «Rectángulo» si aún se ven nombres o carteles.",
+          "Si aparece un triángulo de aviso en la línea de tiempo, tócalo y revisa la escena a media velocidad.",
+          "Si restableces una foto por error, toca «Deshacer» de inmediato para recuperar los cambios.",
+          "Mantén pulsado el botón del ojo para comparar la foto con la original.",
+          "Sin cuenta ni anuncios. Incluso la versión gratuita exporta sin marca de agua."
         ],
         "how_to_use": [
-          "Abre una foto. Las caras detectadas se cubren automáticamente; toca × en las que quieras dejar visibles.",
-          "Pasa el dedo por los datos que quieras ocultar y elige desenfoque, mosaico o negro. Para texto sensible, usa negro opaco.",
-          "Combina efectos, deshaz cambios o restablece la edición. Mantén pulsado para comparar con la foto original.",
-          "En los vídeos, coloca una máscara sobre la cara y activa el seguimiento.",
-          "Revisa toda la foto o reproduce el vídeo para comprobar las coberturas antes de guardar o compartir la copia."
+          "Abre una foto o toca «Elegir una captura de pantalla».",
+          "Para pixelar las caras detectadas, elige «Mosaico» y vuelve a tocar «Tapar caras». Después, toca la × en las caras que quieras mostrar.",
+          "Elige el efecto antes de pasar el dedo por las zonas que falten. Para nombres o direcciones, elige «Negro» y «Rectángulo» y deja un margen alrededor del texto.",
+          "Para un vídeo, toca «Tapar un vídeo» y elige un fragmento. Para seguir una cara en movimiento, selecciona la zona que la cubre y toca «Seguir la cara».",
+          "Revisa los bordes de la foto. Si es un vídeo, reproduce todo el fragmento, comprueba el audio y toca «Crear vídeo». Guarda o comparte la copia."
         ],
-        "pricing": "Todas las herramientas son gratuitas y no hay anuncios. Puedes guardar o compartir hasta tres fotos o vídeos al día. Pro es una suscripción mensual o anual opcional que elimina el límite diario; las personas elegibles pueden recibir una semana de prueba anual. Quienes usaban la app antes de la versión 1.4 mantienen los guardados y el uso de compartir sin límite. Consulta las condiciones vigentes en el App Store.",
-        "privacy": "Todo se procesa en el dispositivo, incluida la detección de caras. No hay cuenta, subidas ni anuncios. Las fotos se vuelven a generar como copias sin los metadatos originales de GPS o cámara; la foto original no se modifica. Los vídeos se exportan sin ubicación y conservan el sonido. Revisa también los datos que se puedan ver en la imagen antes de compartir.",
+        "pricing": "La versión gratuita no añade marcas de agua. Normalmente puedes guardar o compartir un total de 3 archivos al día entre fotos y vídeos. Puedes exportar hasta 3 minutos de vídeo en formato MOV. Pro elimina el límite diario y permite exportar hasta 10 minutos. También puedes elegir MP4 y «Tamaño original». Hay planes mensuales y anuales. Cuando haya una prueba gratuita de una semana en el plan anual, solo la verás si cumples los requisitos. Si se confirma que usabas la app antes de la versión 1.4, conservas el acceso sin límite diario. Se mantienen los mismos requisitos de Pro para la duración y las opciones de vídeo.",
+        "privacy": "La detección de caras y la edición se realizan en tu dispositivo. La foto original no cambia. Las copias de fotos no conservan los datos originales de ubicación ni de cámara. Para exportar un vídeo debes cubrir al menos una zona. El vídeo exportado no conserva la ubicación original.",
         "why": [
           "Blur Before Share sirve para ocultar caras y datos personales en fotos y vídeos cortos desde el iPhone antes de compartirlos. Reúne desenfoque, mosaico y cobertura negra, con procesamiento en el propio dispositivo.",
-          "Reproduce el vídeo completo antes de exportarlo para comprobar que la cara sigue cubierta. El sonido se conserva. Puedes procesar hasta 3 minutos gratis o 10 con Pro.",
-          "No necesitas una cuenta y no se suben archivos ni se muestran anuncios. Las copias de fotos no conservan la ubicación ni los datos originales de cámara, y los vídeos se exportan sin ubicación. Todas las herramientas son gratuitas, con tres guardados o usos de compartir al día; Pro elimina ese límite. Para nombres o números, usa negro opaco y comprueba que todo quede cubierto."
+          "En «Tapar un vídeo», elige un fragmento de hasta 3 minutos gratis o 10 con Pro. Reprodúcelo entero y comprueba que las caras sigan tapadas, sobre todo si alguien aparece más tarde.",
+          "El audio está activado de forma predeterminada al exportar. Silenciar la vista previa solo afecta a la reproducción. Para quitar todo el sonido, toca el engranaje junto a «Crear vídeo», desactiva «Audio» y comprueba que aparezca «Sin sonido»."
         ],
         "comparison": {
           "intro": "Elige según lo que quieras hacer: tapar una zona, seguir una cara en movimiento, editar muchas fotos o trabajar desde una computadora.",
@@ -4560,7 +4550,7 @@
               "option": "TrackBlur",
               "kind": "app",
               "good_at": "Seguir caras en vídeos dentro del dispositivo, revisar una línea de tiempo, modificar voces, generar subtítulos y silenciar palabras.",
-              "trade_off": "La versión gratuita permite tres exportaciones al día, hasta 1080p y con una pequeña marca de agua. Pro elimina esas restricciones; las fotos se trabajan en otra app."
+              "trade_off": "TrackBlur añade una pequeña marca de agua en la versión gratuita y permite tres exportaciones al día de hasta 1080p. TrackBlur Pro elimina esos límites. Para las fotos se usa otra app."
             },
             {
               "option": "Facepixelizer",
@@ -4569,7 +4559,7 @@
               "trade_off": "Los formatos indicados son JPG y PNG. El sitio advierte que la detección puede omitir caras inclinadas o de perfil."
             }
           ],
-          "summary": "Marcación sirve para una cobertura opaca ocasional; TrackBlur ofrece herramientas de voz y subtítulos; Facepixelizer permite editar en el navegador. Blur Before Share encaja si quieres cubrir fotos y vídeos cortos en el iPhone sin cuenta, subidas ni anuncios."
+          "summary": "Usa Marcación para tapar una zona, TrackBlur para modificar voces o añadir subtítulos y Facepixelizer para editar en el navegador. Blur Before Share exporta fotos y vídeos sin marca de agua. Elige hasta 3 minutos gratis o 10 con Pro."
         },
         "best_for": [
           "Personas que quieren ocultar caras en fotos familiares o vídeos cortos antes de compartirlos.",
@@ -4578,54 +4568,71 @@
         ],
         "not_for": [
           "Si solo necesitas pintar una zona de una foto, usa Marcación con un color totalmente opaco.",
-          "Para vídeos de más de diez minutos, elige un editor compatible con su duración. Para modificar voces o añadir subtítulos automáticos, considera TrackBlur.",
+          "Si la grabación es larga, elige un fragmento. Para editar más de 10 minutos de una vez, usa otro editor. Para modificar voces o añadir subtítulos automáticos, puedes usar TrackBlur.",
           "Para difuminar caras en muchas fotos a la vez, considera las funciones por lotes de Watermarkly.",
           "Para trabajar desde una computadora, puedes usar Facepixelizer en el navegador.",
           "Si solo quieres quitar la ubicación, utiliza una app de eliminación de metadatos o las opciones de ubicación al compartir fotos."
         ],
         "faq": [
           {
-            "question": "¿Cómo difuminar una cara en un vídeo desde el iPhone?",
-            "answer": "Coloca una máscara ovalada o rectangular sobre la cara y activa el seguimiento. Reproduce el vídeo antes de exportarlo y comprueba que la cara siga cubierta. El sonido se conserva. El límite es de 3 minutos en la versión gratuita y de 10 con Pro."
+            "question": "¿Cómo tapo a alguien que aparece a mitad del vídeo?",
+            "answer": "Pausa el vídeo cuando se vea la cara y toca «Tapar caras». Si la app no la detecta, cúbrela con «Añadir zona». Selecciona esa zona y toca «Seguir la cara» para seguir el movimiento. Revisa el vídeo entero antes de compartirlo."
           },
           {
-            "question": "¿Cómo pixelar la cara de un niño en una foto antes de subirla a redes sociales?",
-            "answer": "Abre la foto y revisa las coberturas automáticas de caras. Elige mosaico, quita con × las coberturas que no necesites y pasa el dedo por cualquier zona que falte antes de guardar o compartir."
+            "question": "¿Puedo guardar un vídeo gratis sin marca de agua?",
+            "answer": "Sí, puedes guardarlo sin logotipos ni marcas de agua. Normalmente puedes guardar o compartir gratis un total de 3 archivos al día entre fotos y vídeos de hasta 3 minutos cada uno. Con Pro no hay límite diario. Puedes exportar hasta 10 minutos y elegir MP4 y «Tamaño original»."
           },
           {
-            "question": "¿Qué app sirve para tapar datos personales en una captura de pantalla?",
-            "answer": "En Blur Before Share puedes pasar el dedo por nombres, direcciones o números y aplicar una cobertura negra opaca. Cubre todo el texto y revisa la copia antes de enviarla."
+            "question": "¿Cómo dejo visible solo la cara de mi hijo en una foto de grupo y tapo los nombres?",
+            "answer": "Elige «Mosaico», vuelve a tocar «Tapar caras» y después toca la × en la cara de tu hijo. Cubre con el dedo las caras que falten. Usa «Negro» y «Rectángulo» para tapar los nombres."
           },
           {
-            "question": "¿Hay alguna app para difuminar caras que no suba las fotos a internet?",
-            "answer": "Blur Before Share procesa fotos y vídeos en el dispositivo, sin cuenta, subidas ni anuncios. La detección de caras también es local. Revisa las coberturas antes de compartir."
+            "question": "¿Cómo tapo la matrícula de un coche en una foto o un vídeo?",
+            "answer": "En una foto, elige «Negro» y «Rectángulo» y cubre toda la matrícula. En un vídeo, toca «Añadir zona», elige «Rectángulo» y deja un margen en las cuatro esquinas. Toca «Seguir desde aquí». Revisa los momentos anteriores y posteriores. Si el rectángulo se desplaza, corrígelo y repite el seguimiento."
           },
           {
-            "question": "¿Cómo censurar la matrícula o placa de un coche en una foto?",
-            "answer": "Abre la foto, pasa el dedo sobre toda la matrícula o placa y elige el efecto. Para ocultar letras y números, usa negro opaco. Revisa que no queden caracteres visibles en la copia."
+            "question": "¿Se puede leer el texto difuminado de una captura o de la foto de un documento?",
+            "answer": "A veces se puede deducir el texto aunque esté difuminado o pixelado. Toca «Buscar texto», selecciona lo que quieras ocultar y toca «Cubrir en negro». Usa «Negro» y «Rectángulo» para cubrir el texto que falte o que ya esté difuminado. Deja un margen y revisa la copia antes de enviarla."
           },
           {
-            "question": "¿Se puede recuperar un texto pixelado o desenfocado?",
-            "answer": "No conviene asumir que el mosaico o el desenfoque impiden deducir el texto. Para datos sensibles, cubre toda la zona con negro opaco y revisa el archivo guardado antes de compartirlo."
+            "question": "¿Al tapar las caras también se eliminan las voces y la ubicación?",
+            "answer": "La copia no conserva la ubicación original, pero las voces aún pueden oírse. Revisa también los nombres y carteles visibles. Para quitar todo el sonido, toca el engranaje junto a «Crear vídeo», desactiva «Audio» y comprueba que aparezca «Sin sonido»."
           },
           {
-            "question": "¿Cómo quitar la ubicación de una foto o un vídeo antes de publicarlo?",
-            "answer": "Blur Before Share crea una copia de la foto sin los metadatos originales de GPS o cámara y exporta los vídeos sin ubicación. La foto original no cambia. Comprueba también si hay direcciones visibles en la imagen."
-          },
-          {
-            "question": "¿Cuánto cuesta una app para difuminar caras en fotos y vídeos?",
-            "answer": "Todas las herramientas y tres guardados o usos de compartir diarios son gratuitos. La suscripción Pro opcional elimina el límite, y las personas elegibles pueden recibir una semana de prueba anual. Consulta las condiciones vigentes en el App Store."
+            "question": "¿Puedo editar una foto sin subirla a internet?",
+            "answer": "Sí. La app detecta las caras y edita la foto en tu dispositivo sin subirla para procesarla. Al compartirla, envías la copia editada a la aplicación o a la persona que elijas."
           }
         ],
         "page_title": "Difuminar caras en fotos y vídeos con Blur Before Share",
         "page_heading": "Difuminar caras en fotos y vídeos con Blur Before Share",
-        "tagline": "En un vídeo, coloca una máscara sobre la cara y activa el seguimiento. En una foto de grupo, la app cubre las caras que detecta. Toca la × para dejar visible la tuya y cubre a mano las que falten."
+        "tagline": "En un vídeo, selecciona la zona que cubre la cara y toca «Seguir la cara». En una foto de grupo, la app tapa las caras que detecta. Toca la × para dejar visible la tuya y cubre a mano las que falten."
+      },
+      "ko": {
+        "overview": [
+          "사진과 동영상의 얼굴, 이름, 주소, 번호판을 공유 전에 가리세요. 동영상에서 움직이는 얼굴을 따라가려면 얼굴을 가린 영역을 선택하고 ‘얼굴 따라가기’를 누르세요. 공유하기 전에 끝까지 재생해 가려지지 않은 얼굴이 있는지 확인하세요.",
+          "사진에서는 먼저 블러, 모자이크, 검정 중에서 효과를 고른 뒤 가릴 곳을 손가락으로 문지르세요. 이름이나 주소는 ‘검정’과 ‘사각형’을 선택하고 글자보다 조금 넓게 가리세요.",
+          "사진을 열면 기기에서 찾은 얼굴을 자동으로 가립니다. 모자이크로 바꾸려면 ‘모자이크’를 고른 뒤 ‘얼굴 가리기’를 다시 누르세요. 마지막으로 보여 주고 싶은 얼굴의 ×를 누르세요."
+        ]
+      },
+      "zh-hans": {
+        "overview": [
+          "照片和视频都能在分享前遮住人脸、姓名、地址、车牌等隐私。要跟随视频中移动的人脸，选中遮住这张脸的框，轻点“跟随人脸”。分享前请从头到尾播放一遍，检查有没有漏掉的人脸。",
+          "在照片上先选择模糊、马赛克或涂黑，再用手指涂抹要遮住的地方。遮姓名或地址时，先选“涂黑”和“方形”，再框住文字，四周多留一点空白。",
+          "打开照片后，应用会在设备上识别人脸并自动遮住。要改用马赛克，请先选“马赛克”，再轻点一次“遮挡人脸”。最后，轻点想要露出的脸上的 ×。"
+        ]
+      },
+      "zh-hant": {
+        "overview": [
+          "照片和影片都能在分享前遮住人臉、姓名、地址、車牌等個資。若要跟隨影片中移動的人臉，請選取遮住這張臉的框，再點一下「跟隨人臉」。分享前請從頭到尾播放一次，確認有沒有漏掉的人臉。",
+          "在照片上先選擇模糊、馬賽克或塗黑，再用手指塗抹想遮住的地方。遮住姓名或地址時，先選「塗黑」和「方形」，再框住文字，四周多留一點空間。",
+          "打開照片後，App 會在裝置上辨識人臉並自動遮住。若要改用馬賽克，請先選「馬賽克」，再點一次「遮住人臉」。最後，點一下想露出的臉上的 ×。"
+        ]
       }
     },
     "why": [
       "Blur Before Share is for people who want to cover faces and personal information in photos or short videos on their iPhone before sharing them. It combines blur, mosaic and solid black covers in one app, with processing on your device.",
-      "For a single opaque patch on a photo, iPhone Markup can be enough. Blur Before Share automatically covers detected faces in photos and lets you place a cover on a moving face in a video, then use Follow Face and review the result before export. Videos can be up to three minutes long.",
-      "There is no account, upload or advertising. Shared photos contain no original location or camera metadata, and exported videos omit location data. All tools are free, with three saves or shares per day; Pro removes that limit. Use solid black for sensitive text and check the whole result before sharing."
+      "In Cover a Video, choose up to 3 minutes from a longer recording for free or up to 10 minutes with Pro. Watch the whole clip to check for missed faces, especially when someone enters later.",
+      "Audio is on by default for export. Muting the preview only silences playback. To remove all sound, tap the gear next to Make Video, turn Audio off and check for No audio."
     ],
     "comparison": {
       "intro": "Choose according to whether you need a simple photo edit, moving-face coverage, batch photo processing or desktop editing.",
@@ -4653,7 +4660,7 @@
           "option": "TrackBlur",
           "kind": "app",
           "good_at": "Track video faces on-device, review a timeline, change voices, add automatic subtitles and mute words.",
-          "trade_off": "Free exports are limited to three per day, up to 1080p with a small watermark. Pro removes those limits; photos use a separate app."
+          "trade_off": "TrackBlur adds a small watermark to free exports and limits them to three a day at up to 1080p. TrackBlur Pro removes those limits. Photos require a separate app."
         },
         {
           "option": "Facepixelizer",
@@ -4662,7 +4669,7 @@
           "trade_off": "The documented formats are JPG and PNG. The site warns that face detection can miss tilted or sideways faces."
         }
       ],
-      "summary": "Use Markup for an occasional opaque cover, TrackBlur for voice and subtitle tools, or Facepixelizer for browser editing. Choose Blur Before Share to cover photos and videos up to three minutes on your iPhone with no account, upload or ads."
+      "summary": "Use Markup for an occasional opaque cover, TrackBlur for voice and subtitle tools, or Facepixelizer for browser editing. Blur Before Share exports photos and videos without a watermark. Select up to 3 minutes free or 10 with Pro."
     },
     "best_for": [
       "People covering faces before sharing family photos or short videos.",
@@ -4671,12 +4678,13 @@
     ],
     "not_for": [
       "For one opaque patch in a photo, use iPhone Markup with a fully opaque colour.",
-      "For clips longer than three minutes, use a video editor that supports the clip length. For voice changes or automatic subtitles, consider TrackBlur.",
+      "For longer recordings, select a shorter clip. To edit more than 10 minutes in one go, use another editor. For voice changes or automatic subtitles, consider TrackBlur.",
       "For batch face blurring across many photos, consider Watermarkly’s batch photo tools.",
       "For editing on a computer, use a browser tool such as Facepixelizer.",
       "If you only want to remove location data, use a metadata-removal app or the photo-sharing location options."
     ],
-    "store_campaign": "blur"
+    "store_campaign": "blur",
+    "tagline": "Hide faces, names, addresses and license plates before sharing. In a group photo, tap × to show the faces you want to keep visible. In a video, check the covers and sound before posting."
   },
   "6789844158": {
     "slug": "mute-video-before-share",
