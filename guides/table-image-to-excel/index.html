@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Turn a Table in a Screenshot into Excel or CSV on iPhone | ZEC</title>
-  <meta name="description" content="Three ways to get a table from a screenshot or photo into a spreadsheet with rows and columns intact: Excel's Data from Picture (Latin-script languages only), iPhone's Live Text for small tables, or an OCR app that exports CSV and Excel files you can open in Numbers, Google Sheets or Excel.">
+  <meta name="description" content="Compare Excel’s Data from Picture, Live Text and OCR Copy on iPhone. On iOS 26 or later, OCR Copy can export detected tables to CSV or Excel. Check the rows and columns before sharing.">
   <link rel="canonical" href="https://zec-inc.jp/guides/table-image-to-excel/">
   <link rel="alternate" hreflang="en" href="https://zec-inc.jp/guides/table-image-to-excel/">
   <link rel="alternate" hreflang="ja" href="https://zec-inc.jp/guides/table-image-to-excel/ja/">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="ZEC">
   <meta property="og:title" content="Turn a Table in a Screenshot into Excel or CSV on iPhone">
-  <meta property="og:description" content="Excel's Data from Picture, iPhone's Live Text, or an OCR app that exports CSV and Excel files. Which one to use, and the steps on iPhone only.">
+  <meta property="og:description" content="Compare Excel’s Data from Picture, Live Text and OCR Copy on iPhone. On iOS 26 or later, OCR Copy can export detected tables to CSV or Excel. Check the rows and columns before sharing.">
   <meta property="og:url" content="https://zec-inc.jp/guides/table-image-to-excel/">
   <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/db/77/f0db7755-dcd2-cb91-8d77-b3ecd651f6bf/01-share-to-text.png/320x480bb.jpg">
   <script type="application/ld+json">
@@ -96,7 +96,7 @@
       <ol>
         <li>Open OCR Copy and select one or more screenshots or photos. You normally get five free reads a day.</li>
         <li>Open Export in the result. If the app detects a table, you’ll see Export Table as CSV and Export Table as Excel.<br><strong>If neither appears,</strong> check that you’re using iOS 26 or later. Detection requires at least two nonempty rows and two nonempty columns. Some tables may still go undetected.</li>
-        <li>Choose <strong>Excel</strong> to keep leading zeros in codes like 0012. If you choose CSV, use the share sheet to save the file or open it in a spreadsheet app.</li>
+        <li>Choose <strong>Excel</strong> to keep leading zeros in codes like 0012. If a preview appears, check the rows and columns against the image before sharing. For CSV, use the share sheet to save the file or open it in a spreadsheet app.</li>
         <li>Turn on Show Confidence in Settings under Advanced to highlight lines worth checking. Compare the row count and amounts with the original image, including numbers that aren’t highlighted.</li>
       </ol>
       <p>How multiple tables are grouped depends on the format.</p>
@@ -104,7 +104,7 @@
         <li><strong>CSV</strong> gives you one file per table, numbered table-1.csv, table-2.csv and so on. A UTF-8 byte order mark helps spreadsheet apps recognise the encoding.</li>
         <li><strong>Excel</strong> creates one sheet per page when you export a result with page information. Tables on the same page are stacked with a blank row between them. Older results without page information use one sheet.</li>
         <li>If you select several results in the Library and export them to Excel, each result gets its own sheet.</li>
-        <li>A text edit carries over only when the app can match one line to one cell. If the match is unclear, the original number may remain. If a preview appears, check the numbers before exporting.</li>
+        <li>A text edit carries over only when the app can match one line to one cell. If the match is unclear, the original number may remain. Check edited numbers against the original.</li>
       </ul>
       <p><a class="button primary" href="https://apps.apple.com/us/app/id6780724192?pt=128728493&amp;ct=g-table-image-to-excel-en&amp;mt=8">View on the App Store (free to start)</a></p>
     </section>

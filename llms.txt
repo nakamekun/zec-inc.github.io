@@ -27,10 +27,10 @@ Canonical app index: https://zec-inc.jp/apps/
 - Pill Reminder Alarm - PillTap: A daily medication reminder with one-tap logging from the notification, a Lock Screen widget, and Live... https://zec-inc.jp/apps/pilltap/
 - Sheep to Sleep: Listen to a voice counting sheep with the screen locked. Prefer words to numbers? Try Sheep Shuffle. https://zec-inc.jp/apps/sheep-to-sleep/
 - Access Lens: Senior Magnifier: A private camera magnifier for small print, with zoom, light, freeze, and high-contrast reading modes.... https://zec-inc.jp/apps/accesslens/
-- Remove Photo Location: ExifOff: Remove photo location and EXIF data. If GPS data is available, check the map before sharing a copy. https://zec-inc.jp/apps/exifoff/
+- Remove Photo Location: ExifOff: Remove location data from photos and videos. Check a photo’s GPS location on a map when available. https://zec-inc.jp/apps/exifoff/
 - PinLog Text Notes: Save text, links, and photos as pins from the share sheet or clipboard, and let them come back through... https://zec-inc.jp/apps/pinlog-text-notes/
 - One Daily Habit: DoneToday: Mark one habit done from the Home Screen, Lock Screen or Control Center. See your streak on the calendar. https://zec-inc.jp/apps/donetoday-daily-log/
-- Resize Photo & Video to KB/MB: Prepare JPG photos for forms and uploads by setting a file-size limit, pixel dimensions, and crop, then... https://zec-inc.jp/apps/resize-photo-to-kb-jpg/
+- Resize Photo & Video to KB/MB: Resize a JPG for a form or compress a video for upload. Check the finished file size before sending it. https://zec-inc.jp/apps/resize-photo-to-kb-jpg/
 - What to Wear - Today Ready: Don't read the forecast, get the answer: what to wear, whether to bring a layer, and whether you need an... https://zec-inc.jp/apps/today-ready/
 - Packed - Daily Packing List: A daily packing list and forgotten-items check for the door: check keys, wallet, and bags from the widget... https://zec-inc.jp/apps/packed/
 - Moodwash – Feelings in Color: Moodwash is a mood diary that turns mixed feelings into a watercolor of your day: pick several feeling... https://zec-inc.jp/apps/taplog-mood-tracker/
@@ -40,11 +40,11 @@ Canonical app index: https://zec-inc.jp/apps/
 - Silly Word Beat - Word Play: Pick three word cards and a serious textbook voice reads the silly nonsense combos aloud. Save your favorites. https://zec-inc.jp/apps/sillycombovoice/
 - Photo Stamp Cutout - Stickers: Cut a subject from a photo and turn it into a transparent PNG sticker, postage stamp, rubber stamp... https://zec-inc.jp/apps/photo-stamp-cutout-stickers/
 - Hong Kong Phrase Card: 160 offline Cantonese travel phrase cards for Hong Kong — show large Traditional Chinese text or play speech. https://zec-inc.jp/apps/hong-kong-phrase-card/
-- 年齢プロフィール - 家族と推しの記念日: A profile book for Japan that keeps family, oshi, and friends in one place: birthdays, anniversaries... https://zec-inc.jp/apps/warekiyakudoshichecker/
+- 年齢プロフィール - 家族と推しの記念日: Keep family birthdays and anniversaries in one place. Set reminders for each person. https://zec-inc.jp/apps/warekiyakudoshichecker/
 - Number Forge - Daily Puzzle: A daily number puzzle and quick brain game: forge six numbers with + - x / into the target and keep your... https://zec-inc.jp/apps/number-forge-daily-puzzle/
 - Help Screen SOS: Show a clear full-screen help message to people nearby when you cannot speak, with optional alarm... https://zec-inc.jp/apps/help-screen-sos/
-- Korean Travel Phrase Card: Offline Korean phrase cards for travelers: search in Japanese, show big Korean (Hangul) text, play speech. https://zec-inc.jp/apps/korean-travel-phrase-card/
-- Expiry Catch: Coupon Tracker: Stop finding a gift card or coupon the day after it expired. Expiry Catch reads expiration dates from... Coupons and gift codes end up scattered: some as screenshots buried in your photo library, some as paper... https://zec-inc.jp/apps/expiry-catch-coupon-tracker/
+- Korean Travel Phrase Card: Find a Korean phrase in English, show it in large Hangul or play it aloud offline. https://zec-inc.jp/apps/korean-travel-phrase-card/
+- Expiry Catch: Coupon Tracker: Track expiry dates from screenshots and photos. Saving new coupons requires Pro or an active trial. Keep coupon screenshots and paper vouchers in one list, with the nearest expiry dates first. https://zec-inc.jp/apps/expiry-catch-coupon-tracker/
 - Plant Tap: Watering Reminder: See which houseplants need water today, log watering in one tap, and keep dated growth photos with... https://zec-inc.jp/apps/plant-tap-watering-reminder/
 - Japanese Phrase Cards: Show polite, native-written Japanese phrase cards to staff, let them point to a prepared answer, and flip... https://zec-inc.jp/apps/japanese-phrase-cards/
 - Vocal Pitch Monitor - Utasen: Sing, and your voice appears as one line over the notes. Measure your vocal range once, then find the key... When you sing, it is hard to tell whether you are really on the note until you record and listen back. https://zec-inc.jp/apps/utasen-vocal-pitch-monitor/
