@@ -4525,6 +4525,64 @@
           "拍攝文件後可存成可搜尋的 PDF。匯入現有的 PDF 時，只讀取前 50 頁。能直接擷取文字的頁面不計次數。掃描頁依剩餘次數讀取，每處理完一頁計一次，空白頁也算。",
           "文字辨識在 iPhone 上進行。首次安裝時會自動儲存，文件庫除了文字也可能保留文件影像。如果不想保留，請在讀取前到設定關閉「讀取後自動存入文件庫」，然後關閉結果，不要儲存。已儲存的結果請在文件庫另行刪除。"
         ]
+      },
+      "es": {
+        "name": "Copia OCR",
+        "page_title": "Cómo copiar texto de una foto o un PDF escaneado en el iPhone",
+        "page_heading": "¿No puedes copiar el texto de un PDF?",
+        "tagline": "Si no puedes seleccionar el texto de una factura, abre la foto o el PDF en Copia OCR. La app extrae el texto que ya contiene el PDF y reconoce el de las páginas escaneadas en el iPhone. Comprueba los importes antes de pegarlos en una hoja de cálculo.",
+        "short_description": "Extrae texto de imágenes y PDF escaneados y copia varias capturas juntas en el iPhone.",
+        "meta_description": "¿No puedes seleccionar el texto de un PDF? Averigua qué páginas necesitan OCR, cuántas puedes procesar gratis y cómo copiar el resultado en el iPhone.",
+        "overview": [
+          "Imagina que las dos primeras páginas de una factura tienen texto seleccionable y la tercera es un recibo escaneado. Solo la tercera necesita reconocimiento de texto y consume un uso si se procesa por completo.",
+          "Si el recibo contiene una tabla, comprueba los importes y los separadores decimales en el original. Revisa también los ceros al principio de los códigos antes de abrir el archivo en una hoja de cálculo."
+        ],
+        "target_users": [
+          "Quienes necesitan copiar el texto de un documento escaneado sin escribirlo de nuevo.",
+          "Quienes reciben una serie de capturas o quieren pasar una tabla de una foto a una hoja de cálculo."
+        ],
+        "features": [
+          "Extracción directa de texto de un PDF y reconocimiento de las páginas escaneadas en el iPhone.",
+          "Selección de varias imágenes y revisión del texto combinado.",
+          "Exportación de tablas detectadas a CSV o Excel a partir de iOS 26."
+        ],
+        "how_to_use": [
+          "Abre el PDF o selecciona las imágenes. Si son capturas consecutivas, procura que las dos últimas líneas de cada captura aparezcan también al principio de la siguiente.",
+          "Comprueba el orden de los párrafos y revisa los nombres, las cantidades y los saltos entre capturas.",
+          "Si corriges el resultado, vuelve a copiarlo antes de pegarlo en tu documento."
+        ],
+        "pricing": "Por lo general, tienes 5 usos gratuitos al día. Cada foto en la que se detecta texto consume un uso. En un PDF, solo cuentan las páginas escaneadas que se terminan de procesar, incluso las que estén en blanco. Volver a copiar, guardar o exportar el resultado no consume usos. La suscripción mensual o anual a Pro elimina el límite diario. Quienes ya usaban la app antes de la versión 1.5 conservan el acceso sin límite diario. En todos los casos puedes importar hasta 50 páginas de PDF por operación.",
+        "privacy": "El reconocimiento se hace en el dispositivo. En una instalación nueva, el guardado automático está activado al principio. La biblioteca puede conservar tanto el texto como las imágenes. Para evitarlo, desactiva el guardado automático en «Ajustes» antes de empezar y cierra el resultado sin guardarlo. La captura muestra la opción desactivada. Los documentos anteriores se borran por separado.",
+        "faq": [
+          {
+            "question": "¿Puedo copiar todo sin seleccionar las palabras una a una?",
+            "answer": "Sí. Al reconocer el texto de una foto, la app lo copia automáticamente. Si procesas varias imágenes, elige un único resultado para que se copie el texto combinado. Si lo editas o eliges resultados separados, toca «Copiar»."
+          },
+          {
+            "question": "¿Cuántos usos consume un PDF con dos páginas de texto y una escaneada?",
+            "answer": "Solo uno si se completa el reconocimiento de la página escaneada. Las dos páginas con texto que se puede extraer directamente no consumen usos."
+          },
+          {
+            "question": "¿Cuántas páginas escaneadas puedo procesar gratis?",
+            "answer": "Normalmente tienes 5 usos al día. Cada página escaneada que se termina de procesar consume uno. Si ya has usado 2, quedan 3."
+          },
+          {
+            "question": "¿Puedo juntar varias capturas?",
+            "answer": "Sí. Selecciónalas juntas y comprueba que las líneas comunes se hayan reconocido igual. Un cambio en la hora de la pantalla puede hacer que se repita una línea."
+          },
+          {
+            "question": "¿Y si necesito las columnas de una tabla?",
+            "answer": "Con iOS 26 o posterior, si la app detecta la tabla, puedes exportarla a CSV o Excel. Compara las filas y los importes con la imagen original."
+          },
+          {
+            "question": "¿Una página en blanco cuenta?",
+            "answer": "Si se procesa como imagen escaneada y el proceso termina, cuenta una vez aunque no se encuentre texto. En una foto suelta solo cuenta si se detecta texto."
+          },
+          {
+            "question": "¿Qué pasa si el PDF tiene más de 50 páginas?",
+            "answer": "La app importa las primeras 50. Si necesitas una página posterior, guarda primero esa parte en otro PDF e importa el nuevo archivo."
+          }
+        ]
       }
     },
     "why": [
@@ -4806,18 +4864,18 @@
       },
       "es": {
         "name": "Blur Before Share",
-        "short_description": "Difumina caras en fotos y vídeos en tu iPhone sin subir los archivos.",
-        "meta_description": "Difumina caras en fotos de grupo y sigue una cara en movimiento con Blur Before Share. Elige un fragmento de hasta 3 minutos gratis o 10 con Pro.",
+        "short_description": "Pixela caras y tapa matrículas en fotos y vídeos antes de compartirlos.",
+        "meta_description": "Pixela caras y tapa la matrícula de un coche en fotos y vídeos con el iPhone. Aprende a marcar la zona a mano y a revisar el resultado antes de publicar.",
         "overview": [
           "Al abrir una foto, la app difumina las caras que detecta en el dispositivo. Para pixelarlas, elige «Mosaico» y vuelve a tocar «Tapar caras». Después, toca la × en las caras que quieras mostrar.",
           "Puedes combinar desenfoque, mosaico y negro en una foto. Para nombres y direcciones, elige «Negro» y «Rectángulo» antes de cubrir el texto. Deja un margen alrededor. La foto original no cambia.",
-          "Elige un fragmento de hasta 3 minutos gratis o 10 con Pro. Revisa las caras y los ajustes de audio antes de exportar."
+          "Si vas a vender tu auto, tapa la placa en todas las fotos del anuncio. Si grabas un vídeo, comprueba que no se vea el número cuando el auto se acerque a la cámara."
         ],
         "target_users": [
           "Personas que comparten capturas con nombres, conversaciones o datos de cuentas.",
           "Familias que quieren ocultar caras antes de publicar fotos o vídeos.",
           "Personas que envían entradas, recibos o documentos con datos personales.",
-          "Personas que publican anuncios de venta o contenido en redes y quieren tapar direcciones, placas o personas que aparecen de fondo."
+          "Quienes quieren ocultar la patente de su auto antes de publicar un anuncio."
         ],
         "features": [
           "Puedes combinar desenfoque, mosaico y negro en una foto. En un vídeo, todas las zonas usan el mismo efecto.",
@@ -4832,30 +4890,31 @@
           "Abre una foto o toca «Elegir una captura de pantalla».",
           "Para pixelar las caras detectadas, elige «Mosaico» y vuelve a tocar «Tapar caras». Después, toca la × en las caras que quieras mostrar.",
           "Elige el efecto antes de pasar el dedo por las zonas que falten. Para nombres o direcciones, elige «Negro» y «Rectángulo» y deja un margen alrededor del texto.",
-          "Para un vídeo, toca «Tapar un vídeo» y elige un fragmento. Para seguir una cara en movimiento, selecciona la zona que la cubre y toca «Seguir la cara».",
+          "Toca «Tapar un vídeo» y elige un fragmento. Desde la versión 1.22, la app sigue automáticamente las caras que detecta. Si alguna queda visible, pausa el vídeo en ese punto y toca «Tapar caras».",
+          "La app no detecta matrículas. Toca «Añadir zona», elige «Rectángulo» y deja un margen alrededor de la matrícula. Con «Seguir desde aquí», la app sigue la zona que has marcado.",
           "Revisa los bordes de la foto. Si es un vídeo, reproduce todo el fragmento, comprueba el audio y toca «Crear vídeo». Guarda o comparte la copia."
         ],
         "pricing": "La versión gratuita no añade marcas de agua. Normalmente puedes guardar o compartir un total de 3 archivos al día entre fotos y vídeos. Puedes exportar hasta 3 minutos de vídeo en formato MOV. Pro elimina el límite diario y permite exportar hasta 10 minutos. También puedes elegir MP4 y «Tamaño original». Hay planes mensuales y anuales. Cuando haya una prueba gratuita de una semana en el plan anual, solo la verás si cumples los requisitos. Si se confirma que usabas la app antes de la versión 1.4, conservas el acceso sin límite diario. Se mantienen los mismos requisitos de Pro para la duración y las opciones de vídeo. Para cancelar, abre Ajustes, toca tu nombre y entra en «Suscripciones». Selecciona la app y cancela la suscripción. Si quieres un reembolso, solicítalo a Apple por separado.",
         "privacy": "La detección de caras y la edición se realizan en tu dispositivo. La foto original no cambia. Las copias de fotos no conservan los datos originales de ubicación ni de cámara. Para exportar un vídeo debes cubrir al menos una zona. El vídeo exportado no conserva la ubicación original.",
         "why": [
-          "Blur Before Share sirve para ocultar caras y datos personales en fotos y vídeos cortos desde el iPhone antes de compartirlos. Reúne desenfoque, mosaico y cobertura negra, con procesamiento en el propio dispositivo.",
-          "En «Tapar un vídeo», elige un fragmento de hasta 3 minutos gratis o 10 con Pro. Reprodúcelo entero y comprueba que las caras sigan tapadas, sobre todo si alguien aparece más tarde.",
-          "El audio está activado de forma predeterminada al exportar. Silenciar la vista previa solo afecta a la reproducción. Para quitar todo el sonido, toca el engranaje junto a «Crear vídeo», desactiva «Audio» y comprueba que aparezca «Sin sonido»."
+          "Con Blur Before Share puedes combinar varios efectos en una foto. Por ejemplo, puedes difuminar las caras y tapar con negro el nombre de una calle.",
+          "Si vas a vender tu auto, tapa la placa en todas las fotos del anuncio. En el vídeo, marca la zona a mano y comprueba que el número siga oculto cuando el auto se acerque.",
+          "Al principio, el audio está activado y la app recuerda el último ajuste de exportación. Silenciar la vista previa solo afecta a la reproducción. Para quitar el sonido, toca el engranaje junto a «Crear vídeo», desactiva «Audio» y comprueba que aparezca «Sin sonido»."
         ],
         "comparison": {
-          "intro": "Elige según lo que quieras hacer: tapar una zona, seguir una cara en movimiento, editar muchas fotos o trabajar desde una computadora.",
+          "intro": "Elige la herramienta según lo que necesites hacer en una foto o un vídeo.",
           "checked_on": "2026-11-18",
           "rows": [
             {
               "option": "Marcación en Fotos del iPhone",
               "kind": "built-in",
               "good_at": "Dibujar sobre fotos y capturas con controles de color, grosor y opacidad, sin instalar otra app.",
-              "trade_off": "La guía de Apple describe herramientas de dibujo, no de desenfoque o mosaico. Un color opaco permite tapar texto; la guía citada no explica un flujo para vídeos."
+              "trade_off": "La guía de Apple explica cómo dibujar sobre fotos. Puedes tapar texto con un color opaco. No incluye instrucciones para difuminar, pixelar o editar vídeos."
             },
             {
               "option": "Blur Photo Editor & Mosaic / Video Mosaic (GIGABUBBLE)",
               "kind": "app",
-              "good_at": "Desenfoque y mosaico ajustables, detección de caras y placas en fotos, collages y texto.",
+              "good_at": "Desenfoque y mosaico ajustables, collages y texto. En fotos, esta otra app también detecta caras y matrículas.",
               "trade_off": "La edición de vídeo se ofrece en otra app. La app de fotos incluye planes de pago y una compra para quitar anuncios; su ficha de privacidad indica datos usados para rastreo."
             },
             {
@@ -4881,7 +4940,7 @@
         },
         "best_for": [
           "Personas que quieren ocultar caras en fotos familiares o vídeos cortos antes de compartirlos.",
-          "Personas que necesitan tapar nombres, direcciones o números en capturas.",
+          "Personas que quieren ocultar la patente de su auto en un anuncio de venta.",
           "Personas que prefieren editar en el dispositivo y compartir copias sin ubicación."
         ],
         "not_for": [
@@ -4894,7 +4953,7 @@
         "faq": [
           {
             "question": "¿Cómo tapo a alguien que aparece a mitad del vídeo?",
-            "answer": "Pausa el vídeo cuando se vea la cara y toca «Tapar caras». Si la app no la detecta, cúbrela con «Añadir zona». Selecciona esa zona y toca «Seguir la cara» para seguir el movimiento. Revisa el vídeo entero antes de compartirlo."
+            "answer": "Pausa el vídeo cuando se vea la cara y toca «Tapar caras». Si sigue visible, coloca una zona sobre ella con «Añadir zona» y toca «Seguir la cara». Revisa todo el fragmento antes de compartirlo."
           },
           {
             "question": "¿Puedo guardar un vídeo gratis sin marca de agua?",
@@ -4905,8 +4964,8 @@
             "answer": "Elige «Mosaico», vuelve a tocar «Tapar caras» y después toca la × en la cara de tu hijo. Cubre con el dedo las caras que falten. Usa «Negro» y «Rectángulo» para tapar los nombres."
           },
           {
-            "question": "¿Cómo tapo la matrícula de un coche en una foto o un vídeo?",
-            "answer": "En una foto, elige «Negro» y «Rectángulo» y cubre toda la matrícula. En un vídeo, toca «Añadir zona», elige «Rectángulo» y deja un margen en las cuatro esquinas. Toca «Seguir desde aquí». Revisa los momentos anteriores y posteriores. Si el rectángulo se desplaza, corrígelo y repite el seguimiento."
+            "question": "¿Cómo oculto la patente de mi auto antes de ponerlo en venta?",
+            "answer": "En una foto, elige «Negro» y «Rectángulo» y cubre toda la patente. En un vídeo, marca la zona a mano con «Añadir zona» y «Rectángulo». Toca «Seguir desde aquí» y revisa los bordes cuando el auto se acerque. Si se ve algún carácter, amplía el rectángulo y repite el seguimiento."
           },
           {
             "question": "¿Se puede leer el texto difuminado de una captura o de la foto de un documento?",
@@ -4919,11 +4978,15 @@
           {
             "question": "¿Puedo editar una foto sin subirla a internet?",
             "answer": "Sí. La app detecta las caras y edita la foto en tu dispositivo sin subirla para procesarla. Al compartirla, envías la copia editada a la aplicación o a la persona que elijas."
+          },
+          {
+            "question": "¿Cómo compruebo si se ve una cara durante un giro rápido?",
+            "answer": "Reproduce el vídeo a media velocidad. Cerca del giro, avanza en pasos de 0,1 segundos y comprueba el borde del recuadro. Si aparece un aviso, revisa también los instantes anteriores y posteriores."
           }
         ],
-        "page_title": "Difuminar caras en fotos y vídeos con Blur Before Share",
-        "page_heading": "Difuminar caras en fotos y vídeos con Blur Before Share",
-        "tagline": "En un vídeo, selecciona la zona que cubre la cara y toca «Seguir la cara». En una foto de grupo, la app tapa las caras que detecta. Toca la × para dejar visible la tuya y cubre a mano las que falten."
+        "page_title": "Cómo pixelar caras y tapar matrículas en el iPhone",
+        "page_heading": "Cómo pixelar caras y tapar matrículas en un vídeo",
+        "tagline": "Antes de publicar un vídeo familiar, elige «Mosaico» para pixelar las caras de los demás niños. Si se ve la matrícula de un coche, toca «Añadir zona», elige «Rectángulo» y cubre la matrícula a mano. Toca «Seguir desde aquí» y revisa el vídeo entero antes de compartirlo."
       },
       "ko": {
         "overview": [
@@ -4957,6 +5020,296 @@
         ],
         "page_title": "照片和影片怎麼打馬賽克？遮住人臉與截圖個資｜Blur Before Share",
         "page_heading": "照片和影片怎麼打馬賽克？遮住人臉與截圖個資｜Blur Before Share"
+      },
+      "pt-br": {
+        "name": "Blur Before Share",
+        "page_title": "Como esconder a placa do carro e desfocar rostos no iPhone",
+        "page_heading": "Como esconder a placa do carro em fotos e vídeos",
+        "tagline": "Antes de anunciar seu carro, cubra a placa na foto com uma tarja preta. No vídeo, toque em “Adicionar Área”, escolha “Retângulo” e ajuste a área à mão para cobrir a placa inteira. Toque em “Seguir daqui” e confira se a placa continua coberta quando o carro se aproxima.",
+        "short_description": "Desfoque rostos em vídeos e cubra a placa do carro com uma tarja preta antes de anunciar a venda.",
+        "meta_description": "Veja como cobrir a placa do carro no iPhone e desfocar rostos em movimento. Saiba como ajustar o retângulo quando o carro se aproxima.",
+        "overview": [
+          "Na foto do anúncio, escolha “Preto” e “Retângulo” e arraste o dedo de um canto da placa ao canto oposto. Veja também se dá para ler a placa no reflexo de uma vitrine.",
+          "Se você filmar o carro entrando na garagem, a placa pode sair do retângulo. Pause o vídeo quando o carro estiver mais perto, aumente o retângulo e toque de novo em “Seguir daqui”. Depois, assista ao vídeo inteiro."
+        ],
+        "target_users": [
+          "Quem vai publicar fotos de um carro usado.",
+          "Quem quer desfocar os rostos das outras crianças em um vídeo de família."
+        ],
+        "features": [
+          "Desfoque, mosaico ou tarja preta. No vídeo, todas as áreas usam o mesmo efeito.",
+          "A partir da versão 1.22, o app acompanha automaticamente os rostos que detecta no vídeo. Para a placa, você precisa marcar a área à mão.",
+          "Reprodução em meia velocidade para conferir movimentos rápidos."
+        ],
+        "how_to_use": [
+          "Pause o vídeo quando a placa estiver nítida. Toque em “Adicionar Área”, escolha “Retângulo” e deixe uma margem nos quatro lados da placa.",
+          "Toque em “Seguir daqui”. O app acompanha a área que você marcou.",
+          "Se algum rosto ficar visível, pause o vídeo nesse ponto e toque em “Esconder Rostos”. Se precisar refazer o rastreamento, selecione a área sobre o rosto e toque em “Seguir o Rosto”.",
+          "Assista ao trecho inteiro. Se aparecer alguma letra ou algum número da placa, ajuste o retângulo e confira o resultado antes de compartilhar."
+        ],
+        "pricing": "Na versão gratuita, você pode salvar ou compartilhar até 3 arquivos por dia, contando fotos e vídeos juntos. Cada vídeo pode ter até 3 minutos. Se o app confirmar que você já o usava antes da versão 1.4, o limite diário não se aplica. A assinatura mensal ou anual do Pro remove o limite diário e permite exportar vídeos de até 10 minutos.",
+        "privacy": "O app detecta rostos e faz a edição no aparelho. A foto original fica intacta. Antes de enviar a cópia, confira se ainda é possível identificar alguém pela voz.",
+        "faq": [
+          {
+            "question": "Como esconder a placa de um carro na foto?",
+            "answer": "Escolha “Preto” e “Retângulo” antes de arrastar o dedo sobre a placa. Deixe uma margem em volta das letras e dos números."
+          },
+          {
+            "question": "O rosto apareceu de novo no vídeo. E agora?",
+            "answer": "Pause o vídeo nesse ponto e toque em “Esconder Rostos”. Se o rosto continuar visível, use “Adicionar Área” para cobri-lo e toque em “Seguir o Rosto”. Confira o trecho de novo."
+          },
+          {
+            "question": "Como conferir uma cena rápida?",
+            "answer": "Veja a cena em câmera lenta e avance em intervalos de 0,1 segundo perto do corte."
+          },
+          {
+            "question": "O vídeo vai ficar sem som se eu silenciar a prévia?",
+            "answer": "Não. Para salvar o vídeo sem som, desative “Áudio” em “Ajustes de exportação”."
+          },
+          {
+            "question": "Quantos arquivos posso salvar de graça?",
+            "answer": "Em geral, são até 3 por dia, contando fotos e vídeos juntos. Cada vídeo pode ter até 3 minutos."
+          },
+          {
+            "question": "O app reconhece a placa sozinho?",
+            "answer": "Não. Você coloca o retângulo sobre a placa. O rastreamento segue essa área no vídeo, mas as bordas podem ficar de fora quando o carro se aproxima."
+          }
+        ]
+      },
+      "pl": {
+        "name": "Blur Before Share",
+        "page_title": "Jak zamazać twarz na filmie z iPhone’a?",
+        "page_heading": "Jak zamazać twarz w ruchu?",
+        "tagline": "Zanim udostępnisz film z występu dziecka, sprawdź, czy widać twarze innych dzieci. Jeśli któraś pozostała widoczna, zatrzymaj film w tym miejscu i stuknij „Zakryj twarze”. Obejrzyj całe nagranie, zwłaszcza sceny, w których dzieci się mijają.",
+        "short_description": "Zamaż twarz w ruchu lub zasłoń tablicę rejestracyjną na filmie z iPhone’a.",
+        "meta_description": "Jak zamazać twarz na filmie z iPhone’a? Sprawdź, czy maska nadal zakrywa twarz, gdy ktoś wraca do kadru.",
+        "overview": [
+          "Gdy dwie osoby mijają się w kadrze, maska może przesunąć się na inną twarz. Odtwórz tę scenę w zwolnionym tempie i sprawdź, czy maska nadal zakrywa właściwą osobę."
+        ],
+        "target_users": [
+          "Rodzice udostępniający film z występu dziecka.",
+          "Osoby publikujące zdjęcia lub nagrania samochodu z widoczną tablicą rejestracyjną."
+        ],
+        "features": [
+          "Od wersji 1.22 aplikacja automatycznie śledzi twarze wykryte na filmie.",
+          "W przypadku tablicy rejestracyjnej aplikacja śledzi tylko obszar zaznaczony ręcznie.",
+          "Odtwarzanie w zwolnionym tempie i przewijanie co 0,1 sekundy."
+        ],
+        "how_to_use": [
+          "Jeśli po stuknięciu „Zakryj twarze” nadal widać twarz, stuknij „Dodaj obszar” i umieść maskę na twarzy.",
+          "Zaznacz dodaną maskę i stuknij „Śledź twarz”.",
+          "Jeśli pojawi się ostrzeżenie, sprawdź, czy maska nie przesunęła się na inną osobę. W razie potrzeby popraw jej położenie.",
+          "Obejrzyj cały film z dźwiękiem i sprawdź kopię przed wysłaniem."
+        ],
+        "pricing": "W wersji bezpłatnej można zwykle zapisać lub udostępnić łącznie 3 zdjęcia lub filmy dziennie. Film może trwać do 3 minut. Miesięczna lub roczna subskrypcja Pro znosi limit dzienny i pozwala eksportować filmy do 10 minut.",
+        "privacy": "Wykrywanie twarzy i edycja odbywają się na urządzeniu. Oryginalne zdjęcie pozostaje bez zmian. Zasłonięcie twarzy nie usuwa głosu.",
+        "faq": [
+          {
+            "question": "Czy maska zawsze zakrywa twarz podczas ruchu?",
+            "answer": "Nie zawsze. Sprawdź zwłaszcza moment, w którym osoba wraca do kadru."
+          },
+          {
+            "question": "Co zrobić, gdy pojawi się ostrzeżenie?",
+            "answer": "Przejdź do wskazanego momentu, sprawdź położenie maski i w razie potrzeby je popraw."
+          },
+          {
+            "question": "Czy mogę użyć czegoś zamiast rozmycia?",
+            "answer": "Tak, możesz też wybrać mozaikę lub czarną maskę."
+          },
+          {
+            "question": "Jak długi film zapiszę bez Pro?",
+            "answer": "Do 3 minut. Z Pro limit długości wynosi 10 minut."
+          },
+          {
+            "question": "Czy zdjęcia i filmy mają osobne limity?",
+            "answer": "Nie. W standardowej wersji bezpłatnej możesz zapisać lub udostępnić łącznie 3 zdjęcia lub filmy dziennie."
+          },
+          {
+            "question": "Jak zamazać tablice rejestracyjne?",
+            "answer": "Aplikacja nie wykrywa tablic. Stuknij „Dodaj obszar”, wybierz „Prostokąt” i zaznacz całą tablicę z niewielkim zapasem. Stuknij „Śledź od tego miejsca”. Obejrzyj cały film. Gdy auto się zbliża, tablica może wystawać poza prostokąt. W razie potrzeby powiększ go i ponownie włącz śledzenie."
+          },
+          {
+            "question": "Czy wyciszenie podglądu usuwa głosy?",
+            "answer": "Nie. Aby zapisać film bez dźwięku, wyłącz opcję „Dźwięk” w ustawieniach eksportu i sprawdź zapisaną kopię."
+          }
+        ]
+      },
+      "fr": {
+        "name": "Blur Before Share",
+        "page_title": "Comment masquer une plaque d’immatriculation sur iPhone",
+        "page_heading": "Flouter une plaque en vidéo",
+        "tagline": "Pour vendre votre voiture, masquez sa plaque dans la vidéo de l’annonce. Touchez « Ajouter une zone », choisissez « Rectangle » et encadrez vous-même la plaque en laissant une marge. Touchez « Suivre à partir d’ici » et vérifiez que la plaque reste masquée quand la voiture se rapproche.",
+        "short_description": "Masquez une plaque d’immatriculation ou un visage avant de partager une photo ou une vidéo.",
+        "meta_description": "Comment flouter une plaque sur iPhone ? Ajustez le rectangle à la main et vérifiez les bords de la plaque quand la voiture se rapproche.",
+        "overview": [
+          "L’app ne détecte pas les plaques. Elle suit la zone que vous délimitez. Regardez la vidéo en entier, même si aucun avertissement ne s’affiche.",
+          "Pour une annonce de vente, vérifiez aussi les autres photos du véhicule. Un reflet dans une vitrine peut suffire à rendre le numéro lisible."
+        ],
+        "target_users": [
+          "Vous publiez une annonce pour vendre votre voiture.",
+          "Vous souhaitez masquer le visage d’un passant dans une vidéo."
+        ],
+        "features": [
+          "Flou, mosaïque ou cache noir. Dans une vidéo, le même effet s’applique à toutes les zones.",
+          "À partir de la version 1.22, l’app suit automatiquement les visages qu’elle détecte dans la vidéo.",
+          "Lecture à mi-vitesse et avance par pas de 0,1 seconde."
+        ],
+        "how_to_use": [
+          "Mettez la vidéo en pause sur une image nette. Dans « Effet », choisissez « Flou » pour flouter la plaque ou « Noir » pour la recouvrir d’un cache opaque.",
+          "Dans « Zone », ajustez le rectangle à la main, puis lancez le suivi. Vérifiez le passage où la voiture est la plus proche.",
+          "Si une lettre ou un chiffre reste visible, agrandissez le rectangle et relancez le suivi.",
+          "Vérifiez aussi le son et regardez la copie en entier avant de la partager."
+        ],
+        "pricing": "La version gratuite permet généralement d’enregistrer ou de partager 3 fichiers par jour, photos et vidéos confondues. La durée maximale est de 3 minutes par vidéo. L’abonnement Pro mensuel ou annuel supprime le plafond quotidien et porte la durée à 10 minutes par vidéo.",
+        "privacy": "La détection des visages et les retouches se font sur votre appareil. La photo d’origine reste intacte. Masquer un visage ne supprime pas la voix.",
+        "faq": [
+          {
+            "question": "Faut-il sélectionner la plaque soi-même ?",
+            "answer": "Oui, c’est la zone que vous délimitez qui sert de point de départ au suivi."
+          },
+          {
+            "question": "Que vérifier si la voiture se rapproche ?",
+            "answer": "Vérifiez les quatre coins de la plaque quand elle occupe le plus de place à l’image. Si elle dépasse du rectangle, agrandissez-le."
+          },
+          {
+            "question": "Et si la voiture passe derrière un arbre ?",
+            "answer": "Vérifiez la dernière image avant le passage derrière l’arbre et la première où la plaque réapparaît. Relancez le suivi si nécessaire."
+          },
+          {
+            "question": "Et sur une photo ?",
+            "answer": "Choisissez « Noir » et « Rectangle », puis recouvrez la plaque à la main en laissant une marge sur les quatre côtés."
+          },
+          {
+            "question": "Quelle est la durée maximale d’une vidéo avec la version gratuite ?",
+            "answer": "Vous pouvez exporter jusqu’à 3 minutes par vidéo. Si vous débutez, vous pouvez enregistrer ou partager jusqu’à 3 fichiers par jour, photos et vidéos confondues. Avec Pro, la limite passe à 10 minutes par vidéo et le plafond quotidien disparaît."
+          },
+          {
+            "question": "Comment flouter un visage dans une vidéo ?",
+            "answer": "Si un visage reste visible, mettez la vidéo en pause et touchez « Masquer les visages ». Au besoin, ajoutez une zone sur le visage et touchez « Suivre le visage ». Vérifiez le résultat quand la personne tourne la tête."
+          },
+          {
+            "question": "Comment retirer le son ?",
+            "answer": "Couper le son de l’aperçu ne suffit pas. Désactivez « Audio » dans les réglages d’exportation, puis écoutez la copie."
+          }
+        ]
+      },
+      "it": {
+        "name": "Blur Before Share",
+        "page_title": "Come sfocare i volti e oscurare le targhe nei video su iPhone",
+        "page_heading": "Come coprire volti e targhe nei video",
+        "tagline": "Prima di condividere un video di famiglia, controlla se si vedono i volti dei passanti o le targhe delle auto. Dalla versione 1.22 l’app segue automaticamente i volti che rileva. Per coprire una targa, tocca «Aggiungi area», scegli «Rettangolo» e posizionalo a mano sulla targa.",
+        "short_description": "Sfoca i volti in movimento e copri la targa di un’auto con un rettangolo sul tuo iPhone.",
+        "meta_description": "Come sfocare i volti nei video su iPhone e coprire una targa. Delimita a mano l’area da seguire e controlla i bordi quando l’auto si avvicina.",
+        "overview": [
+          "Se due persone si incrociano, il riquadro può spostarsi sul volto sbagliato. Rallenta il video e controlla quale volto rimane coperto dopo l’incrocio.",
+          "Per la targa, l’app segue l’area che hai delimitato a mano. Quando l’auto si avvicina, parte della targa può uscire dal rettangolo. Controlla il video dall’inizio alla fine."
+        ],
+        "target_users": [
+          "Chi condivide un video di famiglia in cui compaiono altre persone.",
+          "Chi vuole pubblicare un annuncio senza mostrare la targa dell’auto."
+        ],
+        "features": [
+          "Sfocatura, mosaico e copertura nera. Nel video lo stesso effetto vale per tutte le aree.",
+          "Rilevamento dei volti nel fotogramma selezionato.",
+          "Riproduzione a metà velocità e avanzamento a intervalli di 0,1 secondi."
+        ],
+        "how_to_use": [
+          "Se un volto resta visibile, metti in pausa il video e tocca «Copri volti». Se l’app non lo rileva, coprilo a mano con «Aggiungi area».",
+          "Seleziona il riquadro che hai posizionato sul volto e tocca «Segui il volto».",
+          "Per la targa, lascia un margine su tutti i lati del rettangolo e tocca «Segui da qui».",
+          "Se si vede anche solo una lettera o una cifra quando l’auto si avvicina, allarga il rettangolo e riavvia il tracciamento."
+        ],
+        "pricing": "Di norma puoi salvare o condividere gratis 3 file al giorno in totale tra foto e video. Ogni video può durare fino a 3 minuti. L’abbonamento mensile o annuale a Pro elimina il limite giornaliero e permette di esportare video fino a 10 minuti.",
+        "privacy": "Il rilevamento dei volti e le modifiche avvengono sul dispositivo. La foto originale resta invariata. Coprire un volto non elimina la voce.",
+        "faq": [
+          {
+            "question": "Come controllo il risultato?",
+            "answer": "Guarda il video dall’inizio alla fine, anche se hai avviato il tracciamento a metà."
+          },
+          {
+            "question": "Cosa faccio se il riquadro si sposta su un altro volto?",
+            "answer": "Metti in pausa, riposiziona il riquadro e verifica di nuovo il passaggio."
+          },
+          {
+            "question": "Posso coprire una targa anche in foto?",
+            "answer": "Sì. Scegli «Nero» e «Rettangolo» e trascina il dito fino a coprire tutti i caratteri, compresi quelli ai bordi."
+          },
+          {
+            "question": "Quanto può durare un video?",
+            "answer": "Fino a 3 minuti con la versione gratuita e fino a 10 minuti con Pro."
+          },
+          {
+            "question": "Le foto e i video hanno limiti separati?",
+            "answer": "No. Se hai appena iniziato a usare l’app, puoi salvare o condividere gratis fino a 3 file al giorno, contando insieme foto e video."
+          },
+          {
+            "question": "Come salvo una copia senza le voci?",
+            "answer": "Disattiva «Audio» nelle impostazioni di esportazione. Disattivare il suono dell’anteprima non basta. Controlla la copia salvata."
+          },
+          {
+            "question": "L’app riconosce la targa da sola?",
+            "answer": "No. Il tracciamento segue l’area che selezioni. Se l’auto si avvicina o cambia direzione, controlla di nuovo i bordi della targa."
+          }
+        ]
+      },
+      "de": {
+        "name": "Blur Before Share",
+        "page_title": "Autokennzeichen und Gesichter im Video auf dem iPhone verpixeln",
+        "page_heading": "Kennzeichen im Video verpixeln",
+        "tagline": "Für Ihr Verkaufsinserat können Sie das Kennzeichen im Video mit „Mosaik“ verpixeln. Tippen Sie auf „Bereich hinzufügen“, wählen Sie „Rechteck“ und ziehen Sie den Rahmen von Hand um das Kennzeichen. Tippen Sie auf „Ab hier verfolgen“ und prüfen Sie das ganze Video.",
+        "short_description": "Verpixeln Sie Gesichter oder verdecken Sie ein Autokennzeichen im Video auf dem iPhone.",
+        "meta_description": "So verpixeln Sie ein Kennzeichen auf dem iPhone. Markieren Sie es von Hand und prüfen Sie die Ränder, wenn das Auto auf die Kamera zufährt.",
+        "overview": [
+          "Die App erkennt keine Kennzeichen. Sie folgt dem Bereich, den Sie markieren. Wenn das Auto näher kommt, kann ein Teil des Kennzeichens über den Rahmen hinausragen. Prüfen Sie das Video auch dann vollständig, wenn keine Warnung erscheint.",
+          "Ab Version 1.22 verfolgt die App erkannte Gesichter im Video automatisch. Bleibt ein Gesicht sichtbar, halten Sie das Video an und tippen Sie auf „Gesichter abdecken“."
+        ],
+        "target_users": [
+          "Sie möchten ein Auto zum Verkauf anbieten, ohne das Nummernschild zu zeigen.",
+          "Sie möchten im Familienvideo die Gesichter anderer Kinder unkenntlich machen."
+        ],
+        "features": [
+          "Weichzeichnen, Mosaik oder Schwarz. Der gewählte Effekt gilt für alle Bereiche im Video.",
+          "Getrennte Funktionen zum Verfolgen eines Gesichts und eines markierten Bereichs.",
+          "Wiedergabe mit halber Geschwindigkeit und Kontrolle in Schritten von 0,1 Sekunden."
+        ],
+        "how_to_use": [
+          "Halten Sie das Video an, sobald das Kennzeichen gut zu sehen ist. Tippen Sie auf „Bereich hinzufügen“ und wählen Sie „Rechteck“.",
+          "Lassen Sie rund um das Kennzeichen etwas Platz und tippen Sie auf „Ab hier verfolgen“.",
+          "Halten Sie das Video dort an, wo das Auto am nächsten ist. Passen Sie den Rahmen an, falls am Rand noch Zeichen sichtbar sind.",
+          "Starten Sie die Verfolgung nach einer Korrektur erneut und prüfen Sie vor dem Teilen die ganze Kopie mit Ton."
+        ],
+        "pricing": "In der Regel können Sie kostenlos insgesamt 3 Fotos oder Videos pro Tag speichern oder teilen. Pro Video sind bis zu 3 Minuten möglich. Mit dem Monats- oder Jahresabo für Pro entfällt das Tageslimit. Videos dürfen dann bis zu 10 Minuten lang sein.",
+        "privacy": "Die App erkennt Gesichter und bearbeitet die Aufnahme auf Ihrem Gerät. Das Originalfoto bleibt unverändert. Stimmen bleiben hörbar, wenn Sie den Ton beim Export eingeschaltet lassen.",
+        "faq": [
+          {
+            "question": "Warum auch den Anfang prüfen?",
+            "answer": "Die App verfolgt den ausgewählten Bereich vom Startbild aus vorwärts und rückwärts. Prüfen Sie deshalb auch den Moment, in dem das Auto erstmals ins Bild fährt."
+          },
+          {
+            "question": "Das Auto fährt auf mich zu. Was muss ich beachten?",
+            "answer": "Prüfen Sie, ob der Rahmen auch dann alle Zeichen abdeckt, wenn das Auto ganz nah ist. Vergrößern Sie ihn bei Bedarf."
+          },
+          {
+            "question": "Wie verdecke ich das Gesicht eines Kindes?",
+            "answer": "Falls die App das Gesicht übersieht, tippen Sie auf „Bereich hinzufügen“. Legen Sie die Abdeckung auf das Gesicht und tippen Sie auf „Gesicht verfolgen“. Prüfen Sie besonders die Stellen, an denen zwei Kinder aneinander vorbeilaufen."
+          },
+          {
+            "question": "Was mache ich bei einer Warnung?",
+            "answer": "Prüfen Sie die markierte Stelle, verschieben Sie den Rahmen bei Bedarf und spielen Sie den Abschnitt erneut ab."
+          },
+          {
+            "question": "Wie lang darf das Video sein?",
+            "answer": "Kostenlos sind bis zu 3 Minuten pro Video möglich, mit Pro bis zu 10 Minuten. Für neue Nutzer sind insgesamt 3 Fotos oder Videos pro Tag kostenlos."
+          },
+          {
+            "question": "Wie schwärze ich ein Kennzeichen auf einem Foto?",
+            "answer": "Wählen Sie „Schwarz“ und „Rechteck“. Ziehen Sie das Rechteck so weit über das Kennzeichen, dass auch die äußeren Zeichen vollständig verdeckt sind."
+          },
+          {
+            "question": "Wie entferne ich den Ton?",
+            "answer": "Schalten Sie „Audio“ in den Exporteinstellungen aus. Wenn Sie nur die Vorschau stummschalten, bleibt der Ton in der Kopie erhalten."
+          }
+        ]
       }
     },
     "why": [
@@ -6052,6 +6405,226 @@
         ],
         "page_title": "儿童脚长怎么量？用 A4 纸测脚长和脚宽｜Foot Size Check",
         "page_heading": "用 Foot Size Check 测孩子的脚长和脚宽"
+      },
+      "es": {
+        "name": "Foot Size Check",
+        "page_title": "Cómo medir el pie en casa para elegir la talla de zapatos",
+        "page_heading": "¿Qué talla de zapatos necesito?",
+        "tagline": "Si compras zapatos por internet, compara el largo del pie en centímetros con la tabla de tallas de la marca. Coloca el pie sobre una hoja de tamaño carta o A4 y pide a alguien que dibuje el contorno mientras estás de pie. Retira el pie y fotografía la hoja entera desde arriba con el iPhone.",
+        "short_description": "Mide el largo y el ancho del pie con una hoja de tamaño carta o A4 y la cámara del iPhone.",
+        "meta_description": "Aprende a medir el pie en centímetros con una hoja de tamaño carta o A4. Ajusta los puntos del contorno y consulta la tabla de tallas de la marca.",
+        "overview": [
+          "Si una tienda pide el largo del pie en centímetros, usa la distancia del talón al dedo más largo. Si pide la longitud de la plantilla, mide la plantilla por separado.",
+          "Si el pie mide 23,5 cm y la plantilla mide 24,5 cm, la diferencia es de 1 cm. Si la tabla pide el largo del pie, busca 23,5 cm sin añadir ese centímetro."
+        ],
+        "target_users": [
+          "Quienes compran zapatos por internet y encuentran tallas distintas según la marca.",
+          "Familias que quieren saber cuánto ha crecido cada pie."
+        ],
+        "features": [
+          "Medición del largo y el ancho del pie a partir del contorno en papel.",
+          "Historial y gráfica de crecimiento para cada pie.",
+          "Comparación con una plantilla extraíble para estimar el espacio que queda delante de los dedos."
+        ],
+        "how_to_use": [
+          "Selecciona en la app el tamaño de la hoja y colócala sobre un suelo firme. Mantén el bolígrafo en vertical y traza una línea continua alrededor del pie.",
+          "Retira el pie y fotografía las cuatro esquinas de la hoja. Si la app no detecta el contorno, coloca los puntos a mano para medir el largo y el ancho.",
+          "Guarda la medida indicando de quién es el pie y si es el izquierdo o el derecho. Repite con el otro pie.",
+          "Usa la medida del pie más largo para consultar la tabla de ese modelo. Compara también el ancho de ambos pies."
+        ],
+        "pricing": "Puedes medir los pies, guardar los resultados y consultar la gráfica de crecimiento gratis. Por lo general, la versión gratuita incluye un perfil y un par de zapatos en total. La suscripción mensual o anual a Pro te permite añadir más perfiles y pares.",
+        "privacy": "La app analiza la foto en el dispositivo sin pedirte una cuenta. Si activas la sincronización con iCloud, se guardan en tu cuenta de iCloud las medidas, los contornos y otros datos, como fotos de perfil y del calzado.",
+        "faq": [
+          {
+            "question": "¿Qué pasa si selecciono A4 y uso una hoja de tamaño carta?",
+            "answer": "La escala cambia. Selecciona el formato correcto y repite la medición."
+          },
+          {
+            "question": "¿Cómo mido el pie de un niño?",
+            "answer": "Si puede mantenerse de pie, dibuja el contorno mientras pisa la hoja. Hazlo por separado con cada pie."
+          },
+          {
+            "question": "¿Dónde van los puntos?",
+            "answer": "Comprueba las cuatro esquinas de la hoja, el talón, el dedo más largo y los dos extremos del ancho."
+          },
+          {
+            "question": "¿La talla europea (EU) coincide con la de mi país?",
+            "answer": "No necesariamente. Consulta el largo del pie que indica la marca para ese modelo, no solo el número de la caja."
+          },
+          {
+            "question": "¿Cómo comparo dos mediciones?",
+            "answer": "Guarda dos contornos del mismo pie y superpón las siluetas. No compares el izquierdo con el derecho para estimar cuánto ha crecido."
+          },
+          {
+            "question": "¿Por qué obtengo medidas distintas?",
+            "answer": "Comprueba el tamaño de la hoja y sus cuatro esquinas. Si inclinas el bolígrafo o levantas el talón, el dibujo cambia. Repite la medición con el pie apoyado."
+          }
+        ]
+      },
+      "pt-br": {
+        "name": "Foot Size Check",
+        "page_title": "Como medir o pé em casa para comprar tênis pela internet",
+        "page_heading": "Que número de tênis devo comprar?",
+        "tagline": "Antes de comprar um tênis pela internet, compare o comprimento do seu pé em centímetros com a tabela da marca. Fique de pé sobre uma folha A4 e peça a alguém que desenhe o contorno do seu pé com a caneta na vertical. Tire o pé e fotografe a folha inteira de cima com o iPhone.",
+        "short_description": "Meça o pé em centímetros e compare o comprimento com a palmilha do seu tênis.",
+        "meta_description": "Como medir o pé em casa com o iPhone. Veja onde marcar a largura, como medir a palmilha e qual medida usar na tabela de numeração brasileira.",
+        "overview": [
+          "Confira se a tabela da marca indica o comprimento do pé ou o da palmilha. Para medir o pé, vá do calcanhar à ponta do dedo mais longo. Se o app mostrar um número europeu (EU), use a medida em centímetros para consultar a tabela brasileira.",
+          "Se o pé mede 24 cm e a palmilha mede 25 cm, a diferença é de 1 cm. Mesmo com essa sobra, a lateral do tênis pode apertar."
+        ],
+        "target_users": [
+          "Quem compra tênis pela internet e usa números diferentes dependendo da marca.",
+          "Quem quer acompanhar o crescimento dos pés de uma criança."
+        ],
+        "features": [
+          "Comprimento e largura medidos a partir do contorno no papel.",
+          "Histórico e gráfico de crescimento de cada pé.",
+          "Comparação do pé com a palmilha removível de um calçado cadastrado."
+        ],
+        "how_to_use": [
+          "Escolha A4 no app e coloque a folha em um piso firme. Faça um contorno contínuo com uma caneta escura.",
+          "Tire o pé do papel e fotografe a folha inteira, de cima. Se o app não identificar o contorno, ajuste os pontos à mão para medir o comprimento e a largura.",
+          "Antes de salvar, escolha o perfil e indique se mediu o pé direito ou o esquerdo. Repita com o outro pé.",
+          "Consulte a tabela da marca usando a medida do pé mais comprido. Veja se o outro pé é mais largo."
+        ],
+        "pricing": "Você pode medir os pés, salvar os resultados e consultar o gráfico de crescimento de graça. Em geral, a versão gratuita permite cadastrar um perfil e um par de calçados. Com a assinatura mensal ou anual do Pro, você pode cadastrar mais perfis e pares.",
+        "privacy": "O app analisa a foto no aparelho. Você não precisa criar uma conta. Se você ativar a sincronização, as medidas, os contornos e dados como fotos do perfil e dos calçados ficam no seu iCloud.",
+        "faq": [
+          {
+            "question": "Preciso de régua?",
+            "answer": "Não. A folha serve de referência. Confira se o formato selecionado é A4 e se os quatro cantos aparecem na foto."
+          },
+          {
+            "question": "Como medir o pé de uma criança?",
+            "answer": "Se ela já consegue ficar de pé, peça que apoie o peso no pé que você vai contornar."
+          },
+          {
+            "question": "E se o dedão não for o mais comprido?",
+            "answer": "Ajuste o ponto da frente à ponta do dedo mais longo e o de trás ao calcanhar."
+          },
+          {
+            "question": "Dá para comparar com um tênis que já tenho?",
+            "answer": "Sim. Abra o cadastro do tênis e escolha a opção de medir a palmilha. Retire a palmilha, desenhe o contorno em outra folha e fotografe a folha sem a palmilha. O app subtrai o comprimento do pé do comprimento da palmilha."
+          },
+          {
+            "question": "Essa diferença garante que o tênis vai servir?",
+            "answer": "Não. A diferença só indica a folga no sentido do comprimento. Se for negativa, o pé é mais comprido que a palmilha. Confira também a largura e o formato do tênis."
+          },
+          {
+            "question": "Como medir a largura do pé?",
+            "answer": "Confira se os dois pontos laterais estão nas extremidades da parte mais larga do desenho. Compare essa medida com a largura indicada pela marca, se houver."
+          }
+        ]
+      },
+      "pl": {
+        "name": "Foot Size Check",
+        "page_title": "Jak zmierzyć stopę dziecka przed zakupem butów przez internet?",
+        "page_heading": "Długość stopy dziecka a długość wkładki",
+        "tagline": "Kupując dziecku buty przez internet, sprawdź, czy sklep podaje długość stopy, czy długość wkładki. Poproś dziecko, by stanęło na kartce A4, i obrysuj stopę, trzymając długopis pionowo. Kiedy dziecko zejdzie z kartki, sfotografuj cały arkusz z góry.",
+        "short_description": "Zmierz długość i szerokość stopy dziecka i sprawdź, ile miejsca zostaje w bucie.",
+        "meta_description": "Jak zmierzyć stopę dziecka na kartce A4 i porównać ją z wkładką? Sprawdź, co oznacza zapas w milimetrach i kiedy powtórzyć pomiar.",
+        "overview": [
+          "Jeśli stopa ma 17 cm długości, a wkładka 18 cm, różnica wynosi 10 mm. Ten wynik nie mówi, czy but uciska po bokach lub na podbiciu.",
+          "Jeśli w tabeli podano długość stopy, w tym przykładzie szukaj wartości 17 cm. Jeśli podano długość wkładki, porównaj ją z długością wkładki wyjętej z buta, który dobrze pasuje na dziecko."
+        ],
+        "target_users": [
+          "Rodzice kupujący dziecku buty lub kapcie przez internet.",
+          "Rodziny, które chcą porównać obecny pomiar z poprzednim."
+        ],
+        "features": [
+          "Pomiar długości i szerokości stopy na podstawie obrysu.",
+          "Porównanie długości stopy i wyjmowanej wkładki.",
+          "Historia pomiarów i wykres wzrostu osobno dla lewej i prawej stopy."
+        ],
+        "how_to_use": [
+          "Wybierz format A4 i połóż kartkę na twardej podłodze. Gdy dziecko stanie na kartce, obrysuj jedną stopę ciemnym długopisem.",
+          "Po zrobieniu zdjęcia sprawdź punkty w rogach kartki, przy pięcie, przy najdłuższym palcu i po obu stronach najszerszej części obrysu.",
+          "Wybierz profil dziecka, zaznacz, czy to lewa, czy prawa stopa, i zapisz wynik. Powtórz pomiar dla drugiej stopy.",
+          "Otwórz zapisaną parę butów i wybierz pomiar wkładki. Porównaj wynik z aktualną długością stopy."
+        ],
+        "pricing": "Możesz bezpłatnie mierzyć stopy, zapisywać wyniki i przeglądać wykres wzrostu. Zwykle możesz dodać jeden profil i jedną parę butów. Miesięczna lub roczna subskrypcja Pro pozwala dodać więcej profili i par butów.",
+        "privacy": "Aplikacja analizuje zdjęcie na urządzeniu. Nie musisz zakładać konta w aplikacji. Jeśli włączysz synchronizację z iCloud, zapiszą się tam pomiary, obrysy, zdjęcia profilowe i zdjęcia butów.",
+        "faq": [
+          {
+            "question": "Czy na zdjęciu ma być stopa?",
+            "answer": "Nie. Gdy dziecko zdejmie stopę z kartki, sfotografuj cały arkusz tak, by było widać wszystkie cztery rogi."
+          },
+          {
+            "question": "Czy długość wkładki to długość stopy?",
+            "answer": "To dwa różne pomiary. Wyjmij wkładkę, obrysuj ją na osobnej kartce i sfotografuj obrys."
+          },
+          {
+            "question": "Co oznacza wynik w milimetrach?",
+            "answer": "Aplikacja odejmuje długość stopy od długości wkładki. Wynik ujemny oznacza, że stopa jest dłuższa od wkładki."
+          },
+          {
+            "question": "Dlaczego aplikacja prosi o nowy pomiar?",
+            "answer": "Jeśli od pomiaru stopy minęło ponad 90 dni, zmierz ją ponownie, żeby sprawdzić luz w bucie."
+          },
+          {
+            "question": "Czy muszę płacić za każdy pomiar?",
+            "answer": "Nie. Pomiary i zapisy są bezpłatne. Bez Pro możesz dodać jedną parę butów."
+          },
+          {
+            "question": "Którą stopą kierować się przy wyborze rozmiaru?",
+            "answer": "W tabeli rozmiarów odszukaj wynik dla dłuższej stopy. Porównaj też szerokość obu stóp, bo krótsza może być szersza."
+          }
+        ]
+      },
+      "de": {
+        "name": "Foot Size Check",
+        "page_title": "Kinderfüße zu Hause messen und die Schuhgröße bestimmen",
+        "page_heading": "Welche Schuhgröße braucht mein Kind?",
+        "tagline": "Wenn Sie Kinderschuhe online kaufen, zählt für die Größentabelle der längere Fuß. Lassen Sie Ihr Kind auf einem A4-Blatt stehen und zeichnen Sie den Umriss eines Fußes nach. Sobald Ihr Kind den Fuß wegnimmt, fotografieren Sie das ganze Blatt mit dem iPhone.",
+        "short_description": "Messen Sie Kinderfüße mit einem A4-Blatt und vergleichen Sie die Fußlänge mit der Länge der herausnehmbaren Einlegesohle.",
+        "meta_description": "Kinderfüße zu Hause messen. So fotografieren Sie den Umriss, prüfen Länge und Breite und vergleichen die Fußlänge mit der Einlegesohle.",
+        "overview": [
+          "Der längere Fuß ist nicht immer der breitere. Prüfen Sie deshalb auch die Breite beider Füße. Die EU-Schuhgröße ist ein Richtwert und wird nur angezeigt, wenn die Fußlänge in der Tabelle steht.",
+          "Ist der Fuß 16 cm lang und die herausnehmbare Einlegesohle 17 cm, beträgt der Unterschied 10 mm. Ob der Schuh an den Seiten oder am Spann drückt, zeigt dieser Wert nicht."
+        ],
+        "target_users": [
+          "Eltern, die vor dem Onlinekauf die Fußlänge in Zentimetern brauchen.",
+          "Familien, die wissen möchten, wie viel länger die Einlegesohle als der Fuß ist."
+        ],
+        "features": [
+          "Fußlänge und Fußbreite aus dem Umriss auf Papier.",
+          "Getrennte Messwerte für den linken und rechten Fuß mit Wachstumskurve.",
+          "Vergleich mit der herausnehmbaren Einlegesohle eines gespeicherten Schuhs."
+        ],
+        "how_to_use": [
+          "Wählen Sie A4 und legen Sie das Blatt auf einen harten Boden. Zeichnen Sie zuerst nur einen Fuß nach.",
+          "Fotografieren Sie das ganze Blatt von oben. Verschieben Sie die Punkte bei Bedarf auf die vier Ecken des Papiers.",
+          "Prüfen Sie die Markierungen an der Ferse, am längsten Zeh und an der breitesten Stelle des Fußes.",
+          "Wählen Sie das Profil und geben Sie an, ob Sie den linken oder den rechten Fuß gemessen haben. Speichern Sie das Ergebnis und messen Sie den anderen Fuß."
+        ],
+        "pricing": "Messungen, gespeicherte Werte und die Wachstumskurve sind kostenlos. In der Regel sind ein Profil und insgesamt ein Paar Schuhe enthalten. Mit einem Monats- oder Jahresabo für Pro können Sie weitere Profile und Schuhpaare anlegen.",
+        "privacy": "Die App wertet das Foto auf dem Gerät aus. Ein eigenes App-Konto ist nicht erforderlich. Wenn Sie die Synchronisierung aktivieren, werden Messwerte, Umrisse und weitere Daten wie Profil- und Schuhfotos in Ihrer iCloud gespeichert.",
+        "faq": [
+          {
+            "question": "Muss ich eine Schablone ausdrucken?",
+            "answer": "Nein, ein leeres A4-Blatt und ein dunkler Stift genügen."
+          },
+          {
+            "question": "Wie halte ich den Stift?",
+            "answer": "Halten Sie ihn möglichst senkrecht und ziehen Sie die Linie ohne Unterbrechung um den Fuß."
+          },
+          {
+            "question": "Bestimmt die Breite die EU-Größe mit?",
+            "answer": "Die Tabelle richtet sich nach der Länge. Die Breite wird separat angezeigt."
+          },
+          {
+            "question": "Wie viel länger ist die Einlegesohle als der Fuß?",
+            "answer": "Öffnen Sie das gespeicherte Schuhpaar und wählen Sie die Messung der Einlegesohle. Nehmen Sie die Sohle aus dem Schuh, zeichnen Sie ihren Umriss auf ein Blatt und fotografieren Sie das Blatt ohne die Sohle. Die App zieht die Fußlänge von der Sohlenlänge ab. Liegt die Fußmessung mehr als 90 Tage zurück, messen Sie den Fuß erneut."
+          },
+          {
+            "question": "Kann ich das Wachstum kostenlos verfolgen?",
+            "answer": "Ja, Messungen, gespeicherte Werte und die Wachstumskurve sind kostenlos. Für neue Nutzer ist ein Profil kostenlos, weitere Profile gibt es mit Pro."
+          },
+          {
+            "question": "Welchen Wert nehme ich für die Größentabelle?",
+            "answer": "Steht dort „Fußlänge“, verwenden Sie den Messwert, ohne etwas hinzuzurechnen. Die Innenlänge des Schuhs und die Länge der Einlegesohle sind eigene Maße."
+          }
+        ]
       }
     },
     "why": [
@@ -8017,6 +8590,122 @@
           "從「照片」選取影片，或從「語音備忘錄」分享錄音。語音訊息若能以音訊檔分享，每次可傳送一個檔案。選擇 VoiceCopy 或「用 VoiceCopy 轉文字」，看到「已儲存」後開啟 VoiceCopy。若無法分享，可試著將音訊存到「檔案」，再到 VoiceCopy 選擇「從檔案選取」。",
           "在波形上選取需要的片段，先試聽再轉成文字。轉好的文字可以直接修改和複製。一次轉錄超過 10 分鐘的錄音需要 Pro。",
           "iPhone 需使用 iOS 26 或以上版本。離線轉錄前，請先將所需的語言資料和錄音或影片下載到裝置。首次使用「區分說話者（β）」還需下載約 100 MB 的資料。部分語言能否使用取決於機型和 iOS 設定。"
+        ]
+      },
+      "es": {
+        "name": "VoiceCopy",
+        "page_title": "Cómo transcribir parte de una nota de voz o un vídeo en el iPhone",
+        "page_heading": "Cómo transcribir una frase de un audio",
+        "tagline": "Si te confirman la hora de una reunión por audio, abre la nota de voz en VoiceCopy. Elige el idioma y marca en la onda de audio solo la frase que necesitas. Toca «Escuchar» y luego «Transcribir fragmento» sin tener que recortar el archivo.",
+        "short_description": "Transcribe solo el fragmento que necesitas de un vídeo o una nota de voz en el iPhone.",
+        "meta_description": "Cómo pasar un vídeo o un audio a texto en el iPhone sin recortarlo. Escucha el fragmento y comprueba nombres y horas antes de copiar el texto.",
+        "overview": [
+          "Graba estas dos frases para hacer la prueba: «La reunión pasa al martes a las dos y media de la tarde. Nos vemos en la sala seis». Elige español y selecciona solo la primera frase.",
+          "Podrías obtener «La reunión pasa al martes a las 14:30». Si solo aparece «2:30» y falta «de la tarde», vuelve a escuchar el final. El resultado puede variar."
+        ],
+        "target_users": [
+          "Quienes reciben notas de voz con fechas, nombres o direcciones que necesitan copiar.",
+          "Quienes quieren recuperar una frase de un vídeo guardado sin editar el archivo."
+        ],
+        "features": [
+          "Selección de un tramo en la forma de onda y reproducción previa.",
+          "Transcripción en el dispositivo sin crear una cuenta.",
+          "Puedes usar «Copiar con marcas de tiempo» si la transcripción incluye esas marcas y no has editado el texto."
+        ],
+        "how_to_use": [
+          "En un iPhone con iOS 26 o posterior, elige un vídeo en Fotos o un archivo de audio o vídeo en Archivos.",
+          "Selecciona el idioma que se oye y ajusta los dos extremos del fragmento. Escúchalo para comprobar que la primera palabra esté completa.",
+          "Inicia la transcripción. Compara las horas y los nombres con la grabación y copia el texto que necesites."
+        ],
+        "pricing": "Puedes completar gratis 3 transcripciones al día de hasta 10 minutos cada una. Los minutos de varios usos no se pueden sumar para transcribir un archivo de una sola vez. La suscripción mensual o anual a Pro elimina ambos límites.",
+        "privacy": "Durante la transcripción el audio y el texto se procesan en el dispositivo y no se envían a nuestros servidores. Si compartes el resultado, eliges a quién se lo envías.",
+        "faq": [
+          {
+            "question": "¿Puedo pegar el enlace de un vídeo?",
+            "answer": "Necesitas un archivo con sonido al que puedas acceder desde Fotos o Archivos. Un enlace por sí solo no basta."
+          },
+          {
+            "question": "¿Cómo paso una nota de voz a texto?",
+            "answer": "Si la app permite compartir el archivo, envíalo a VoiceCopy. Espera la confirmación de que se ha guardado y abre VoiceCopy. Si no aparece esa opción, intenta guardar el audio en Archivos."
+          },
+          {
+            "question": "¿Tengo que cortar el vídeo para transcribir el último minuto?",
+            "answer": "No. Desplaza la selección hasta el final y escucha el inicio del fragmento para no perder el principio de la frase."
+          },
+          {
+            "question": "¿Puedo hacer una sola transcripción gratuita de 30 minutos?",
+            "answer": "No. Puedes elegir tres fragmentos de hasta 10 minutos cada uno si todavía tienes los tres usos disponibles."
+          },
+          {
+            "question": "¿Puedo trabajar sin conexión?",
+            "answer": "Primero descarga el archivo y los datos del idioma de la grabación en el iPhone. Si el vídeo solo está en iCloud, necesitas conexión para obtenerlo."
+          },
+          {
+            "question": "¿Gasto otro uso si vuelvo a abrir una transcripción?",
+            "answer": "No. Solo cuenta si vuelves a transcribir el audio y se completa la nueva transcripción, aunque elijas el mismo idioma y fragmento."
+          },
+          {
+            "question": "¿Entiende todos los acentos del español?",
+            "answer": "La precisión puede variar. Prueba un fragmento corto y comprueba los nombres propios, las cifras y las palabras locales con el audio."
+          }
+        ]
+      },
+      "it": {
+        "name": "VoiceCopy",
+        "page_title": "Come trascrivere parte di un messaggio vocale o di un video su iPhone",
+        "page_heading": "Come trascrivere solo la frase che ti serve",
+        "tagline": "Per copiare un indirizzo da un messaggio vocale, apri il file audio in VoiceCopy. Scegli la lingua e seleziona sulla forma d’onda la frase con l’indirizzo. Tocca «Ascolta» e poi «Trascrivi segmento» senza tagliare il file originale.",
+        "short_description": "Trascrivi un messaggio vocale o una parte di un video senza tagliare il file originale.",
+        "meta_description": "Come trascrivere un audio su iPhone. Seleziona una frase in un messaggio vocale o in un video, riascoltala e copia il testo senza tagliare il file.",
+        "overview": [
+          "Ti hanno avvisato con un messaggio vocale che l’orario è cambiato? Includi nella selezione anche qualche secondo prima e dopo l’ora indicata. Se chi parla dice «alle tre» e poi si corregge, sentirai anche la correzione.",
+          "Prima di incollare il testo nel calendario, confronta giorno, ora e indirizzo con la registrazione. Con più voci sovrapposte il testo può contenere errori."
+        ],
+        "target_users": [
+          "Chi vuole copiare un indirizzo ricevuto in un messaggio vocale.",
+          "Chi cerca una frase in un video salvato sull’iPhone."
+        ],
+        "features": [
+          "Selezione e ascolto di un passaggio sulla forma d’onda.",
+          "Trascrizione sul dispositivo senza creare un account.",
+          "Puoi copiare il testo con i riferimenti temporali se la trascrizione li contiene e non hai modificato il testo."
+        ],
+        "how_to_use": [
+          "Su un iPhone con iOS 26 o successivo, scegli un video da Foto oppure apri la registrazione da File.",
+          "Seleziona la lingua parlata nella registrazione e sposta gli estremi della selezione fino a includere la frase intera.",
+          "Ascolta il passaggio, avvia la trascrizione e verifica nomi e cifre prima di copiare il testo."
+        ],
+        "pricing": "Puoi completare gratis 3 trascrizioni al giorno, ciascuna fino a 10 minuti. Non puoi sommare i minuti per trascrivere una registrazione più lunga in una sola volta. L’abbonamento mensile o annuale a Pro elimina entrambi i limiti.",
+        "privacy": "Durante la trascrizione, l’audio e il testo restano sul dispositivo e non vengono inviati ai nostri server. Se condividi il testo, scegli tu il destinatario.",
+        "faq": [
+          {
+            "question": "Come trascrivo un messaggio vocale ricevuto in chat?",
+            "answer": "Se la chat permette di condividere il file audio, invialo a VoiceCopy. Attendi la conferma del salvataggio e apri VoiceCopy. Se non riesci a condividerlo, prova a salvarlo in File."
+          },
+          {
+            "question": "Posso trascrivere solo la parte centrale di una registrazione?",
+            "answer": "Sì. Sposta la selezione fino al punto che ti interessa e regolane gli estremi. Il file originale resta intero."
+          },
+          {
+            "question": "Posso incollare il link di un video?",
+            "answer": "Serve un file audio o un video con audio. Il link da solo non basta."
+          },
+          {
+            "question": "Posso trascrivere gratis un audio di 20 minuti in una volta sola?",
+            "answer": "No. Se hai ancora due trascrizioni disponibili, puoi scegliere due parti di 10 minuti. Per superare i 10 minuti in una sola volta serve Pro."
+          },
+          {
+            "question": "Funziona senza internet?",
+            "answer": "Scarica prima sull’iPhone i dati della lingua e la registrazione. Per recuperare un file presente solo su iCloud serve una connessione."
+          },
+          {
+            "question": "Rileggere il testo consuma un’altra trascrizione?",
+            "answer": "No. Conta solo una nuova trascrizione completata, anche se scegli di nuovo la stessa lingua e lo stesso passaggio."
+          },
+          {
+            "question": "Come ritrovo un nome nella registrazione?",
+            "answer": "Cerca il nome nelle trascrizioni salvate. Se non hai modificato il testo e ci sono riferimenti temporali, tocca l’orario per riascoltare il passaggio. Il file originale deve essere ancora disponibile."
+          }
         ]
       }
     },

@@ -23,7 +23,8 @@ document.addEventListener('error', event => {
       var dark = isDark();
       button.textContent = dark ? '☀︎' : '☾︎';
       button.setAttribute('aria-pressed', dark ? 'true' : 'false');
-      button.setAttribute('aria-label', ja ? (dark ? '明るい表示にする' : '暗い表示にする') : (dark ? 'Use light mode' : 'Use dark mode'));
+      var label = dark ? nav.dataset.light : nav.dataset.dark;
+      button.setAttribute('aria-label', label || (ja ? (dark ? '明るい表示にする' : '暗い表示にする') : (dark ? 'Use light mode' : 'Use dark mode')));
       button.title = button.getAttribute('aria-label');
     }
     button.addEventListener('click', function () {

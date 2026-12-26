@@ -37,7 +37,6 @@ LOOKUP_URL_JP = LOOKUP_URL.replace("country=us", "country=jp")
 SITE_ORIGIN = "https://zec-inc.jp"
 ROOT_DIR = Path(__file__).resolve().parent.parent
 APPS_DIR = ROOT_DIR / "apps"
-ASSETS_APPS_DIR = ROOT_DIR / "assets" / "apps"
 APPS_PAGE = APPS_DIR / "index.html"
 DETAIL_OVERRIDES = ROOT_DIR / "data" / "app-details-overrides.json"
 LOOKUP_CACHE = ROOT_DIR / "data" / "app-store-lookup-cache.json"
@@ -86,8 +85,14 @@ LIGHT_LOCALES = {
     "ko": {"country": "kr", "lang": "ko_kr", "html": "ko", "store_lang": "KO"},
 }
 HTML_LANG = {code: value["html"] for code, value in LIGHT_LOCALES.items()}
-MANUAL_LOCALES = {"es", "de", "fr"}
-LANGUAGE_NAMES = {"en": "English", "ja": "日本語", "es": "Español", "de": "Deutsch", "fr": "Français", "zh-hans": "简体中文", "zh-hant": "繁體中文", "ko": "한국어"}
+HTML_LANG["pt-br"] = "pt-BR"
+# Storefront and currency for editorial pages. Spanish has one shared page.
+MANUAL_STORES = {
+    "es": ("es", "EUR"), "de": ("de", "EUR"), "fr": ("fr", "EUR"),
+    "pt-br": ("br", "BRL"), "pl": ("pl", "PLN"), "it": ("it", "EUR"),
+}
+MANUAL_LOCALES = set(MANUAL_STORES)
+LANGUAGE_NAMES = {"en": "English", "ja": "日本語", "pt-br": "Português (Brasil)", "pl": "Polski", "it": "Italiano", "es": "Español", "de": "Deutsch", "fr": "Français", "zh-hans": "简体中文", "zh-hant": "繁體中文", "ko": "한국어"}
 
 CATEGORY_DEFINITIONS = {
     "photo-memory": {
@@ -296,7 +301,7 @@ UI_STRINGS.update({'es': {'official_site': 'Sitio oficial',
         'app_store': 'App Store',
         'view_on_app_store': 'Ver en el App Store',
         'open_on_app_store': 'Abrir {name} en el App Store',
-        'all_apps': 'Todas las apps de ZEC',
+        'all_apps': 'Volver a las apps de ZEC',
         'last_updated': 'Última actualización',
         'details': 'Detalles',
         'app_store_link': 'App Store →',
@@ -328,7 +333,7 @@ UI_STRINGS.update({'es': {'official_site': 'Sitio oficial',
         'app_store': 'App Store',
         'view_on_app_store': 'Im App Store ansehen',
         'open_on_app_store': '{name} im App Store öffnen',
-        'all_apps': 'Alle ZEC-Apps',
+        'all_apps': 'Zurück zu den ZEC-Apps',
         'last_updated': 'Zuletzt aktualisiert',
         'details': 'Details',
         'app_store_link': 'App Store →',
@@ -360,7 +365,7 @@ UI_STRINGS.update({'es': {'official_site': 'Sitio oficial',
         'app_store': 'App Store',
         'view_on_app_store': 'Voir sur l’App Store',
         'open_on_app_store': 'Ouvrir {name} sur l’App Store',
-        'all_apps': 'Toutes les apps ZEC',
+        'all_apps': 'Retour aux apps ZEC',
         'last_updated': 'Dernière mise à jour',
         'details': 'Détails',
         'app_store_link': 'App Store →',
@@ -379,6 +384,161 @@ UI_STRINGS.update({'es': {'official_site': 'Sitio oficial',
         'related': 'Autres apps de cette catégorie',
         'breadcrumb': 'Fil d’Ariane',
         'highlights': 'En un coup d’œil'}})
+UI_STRINGS.update({
+    "pt-br": {
+        "official_site": "Site oficial",
+        "overview": "Visão geral",
+        "audience": "Para quem é",
+        "features": "Principais recursos",
+        "usage": "Como usar",
+        "pricing": "Preço",
+        "pricing_note": "O preço e a disponibilidade podem variar por país. Confira as condições atuais na App Store.",
+        "privacy": "Privacidade",
+        "screenshots": "Capturas de tela",
+        "faq": "Perguntas frequentes",
+        "app_store": "App Store",
+        "view_on_app_store": "Ver na App Store",
+        "open_on_app_store": "Abrir {name} na App Store",
+        "all_apps": "Voltar aos apps da ZEC",
+        "last_updated": "Última atualização",
+        "details": "Detalhes",
+        "app_store_link": "App Store →",
+        "apps_nav": "Apps",
+        "apps_heading": "Apps",
+        "home_nav": "Início",
+        "apps_index_title": "Apps da ZEC",
+        "apps_index_description": "Guias em português para medir o pé com uma folha A4 e esconder rostos ou placas antes de compartilhar fotos e vídeos.",
+        "icon_alt": "Ícone de {name}",
+        "screenshot_alt": "Captura de tela de {name}",
+        "chip_free": "Download gratuito",
+        "chip_iphone": "iPhone",
+        "chip_both": "iPhone e iPad",
+        "chip_languages": "{n} idiomas",
+        "related": "Outros apps da mesma categoria",
+        "breadcrumb": "Caminho de navegação",
+        "highlights": "Destaques",
+        "guides": "Guias",
+        "enlarge": "Ampliar",
+        "close": "Fechar",
+        "previous": "Anterior",
+        "next": "Próxima",
+        "why": "Por que usar este app",
+        "comparison": "Comparação",
+        "suitability": "Para quem é indicado",
+        "best_for": "Indicado para",
+        "not_for": "Não indicado para",
+        "option": "Opção",
+        "good_at": "Pontos fortes",
+        "trade_off": "Limitações",
+        "checked_on": "Informações de {day:02d}/{month:02d}/{year}"
+    },
+    "pl": {
+        "official_site": "Oficjalna strona",
+        "overview": "Opis",
+        "audience": "Dla kogo",
+        "features": "Główne funkcje",
+        "usage": "Jak korzystać z aplikacji",
+        "pricing": "Cena",
+        "pricing_note": "Cena i dostępność mogą się różnić w zależności od kraju. Sprawdź aktualne warunki w App Store.",
+        "privacy": "Prywatność",
+        "screenshots": "Zrzuty ekranu",
+        "faq": "Częste pytania",
+        "app_store": "App Store",
+        "view_on_app_store": "Zobacz w App Store",
+        "open_on_app_store": "Otwórz {name} w App Store",
+        "all_apps": "Wróć do listy aplikacji ZEC",
+        "last_updated": "Ostatnia aktualizacja",
+        "details": "Szczegóły",
+        "app_store_link": "App Store →",
+        "apps_nav": "Aplikacje",
+        "apps_heading": "Aplikacje",
+        "home_nav": "Strona główna",
+        "apps_index_title": "Aplikacje ZEC",
+        "apps_index_description": "Zobacz, jak zmierzyć stopę dziecka, porównać ją z wkładką lub zamazać twarz na filmie na iPhonie.",
+        "icon_alt": "Ikona aplikacji {name}",
+        "screenshot_alt": "Zrzut ekranu z aplikacji {name}",
+        "chip_free": "Pobranie bezpłatne",
+        "chip_iphone": "iPhone",
+        "chip_both": "iPhone i iPad",
+        "chip_languages": "Liczba języków: {n}",
+        "related": "Inne aplikacje z tej kategorii",
+        "breadcrumb": "Ścieżka nawigacji",
+        "highlights": "Najważniejsze informacje",
+        "guides": "Poradniki",
+        "enlarge": "Powiększ",
+        "close": "Zamknij",
+        "previous": "Poprzedni",
+        "next": "Następny",
+        "why": "Dlaczego warto",
+        "comparison": "Porównanie",
+        "suitability": "Dla kogo jest ta aplikacja",
+        "best_for": "Sprawdzi się dla",
+        "not_for": "Nie sprawdzi się dla",
+        "option": "Opcja",
+        "good_at": "Zalety",
+        "trade_off": "Ograniczenia",
+        "checked_on": "Stan na {day:02d}.{month:02d}.{year}"
+    },
+    "it": {
+        "official_site": "Sito ufficiale",
+        "overview": "Panoramica",
+        "audience": "A chi si rivolge",
+        "features": "Funzioni principali",
+        "usage": "Come si usa",
+        "pricing": "Prezzo",
+        "pricing_note": "Prezzo e disponibilità possono variare da un Paese all’altro. Controlla le condizioni aggiornate sull’App Store.",
+        "privacy": "Privacy",
+        "screenshots": "Schermate",
+        "faq": "Domande frequenti",
+        "app_store": "App Store",
+        "view_on_app_store": "Vedi sull’App Store",
+        "open_on_app_store": "Apri {name} sull’App Store",
+        "all_apps": "Torna alle app di ZEC",
+        "last_updated": "Ultimo aggiornamento",
+        "details": "Dettagli",
+        "app_store_link": "App Store →",
+        "apps_nav": "App",
+        "apps_heading": "App",
+        "home_nav": "Pagina iniziale",
+        "apps_index_title": "App di ZEC",
+        "apps_index_description": "Scopri come sfocare volti, oscurare targhe o trascrivere un passaggio di una registrazione su iPhone.",
+        "icon_alt": "Icona di {name}",
+        "screenshot_alt": "Schermata di {name}",
+        "chip_free": "Download gratuito",
+        "chip_iphone": "iPhone",
+        "chip_both": "iPhone e iPad",
+        "chip_languages": "{n} lingue",
+        "related": "Altre app della stessa categoria",
+        "breadcrumb": "Percorso di navigazione",
+        "highlights": "In breve",
+        "guides": "Guide",
+        "enlarge": "Ingrandisci",
+        "close": "Chiudi",
+        "previous": "Precedente",
+        "next": "Successiva",
+        "why": "Perché usare questa app",
+        "comparison": "Confronto",
+        "suitability": "A chi è adatta",
+        "best_for": "Ideale per",
+        "not_for": "Non adatta a",
+        "option": "Opzione",
+        "good_at": "Punti di forza",
+        "trade_off": "Limiti",
+        "checked_on": "Informazioni aggiornate al {day:02d}/{month:02d}/{year}"
+    }
+})
+
+# Header, footer and display controls shared by the directory and detail pages.
+for _code, _labels in {
+    "pt-br": ("Principal", "Rodapé", "Projetos", "Suporte", "Idioma", "Usar modo claro", "Usar modo escuro"),
+    "pl": ("Nawigacja główna", "Stopka", "Projekty", "Pomoc", "Język", "Włącz tryb jasny", "Włącz tryb ciemny"),
+    "it": ("Navigazione principale", "Piè di pagina", "Progetti", "Assistenza", "Lingua", "Attiva modalità chiara", "Attiva modalità scura"),
+    "es": ("Principal", "Pie de página", "Proyectos", "Soporte", "Idioma", "Usar modo claro", "Usar modo oscuro"),
+    "de": ("Hauptnavigation", "Fußzeile", "Projekte", "Hilfe", "Sprache", "Hellen Modus verwenden", "Dunklen Modus verwenden"),
+    "fr": ("Navigation principale", "Pied de page", "Projets", "Assistance", "Langue", "Activer le mode clair", "Activer le mode sombre"),
+}.items():
+    UI_STRINGS[_code].update(zip(("primary", "footer", "works", "support", "language", "light", "dark"), _labels))
+
 for _code in MANUAL_LOCALES:
     UI_STRINGS[_code]["language_names"] = LANGUAGE_NAMES
 # 「使い方のガイド」欄の見出し(アプリ詳細ページ)
@@ -535,7 +695,7 @@ APP_OVERRIDE_FIELDS = {
     "name",
     "page_title",  # SEO title without changing the App Store display name
     "page_heading",
-    "store_campaign",  # Short key for English and Japanese detail buttons
+    "store_campaign",  # Short key for editorial detail buttons
     "tagline",
     "short_description",
     "meta_description",
@@ -1103,9 +1263,14 @@ def override_string(value: Any, fallback: str) -> str:
     return fallback
 
 
+def clean_editorial_text(text: str) -> str:
+    # Preserve nonbreaking spaces used for units and French punctuation.
+    return re.sub(r"[^\S\u00a0\u202f]+", " ", str(text)).strip()
+
+
 def override_list(value: Any, fallback: list[str]) -> list[str]:
     if isinstance(value, list) and all(isinstance(item, str) for item in value):
-        cleaned = [clean_text(item) for item in value if clean_text(item)]
+        cleaned = [clean_editorial_text(item) for item in value if item.strip()]
         if cleaned:
             return cleaned
     return fallback
@@ -1118,8 +1283,8 @@ def override_faq(value: Any, fallback: list[dict[str, str]]) -> list[dict[str, s
     for item in value:
         if not isinstance(item, dict):
             continue
-        question = clean_text(item.get("question", ""))
-        answer = clean_text(item.get("answer", ""))
+        question = clean_editorial_text(item.get("question", ""))
+        answer = clean_editorial_text(item.get("answer", ""))
         if question and answer:
             faq.append({"question": question, "answer": answer})
     return faq or fallback
@@ -1146,6 +1311,8 @@ def jp_store_label(app: dict[str, Any]) -> str:
 def price_text(app: dict[str, Any], locale: str = DEFAULT_LOCALE) -> str:
     if locale == "ja":
         return jp_download_price(app) or "App Storeで価格を確認"
+    if locale in MANUAL_LOCALES:
+        return ui_strings(locale)["chip_free" if app.get("price") in (0, 0.0, "0") else "view_on_app_store"]
     formatted = str(app.get("formattedPrice", "")).strip()
     if formatted:
         return formatted
@@ -1155,6 +1322,9 @@ def price_text(app: dict[str, Any], locale: str = DEFAULT_LOCALE) -> str:
 
 
 def release_info(app: dict[str, Any], locale: str) -> tuple[str, str]:
+    # The US lookup snapshot is not a release record for other storefronts.
+    if locale in MANUAL_LOCALES:
+        return "", ""
     suffix = "Ja" if locale == "ja" else ""
     version = str(app.get("version" + suffix) or "")
     raw = str(app.get("currentVersionReleaseDate" + suffix) or "")
@@ -1226,11 +1396,20 @@ def asset_url(path: Path) -> str:
 
 def resolve_screenshots(app: dict[str, Any], override: dict[str, Any], ctx: BuildContext, locale: str = "en") -> list[str]:
     screenshots: list[str] = []
-    local_dir = ASSETS_APPS_DIR / str(app["slug"]) / "screenshots"
-    if local_dir.exists():
-        for path in sorted(local_dir.iterdir()):
-            if path.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp"} and path.is_file():
-                screenshots.append(asset_url(path))
+    local_dir = ROOT_DIR / "assets" / "apps" / str(app["slug"]) / "screenshots"
+
+    def gallery(directory: Path) -> list[str]:
+        return [
+            asset_url(path) for path in sorted(directory.glob("*"))
+            if path.is_file() and path.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp"}
+        ]
+
+    # A localized gallery is complete in itself. Never pad it with US images.
+    if locale in MANUAL_LOCALES:
+        localized = gallery(local_dir / locale)
+        if localized:
+            return localized[:5]
+    screenshots.extend(gallery(local_dir))
 
     explicit = override.get("screenshots")
     if isinstance(explicit, list):
@@ -1334,7 +1513,7 @@ def html_paragraphs(items: list[str]) -> str:
     return "\n".join(f"          <p>{html.escape(item)}</p>" for item in items)
 
 
-APP_STORE_STOREFRONTS = {"ja": "jp", **{code: code for code in MANUAL_LOCALES}, **{code: spec["country"] for code, spec in LIGHT_LOCALES.items()}}
+APP_STORE_STOREFRONTS = {"ja": "jp", **{code: store for code, (store, _) in MANUAL_STORES.items()}, **{code: spec["country"] for code, spec in LIGHT_LOCALES.items()}}
 
 
 def app_store_url(app: dict[str, Any], locale: str = DEFAULT_LOCALE) -> str:
@@ -1349,7 +1528,7 @@ def detail_store_url(app: dict[str, Any], base: dict[str, Any], locale: str) -> 
     """Attribute only the two detail buttons. Keep listing and structured URLs intact."""
     url = app_store_url(app, locale)
     key = base.get("store_campaign")
-    if not key or locale not in ("ja", "en"):
+    if not key or (locale not in MANUAL_LOCALES and locale not in ("ja", "en")):
         return url
     parts = urllib.parse.urlsplit(url)
     extra = [(k, v) for k, v in urllib.parse.parse_qsl(parts.query, keep_blank_values=True)
@@ -1400,6 +1579,11 @@ APPLICATION_CATEGORIES = {
 
 def json_ld(app: dict[str, Any], content: dict[str, Any], locale: str, crumbs: list[tuple[str, str]] | None = None) -> str:
     offer_price = jp_price(app) if locale == "ja" else app.get("price")
+    currency = "JPY" if locale == "ja" else app.get("currency") or "USD"
+    if locale in MANUAL_LOCALES:
+        currency = MANUAL_STORES[locale][1]
+        # Never convert a paid US download into the same number in another currency.
+        offer_price = 0 if offer_price in (0, 0.0, "0") else None
     app_node: dict[str, Any] = {
         "@type": "SoftwareApplication",
         "name": content["name"],
@@ -1410,7 +1594,7 @@ def json_ld(app: dict[str, Any], content: dict[str, Any], locale: str, crumbs: l
         app_node["offers"] = {
             "@type": "Offer",
             "price": "0" if offer_price == 0 else str(offer_price),
-            "priceCurrency": "JPY" if locale == "ja" else app.get("currency") or "USD",
+            "priceCurrency": currency,
             "url": app_store_url(app, locale),
         }
     app_node.update({
@@ -1585,8 +1769,21 @@ def render_shell(
             nav_items.append('<details><summary>言語</summary>' + " ".join(languages) + '</details>')
     else:
         nav_items.insert(0, f'<a href="/en/">{html.escape(str(strings.get("home_nav", "Home")))}</a>')
-        nav_items.extend(languages)
+        if lang in MANUAL_LOCALES:
+            header = header.replace('aria-label="Primary"', (
+                f'aria-label="{strings["primary"]}" data-light="{strings["light"]}" data-dark="{strings["dark"]}"'
+            ))
+            footer = footer.replace('aria-label="Footer"', f'aria-label="{strings["footer"]}"')
+            footer = footer.replace('href="/apps/"', f'href="{apps_index_href(lang)}"')
+            for label in ("Apps", "Works", "Privacy", "Support"):
+                key = "apps_nav" if label == "Apps" else label.lower()
+                footer = footer.replace(f">{label}<", f">{strings[key]}<")
+            if languages:
+                nav_items.append(f'<details><summary>{strings["language"]}</summary>' + " ".join(languages) + '</details>')
+        else:
+            nav_items.extend(languages)
     nav_html = "\n        ".join(nav_items)
+    theme_version = "20261226d" if lang in MANUAL_LOCALES else "20261226c"
     return f"""<!DOCTYPE html>
 <html lang="{html.escape(HTML_LANG.get(lang, lang))}">
 <head>
@@ -1594,7 +1791,7 @@ def render_shell(
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="{FONTS_CSS}">
   <link rel="stylesheet" href="/assets/site.css?v=20261226c">
-  <script src="/assets/theme.js?v=20261226c"></script>
+  <script src="/assets/theme.js?v={theme_version}"></script>
 </head>
 <body>
 {header.replace("{nav}", nav_html)}
@@ -1653,7 +1850,7 @@ APP_CATEGORY_CACHE: dict[str, list[str]] = {}
 
 
 def home_href(locale: str) -> str:
-    return "/en/" if locale == DEFAULT_LOCALE else "/"
+    return "/en/" if locale == DEFAULT_LOCALE or locale in MANUAL_LOCALES else "/"
 
 
 def screenshot_size(url: str) -> tuple[int, int] | None:
@@ -1728,7 +1925,7 @@ def fact_chips(app: dict[str, Any], locale: str, categories: list[str]) -> str:
     if locale != "ja":
         if app.get("price") in (0, 0.0, "0"):
             chips.append(html.escape(str(strings["chip_free"])))
-        elif app.get("formattedPrice"):
+        elif locale not in MANUAL_LOCALES and app.get("formattedPrice"):
             chips.append(html.escape(str(app["formattedPrice"])))
     devices = " ".join(app.get("supportedDevices") or [])
     has_ipad = "iPad" in devices
@@ -1932,6 +2129,17 @@ def render_suitability(content: dict[str, Any], strings: dict[str, Any]) -> str:
 '''
 
 
+def has_category_page(slug: str, locale: str) -> bool:
+    # Only link curated categories. A two-app directory needs no extra landing pages.
+    if locale not in MANUAL_LOCALES:
+        return True
+    return locale in {
+        "photo-memory": {"es"},
+        "tap-tools": {"es", "fr", "de"},
+        "productivity": {"es", "fr", "de"},
+    }.get(slug, set())
+
+
 def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: BuildContext, locale: str = "en") -> str:
     content = detail_content(app, overrides, ctx, locale)
     strings = ui_strings(locale)
@@ -1960,7 +2168,8 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
     canonical = page_url(app, locale)
     img = icon_url(app)
     screenshot_alt = str(strings["screenshot_alt"]).format(name=content["name"])
-    categories = APP_CATEGORY_CACHE.get(str(app.get("slug")), [])
+    all_categories = APP_CATEGORY_CACHE.get(str(app.get("slug")), [])
+    categories = [slug for slug in all_categories if has_category_page(slug, locale)]
     crumbs = [(str(strings["home_nav"]), home_href(locale)), (str(strings["apps_nav"]), apps_index_href(locale))]
     if categories:
         crumbs.append((category_definition(categories[0], locale)["title"], category_href(categories[0], locale)))
@@ -1998,6 +2207,7 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
     )
     icon_alt = str(strings["icon_alt"]).format(name=content["name"])
     open_label = str(strings["open_on_app_store"]).format(name=content["name"])
+    updated = "" if locale in MANUAL_LOCALES else f"      {render_updated(app, locale)}"
     body = f"""
   <main class="detail">
 {render_breadcrumb(crumbs, locale)}
@@ -2046,11 +2256,11 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
       <h2>{html.escape(str(strings['faq']))}</h2>
 {faq_html}
     </section>
-{guide_card}{render_related(app, overrides, locale, categories)}
+{guide_card}{render_related(app, overrides, locale, all_categories)}
     <section class="cta">
       <h2>{html.escape(str(strings['app_store']))}</h2>
       <a class="button primary big" href="{store}">{html.escape(open_label)}</a>
-      {render_updated(app, locale)}
+{updated}
     </section>
   </main>
 """
@@ -2453,7 +2663,9 @@ def write_category_pages(
         (category_dir / CATEGORY_MARKER).write_text("Generated by scripts/update_apps_page.py\n", encoding="utf-8")
         page_locales = [DEFAULT_LOCALE] + [
             locale for locale in extra_locales
-            if locale not in MANUAL_LOCALES or any(locale in app_locales(app, overrides) for app in apps_for_category)
+            if locale not in MANUAL_LOCALES or (has_category_page(slug, locale) and any(
+                locale in app_locales(app, overrides) for app in apps_for_category
+            ))
         ]
         remove_stale_locale_dirs(category_dir, set(page_locales[1:]))
         for locale in page_locales:
@@ -2502,14 +2714,14 @@ def update_apps_index(apps: list[dict[str, Any]], overrides: dict[str, Any]) -> 
         raise RuntimeError("Apps page markers were not found. Refusing to overwrite the page.")
     updated = marker_pattern.sub(render_cards(apps, overrides), html_text, count=1)
     # Keep the hand-written shell, updating only the new locale links we own.
-    updated = re.sub(r'^.* data-app-manual-locale="(?:es|de|fr)"[^\n]*\n', '', updated, flags=re.MULTILINE)
+    updated = re.sub(r'^.* data-app-manual-locale="[^"]+"[^\n]*\n', '', updated, flags=re.MULTILINE)
     manual_locales = [code for code in sorted(MANUAL_LOCALES) if any(code in app_locales(app, overrides) for app in apps)]
     alternate_links = ''.join(
-        f'  <link rel="alternate" hreflang="{code}" href="{apps_index_url(code)}" data-app-manual-locale="{code}">\n'
+        f'  <link rel="alternate" hreflang="{HTML_LANG.get(code, code)}" href="{apps_index_url(code)}" data-app-manual-locale="{code}">\n'
         for code in manual_locales
     )
     nav_links = ''.join(
-        f'        <a href="{apps_index_href(code)}" lang="{code}" hreflang="{code}" data-app-manual-locale="{code}">{LANGUAGE_NAMES[code]}</a>\n'
+        f'        <a href="{apps_index_href(code)}" lang="{HTML_LANG.get(code, code)}" hreflang="{HTML_LANG.get(code, code)}" data-app-manual-locale="{code}">{LANGUAGE_NAMES[code]}</a>\n'
         for code in manual_locales
     )
     updated = updated.replace('</head>', alternate_links + '</head>', 1)
@@ -2683,6 +2895,12 @@ def write_llms(apps: list[dict[str, Any]], overrides: dict[str, Any]) -> None:
     manual_locales = [code for code in sorted(MANUAL_LOCALES) if any(code in app_locales(app, overrides) for app in apps)]
     for locale in ["ja"] + manual_locales + light_index_locales(apps):
         lines.append(f"- {LANGUAGE_NAMES[locale]}: {apps_index_url(locale)}")
+    for locale in manual_locales:
+        lines.extend(["", f"## {LANGUAGE_NAMES[locale]}"])
+        for app in listing_apps(apps, overrides, locale):
+            copy = localized_override(app, overrides, locale)
+            title = copy.get("page_title") or display_name(app, overrides, locale)
+            lines.append(f"- {title}: {page_url(app, locale)}")
     lines.extend(
         [
             "",

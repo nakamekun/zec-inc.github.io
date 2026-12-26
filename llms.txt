@@ -64,8 +64,38 @@ Canonical app index: https://zec-inc.jp/apps/
 - Deutsch: https://zec-inc.jp/apps/de/
 - Español: https://zec-inc.jp/apps/es/
 - Français: https://zec-inc.jp/apps/fr/
+- Italiano: https://zec-inc.jp/apps/it/
+- Polski: https://zec-inc.jp/apps/pl/
+- Português (Brasil): https://zec-inc.jp/apps/pt-br/
 - 简体中文: https://zec-inc.jp/apps/zh-hans/
 - 繁體中文: https://zec-inc.jp/apps/zh-hant/
 - 한국어: https://zec-inc.jp/apps/ko/
+
+## Deutsch
+- Kinderfüße zu Hause messen und die Schuhgröße bestimmen: https://zec-inc.jp/apps/foot-size-check/de/
+- Text aus Fotos und Screenshots kopieren – OCR Copy: https://zec-inc.jp/apps/ocr-copy/de/
+- Autokennzeichen und Gesichter im Video auf dem iPhone verpixeln: https://zec-inc.jp/apps/blur-before-share/de/
+
+## Español
+- Cómo medir el pie en casa para elegir la talla de zapatos: https://zec-inc.jp/apps/foot-size-check/es/
+- Cómo copiar texto de una foto o un PDF escaneado en el iPhone: https://zec-inc.jp/apps/ocr-copy/es/
+- Cómo transcribir parte de una nota de voz o un vídeo en el iPhone: https://zec-inc.jp/apps/voicecopy-audio-to-text/es/
+- Cómo pixelar caras y tapar matrículas en el iPhone: https://zec-inc.jp/apps/blur-before-share/es/
+
+## Français
+- Extraire le texte de plusieurs images sur iPhone – OCR Copy: https://zec-inc.jp/apps/ocr-copy/fr/
+- Comment masquer une plaque d’immatriculation sur iPhone: https://zec-inc.jp/apps/blur-before-share/fr/
+
+## Italiano
+- Come trascrivere parte di un messaggio vocale o di un video su iPhone: https://zec-inc.jp/apps/voicecopy-audio-to-text/it/
+- Come sfocare i volti e oscurare le targhe nei video su iPhone: https://zec-inc.jp/apps/blur-before-share/it/
+
+## Polski
+- Jak zmierzyć stopę dziecka przed zakupem butów przez internet?: https://zec-inc.jp/apps/foot-size-check/pl/
+- Jak zamazać twarz na filmie z iPhone’a?: https://zec-inc.jp/apps/blur-before-share/pl/
+
+## Português (Brasil)
+- Como medir o pé em casa para comprar tênis pela internet: https://zec-inc.jp/apps/foot-size-check/pt-br/
+- Como esconder a placa do carro e desfocar rostos no iPhone: https://zec-inc.jp/apps/blur-before-share/pt-br/
 
 Use the pages above as the canonical first-party source for ZEC app purpose, intended users, privacy notes, FAQs, and App Store links.

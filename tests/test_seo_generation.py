@@ -96,17 +96,18 @@ class SeoGenerationTests(unittest.TestCase):
         self.assertNotIn('스토어 설명', page)
         self.assertEqual(gen.display_name(app, overrides, 'ko'), '테스트')
 
-    def test_campaign_is_limited_to_both_detail_buttons_for_en_and_ja(self):
+    def test_campaign_is_limited_to_both_editorial_detail_buttons(self):
         app = {'trackId': '1', 'slug': 'test', 'trackName': 'Test',
                'trackViewUrl': 'https://apps.apple.com/us/app/test/id1?uo=4'}
         base = {'store_campaign': 'test', 'locales': {'ja': {'name': 'テスト'}}}
-        for locale, country in [('ja', 'jp'), ('en', 'us')]:
+        for locale, country in [('ja', 'jp'), ('en', 'us'), ('pt-br', 'br'), ('pl', 'pl'),
+                                ('it', 'it'), ('es', 'es'), ('fr', 'fr'), ('de', 'de')]:
             page = gen.render_detail_page(app, {'1': base}, gen.BuildContext(), locale)
             url = f'https://apps.apple.com/{country}/app/test/id1?pt=128728493&amp;ct=a-test-{locale}&amp;mt=8'
             self.assertEqual(page.count(f'href="{url}"'), 2)
             self.assertEqual(page.count('ct=a-'), 2)
             self.assertNotIn('ct=a-', gen.render_app_mini_card(app, {'1': base}, locale))
-        self.assertEqual(gen.detail_store_url(app, base, 'es'), gen.app_store_url(app, 'es'))
+        self.assertEqual(gen.detail_store_url(app, base, 'ko'), gen.app_store_url(app, 'ko'))
         ctx = gen.BuildContext()
         gen.validate_overrides({'1': {'store_campaign': 'x' * 36}}, ctx)
         self.assertTrue(any('store_campaign' in w for w in ctx.warnings))

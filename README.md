@@ -105,21 +105,23 @@ The generator localizes section headings and navigation (`UI_STRINGS` in
 `scripts/update_apps_page.py`), emits `hreflang` alternate links on every
 page pair (`en` / `ja` / `x-default` → en), switches App Store links to the
 `apps.apple.com/jp/` storefront on ja pages, and includes all ja URLs in
-`sitemap.xml`. To add another language, add `locales.<code>` content to the
-overrides plus a `UI_STRINGS` entry (and a `CATEGORY_DEFINITIONS` translation);
-everything else is derived automatically. ja copy should be natural Japanese
-written from each app's fastlane ja metadata and docs — not literal
-translation of the English text.
+`sitemap.xml`. Base Japanese copy on each app's fastlane ja metadata and docs.
 
-Spanish (`es`), German (`de`), and French (`fr`) use the same hand-written
-`locales.<code>` structure. Add translated copy to an app's locale block to
-generate `/apps/<slug>/<code>/`. Empty blocks, blank copy, and screenshot or
-site URL metadata alone do not create pages. Localized indexes and category
-pages list only apps with content in that language; empty categories are not
-generated. Detail, index, and category pages include language links and
-`hreflang` alternates, and their URLs are included in `sitemap.xml`. App Store
-links use the `/es/`, `/de/`, and `/fr/` storefronts respectively. The existing
-`LIGHT_LOCALES` generation for zh-hans, zh-hant, and ko is unchanged.
+The same editorial format covers Brazilian Portuguese (`pt-br`), Polish (`pl`),
+Italian (`it`), Spanish (`es`), German (`de`) and French (`fr`). Use the lowercase
+code in `locales.<code>` and `/apps/<slug>/<code>/`. For Brazil the HTML language
+is `pt-BR` and the storefront is `br`. Spanish uses one page and the Spain store.
+The generator reads countries and currencies from `MANUAL_STORES`, navigation
+labels from `LANGUAGE_NAMES`, and controls from `UI_STRINGS`. The two detail
+buttons include `ct=a-<store_campaign>-<code>`.
+
+Put up to five numbered iPhone store images in
+`assets/apps/<slug>/screenshots/<code>/`. Refresh these files when the store
+artwork changes. An empty directory falls back to the default gallery.
+Images or URL metadata alone do not create a page. The localized directory,
+`llms.txt` and `sitemap.xml` include the available translations. Category links
+require a translated entry in `CATEGORY_DEFINITIONS` and a curated selection
+in `has_category_page`. The zh-hans, zh-hant and ko pages use `LIGHT_LOCALES`.
 
 Optional detail fields can be added at the app's top level (English) or inside
 any hand-written locale block:
