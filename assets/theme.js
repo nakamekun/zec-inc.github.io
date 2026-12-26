@@ -1,3 +1,11 @@
+// head で画像の解析前に登録。WebP が取得・復号できなければ元の img に一度だけ戻す。
+document.addEventListener('error', event => {
+  const img = event.target;
+  if (img instanceof HTMLImageElement && img.matches('picture.small-picture > img')) {
+    img.parentElement.querySelector('source[type="image/webp"]')?.remove();
+  }
+}, true);
+
 // 表示の明るさ: 既定は明るい表示。ヘッダーのボタンで暗い表示を選べる(選んだものはこの端末にだけ保存)。
 (function () {
   var KEY = 'zec-theme';

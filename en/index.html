@@ -28,7 +28,7 @@
   --mono:"DM Mono",ui-monospace,Menlo,monospace;
 }
 *{box-sizing:border-box}
-body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.8;margin:0;padding-inline:20px}
+body{overflow-wrap:anywhere;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.8;margin:0;padding-inline:20px}
 a{color:inherit}
 .wrap{max-width:1040px;margin-inline:auto}
 .draft{font-family:var(--mono);font-size:12px;color:var(--muted);text-align:center;padding-block:8px;border-bottom:1px dashed var(--line)}
@@ -47,7 +47,7 @@ h1 em{font-style:normal;color:var(--tap)}
 .lead{color:var(--muted);max-width:30em;margin:0}
 
 .tapcard{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px;position:relative;min-height:340px;display:flex;flex-direction:column;gap:18px}
-.tapcard .label{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.08em}
+.tapcard .label{padding-right:5em;font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.08em}
 .bubble{font-family:var(--display);font-weight:700;font-size:clamp(20px,2.6vw,26px);line-height:1.5;min-height:3em;transition:opacity .25s}
 .answer{display:flex;gap:14px;align-items:center;padding:14px;border-radius:18px;background:var(--tap-soft);transition:opacity .25s;text-decoration:none}
 .answer img{width:56px;height:56px;border-radius:13px;flex:none}
@@ -141,23 +141,24 @@ body{font-weight:500;letter-spacing:.02em}
 nav{align-items:center}
 #other h2,#company h2{margin-bottom:20px}
 .lead,.sub,.work p,.work q,.way p,.other span,.answer span,.bubble,dd{word-break:auto-phrase;text-wrap:pretty}
-.work-actions{flex-wrap:nowrap;gap:6px}
-.work-actions a{padding:6px 11px;white-space:nowrap}
+.work-actions{gap:6px}
+.work-actions a{padding:6px 11px;max-width:100%}
 @media (min-width:900px){.work-actions a{font-size:13px}}
-@media (min-width:861px) and (max-width:980px){.work-actions{flex-wrap:wrap}}
 .sub{max-width:46em}
 .other a{display:flex;align-items:center;justify-content:space-between;gap:24px;transition:transform .2s,border-color .2s}
 .other a:hover{transform:translateY(-3px);border-color:var(--tap)}
 .other .txt{display:block}
 .other .txt b{color:var(--ink)}
 :root[data-theme="dark"] .other .pics{background:#fff;border-radius:14px;padding:6px 10px}
-.other .pics{display:flex;gap:10px;flex:none}
+.other .pics{display:flex;gap:10px;flex-wrap:wrap;max-width:100%}
 .other .pics img{width:72px;height:72px;object-fit:contain}
 @media (max-width:640px){.other a{flex-direction:column;align-items:flex-start;gap:14px}.other .pics img{width:64px;height:64px}}
 h1,h2{word-break:auto-phrase}
 h2,.bubble{text-spacing-trim:trim-start}
 @media (max-width:560px){
   header{position:relative}
+  header nav{flex-basis:100%}
+  header .logo{max-width:calc(100% - 56px)}
   .theme-toggle{position:absolute;right:0;top:14px}
   nav{gap:16px}
   .works{grid-template-columns:1fr;gap:12px}
@@ -170,7 +171,7 @@ h2,.bubble{text-spacing-trim:trim-start}
   section{margin-bottom:72px}
 }
 </style>
-  <script src="/assets/theme.js?v=20261223a"></script>
+  <script src="/assets/theme.js?v=20261226c"></script>
 </head>
 <body>
 
@@ -189,11 +190,11 @@ h2,.bubble{text-spacing-trim:trim-start}
     <h1><span class="ln">Small fixes for</span> <span class="ln">everyday snags,</span> <span class="ln">in <em>one tap</em>.</span></h1>
     <p class="lead">ZEC Inc. makes small iPhone apps that each take care of one everyday snag. <!-- HOME_COUNT_START -->45<!-- HOME_COUNT_END --> of them are on the App Store today. They work right after you download them, and your records stay on your iPhone by default.</p>
   </div>
-  <div class="tapcard" id="tapcard" aria-live="polite">
+  <div class="tapcard" id="tapcard">
     <div class="label">Sound familiar?</div>
     <div class="counter" id="counter">1 / 8</div>
     <div class="bubble" id="bubble"></div>
-    <a class="answer" id="answer" target="_blank" rel="noopener"><img alt="" id="aicon"><div><b id="aname"></b><span id="adesc"></span></div></a>
+    <a class="answer" id="answer" aria-live="polite" aria-atomic="true" target="_blank" rel="noopener"><img alt="" id="aicon"><div><b id="aname"></b><span id="adesc"></span></div></a>
     <button class="tapbtn" id="tapbtn" type="button"><span class="dot"></span>Show another</button>
   </div>
 </div>
@@ -226,7 +227,7 @@ h2,.bubble{text-spacing-trim:trim-start}
   <p class="sub">Not one big app that does everything, but small tools that each do one thing right away, made in a way you won’t find elsewhere.</p>
   <div class="ways">
     <div class="way"><div class="mark"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg></div><h3>Runs on your device</h3><p>Your records stay on your iPhone by default. Syncing between devices is left to Apple’s own services such as iCloud.</p></div>
-    <div class="way"><div class="mark"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="M8.8 12l2.3 2.3 4.2-4.5"/></svg></div><h3>Made honestly</h3><p>No ads. When an app can’t do something, we say so. What’s free is clearly stated, too.</p></div>
+    <div class="way"><div class="mark"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="M8.8 12l2.3 2.3 4.2-4.5"/></svg></div><h3>Made honestly</h3><p>When an app can’t do something, we say so. What’s free is clearly stated, too.</p></div>
     <div class="way"><div class="mark"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div><h3>Improved after launch</h3><p>We read reviews and watch how the apps are used, and ship updates almost every week. Small apps are quick to fix.</p></div>
   </div>
 </section>
@@ -249,7 +250,7 @@ h2,.bubble{text-spacing-trim:trim-start}
     <div class="eyebrow">CONTACT</div>
     <h2>Contact</h2>
     <p class="sub" style="margin-bottom:12px">For app feedback or business inquiries, please email us.</p>
-    <div class="mail">info [at] zec-inc.jp</div>
+    <a class="mail" href="mailto:info@zec-inc.jp">info@zec-inc.jp</a>
   </div>
 </section>
 </main>

@@ -45,7 +45,11 @@
       const preview = new Image();
       slide.className = 'shot-slide';
       preview.alt = thumb.alt;
-      preview.src = thumb.src;
+      const source = thumb.currentSrc || thumb.src;
+      if (source !== thumb.src) {
+        preview.onerror = () => { preview.onerror = null; preview.src = thumb.src; };
+      }
+      preview.src = source;
       load(i === index ? i : -1);
       slide.append(preview);
       return slide;
@@ -76,8 +80,13 @@
 
   function update() {
     position.textContent = (index + 1) + ' / ' + links.length;
+    const focused = document.activeElement;
     prev.setAttribute('aria-disabled', index === 0);
     next.setAttribute('aria-disabled', index === links.length - 1);
+    if ((focused === prev && index === 0) || (focused === next && index === links.length - 1)) {
+      const other = focused === prev ? next : prev;
+      (links.length === 1 ? viewer.querySelector('.shot-close') : other).focus();
+    }
     viewer.style.setProperty('--shot-half', parseFloat(slides[index].style.width) / 2 + 'px');
     slides.forEach((slide, i) => slide.setAttribute('aria-hidden', i !== index));
     loadAround(index);
@@ -130,7 +139,7 @@
   links.forEach((link, i) => {
     link.setAttribute('aria-haspopup', 'dialog');
     // 押す直前から読み始める。
-    ['pointerenter', 'pointerdown', 'focus'].forEach(type => link.addEventListener(type, () => load(i), { passive: true }));
+    ['pointerenter', 'pointerdown'].forEach(type => link.addEventListener(type, () => load(i), { passive: true }));
     link.addEventListener('click', event => {
       if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       history.pushState({ shot: i }, '');

@@ -60,12 +60,66 @@ class AppPageTests(unittest.TestCase):
                 strip = gen.render_screenshot_strip([small], 'A & B', locale)
                 self.assertIn(f'href="{large}"', strip)
                 self.assertIn(f'src="{small}"', strip)
+                self.assertIn(f'srcset="{base}320x480bb.webp"', strip)
                 self.assertNotIn(f'src="{large}"', strip)
                 self.assertIn('loading="lazy"', strip)
                 self.assertRegex(strip, r'<script src="/assets/shots\.js\?v=\d{8}[a-z]" defer></script>')
                 for key in ('enlarge', 'close', 'previous', 'next'):
                     self.assertIn(f'aria-label="{gen.UI_STRINGS[locale][key]}', strip)
         self.assertEqual(gen.render_screenshot_strip([], 'Test', 'ja'), '')
+        self.assertIn('360x480bb.webp?v=1', gen.small_picture(base + '360x480bb.jpg?v=1', '<img>'))
+        for url in ('/assets/320x480bb.jpg', 'https://notmzstatic.com/320x480bb.jpg', base + '512x512bb.jpg'):
+            self.assertEqual(gen.small_picture(url, '<img>'), '<img>')
+
+    def test_japanese_download_price_matches_the_linked_storefront(self):
+        for us, jp, formatted, label in [
+            (2, 0, '無料', 'App Store　無料で始める'),
+            (0, 250, '¥250', 'App Store　¥250'),
+            (0, None, '無料', 'App Storeで価格を確認'),
+            (0, '', '', 'App Storeで価格を確認'),
+            (0, 250, None, 'App Storeで価格を確認'),
+        ]:
+            with self.subTest(us=us, jp=jp, formatted=formatted):
+                app = dict(self.apps[0], price=us, priceJa=jp, formattedPriceJa=formatted)
+                page = gen.render_detail_page(app, self.overrides, self.ctx, 'ja')
+                card = gen.render_app_mini_card(app, self.overrides, 'ja')
+                for markup in (card, page):
+                    self.assertIn(f'>{label}</a>', markup)
+                self.assertNotIn('ダウンロード無料', gen.fact_chips(app, 'ja', []))
+                data = gen.json_ld(app, {'name': 'Test', 'meta_description': 'Test', 'faq': []}, 'ja')
+                offer = json.loads(data)['@graph'][0].get('offers')
+                if jp in (None, ''):
+                    self.assertIsNone(offer)
+                else:
+                    self.assertEqual(offer['price'], str(jp))
+
+    def test_store_release_does_not_fall_back_to_a_different_country_or_build_date(self):
+        app = dict(self.apps[0], versionJa='2.0', currentVersionReleaseDateJa='2026-12-21T16:37:00Z')
+        page = gen.render_detail_page(app, self.overrides, self.ctx, 'ja')
+        self.assertIn('"softwareVersion": "2.0"', page)
+        self.assertIn('"dateModified": "2026-12-21"', page)
+        self.assertIn('最終更新日: 2026-12-21', page)
+        self.assertEqual(gen.release_info(app, 'en'), ('1.0', '2026-11-18'))
+        for date in (None, 'bad'):
+            app = dict(self.apps[0], currentVersionReleaseDateJa=date)
+            page = gen.render_detail_page(app, self.overrides, self.ctx, 'ja')
+            for text in ('softwareVersion', 'dateModified', '最終更新日'):
+                self.assertNotIn(text, page)
+
+    def test_directory_keeps_each_app_once_including_unassigned_and_english_only(self):
+        slugs = [slug for _, _, group in gen.JA_PURPOSES for slug in group]
+        self.assertEqual(len(set(slugs)), len(slugs))
+        apps = self.apps + [dict(self.apps[0], slug='new', trackId='9', trackName='New')]
+        with patch('sys.stderr') as err:
+            directory = gen.render_ja_directory(apps, self.overrides)
+        self.assertIn('new', str(err.write.call_args_list))
+        self.assertIn('href="/apps/new/" hreflang="en"', directory)
+        self.assertIn('<span lang="en">New</span>（英語）', directory)
+        self.assertEqual(directory.count('class="app-mini-card"'), len(apps))
+        self.assertEqual(directory.count('href="https://apps.apple.com/jp/'), len(apps))
+        targets = re.findall(r'href="#([^"]+)"', directory)
+        self.assertEqual(targets, re.findall(r'<h2 id="([^"]+)" tabindex="-1">', directory))
+        self.assertIn('media', targets)
 
     def test_sections_order_localization_and_escaping(self):
         for locale in ('en', 'ja', 'es', 'de', 'fr'):

@@ -656,12 +656,14 @@ def fetch_apps(*, offline: bool = False) -> list[dict[str, Any]]:
                 "screenshotUrls": item.get("screenshotUrls") if isinstance(item.get("screenshotUrls"), list) else [],
                 "ipadScreenshotUrls": item.get("ipadScreenshotUrls") if isinstance(item.get("ipadScreenshotUrls"), list) else [],
                 "formattedPrice": str(item.get("formattedPrice", "")).strip(),
-                "formattedPriceJa": str(jp_item.get("formattedPrice", "")).strip(),
+                "formattedPriceJa": str(jp_item.get("formattedPrice") or "").strip(),
                 "supportedDevices": [str(d) for d in item.get("supportedDevices") or []],
                 "price": item.get("price"),
                 "priceJa": jp_item.get("price"),
                 "currency": str(item.get("currency", "")).strip(),
-                "version": str(item.get("version", "")).strip(),
+                "version": str(item.get("version") or "").strip(),
+                "versionJa": str(jp_item.get("version") or "").strip(),
+                "currentVersionReleaseDateJa": str(jp_item.get("currentVersionReleaseDate") or "").strip(),
                 "releaseDate": str(item.get("releaseDate", "")).strip(),
                 "currentVersionReleaseDate": str(item.get("currentVersionReleaseDate", "")).strip(),
                 "minimumOsVersion": str(item.get("minimumOsVersion", "")).strip(),
@@ -1062,9 +1064,9 @@ def generated_usage(app: dict[str, Any]) -> list[str]:
     ]
 
 
-def generated_faq(app: dict[str, Any]) -> list[dict[str, str]]:
+def generated_faq(app: dict[str, Any], locale: str = DEFAULT_LOCALE) -> list[dict[str, str]]:
     name = app_name(app)
-    price = price_text(app)
+    price = price_text(app, locale)
     return [
         {
             "question": f"What is {name} for?",
@@ -1123,7 +1125,27 @@ def override_faq(value: Any, fallback: list[dict[str, str]]) -> list[dict[str, s
     return faq or fallback
 
 
-def price_text(app: dict[str, Any]) -> str:
+def jp_price(app: dict[str, Any]) -> int | None:
+    # Japanese storefront prices are whole yen. Never infer zero from a missing value.
+    raw = str(app.get("priceJa"))
+    return int(raw.split(".")[0]) if re.fullmatch(r"[0-9]+(?:\.0+)?", raw) else None
+
+
+def jp_download_price(app: dict[str, Any]) -> str:
+    price = jp_price(app)
+    if price == 0:
+        return "無料で始める"
+    return str(app.get("formattedPriceJa") or "").strip() if price else ""
+
+
+def jp_store_label(app: dict[str, Any]) -> str:
+    label = jp_download_price(app)
+    return f"App Store　{label}" if label else "App Storeで価格を確認"
+
+
+def price_text(app: dict[str, Any], locale: str = DEFAULT_LOCALE) -> str:
+    if locale == "ja":
+        return jp_download_price(app) or "App Storeで価格を確認"
     formatted = str(app.get("formattedPrice", "")).strip()
     if formatted:
         return formatted
@@ -1132,14 +1154,22 @@ def price_text(app: dict[str, Any]) -> str:
     return "See the App Store"
 
 
-def last_updated(app: dict[str, Any]) -> str:
-    raw = str(app.get("currentVersionReleaseDate") or app.get("releaseDate") or "")
-    if raw:
-        try:
-            return datetime.fromisoformat(raw.replace("Z", "+00:00")).date().isoformat()
-        except ValueError:
-            pass
-    return datetime.now(timezone.utc).date().isoformat()
+def release_info(app: dict[str, Any], locale: str) -> tuple[str, str]:
+    suffix = "Ja" if locale == "ja" else ""
+    version = str(app.get("version" + suffix) or "")
+    raw = str(app.get("currentVersionReleaseDate" + suffix) or "")
+    try:
+        date = datetime.fromisoformat(raw.replace("Z", "+00:00")).date().isoformat()
+    except ValueError:
+        date = ""
+    return version, date
+
+
+def render_updated(app: dict[str, Any], locale: str) -> str:
+    _, date = release_info(app, locale)
+    if not date:
+        return ""
+    return f'<p class="meta">{html.escape(ui_strings(locale)["last_updated"])}: {date}</p>'
 
 
 def page_href(app: dict[str, Any], locale: str = DEFAULT_LOCALE) -> str:
@@ -1181,10 +1211,10 @@ def hreflang_alternates(locales: list[str], url_for) -> list[tuple[str, str]]:
     return alternates
 
 
-def language_links(locales: list[str], current: str, href_for) -> list[tuple[str, str]]:
+def language_links(locales: list[str], current: str, href_for) -> list[tuple[str, str, str]]:
     names = ui_strings(current).get("language_names", {})
     return [
-        (href_for(locale), str(names.get(locale, locale)))
+        (href_for(locale), str(names.get(locale, locale)), HTML_LANG.get(locale, locale))
         for locale in locales
         if locale != current
     ]
@@ -1246,12 +1276,12 @@ def detail_content(app: dict[str, Any], overrides: dict[str, Any], ctx: BuildCon
     audience = override_list(override.get("target_users"), override_list(override.get("audience"), generated_audience(app)))
     features = override_list(override.get("features"), generated_features(app))
     usage = override_list(override.get("how_to_use"), override_list(override.get("usage"), generated_usage(app)))
-    pricing = override_string(override.get("pricing"), price_text(app))
+    pricing = override_string(override.get("pricing"), price_text(app, locale))
     privacy = override_string(
         override.get("privacy"),
         "This page uses App Store metadata as its source. For the current Apple privacy labels and regional availability, check the linked App Store product page.",
     )
-    faq = override_faq(override.get("faq"), generated_faq(app))
+    faq = override_faq(override.get("faq"), generated_faq(app, locale))
     meta_description = override_string(override.get("meta_description"), tagline)
     meta_description = truncate_text(meta_description, 155) or f"{name} official app page by ZEC Inc."
     screenshots = resolve_screenshots(app, override, ctx, locale)
@@ -1369,31 +1399,35 @@ APPLICATION_CATEGORIES = {
 
 
 def json_ld(app: dict[str, Any], content: dict[str, Any], locale: str, crumbs: list[tuple[str, str]] | None = None) -> str:
-    offer_price = "0" if price_text(app).lower() == "free" else app.get("price", "")
-    if locale == "ja" and app.get("priceJa") is not None:
-        offer_price = app["priceJa"]
+    offer_price = jp_price(app) if locale == "ja" else app.get("price")
     app_node: dict[str, Any] = {
         "@type": "SoftwareApplication",
         "name": content["name"],
         "description": content["meta_description"],
         "operatingSystem": "iOS",
-        "offers": {
+    }
+    if offer_price not in (None, ""):
+        app_node["offers"] = {
             "@type": "Offer",
-            "price": str(offer_price) if offer_price is not None else "",
+            "price": "0" if offer_price == 0 else str(offer_price),
             "priceCurrency": "JPY" if locale == "ja" else app.get("currency") or "USD",
             "url": app_store_url(app, locale),
-        },
+        }
+    app_node.update({
         "url": page_url(app, locale),
         "inLanguage": HTML_LANG.get(locale, locale),
         "downloadUrl": app_store_url(app, locale),
-    }
+    })
     category = APPLICATION_CATEGORIES.get(app.get("primaryGenreName"))
     if category:
         app_node["applicationCategory"] = category
     if icon_url(app):
         app_node["image"] = icon_url(app)
-    if app.get("version"):
-        app_node["softwareVersion"] = str(app["version"])
+    version, date = release_info(app, locale)
+    if version:
+        app_node["softwareVersion"] = version
+    if date:
+        app_node["dateModified"] = date
     if app.get("contentAdvisoryRating"):
         app_node["contentRating"] = str(app["contentAdvisoryRating"])
 
@@ -1526,7 +1560,7 @@ def render_shell(
     lang: str = "en",
     json_payload: str = "",
     alternates: list[tuple[str, str]] | None = None,
-    lang_links: list[tuple[str, str]] | None = None,
+    lang_links: list[tuple[str, str, str]] | None = None,
 ) -> str:
     json_block = ""
     if json_payload:
@@ -1536,11 +1570,22 @@ def render_shell(
 """
     strings = ui_strings(lang)
     nav_items = [
-        f'<a href="{"/" if lang == "ja" else "/en/"}">{html.escape(str(strings.get("home_nav", "Home")))}</a>',
         f'<a href="{html.escape(apps_index_href(lang), quote=True)}">{html.escape(str(strings["apps_nav"]))}</a>'
     ]
-    for href, label in lang_links or []:
-        nav_items.append(f'<a href="{html.escape(href, quote=True)}">{html.escape(label)}</a>')
+    languages = [
+        f'<a href="{html.escape(href)}" lang="{code}" hreflang="{code}">{html.escape(label)}</a>'
+        for href, label, code in lang_links or []
+    ]
+    header, footer = SITE_HEADER, SITE_FOOTER
+    if lang == "ja":
+        header = '<a class="skip-link" href="#main">本文へ</a>\n' + header.replace('aria-label="Primary"', 'aria-label="メイン"')
+        footer = footer.replace('aria-label="Footer"', 'aria-label="フッター"')
+        body = body.replace("<main", '<main id="main" tabindex="-1"', 1)
+        if languages:
+            nav_items.append('<details><summary>言語</summary>' + " ".join(languages) + '</details>')
+    else:
+        nav_items.insert(0, f'<a href="/en/">{html.escape(str(strings.get("home_nav", "Home")))}</a>')
+        nav_items.extend(languages)
     nav_html = "\n        ".join(nav_items)
     return f"""<!DOCTYPE html>
 <html lang="{html.escape(HTML_LANG.get(lang, lang))}">
@@ -1548,13 +1593,13 @@ def render_shell(
 {render_head(title, description, canonical, og_image, alternates)}{json_block}  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="{FONTS_CSS}">
-  <link rel="stylesheet" href="/assets/site.css?v=20261226b">
-  <script src="/assets/theme.js?v=20261223a"></script>
+  <link rel="stylesheet" href="/assets/site.css?v=20261226c">
+  <script src="/assets/theme.js?v=20261226c"></script>
 </head>
 <body>
-{SITE_HEADER.replace("{nav}", nav_html)}
+{header.replace("{nav}", nav_html)}
 {body}
-{SITE_FOOTER}
+{footer}
 </body>
 </html>
 """
@@ -1577,12 +1622,12 @@ def render_cards(apps: list[dict[str, Any]], overrides: dict[str, Any]) -> str:
         img = list_icon_url(app)
         icon_html = ""
         if img:
-            icon_html = f'            <img class="app-icon" src="{html.escape(img, quote=True)}" alt="{alt}" width="64" height="64" loading="lazy">'
+            icon_html = f'<img class="app-icon" src="{html.escape(img, quote=True)}" alt="{alt}" width="64" height="64" loading="lazy">'
         lines.extend(
             [
                 '        <article class="app-card">',
                 '          <div class="app-card-main">',
-                icon_html,
+                "            " + small_picture(img, icon_html) if img else "",
                 '            <div class="app-copy">',
                 f'              <h2><a href="{detail_url}">{name}</a></h2>',
                 f"              <p>{desc}</p>",
@@ -1630,6 +1675,18 @@ def large_screenshot_url(url: str) -> str:
     return parts._replace(path=path).geturl()
 
 
+def small_picture(url: str, image: str) -> str:
+    """Keep the original img as fallback for unsupported or failed WebP requests."""
+    parts = urllib.parse.urlsplit(url)
+    if not (parts.hostname or "").endswith(".mzstatic.com"):
+        return image
+    path = re.sub(r"/(128x128|320x480|360x480)bb\.(?:jpe?g|png)$", r"/\1bb.webp", parts.path)
+    if path == parts.path:
+        return image
+    webp = html.escape(parts._replace(path=path).geturl())
+    return f'<picture class="small-picture"><source type="image/webp" srcset="{webp}">{image}</picture>'
+
+
 def render_screenshot_strip(urls: list[str], alt: str, locale: str) -> str:
     if not urls:
         return ""
@@ -1640,9 +1697,10 @@ def render_screenshot_strip(urls: list[str], alt: str, locale: str) -> str:
         size = screenshot_size(url)
         dims = f' width="{size[0]}" height="{size[1]}"' if size else ""
         label = f"{strings['enlarge']} — {alt} {index} / {len(urls)}"
+        image = f'<img src="{html.escape(url)}" alt="{html.escape(alt)}"{dims} loading="lazy" decoding="async">'
         figures.append(
             f'        <figure class="shot"><a href="{html.escape(large_screenshot_url(url))}" aria-label="{html.escape(label)}">'
-            f'<img src="{html.escape(url)}" alt="{html.escape(alt)}"{dims} loading="lazy" decoding="async"></a></figure>'
+            f'{small_picture(url, image)}</a></figure>'
         )
     return f"""
     <section class="shots" aria-label="{heading}">
@@ -1660,19 +1718,18 @@ def render_screenshot_strip(urls: list[str], alt: str, locale: str) -> str:
         </div>
       </dialog>
     </section>
-    <script src="/assets/shots.js?v=20261226a" defer></script>
+    <script src="/assets/shots.js?v=20261226c" defer></script>
 """
 
 
 def fact_chips(app: dict[str, Any], locale: str, categories: list[str]) -> str:
     strings = ui_strings(locale)
     chips: list[str] = []
-    if app.get("price") in (0, 0.0, "0"):
-        chips.append(html.escape(str(strings["chip_free"])))
-    else:
-        price = app.get("formattedPriceJa") if locale == "ja" and app.get("formattedPriceJa") else app.get("formattedPrice")
-        if price:
-            chips.append(html.escape(str(price)))
+    if locale != "ja":
+        if app.get("price") in (0, 0.0, "0"):
+            chips.append(html.escape(str(strings["chip_free"])))
+        elif app.get("formattedPrice"):
+            chips.append(html.escape(str(app["formattedPrice"])))
     devices = " ".join(app.get("supportedDevices") or [])
     has_ipad = "iPad" in devices
     has_iphone = "iPhone" in devices or not devices
@@ -1774,11 +1831,11 @@ def render_related(app: dict[str, Any], overrides: dict[str, Any], locale: str, 
     cards = []
     for other in picks:
         name = display_name(other, overrides, locale)
-        img = icon_url(other)
+        img = list_icon_url(other)
         icon = f'<img src="{html.escape(img, quote=True)}" alt="" width="56" height="56" loading="lazy">' if img else ""
         desc = short_description(other, overrides, locale)
         cards.append(
-            f'        <a class="related-card" href="{html.escape(page_href(other, locale), quote=True)}">{icon}'
+            f'        <a class="related-card" href="{html.escape(page_href(other, locale), quote=True)}">{small_picture(img, icon)}'
             f'<span><h3>{html.escape(name)}</h3><p>{html.escape(truncate_text(desc, 80))}</p></span></a>'
         )
     return f"""
@@ -1950,7 +2007,7 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
         <h1>{html.escape(heading)}</h1>
         <p class="tagline">{html.escape(tagline)}</p>
         <div class="actions">
-          <a class="button primary" href="{store}">{html.escape(str(strings['view_on_app_store']))}</a>
+          <a class="button primary" href="{store}">{html.escape(jp_store_label(app) if locale == "ja" else strings['view_on_app_store'])}</a>
           {site_button}<a class="button" href="{html.escape(apps_index_href(locale), quote=True)}">{html.escape(str(strings['all_apps']))}</a>
         </div>
 {fact_chips(app, locale, categories)}
@@ -1993,7 +2050,7 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
     <section class="cta">
       <h2>{html.escape(str(strings['app_store']))}</h2>
       <a class="button primary big" href="{store}">{html.escape(open_label)}</a>
-      <p class="meta">{html.escape(str(strings['last_updated']))}: {html.escape(last_updated(app))}</p>
+      {render_updated(app, locale)}
     </section>
   </main>
 """
@@ -2060,7 +2117,7 @@ def render_light_detail_page(app: dict[str, Any], overrides: dict[str, Any], loc
         <h1>{html.escape(heading)}</h1>
         <p class="tagline">{html.escape(tagline)}</p>
         <div class="actions">
-          <a class="button primary" href="{html.escape(store_url, quote=True)}">{html.escape(str(strings['view_on_app_store']))}</a>
+          <a class="button primary" href="{html.escape(store_url, quote=True)}">{html.escape(jp_store_label(app) if locale == "ja" else strings['view_on_app_store'])}</a>
           <a class="button" href="{html.escape(apps_index_href(locale), quote=True)}">{html.escape(str(strings['all_apps']))}</a>
         </div>
 {fact_chips(app, locale, [])}
@@ -2076,7 +2133,7 @@ def render_light_detail_page(app: dict[str, Any], overrides: dict[str, Any], loc
       <h2>{html.escape(str(strings['store_note_heading']))}</h2>
       <p>{html.escape(str(store_note))}</p>
       <a class="button primary big" href="{html.escape(store_url, quote=True)}">{html.escape(str(strings['open_on_app_store']).format(name=name))}</a>
-      <p class="meta">{html.escape(str(strings['last_updated']))}: {html.escape(last_updated(app))}</p>
+      {render_updated(app, locale)}
     </section>
   </main>
 """
@@ -2098,12 +2155,27 @@ def render_light_detail_page(app: dict[str, Any], overrides: dict[str, Any], loc
 def render_app_mini_card(app: dict[str, Any], overrides: dict[str, Any], locale: str = DEFAULT_LOCALE) -> str:
     strings = ui_strings(locale)
     localized_name = display_name(app, overrides, locale)
-    icon_alt = str(strings["icon_alt"]).format(name=localized_name)
+    icon_alt = "" if locale == "ja" else str(strings["icon_alt"]).format(name=localized_name)
     img = list_icon_url(app)
     icon = f'<img class="mini-icon" src="{html.escape(img, quote=True)}" alt="{html.escape(icon_alt, quote=True)}" width="56" height="56" loading="lazy">' if img else ""
+    icon = small_picture(img, icon)
     # An app without a page in this language (e.g. a new app before its ja text is written) links to the English page.
     link_locale = locale if locale in app_locales(app, overrides) else DEFAULT_LOCALE
     detail_href = html.escape(page_href(app, link_locale), quote=True)
+    if locale == "ja":
+        name = html.escape(localized_name)
+        label = html.escape(jp_store_label(app))
+        lang_attr = ' hreflang="en"' if link_locale == "en" else ""
+        desc_lang = ' lang="en"' if link_locale == "en" else ""
+        title = f'<span lang="en">{name}</span>（英語）' if link_locale == "en" else name
+        return f"""        <article class="app-mini-card">
+          {icon}
+          <h3><a href="{detail_href}"{lang_attr}>{title}</a></h3>
+          <p{desc_lang}>{html.escape(short_description(app, overrides, locale))}</p>
+          <div class="app-actions">
+            <a class="app-link" href="{html.escape(app_store_url(app, locale))}" aria-label="{label}　{name}">{label}</a>
+          </div>
+        </article>"""
     return f"""        <article class="app-mini-card">
           {icon}
           <h2><a href="{detail_href}">{html.escape(localized_name)}</a></h2>
@@ -2168,6 +2240,68 @@ def render_category_page(
     )
 
 
+# 一覧は各アプリを一度だけ掲載。複数選択できる分類ページとは独立させる。
+JA_PURPOSES = [
+    ("family", "家族・見守り・伝える", [
+        "foot-size-check", "baby-teeth-log", "monitor-cam", "warekiyakudoshichecker",
+        "big-text-note", "accesslens", "help-screen-sos",
+    ]),
+    ("study", "文字・音声・勉強", [
+        "ocr-copy", "voicecopy-audio-to-text", "pinlog-text-notes", "clipmd",
+        "cleanurl-tap", "study-buddy-timer", "hiraku-tategaki-bunko",
+    ]),
+    ("daily", "毎日の記録", [
+        "foodsnapquest", "photo-day", "pooptap-daily-tracker", "pilltap", "baronote",
+        "caffeinetap", "waterdone", "sheep-to-sleep", "donetoday-daily-log",
+        "taplog-mood-tracker", "body-rhythm-log",
+    ]),
+    ("media", "写真・動画", [
+        "slow-motion-speed-up-video", "undocam", "mute-video-before-share", "blur-before-share",
+        "cute-privacy-stamp", "exifoff", "resize-photo-to-kb-jpg", "photo-stamp-cutout-stickers",
+    ]),
+    ("life", "暮らし・予定・計算", [
+        "laundrytap", "today-ready", "packed", "expiry-catch-coupon-tracker",
+        "plant-tap-watering-reminder", "asset-curve",
+    ]),
+    ("travel", "電車・旅行・会話", [
+        "station-alarm-gps-stop-alert", "hong-kong-phrase-card", "korean-travel-phrase-card",
+        "japanese-phrase-cards",
+    ]),
+    ("play", "歌・遊び", ["utasen-vocal-pitch-monitor", "number-forge-daily-puzzle", "sillycombovoice"]),
+]
+
+
+def render_ja_directory(apps: list[dict[str, Any]], overrides: dict[str, Any]) -> str:
+    remaining = {app["slug"]: app for app in apps}
+    groups = []
+    for key, title, slugs in JA_PURPOSES:
+        group = [remaining.pop(slug) for slug in slugs if slug in remaining]
+        if group:
+            groups.append((key, title, group))
+    if remaining:
+        print("warning: 未分類のアプリ: " + ", ".join(remaining), file=sys.stderr)
+        groups.append(("other", "その他", list(remaining.values())))
+    links = []
+    sections = []
+    for key, title, group in groups:
+        links.append(f'<a class="category-link" href="#{key}">{title}</a>')
+        cards = "\n".join(render_app_mini_card(app, overrides, "ja") for app in group)
+        sections.append(f"""    <section class="section">
+      <h2 id="{key}" tabindex="-1">{title}</h2>
+      <div class="app-grid">
+{cards}
+      </div>
+    </section>""")
+    return f"""
+  <main>
+    <h1>{html.escape(ui_strings("ja")["apps_index_title"])}</h1>
+    <nav class="category-links" aria-label="目的別">{"".join(links)}</nav>
+{chr(10).join(sections)}
+{render_guides_section("ja")}
+  </main>
+"""
+
+
 def render_locale_apps_index(
     apps: list[dict[str, Any]],
     overrides: dict[str, Any],
@@ -2179,8 +2313,11 @@ def render_locale_apps_index(
     description = str(strings["apps_index_description"])
     alternates = hreflang_alternates(locales, apps_index_url)
     lang_links = language_links(locales, locale, apps_index_href)
-    cards = "\n".join(render_app_mini_card(app, overrides, locale) for app in apps)
-    body = f"""
+    if locale == "ja":
+        body = render_ja_directory(apps, overrides)
+    else:
+        cards = "\n".join(render_app_mini_card(app, overrides, locale) for app in apps)
+        body = f"""
   <main>
     <section class="hero">
       <div>
@@ -2195,7 +2332,7 @@ def render_locale_apps_index(
 {cards}
       </div>
     </section>
-{render_guides_section(locale) + chr(10) if locale == 'ja' else ''}  </main>
+  </main>
 """
     return render_shell(
         f"{title} | ZEC Inc.",
@@ -2248,7 +2385,7 @@ def render_ja_redirect(app: dict[str, Any], overrides: dict[str, Any]) -> str:
 <head>
 {render_head(title, title, page_url(app, "ja"))}  <meta name="robots" content="noindex">
   <meta http-equiv="refresh" content="0; url={href}">
-  <link rel="stylesheet" href="/assets/site.css?v=20261226b">
+  <link rel="stylesheet" href="/assets/site.css?v=20261226c">
 </head>
 <body>
   <main><p><a href="{href}">{html.escape(title)}</a></p></main>
@@ -2372,7 +2509,7 @@ def update_apps_index(apps: list[dict[str, Any]], overrides: dict[str, Any]) -> 
         for code in manual_locales
     )
     nav_links = ''.join(
-        f'        <a href="{apps_index_href(code)}" lang="{code}" data-app-manual-locale="{code}">{LANGUAGE_NAMES[code]}</a>\n'
+        f'        <a href="{apps_index_href(code)}" lang="{code}" hreflang="{code}" data-app-manual-locale="{code}">{LANGUAGE_NAMES[code]}</a>\n'
         for code in manual_locales
     )
     updated = updated.replace('</head>', alternate_links + '</head>', 1)

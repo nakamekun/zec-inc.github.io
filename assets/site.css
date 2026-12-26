@@ -102,7 +102,7 @@ summary{cursor:pointer;font-weight:700}
 .shot img{display:block;height:440px;width:auto;max-width:none;border-radius:18px;border:1px solid var(--line);background:var(--soft)}
 /* スクリーンショットの拡大表示 */
 .shot a{display:block;border-radius:18px;cursor:zoom-in}
-.shot a:focus-visible{outline-offset:-3px}
+.shot a:focus-visible{outline-offset:-5px}
 .shots-open{overflow:hidden;overscroll-behavior:none}
 .shot-viewer:not([open]){display:none}
 .shot-viewer[open]{
@@ -270,7 +270,7 @@ main.guide p.note+p.meta{margin-top:-.4em}
 main.guide ul.sources{font-size:.92em;color:var(--muted)}
 main.guide ul.sources li{margin:.6em 0}
 main.guide ul.sources+p.note{font-size:.9em;color:var(--muted);border-left-color:var(--line)}
-main.guide .button.primary{min-height:48px;padding:0 24px;font-size:16px;margin-top:.2em}
+main.guide .button.primary{display:inline-block;align-content:center;min-height:48px;padding:8px 24px;font-size:16px;margin-top:.2em}
 /* アプリ紹介(App Store ボタンのある節)はカードにして本文と分ける */
 main.guide section:has(> p > a.button.primary){background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px 28px 26px;margin:48px 0 8px}
 main.guide section:has(> p > a.button.primary) h2{margin-top:0}
@@ -308,3 +308,30 @@ main:has(> article.section) .section p{margin:0;color:var(--muted);font-size:16p
 a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 header.site nav a,footer.site-foot nav a,.crumbs a,main.guide .crumbs a,main.guide ul.sources a{padding-block:4px}
 .chip-link a{display:inline-block;margin:-8px -12px;padding:8px 12px;border-radius:999px}
+
+/* 長い名前や文字拡大時にも、枠の中で折り返す */
+body{overflow-wrap:anywhere}
+.button,.app-link,.category-link{max-width:100%;text-align:center;text-wrap:balance}
+.button{padding-block:5px}
+.button.big{padding-block:8px}
+.small-picture{display:contents}
+.skip-link:not(:focus){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip-link:focus{display:inline-block;margin-block:10px}
+[id][tabindex="-1"]{scroll-margin-block:12px}
+html[lang="ja"] .app-mini-card h3 a{text-decoration:underline}
+html[lang="ja"] .app-mini-card .app-link{min-height:44px}
+html[lang="ja"] header.site nav{align-items:center}
+header.site details{border:0;padding:0}
+header.site summary{min-height:44px;line-height:44px}
+header.site details a{display:inline-block;margin-right:10px}
+@media (max-width:640px){
+  html[lang="ja"] header.site .site-in{padding-block:10px;gap:6px}
+  html[lang="ja"] header.site nav{gap:10px}
+  html[lang="ja"] main.detail:not(.guide){padding-top:8px}
+  html[lang="ja"] .detail .hero{padding-top:4px;gap:8px}
+  html[lang="ja"] .hero .app-icon{width:56px;height:56px;border-radius:13px}
+  html[lang="ja"] .detail .tagline{font-size:16px;margin-bottom:10px}
+  html[lang="ja"] .hero .actions{gap:8px}
+  html[lang="ja"] .hero .button{padding-inline:12px}
+  html[lang="ja"] .hero .primary{min-height:44px}
+}

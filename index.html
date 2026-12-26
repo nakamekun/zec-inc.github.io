@@ -28,7 +28,7 @@
   --mono:"DM Mono",ui-monospace,Menlo,monospace;
 }
 *{box-sizing:border-box}
-body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.8;margin:0;padding-inline:20px}
+body{overflow-wrap:anywhere;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.8;margin:0;padding-inline:20px}
 a{color:inherit}
 .wrap{max-width:1040px;margin-inline:auto}
 .draft{font-family:var(--mono);font-size:12px;color:var(--muted);text-align:center;padding-block:8px;border-bottom:1px dashed var(--line)}
@@ -48,7 +48,7 @@ h1 em{font-style:normal;color:var(--tap)}
 .lead{color:var(--muted);max-width:30em;margin:0}
 
 .tapcard{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px;position:relative;min-height:340px;display:flex;flex-direction:column;gap:18px}
-.tapcard .label{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.08em}
+.tapcard .label{padding-right:5em;font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.08em}
 .bubble{font-family:var(--display);font-weight:700;font-size:clamp(20px,2.6vw,26px);line-height:1.5;min-height:3em;transition:opacity .25s}
 .answer{display:flex;gap:14px;align-items:center;padding:14px;border-radius:18px;background:var(--tap-soft);transition:opacity .25s;text-decoration:none}
 .answer img{width:56px;height:56px;border-radius:13px;flex:none}
@@ -142,23 +142,24 @@ body{font-weight:500;letter-spacing:.02em}
 nav{align-items:center}
 #other h2,#company h2{margin-bottom:20px}
 .lead,.sub,.work p,.work q,.way p,.other span,.answer span,.bubble,dd{word-break:auto-phrase;text-wrap:pretty}
-.work-actions{flex-wrap:nowrap;gap:6px}
-.work-actions a{padding:6px 11px;white-space:nowrap}
+.work-actions{gap:6px}
+.work-actions a{padding:6px 11px;max-width:100%}
 @media (min-width:900px){.work-actions a{font-size:13px}}
-@media (min-width:861px) and (max-width:980px){.work-actions{flex-wrap:wrap}}
 .sub{max-width:46em}
 .other a{display:flex;align-items:center;justify-content:space-between;gap:24px;transition:transform .2s,border-color .2s}
 .other a:hover{transform:translateY(-3px);border-color:var(--tap)}
 .other .txt{display:block}
 .other .txt b{color:var(--ink)}
 :root[data-theme="dark"] .other .pics{background:#fff;border-radius:14px;padding:6px 10px}
-.other .pics{display:flex;gap:10px;flex:none}
+.other .pics{display:flex;gap:10px;flex-wrap:wrap;max-width:100%}
 .other .pics img{width:72px;height:72px;object-fit:contain}
 @media (max-width:640px){.other a{flex-direction:column;align-items:flex-start;gap:14px}.other .pics img{width:64px;height:64px}}
 h1,h2{word-break:auto-phrase}
 h2,.bubble{text-spacing-trim:trim-start}
 @media (max-width:560px){
   header{position:relative}
+  header nav{flex-basis:100%}
+  header .logo{max-width:calc(100% - 56px)}
   .theme-toggle{position:absolute;right:0;top:14px}
   nav{gap:16px}
   .works{grid-template-columns:1fr;gap:12px}
@@ -171,7 +172,7 @@ h2,.bubble{text-spacing-trim:trim-start}
   section{margin-bottom:72px}
 }
 </style>
-  <script src="/assets/theme.js?v=20261223a"></script>
+  <script src="/assets/theme.js?v=20261226c"></script>
 </head>
 <body>
 
@@ -190,11 +191,11 @@ h2,.bubble{text-spacing-trim:trim-start}
     <h1><span class="ln">ちょっと困った、を</span><span class="ln"><em>1タップ</em>で片づける。</span></h1>
     <p class="lead">合同会社ゼクは、毎日の小さな困りごとをひとつずつ片づける iPhone アプリをつくっていて、いま <!-- HOME_COUNT_START -->46<!-- HOME_COUNT_END --> 本を公開しています。ダウンロードしてすぐ使えて、記録は基本的にあなたの iPhone の中に置きます。</p>
   </div>
-  <div class="tapcard" id="tapcard" aria-live="polite">
+  <div class="tapcard" id="tapcard">
     <div class="label">こんなとき、ありませんか？</div>
     <div class="counter" id="counter">1 / 8</div>
     <div class="bubble" id="bubble"></div>
-    <a class="answer" id="answer" target="_blank" rel="noopener"><img alt="" id="aicon"><div><b id="aname"></b><span id="adesc"></span></div></a>
+    <a class="answer" id="answer" aria-live="polite" aria-atomic="true" target="_blank" rel="noopener"><img alt="" id="aicon"><div><b id="aname"></b><span id="adesc"></span></div></a>
     <button class="tapbtn" id="tapbtn" type="button"><span class="dot"></span>ほかの困りごと</button>
   </div>
 </div>
@@ -227,7 +228,7 @@ h2,.bubble{text-spacing-trim:trim-start}
   <p class="sub">大きな多機能アプリではなく、一つのことがすぐにできる、ほかにない道具を。</p>
   <div class="ways">
     <div class="way"><div class="mark"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg></div><h3>端末の中で動く</h3><p>記録は基本的に iPhone の中に置きます。端末どうしの同期は iCloud など、Apple のしくみに任せます。</p></div>
-    <div class="way"><div class="mark"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="M8.8 12l2.3 2.3 4.2-4.5"/></svg></div><h3>誠実につくる</h3><p>広告は出しません。できないことは、できないと書きます。無料で使える範囲も、<span class="keep">はっきり</span>書きます。</p></div>
+    <div class="way"><div class="mark"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="M8.8 12l2.3 2.3 4.2-4.5"/></svg></div><h3>誠実につくる</h3><p>できないことは、できないと書きます。無料で使える範囲も、<span class="keep">はっきり</span>書きます。</p></div>
     <div class="way"><div class="mark"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div><h3>出したあとも直し続ける</h3><p>レビューや使われ方を見て、毎週のように手を入れます。小さなアプリだから、すぐに直せます。</p></div>
   </div>
 </section>
@@ -250,14 +251,14 @@ h2,.bubble{text-spacing-trim:trim-start}
     <div class="eyebrow">CONTACT</div>
     <h2>お問い合わせ</h2>
     <p class="sub" style="margin-bottom:12px">アプリのご意見・お仕事のご相談は、メールでどうぞ。</p>
-    <div class="mail">info [at] zec-inc.jp</div>
+    <a class="mail" href="mailto:info@zec-inc.jp">info@zec-inc.jp</a>
   </div>
 </section>
 </main>
 
 <footer>
   <span>© 2026 ZEC Inc.</span>
-  <nav aria-label="フッター"><a href="/apps/">Apps</a><a href="/works/">Works</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a></nav>
+  <nav aria-label="フッター"><a href="/apps/ja/">アプリ一覧</a><a href="/works/">Works</a><a href="/privacy.html">Privacy</a><a href="/support.html">お問い合わせ</a></nav>
   <nav aria-label="アプリ一覧の言語" class="langs"><a href="/apps/" hreflang="en" lang="en">English</a><a href="/apps/ja/" hreflang="ja" lang="ja">日本語</a><a href="/apps/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/apps/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/apps/ko/" hreflang="ko" lang="ko">한국어</a></nav>
 </footer>
 </div>

@@ -119,7 +119,10 @@ class SeoGenerationTests(unittest.TestCase):
         for page in [gen.render_cards([app], overrides), gen.render_app_mini_card(app, overrides)]:
             self.assertRegex(page, r'class="app-link primary"[^>]*>Test &amp; App — Copy text from photos\.</a>')
         ja = gen.render_app_mini_card(app, overrides, 'ja')
-        self.assertRegex(ja, r'class="app-link primary"[^>]*>テスト — 写真の文字をコピー。</a>')
+        self.assertEqual(ja.count('href="/apps/test/ja/"'), 1)
+        self.assertEqual(ja.count('>テスト</a>'), 1)
+        self.assertEqual(ja.count('写真の文字をコピー。'), 1)
+        self.assertIn('aria-label="App Storeで価格を確認　テスト"', ja)
         ko = gen.render_app_mini_card(app, overrides, 'ko')
         self.assertRegex(ko, r'class="app-link primary"[^>]*>테스트 — 사진과 스크린샷에서 글자를 복사합니다\.</a>')
 
