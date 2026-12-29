@@ -6393,7 +6393,11 @@
           "足長が分かれば手入力できます。足型を残すには紙になぞります。"
         ],
         "page_heading": "子どもの足のサイズの測り方｜足はかる",
-        "tagline": "平らな床にA4用紙を置き、子どもにその上に立ってもらいます。ペンで足の輪郭をなぞり、足をどけて紙の四隅が入るように真上から撮ります。必要に応じて写真の点を手で合わせ、足の長さと幅、靴のサイズの目安を確認します。"
+        "tagline": "平らな床にA4用紙を置き、子どもにその上に立ってもらいます。ペンで足の輪郭をなぞり、足をどけて紙の四隅が入るように真上から撮ります。必要に応じて写真の点を手で合わせ、足の長さと幅、靴のサイズの目安を確認します。",
+        "clip": {
+          "name": "foot-measure",
+          "label": "足型を真上から撮って、かかと、いちばん長い指先、足幅の両端の4点を輪郭に合わせます。"
+        }
       },
       "ko": {
         "guides": [
@@ -6499,7 +6503,17 @@
             "question": "¿Por qué obtengo medidas distintas?",
             "answer": "Comprueba el tamaño de la hoja y sus cuatro esquinas. Si inclinas el bolígrafo o levantas el talón, el dibujo cambia. Repite la medición con el pie apoyado."
           }
-        ]
+        ],
+        "guides": [
+          {
+            "url": "/guides/child-foot-size/es/",
+            "title": "Cómo medir el pie de tu hijo"
+          }
+        ],
+        "clip": {
+          "name": "foot-measure",
+          "label": "Haz una foto del contorno desde arriba. Ajusta los 4 puntos al talón, a la punta del dedo más largo y a ambos lados del pie."
+        }
       },
       "pt-br": {
         "name": "Foot Size Check",
@@ -6609,7 +6623,17 @@
             "question": "Którą stopą kierować się przy wyborze rozmiaru?",
             "answer": "W tabeli rozmiarów odszukaj wynik dla dłuższej stopy. Porównaj też szerokość obu stóp, bo krótsza może być szersza."
           }
-        ]
+        ],
+        "guides": [
+          {
+            "url": "/guides/child-foot-size/pl/",
+            "title": "Jak zmierzyć stopę dziecka w domu"
+          }
+        ],
+        "clip": {
+          "name": "foot-measure",
+          "label": "Zrób zdjęcie obrysu stopy z góry. Dopasuj 4 punkty do pięty, czubka najdłuższego palca i obu boków stopy."
+        }
       },
       "de": {
         "name": "Foot Size Check",
@@ -6664,7 +6688,149 @@
             "question": "Welchen Wert nehme ich für die Größentabelle?",
             "answer": "Steht dort „Fußlänge“, verwenden Sie den Messwert, ohne etwas hinzuzurechnen. Die Innenlänge des Schuhs und die Länge der Einlegesohle sind eigene Maße."
           }
-        ]
+        ],
+        "guides": [
+          {
+            "url": "/guides/child-foot-size/de/",
+            "title": "Kinderfüße zu Hause messen"
+          }
+        ],
+        "clip": {
+          "name": "foot-measure",
+          "label": "Den Fußumriss von oben fotografieren. Vier Punkte an der Ferse, am längsten Zeh und an beiden Seiten des Fußes ausrichten."
+        }
+      },
+      "fr": {
+        "name": "Foot Size Check",
+        "page_title": "Mesurer le pied de son enfant et trouver sa pointure avec un iPhone",
+        "page_heading": "Quelle pointure fait mon enfant ?",
+        "tagline": "Vous avez repéré une paire de chaussures en ligne. Pour vérifier la pointure, tracez le contour de chaque pied sur une feuille A4. Retirez le pied et photographiez la feuille avec votre iPhone.",
+        "short_description": "Photographiez le tracé du pied pour obtenir sa longueur, sa largeur et une indication de pointure EU.",
+        "meta_description": "Avec une feuille A4 et votre iPhone, mesurez les pieds de votre enfant et suivez leur croissance. Longueur, largeur et pointure EU indicative.",
+        "overview": [
+          "Foot Size Check se sert du format de la feuille comme repère. Sur la photo, vous pouvez vérifier les points placés au talon, au bout du pied et de chaque côté. Si un point tombe à côté du trait, déplacez-le avec le doigt.",
+          "Pour choisir une pointure, comparez la longueur du pied le plus long au guide de la marque. La mesure peut varier selon le tracé et la prise de vue. Faites essayer les deux chaussures à votre enfant pour vérifier la coupe."
+        ],
+        "target_users": [
+          "Vous achetez des chaussures pour votre enfant et le site demande la longueur du pied en centimètres.",
+          "Vous voulez comparer les mesures de chaque pied avec celles de la rentrée."
+        ],
+        "features": [
+          "Longueur et largeur du pied, avec une estimation de la pointure EU.",
+          "Contours à taille réelle et mesures datées pour le pied gauche et le pied droit.",
+          "Courbe de croissance et rappels pour reprendre les mesures.",
+          "Comparaison de la longueur du pied avec celle d’une semelle amovible."
+        ],
+        "how_to_use": [
+          "Demandez à votre enfant de se tenir debout, un pied sur une feuille A4. Tracez le contour au stylo.",
+          "Une fois le pied retiré, prenez la feuille en photo de dessus, en gardant les quatre coins dans le cadre.",
+          "Vérifiez les repères sur le contour, en particulier au bout de l’orteil le plus long.",
+          "Indiquez s’il s’agit du pied gauche ou droit, enregistrez la mesure et recommencez pour l’autre pied."
+        ],
+        "pricing": "Les mesures, les contours, la courbe récente, les rappels et la synchronisation iCloud sont gratuits. Vous pouvez enregistrer un profil et une paire de chaussures gratuitement. L’abonnement Pro, mensuel ou annuel, permet d’ajouter des profils et des paires, de voir la courbe sur toute la période et d’estimer quand changer de chaussures.",
+        "privacy": "L’analyse de la photo et le calcul des mesures se font sur votre iPhone. Aucun compte à créer. Si vous activez la synchronisation, vos mesures et les photos de profil que vous ajoutez sont enregistrées dans votre espace iCloud privé.",
+        "faq": [
+          {
+            "question": "Faut-il imprimer un pédimètre ?",
+            "answer": "Une feuille blanche A4 ou Lettre US et un stylo suffisent. Le format de la feuille sert d’échelle."
+          },
+          {
+            "question": "Dois-je photographier le pied ?",
+            "answer": "Retirez le pied avant de prendre la photo. L’app lit le contour dessiné sur le papier."
+          },
+          {
+            "question": "Comment vérifier la mesure ?",
+            "answer": "Mesurez le dessin à la règle, du talon à l’orteil le plus long. Comparez avec le résultat et vérifiez les repères si vous constatez un écart."
+          },
+          {
+            "question": "La largeur correspond-elle au tour de pied ?",
+            "answer": "La largeur est la distance entre les deux côtés du tracé. La photo ne permet pas de mesurer le tour du pied."
+          },
+          {
+            "question": "Puis-je vérifier la place qui reste dans une chaussure ?",
+            "answer": "Si la semelle se retire, tracez son contour et photographiez le dessin. L’app compare sa longueur à celle du pied pour estimer l’espace devant les orteils."
+          },
+          {
+            "question": "Puis-je suivre les deux pieds sans abonnement ?",
+            "answer": "Oui, un seul profil suffit pour enregistrer séparément les deux pieds. Pour ajouter le profil d’un autre enfant, il faut Pro."
+          }
+        ],
+        "guides": [
+          {
+            "url": "/guides/child-foot-size/fr/",
+            "title": "Mesurer les pieds de son enfant"
+          }
+        ],
+        "clip": {
+          "name": "foot-measure",
+          "label": "Prenez une photo du tracé de dessus. Ajustez les 4 points au talon, au bout de l’orteil le plus long et de chaque côté du pied."
+        }
+      },
+      "it": {
+        "name": "Foot Size Check",
+        "page_title": "Misurare il piede dei bambini con iPhone e trovare il numero di scarpe",
+        "page_heading": "Che numero di scarpe porta mio figlio?",
+        "tagline": "Prima di ordinare le scarpe, controlla quanto è cresciuto il piede. Disegnane il contorno su un foglio A4 e fotografa il foglio con l’iPhone. Foot Size Check ti dà la lunghezza, la larghezza e un’indicazione del numero EU da provare.",
+        "short_description": "Misura i piedi con un foglio A4 e una foto. Confronta le sagome nel tempo e controlla quanto spazio resta in punta.",
+        "meta_description": "Misura il piede di tuo figlio con un foglio A4 e l’iPhone. Controlla lunghezza e larghezza e confronta il numero EU con la tabella della marca.",
+        "overview": [
+          "Se compri le scarpe online, cerca nella tabella della marca la voce “lunghezza del piede”. Usa la misura del piede più lungo. Il numero suggerito dall’app è indicativo, perché sia il disegno sia la foto possono introdurre errori.",
+          "Hai ancora le scarpe della stagione scorsa? Se la soletta si può togliere, ricalcala su un foglio e fotografa il disegno. Puoi confrontare la lunghezza della soletta con quella del piede e poi verificare la calzata facendo provare entrambe le scarpe."
+        ],
+        "target_users": [
+          "Per chi deve scegliere il numero delle scarpe da ginnastica prima che ricominci la scuola.",
+          "Per chi vuole vedere come cambiano nel tempo il piede destro e il sinistro."
+        ],
+        "features": [
+          "Lunghezza e larghezza del piede con punti di misura regolabili.",
+          "Tabella di conversione per i numeri EU, UK e US.",
+          "Sagome in scala reale e misure salvate per data e per piede.",
+          "Grafico di crescita e promemoria per la prossima misurazione."
+        ],
+        "how_to_use": [
+          "Fai stare il bambino in piedi con un piede su un foglio A4. Con una penna segui tutto il contorno.",
+          "Fagli togliere il piede e fotografa il foglio dall’alto, includendo tutti e quattro gli angoli.",
+          "Controlla i punti sul tallone, sulla punta del dito più lungo e ai lati del piede. Se serve, spostali con il dito.",
+          "Indica se è il piede destro o sinistro e salva la misura. Ripeti per l’altro piede."
+        ],
+        "pricing": "Puoi misurare e salvare entrambi i piedi, vedere le sagome e il grafico recente, impostare promemoria e usare iCloud gratis. Sono inclusi un profilo e un paio di scarpe. Con l’abbonamento Pro mensile o annuale puoi aggiungere altri profili e altre paia, vedere il grafico dell’intero periodo e avere una stima di quando cambiare le scarpe.",
+        "privacy": "L’analisi della foto e il calcolo delle misure avvengono sull’iPhone. Non serve un account per l’app. Se attivi la sincronizzazione, le misure e le foto del profilo che aggiungi vengono salvate nel tuo spazio iCloud privato.",
+        "faq": [
+          {
+            "question": "Mi serve una sagoma da stampare?",
+            "answer": "Bastano una penna e un foglio bianco A4 o Letter. Il formato del foglio dà all’app il riferimento per calcolare le distanze."
+          },
+          {
+            "question": "Devo fotografare il piede sul foglio?",
+            "answer": "Togli il piede e inquadra solo il foglio con il contorno disegnato. Lascia visibili tutti e quattro gli angoli."
+          },
+          {
+            "question": "Come controllo se la misura è giusta?",
+            "answer": "Misura il disegno con un righello dal tallone alla punta del dito più lungo. Se i valori sono diversi, controlla i punti sul contorno e ripeti la foto."
+          },
+          {
+            "question": "Posso vedere il numero di scarpe europeo?",
+            "answer": "Sì, puoi scegliere EU nelle impostazioni. Il numero è una stima. La calzata cambia da una marca e da un modello all’altro."
+          },
+          {
+            "question": "La foto misura anche la circonferenza del piede?",
+            "answer": "Dal disegno si ricava la larghezza tra i due lati del piede. Per la circonferenza serve una misura intorno al piede."
+          },
+          {
+            "question": "Posso salvare le misure di due fratelli?",
+            "answer": "Il primo profilo è gratuito e comprende entrambi i piedi. Per aggiungere un profilo per il fratello o la sorella serve Pro."
+          }
+        ],
+        "guides": [
+          {
+            "url": "/guides/child-foot-size/it/",
+            "title": "Come misurare il piede a casa"
+          }
+        ],
+        "clip": {
+          "name": "foot-measure",
+          "label": "Scatta una foto del contorno dall’alto. Allinea i 4 punti al tallone, alla punta del dito più lungo e ai due lati del piede."
+        }
       }
     },
     "why": [
@@ -6728,7 +6894,11 @@
     ],
     "page_heading": "Measure your child’s feet at home with Foot Size Check",
     "tagline": "Have your child stand on A4 or Letter paper and trace around one foot. Once they step off, photograph the whole sheet from above to estimate foot length, width and shoe size.",
-    "store_campaign": "foot"
+    "store_campaign": "foot",
+    "clip": {
+      "name": "foot-measure",
+      "label": "Take a photo of the tracing from above. Align the four points with the heel, longest toe and both sides of the foot."
+    }
   },
   "6789844298": {
     "slug": "foodsnapquest",

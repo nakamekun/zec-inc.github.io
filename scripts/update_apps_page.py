@@ -692,6 +692,7 @@ for _slug, _translations in {'photo-memory': {'es': {'title': 'Apps de fotos y r
 
 
 APP_OVERRIDE_FIELDS = {
+    "clip",  # {"name", "label"} for this locale only
     "slug",
     "site_url",  # optional: the app's own site (adds a button next to the App Store link)
     "name",
@@ -1054,7 +1055,7 @@ def localized_override(app: dict[str, Any], overrides: dict[str, Any], locale: s
     app_override = app_override_for(app, overrides)
     locales = app_override.get("locales")
     if isinstance(locales, dict) and isinstance(locales.get(locale), dict):
-        merged = {key: value for key, value in app_override.items() if key not in {"locales", "showcase"} and key not in OPTIONAL_DETAIL_FIELDS}
+        merged = {key: value for key, value in app_override.items() if key not in {"locales", "showcase", "clip"} and key not in OPTIONAL_DETAIL_FIELDS}
         merged.update(locales[locale])
         return merged
     return app_override
@@ -1747,6 +1748,7 @@ def render_shell(
     json_payload: str = "",
     alternates: list[tuple[str, str]] | None = None,
     lang_links: list[tuple[str, str, str]] | None = None,
+    has_clip: bool = False,
 ) -> str:
     json_block = ""
     if json_payload:
@@ -1788,15 +1790,17 @@ def render_shell(
                 nav_items.append(f'<details><summary>{label}</summary>' + " ".join(languages) + '</details>')
     nav_html = "\n        ".join(nav_items)
     theme_version = "20261226d" if lang in MANUAL_LOCALES else "20261226c"
+    css_version = "20261229b" if has_clip else "20261229a"
+    clip_script = '  <script src="/assets/clip.js?v=20261229b" defer></script>\n' if has_clip else ""
     return f"""<!DOCTYPE html>
 <html lang="{html.escape(HTML_LANG.get(lang, lang))}">
 <head>
 {render_head(title, description, canonical, og_image, alternates)}{json_block}  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="{FONTS_CSS}">
-  <link rel="stylesheet" href="/assets/site.css?v=20261226y">
+  <link rel="stylesheet" href="/assets/site.css?v={css_version}">
   <script src="/assets/theme.js?v={theme_version}"></script>
-</head>
+{clip_script}</head>
 <body>
 {header.replace("{nav}", nav_html)}
 {body}
@@ -1888,12 +1892,39 @@ def small_picture(url: str, image: str) -> str:
     return f'<picture class="small-picture"><source type="image/webp" srcset="{webp}">{image}</picture>'
 
 
-def render_screenshot_strip(urls: list[str], alt: str, locale: str) -> str:
-    if not urls:
+def render_clip(clip: dict[str, str], locale: str) -> str:
+    if (not isinstance(clip, dict) or not isinstance(clip.get("name"), str)
+            or not re.fullmatch(r"[a-z0-9-]+", clip["name"])
+            or not isinstance(clip.get("label"), str) or not clip["label"].strip()):
+        raise ValueError(f"Expected clip name and localized label for {locale}")
+    stem = f"/assets/clips/{clip['name']}-{locale}"
+    for suffix in (".mp4", ".jpg"):
+        if not (ROOT_DIR / (stem + suffix).lstrip("/")).is_file():
+            raise ValueError(f"Missing clip asset: {stem}{suffix}")
+    return (
+        f'<video class="clip" data-src="{stem}.mp4" data-poster="{stem}.jpg" '
+        'width="1080" height="1350" muted autoplay loop playsinline controls preload="none" '
+        f'loading="lazy" aria-label="{html.escape(clip["label"])}"></video>'
+    )
+
+
+def render_screenshot_strip(
+    urls: list[str], alt: str, locale: str, clip: str = "",
+) -> str:
+    if not urls and not clip:
         return ""
     strings = ui_strings(locale)
     heading = html.escape(strings["screenshots"])
     figures = []
+    if clip:
+        figures.append(f'        {clip}')
+        if urls:
+            # Keep the original linked still available without JavaScript.
+            first, *urls = urls
+            figures.append(
+                f'        <noscript><figure class="shot"><a href="{html.escape(large_screenshot_url(first))}">'
+                f'<img src="{html.escape(first)}" alt="{html.escape(alt)}" loading="lazy"></a></figure></noscript>'
+            )
     for index, url in enumerate(urls, 1):
         size = screenshot_size(url)
         dims = f' width="{size[0]}" height="{size[1]}"' if size else ""
@@ -2172,6 +2203,11 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
     canonical = page_url(app, locale)
     img = icon_url(app)
     screenshot_alt = str(strings["screenshot_alt"]).format(name=content["name"])
+    # Only use a clip explicitly configured for this language.
+    clip = render_clip(copy["clip"], locale) if copy.get("clip") else ""
+    strip = render_screenshot_strip(
+        content["screenshots"], screenshot_alt, locale, clip,
+    )
     all_categories = APP_CATEGORY_CACHE.get(str(app.get("slug")), [])
     categories = [slug for slug in all_categories if has_category_page(slug, locale)]
     crumbs = [(str(strings["home_nav"]), home_href(locale)), (str(strings["apps_nav"]), apps_index_href(locale))]
@@ -2227,7 +2263,7 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
 {fact_chips(app, locale, categories)}
       </div>
     </section>
-{render_screenshot_strip(content['screenshots'], screenshot_alt, locale)}
+{strip}
 {render_showcase(content)}{intro_section}
     <section class="block">
       <h2>{render_label(str(strings['features']))}</h2>
@@ -2278,6 +2314,7 @@ def render_detail_page(app: dict[str, Any], overrides: dict[str, Any], ctx: Buil
         json_ld(app, content, locale, [(name, SITE_ORIGIN + href) for name, href in crumbs]),
         alternates,
         lang_links,
+        has_clip=bool(clip),
     )
 
 
@@ -2599,7 +2636,7 @@ def render_ja_redirect(app: dict[str, Any], overrides: dict[str, Any]) -> str:
 <head>
 {render_head(title, title, page_url(app, "ja"))}  <meta name="robots" content="noindex">
   <meta http-equiv="refresh" content="0; url={href}">
-  <link rel="stylesheet" href="/assets/site.css?v=20261226y">
+  <link rel="stylesheet" href="/assets/site.css?v=20261229a">
 </head>
 <body>
   <main><p><a href="{href}">{html.escape(title)}</a></p></main>
@@ -2905,6 +2942,16 @@ def write_llms(apps: list[dict[str, Any]], overrides: dict[str, Any]) -> None:
             copy = localized_override(app, overrides, locale)
             title = copy.get("page_title") or display_name(app, overrides, locale)
             lines.append(f"- {title}: {page_url(app, locale)}")
+    guides = {}
+    for app in apps:
+        for locale in app_locales(app, overrides):
+            for guide in app_guides(app, overrides, locale):
+                if guide["url"].startswith("/guides/"):
+                    guides[guide["url"]] = guide["title"]
+    if guides:
+        lines.extend(["", "## Guides"])
+        for path, title in sorted(guides.items()):
+            lines.append(f"- {title}: {SITE_ORIGIN}{path}")
     lines.extend(
         [
             "",

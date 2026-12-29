@@ -83,10 +83,12 @@ Canonical app index: https://zec-inc.jp/apps/
 - Cómo pixelar caras y tapar matrículas en el iPhone: https://zec-inc.jp/apps/blur-before-share/es/
 
 ## Français
+- Mesurer le pied de son enfant et trouver sa pointure avec un iPhone: https://zec-inc.jp/apps/foot-size-check/fr/
 - Extraire le texte de plusieurs images sur iPhone – OCR Copy: https://zec-inc.jp/apps/ocr-copy/fr/
 - Comment masquer une plaque d’immatriculation sur iPhone: https://zec-inc.jp/apps/blur-before-share/fr/
 
 ## Italiano
+- Misurare il piede dei bambini con iPhone e trovare il numero di scarpe: https://zec-inc.jp/apps/foot-size-check/it/
 - Come trascrivere parte di un messaggio vocale o di un video su iPhone: https://zec-inc.jp/apps/voicecopy-audio-to-text/it/
 - Come sfocare i volti e oscurare le targhe nei video su iPhone: https://zec-inc.jp/apps/blur-before-share/it/
 
@@ -97,5 +99,46 @@ Canonical app index: https://zec-inc.jp/apps/
 ## Português (Brasil)
 - Como medir o pé em casa para comprar tênis pela internet: https://zec-inc.jp/apps/foot-size-check/pt-br/
 - Como esconder a placa do carro e desfocar rostos no iPhone: https://zec-inc.jp/apps/blur-before-share/pt-br/
+
+## Guides
+- Birkenstock sandal sizes and widths: https://zec-inc.jp/guides/birkenstock-size/
+- ビルケンシュトックの幅: https://zec-inc.jp/guides/birkenstock-size/ja/
+- How to measure your child's foot size: https://zec-inc.jp/guides/child-foot-size/
+- Kinderfüße zu Hause messen: https://zec-inc.jp/guides/child-foot-size/de/
+- Cómo medir el pie de tu hijo: https://zec-inc.jp/guides/child-foot-size/es/
+- Mesurer les pieds de son enfant: https://zec-inc.jp/guides/child-foot-size/fr/
+- Come misurare il piede a casa: https://zec-inc.jp/guides/child-foot-size/it/
+- 子どもの足のサイズの測り方: https://zec-inc.jp/guides/child-foot-size/ja/
+- 집에서 아이 발 사이즈 재는 법: https://zec-inc.jp/guides/child-foot-size/ko/
+- Jak zmierzyć stopę dziecka w domu: https://zec-inc.jp/guides/child-foot-size/pl/
+- 在家量小孩腳長的方法: https://zec-inc.jp/guides/child-foot-size/zh-hant/
+- サイズ別に探す子ども靴: https://zec-inc.jp/guides/child-shoe-sizes/ja/
+- 子ども靴の幅とE・2E・3Eの違い: https://zec-inc.jp/guides/child-shoe-width/ja/
+- How to copy text from an image on iPhone: https://zec-inc.jp/guides/copy-text-from-image/
+- 画像やスクショの文字をコピーする方法: https://zec-inc.jp/guides/copy-text-from-image/ja/
+- Dr. Martens shoe sizes: https://zec-inc.jp/guides/dr-martens-size/
+- ドクターマーチンのサイズ選び: https://zec-inc.jp/guides/dr-martens-size/ja/
+- How to memorize: recall practice and spaced review: https://zec-inc.jp/guides/how-to-memorize/
+- 暗記のしかた ― 思い出す・間隔をあけて復習する: https://zec-inc.jp/guides/how-to-memorize/ja/
+- How to read UK, US and EU shoe sizes: https://zec-inc.jp/guides/international-shoe-sizes/
+- 海外の靴サイズの見方: https://zec-inc.jp/guides/international-shoe-sizes/ja/
+- Japanese shoe size to US, EU and UK: https://zec-inc.jp/guides/japanese-shoe-size/
+- La Sportiva hiking boot sizes: https://zec-inc.jp/guides/la-sportiva-size/
+- Keep a food diary with photos only: https://zec-inc.jp/guides/photo-food-diary/
+- 写真だけで食事記録を続ける方法: https://zec-inc.jp/guides/photo-food-diary/ja/
+- iPhone の写真から位置情報を消す3つの方法: https://zec-inc.jp/guides/remove-photo-location/ja/
+- Make a searchable PDF from paper documents: https://zec-inc.jp/guides/searchable-pdf-scan/
+- 紙の書類を「検索できる PDF」にする方法: https://zec-inc.jp/guides/searchable-pdf-scan/ja/
+- Import cards and use Read aloud: https://zec-inc.jp/guides/study-buddy-question-sets/
+- 問題集の作り方・取り込み・読み上げ: https://zec-inc.jp/guides/study-buddy-question-sets/ja/
+- 12 study tips backed by research: https://zec-inc.jp/guides/study-tips/
+- 研究で分かっている勉強のコツ12: https://zec-inc.jp/guides/study-tips/ja/
+- Turn a table in a screenshot into Excel or CSV: https://zec-inc.jp/guides/table-image-to-excel/
+- スクショや画像の表を Excel・CSV にする方法: https://zec-inc.jp/guides/table-image-to-excel/ja/
+- Transcribe a long recording without uploading: https://zec-inc.jp/guides/transcribe-long-video-on-device/
+- 長い動画や録音の一部だけを文字起こしする方法: https://zec-inc.jp/guides/transcribe-long-video-on-device/ja/
+- 上履きのサイズの選び方: https://zec-inc.jp/guides/uwabaki-size/ja/
+- Read a voice message as text: https://zec-inc.jp/guides/voice-message-to-text/
+- ボイスメッセージを文字起こしする方法: https://zec-inc.jp/guides/voice-message-to-text/ja/
 
 Use the pages above as the canonical first-party source for ZEC app purpose, intended users, privacy notes, FAQs, and App Store links.

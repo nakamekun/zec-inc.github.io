@@ -5,7 +5,7 @@
 読みやすさの根拠メモ: zec-dev 側 `apps/docs/strategy/hp-reading-layout-2026-12.md`。
 アクセシビリティ点検の結果: [docs/a11y-audit-2026-12.md](docs/a11y-audit-2026-12.md)。
 
-最終更新: 2026-12-23
+最終更新: 2026-12-29
 
 ## 1. 色(トークン)
 
@@ -96,6 +96,13 @@ Google Fonts から `display=swap` で読む。**書体の変更は未承認**(2
 - スクショ: `.shot` は大きい画像へのリンク。`assets/shots.js` はスクショのあるページだけで読み、全画面の `dialog` に濃い半透明の背景と画像全体を表示する。大きい画像は選択時に読み、成功するまで元画像を使う。
 - 動き: `transition .2s` のみ。`prefers-reduced-motion:reduce` で transition/animation を全部止める。
 
+### 操作動画(`.clip`)
+- 1ページに1本まで。足はかるのアプリ詳細はスクショ列の1枚目と差し替え、ガイドは足の測り方と表のExcel変換だけで説明のそばに置く。足の測り方は広い画面でボタンの横、640px 以下でボタンの下に置く。
+- `assets/clips/<名前>-<言語>.mp4` と同名の `.jpg` を使う。音声なし、1080×1350。言語が合わなければ静止画のまま。アプリ詳細は `data/app-details-overrides.json` の該当言語に `clip` の `name`(言語・拡張子を除く)と `label`(ポスターの文字と動作を説明する現地語)を書く。
+- `video.clip` に `width="1080" height="1350" muted autoplay loop playsinline controls preload="none" loading="lazy"` と `aria-label` を指定する。表示前に領域を確保し、動画とポスターのパスは `data-src` と `data-poster` に置く。
+- 動画のあるページだけで `assets/clip.js` を defer で読む。画面に入ってからポスターと動画を読み、標準の操作で停止・再開できるようにする。画面外では一時停止し、`prefers-reduced-motion:reduce` ではポスターだけを表示する。
+- `VideoObject` は動画の公開日・説明・サムネイルを確認できた場合だけ付ける。
+
 ## 5. 明るい表示が既定・暗い表示は選択だけ
 
 - `:root{color-scheme:light}` が既定。OS の設定(`prefers-color-scheme`)には**追従しない**。
@@ -105,7 +112,7 @@ Google Fonts から `display=swap` で読む。**書体の変更は未承認**(2
 
 ## 6. CSS/JS の版の印(`?v=`)
 
-- `assets/site.css`、`assets/theme.js`、`assets/shots.js` の参照には `?v=YYYYMMDD` + 英字 1 文字を付ける(現在 `20261223a`)。
+- `assets/site.css`、`assets/theme.js`、`assets/shots.js`、`assets/clip.js` の参照には `?v=YYYYMMDD` + 英字 1 文字を付ける。今回の動画専用の変更は動画のあるページだけで site.css と clip.js を `20261229b` に上げる。
 - 変えたら**同じ日に上げる場所が 3 つ**: すべての HTML(`grep -rl 'v=2026' --include='*.html'`)、`scripts/update_apps_page.py` のテンプレート(site.css、theme.js、shots.js)、トップ 2 枚(`index.html`, `en/index.html` は CSS が inline なので theme.js のみ)。
 - 上げたら `python3 scripts/update_apps_page.py --strict --offline` → `python3 scripts/validate_apps_pages.py` → `python3 -m unittest discover -s tests`。詳細ページのテンプレートが変わるので `tests/fixtures/app-detail-legacy-sha256.json` のハッシュを更新する。
 

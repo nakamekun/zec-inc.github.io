@@ -23,7 +23,7 @@ STORES = {
 }
 REGIONS = {
     "blur-before-share": set(STORES),
-    "foot-size-check": {"pt-br", "pl", "es", "de"},
+    "foot-size-check": set(STORES),
     "ocr-copy": {"es"},
     "voicecopy-audio-to-text": {"it", "es"},
 }
@@ -60,6 +60,89 @@ class RegionPageTests(unittest.TestCase):
         self.assertEqual(gen.override_faq(faq, []), faq)
         page = (ROOT / "apps/foot-size-check/es/index.html").read_text()
         self.assertIn("23,5\u00a0cm", page)
+
+    def test_child_foot_guide_discovery_and_reciprocal_links(self):
+        base = "/guides/child-foot-size/"
+        locales = ("en", "ja", "ko", "zh-Hant", "de", "fr", "it", "es", "pl")
+        paths = {lang: base + ("" if lang == "en" else lang.lower() + "/") for lang in locales}
+        expected = [(lang, gen.SITE_ORIGIN + path) for lang, path in paths.items()]
+        expected.append(("x-default", gen.SITE_ORIGIN + base))
+        for lang, path in paths.items():
+            with self.subTest(lang=lang):
+                url = gen.SITE_ORIGIN + path
+                guide = ROOT / path.lstrip("/") / "index.html"
+                page = validator.parse_page(guide)
+                self.assertEqual(page.canonical, url)
+                self.assertCountEqual(alternates(guide.read_text()), expected)
+                self.assertIn(f"<loc>{url}</loc>", self.sitemap)
+                self.assertIn(url, self.llms)
+                app = path.replace(base, "/apps/foot-size-check/")
+                self.assertIn(app, page.links)
+                for source in (app, "/guides/", "/guides/en/"):
+                    self.assertIn(path, validator.parse_page(ROOT / source.lstrip("/") / "index.html").links)
+
+    def test_child_foot_steps_faq_and_phone_option(self):
+        for lang in ("en", "de", "fr", "it", "es", "pl"):
+            with self.subTest(lang=lang):
+                folder = ROOT / "guides/child-foot-size" / ("" if lang == "en" else lang)
+                path = folder / "index.html"
+                page = validator.parse_page(path)
+                main = path.read_text().split("<main", 1)[1].split("</main>", 1)[0]
+                option = main.split('<section class="phone-measure">')[1].split("</section>")[0]
+                self.assertLess(main.index(option), main.index("<ol>", main.index("</nav>")))
+                self.assertIn('<video class="clip"', option)
+                self.assertIn('loading="lazy"', option)
+                country = "us" if lang == "en" else lang
+                store = f"https://apps.apple.com/{country}/app/foot-size-check/id6789844290"
+                url = f"{store}?pt=128728493&ct=g-child-foot-size-{lang}&mt=8"
+                self.assertEqual([link for link in page.links if link.startswith("https://apps.apple.com/")], [url])
+                self.assertIn(html.escape(url), option)
+                graph = {node["@type"]: node for node in json.loads(page.json_ld_blocks[0])["@graph"]}
+                self.assertEqual(graph["Article"]["mainEntityOfPage"], page.canonical)
+                for kind in ("Article", "HowTo", "FAQPage"):
+                    self.assertEqual(graph[kind]["inLanguage"], lang)
+                visible = html.unescape(re.sub(r"<[^>]+>", "", main))
+                self.assertEqual(len(graph["HowTo"]["step"]), 5)
+                for step in graph["HowTo"]["step"]:
+                    self.assertIn(step["name"] + " " + step["text"], visible)
+                for question in graph["FAQPage"]["mainEntity"]:
+                    self.assertIn(question["name"], visible)
+                    self.assertIn(question["acceptedAnswer"]["text"], visible)
+
+    def test_clips_match_localized_assets_without_english_fallback(self):
+        foot = ("foot-measure", {"en", "ja", "de", "es", "fr", "it", "pl"})
+        table = ("ocr-table", {"en", "ja"})
+        targets = {
+            "apps/foot-size-check": foot, "guides/child-foot-size": foot,
+            "guides/table-image-to-excel": table,
+            "apps/ocr-copy": (None, set()),
+            "guides/copy-text-from-image": (None, set()),
+            "apps/undocam": (None, set()),
+            "apps/slow-motion-speed-up-video": (None, set()),
+        }
+        for folder, (name, languages) in targets.items():
+            base = ROOT / folder
+            found = set()
+            for path in base.rglob("index.html"):
+                lang = "en" if path.parent == base else path.parent.name
+                with self.subTest(folder=folder, lang=lang):
+                    page = path.read_text()
+                    if lang not in languages:
+                        self.assertNotIn("<video", page)
+                        self.assertNotIn("/assets/clip.js", page)
+                        continue
+                    found.add(lang)
+                    self.assertEqual(page.count("<video"), 1)
+                    self.assertEqual(page.count("/assets/clip.js?v="), 1)
+                    stem = f"/assets/clips/{name}-{lang}"
+                    for attr, suffix in (("data-src", ".mp4"), ("data-poster", ".jpg")):
+                        self.assertIn(f'{attr}="{stem}{suffix}"', page)
+                        self.assertTrue((ROOT / (stem + suffix).lstrip("/")).is_file())
+                    if name == "foot-measure":
+                        app = self.apps["foot-size-check"]
+                        copy = app if lang == "en" else app["locales"][lang]
+                        self.assertIn(gen.render_clip(copy["clip"], lang), page)
+            self.assertEqual(found, languages)
 
     def test_video_plate_controls_and_regional_vocabulary(self):
         labels = {

@@ -275,6 +275,23 @@ main.guide ul.sources{font-size:.92em;color:var(--muted)}
 main.guide ul.sources li{margin:.6em 0}
 main.guide ul.sources+p.note{font-size:.9em;color:var(--muted);border-left-color:var(--line)}
 main.guide .button.primary{display:inline-block;align-content:center;min-height:48px;padding:8px 24px;font-size:16px;margin-top:.2em}
+.clip{display:block;width:100%;height:auto;aspect-ratio:4/5;border:1px solid var(--line);border-radius:12px;background:var(--soft)}
+.clip:focus-visible{outline:3px solid var(--accent);outline-offset:-5px}
+.shot-strip .clip{flex:none;scroll-snap-align:start;width:min(100%,352px);align-self:center;border-radius:18px}
+@media (scripting:none){
+  video.clip{display:none}
+  .shot-strip noscript{display:contents}
+  main.guide section.phone-measure{display:block}
+}
+@media (max-width:760px){
+  .shot-strip .clip{width:min(100%,288px)}
+}
+main.guide section>.clip{max-width:320px;margin:1em auto 1.5em}
+main.guide .phone-measure{display:grid;grid-template-columns:minmax(0,1fr) min(42%,264px);align-items:center;gap:clamp(12px,4vw,28px);padding:clamp(14px,4vw,24px);border:1px solid var(--line);border-radius:22px;background:var(--surface)}
+main.guide .phone-measure>.clip{margin:0 auto}
+main.guide .phone-measure h2{margin:0 0 6px}
+main.guide .phone-measure p{margin:0 0 12px;line-height:1.55}
+main.guide .phone-measure .button.primary{padding-inline:16px;line-height:1.4;text-align:center}
 /* アプリ紹介(App Store ボタンのある節)はカードにして本文と分ける */
 main.guide section:has(> p > a.button.primary){background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px 28px 26px;margin:48px 0 8px}
 main.guide section:has(> p > a.button.primary) h2{margin-top:0}
@@ -286,6 +303,7 @@ main.guide section:has(> p > a.button.primary) p:last-child{margin-bottom:0}
   main.guide h2+h3{margin-top:10px}
 }
 @media (max-width:640px){
+  main.guide .phone-measure{grid-template-columns:minmax(0,1fr)}
   main.guide h2{font-size:22px;margin-top:44px}
   main.guide h3{font-size:18px;margin-top:30px}
   main.guide section:has(> p > a.button.primary){padding:20px 18px 22px;margin-top:36px}
@@ -347,6 +365,7 @@ header.site details{border:0;padding:0}
 header.site summary{min-height:44px;line-height:44px}
 header.site details a{display:inline-block;margin-right:10px}
 @media (max-width:640px){
+  main.guide section:has(+ .phone-measure) p{line-height:1.65;margin-bottom:1em}
   header.site .site-in{padding-block:8px;gap:6px}
   header.site nav{align-items:center;gap:8px;font-size:13px;max-width:100%}
   header.site details{min-width:0;max-width:100%}
