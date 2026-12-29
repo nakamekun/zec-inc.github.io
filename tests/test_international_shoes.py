@@ -20,6 +20,41 @@ def chart(path):
 
 
 class AdultShoeGuidesTest(unittest.TestCase):
+    def test_size_ads_follow_the_chart_in_matching_guides_only(self):
+        expected = {
+            "dr-martens-size/ja": "ja",
+            "la-sportiva-size": "en-US",
+            "international-shoe-sizes/ja": "ja",
+            "international-shoe-sizes": "en-US",
+        }
+        found = set()
+        for file in GUIDES.rglob("index.html"):
+            page = file.read_text(encoding="utf-8")
+            if "footsize-cm-" not in page:
+                continue
+            path = file.parent.relative_to(GUIDES).as_posix()
+            with self.subTest(path=path):
+                found.add(path)
+                self.assertIn(path, expected)
+                lang = expected[path]
+                self.assertEqual(page.count("<video"), 1)
+                self.assertEqual(page.count("/assets/clip.js?v="), 1)
+                self.assertLess(page.index("</table>"), page.index('id="measure"'))
+                block = page.split('id="measure"', 1)[1].split("</section>", 1)[0]
+                self.assertIn("架空" if lang == "ja" else "fictional", block)
+                self.assertLess(block.index('class="button primary"'), block.index("<video"))
+                video = re.search(r'<video [^>]+>', block)[0]
+                self.assertIn('class="clip portrait"', video)
+                self.assertIn('width="1080" height="1920"', video)
+                self.assertIn('muted autoplay loop playsinline controls preload="none" loading="lazy"', video)
+                self.assertRegex(video, r'aria-label="[^"]+"')
+                self.assertNotRegex(video, r'\s(?:src|poster)=')
+                for attr, ext in (("data-src", "mp4"), ("data-poster", "jpg")):
+                    asset = f"assets/clips/footsize-cm-{lang}.{ext}"
+                    self.assertIn(f'{attr}="/{asset}"', video)
+                    self.assertTrue((GUIDES.parent / asset).is_file())
+        self.assertEqual(found, set(expected))
+
     def test_comparison_uses_measured_lengths(self):
         rows = chart("international-shoe-sizes")
         self.assertEqual(rows, chart("international-shoe-sizes/ja"))

@@ -1790,8 +1790,8 @@ def render_shell(
                 nav_items.append(f'<details><summary>{label}</summary>' + " ".join(languages) + '</details>')
     nav_html = "\n        ".join(nav_items)
     theme_version = "20261226d" if lang in MANUAL_LOCALES else "20261226c"
-    css_version = "20261229b" if has_clip else "20261229a"
-    clip_script = '  <script src="/assets/clip.js?v=20261229b" defer></script>\n' if has_clip else ""
+    css_version = "20261229c" if has_clip else "20261229a"
+    clip_script = '  <script src="/assets/clip.js?v=20261229c" defer></script>\n' if has_clip else ""
     return f"""<!DOCTYPE html>
 <html lang="{html.escape(HTML_LANG.get(lang, lang))}">
 <head>

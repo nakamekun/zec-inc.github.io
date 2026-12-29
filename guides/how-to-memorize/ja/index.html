@@ -67,7 +67,34 @@
     <section>
       <h1><span class="phrase">暗記のしかた ―</span> <span class="phrase">読み返すより</span><span class="phrase">「思い出す」、</span><span class="phrase">間隔をあけて</span><span class="phrase">復習する</span></h1>
       <p>英単語でも、歴史の年号でも、資格の用語でも、暗記のコツは研究でかなりはっきりしています。<strong>読み返すより、何も見ずに思い出す</strong>。<strong>一晩で詰め込まず、間隔をあけてくり返す</strong>。この2つです。このページでは、研究で確かめられている範囲だけをまとめ、ノートや教科書の写真から穴埋め問題を作って、ちょうどいい日に復習する Study Buddy での手順を紹介します。</p>
+      <div class="shot-strip" role="group" aria-label="写真から1問作って解く手順。画像を選ぶと拡大できます">
+        <figure class="shot" style="width:min-content">
+          <figcaption>1. ノートを撮る</figcaption>
+          <a href="/guides/how-to-memorize/ja/start.webp" aria-label="初回の案内を拡大"><img src="/guides/how-to-memorize/ja/start-thumb.webp" width="420" height="913" loading="lazy" alt="初回の「まず1問、いっしょに」で「ノートを撮って、1問つくる」を選ぶ画面"></a>
+          <p>初回の案内で「ノートを撮って、1問つくる」を押し、ノートを撮ります。</p>
+        </figure>
+        <figure class="shot" style="width:min-content">
+          <figcaption>2. 言葉を隠す</figcaption>
+          <a href="/guides/how-to-memorize/ja/hide.webp" aria-label="隠す言葉を選んだ画面を拡大"><img src="/guides/how-to-memorize/ja/hide-thumb.webp" width="420" height="909" loading="lazy" alt="「写真で隠す」で二酸化炭素、光合成の2か所、葉緑体を選んだ状態。画面下に「隠す所：4」と「保存」"></a>
+          <p>隠したい言葉をタップして「保存」を押します。</p>
+        </figure>
+        <figure class="shot" style="width:min-content">
+          <figcaption>3. 答えを確かめる</figcaption>
+          <a href="/guides/how-to-memorize/ja/review.webp" aria-label="答えをめくる練習画面を拡大"><img src="/guides/how-to-memorize/ja/review-thumb.webp" width="420" height="913" loading="lazy" alt="バディと解く練習画面。全1問のうち「二酸化炭素」をめくり、残り3か所はまだ隠れている状態"></a>
+          <p>答えを思い出してから、四角をひとつずつめくります。</p>
+        </figure>
+      </div>
+      <dialog class="shot-viewer" aria-label="スクリーンショット" aria-describedby="shot-position">
+        <button type="button" class="shot-close" aria-label="閉じる" autofocus>×</button>
+        <div class="shot-stage"></div>
+        <div class="shot-controls">
+          <button type="button" class="shot-prev" aria-label="前へ">‹</button>
+          <span id="shot-position" role="status" aria-atomic="true"></span>
+          <button type="button" class="shot-next" aria-label="次へ">›</button>
+        </div>
+      </dialog>
     </section>
+    <script src="/assets/shots.js?v=20261226c" defer></script>
 
     <section>
       <h2><span class="phrase">1. 読み返すより、</span><span class="phrase">思い出す</span><span class="phrase">(テスト効果)</span></h2>
@@ -97,13 +124,12 @@
       <p>ZEC の <a href="/apps/study-buddy-timer/ja/">Study Buddy</a>(暗記・勉強タイマー)は、勉強タイマーから始まったアプリですが、1.30 から「覚える」ための問題集が入りました。上の2つを、机の上のバディと一緒に続ける形です。</p>
       <h3>ノートの写真で言葉を隠す</h3>
       <ol>
-        <li>教科書やノートのページを撮ります。</li>
-        <li>読み取れた言葉をタップして隠し、保存します。<strong>何か所隠しても写真1枚で1問です。</strong></li>
+        <li><strong>何か所隠しても写真1枚で1問です。</strong></li>
         <li>自分で問題を打つこともできますし、問題と答えの一覧を貼り付けて取り込むこともできます(AI に作ってもらった一覧もそのまま入ります。取り込む前に内容を確認できます)。</li>
       </ol>
       <h3><span class="phrase">答えを確かめて、</span><span class="phrase">覚え具合を選ぶ</span></h3>
       <ul>
-        <li>写真ではまず答えを思い出してから、四角をひとつずつめくります。全部めくったら、<strong>「覚えた」か「まだ」</strong>を写真全体で1回だけ選びます。</li>
+        <li>写真の四角を全部めくったら、<strong>「覚えた」か「まだ」</strong>を写真全体で1回だけ選びます。</li>
         <li>文字のカードでは、答えを見てから右にスワイプして「覚えた」、左にスワイプして「まだ」を選ぶこともできます。</li>
         <li>「覚える」の今日の問題には、初めての問題と復習日が来た問題が入ります。FSRSが問題ごとに次の復習日を決めます。これまでの答え方、前回からの日数、「復習の多さ」の設定が反映されます。</li>
       </ul>
