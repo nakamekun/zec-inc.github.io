@@ -6128,13 +6128,13 @@
       }
     ],
     "short_description": "Trace each foot with a pen on paper. Measure length and width with your iPhone.",
-    "meta_description": "Trace your child’s feet on paper and measure them with an iPhone. Save both feet for free and see how UK shoe estimates differ from foot length.",
+    "meta_description": "Trace your child’s feet on Letter or A4 paper and measure them in inches or centimeters. Save both feet for free and see US, UK and EU shoe size estimates.",
     "categories": [
       "family",
       "tap-tools"
     ],
     "overview": [
-      "Have your child stand on A4 or Letter paper and trace around one foot. Once they step off, photograph the whole sheet from above to estimate foot length, width and shoe size.",
+      "Have your child stand on Letter or A4 paper and trace around one foot. Once they step off, photograph the whole sheet from above to estimate foot length, width and shoe size.",
       "Measuring length and width and saving both feet are free. Already have a foot length from a shop? Tap Add manually at the bottom of Records. You can leave width blank.",
       "Save each foot separately to track growth. When the app detects the outline, you can save the shape at actual size. Width grades require a recorded width and a length covered by the relevant chart. The outline shows width across the foot. It cannot show girth or instep height."
     ],
@@ -6148,7 +6148,7 @@
     "features": [
       "Trace one foot on Letter or A4 paper and photograph the sheet to measure length and width.",
       "When the app detects the outline, you can save it at actual size and share an outline card with family.",
-      "The shoe estimate adds 0.5–1.0 cm to foot length to suggest sizes to try. The space inside each shoe varies by style.",
+      "The shoe estimate adds about 0.2–0.4 in (0.5–1.0 cm) to foot length to suggest sizes to try. The space inside each shoe varies by style.",
       "Choose a children’s, men’s or women’s chart to compare foot length with shoe sizes. Set your preferred size system in Settings.",
       "Track growth separately for each foot, share a growth card and set reminders to measure your child’s feet.",
       "Compare the length of a removable insole with foot length to estimate toe room.",
@@ -6164,7 +6164,7 @@
       "Share the growth card with family or turn on reminders to measure your child’s feet again."
     ],
     "pricing": "Measurements, records, growth charts, outlines and reminders are free. The free plan normally covers one person and one pair of shoes in total. Foot Size Check Pro offers monthly and annual plans. Pro adds more people and pairs, a same-age reference band and shoe replacement estimates for children. Eligible customers can try the annual plan free for one week. Check the offer before subscribing. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
-    "privacy": "No account is required. The app analyses measurement photos on your device. Optional iCloud sync saves measurements, outlines, memory photos, profile photos, shoe photos and clothing sizes to your own iCloud. Annotated measurement photos and original shoe size labels stay on this device. Fit history, available from version 2.43, also stays on the device. Where available, Find shoes includes affiliate links.",
+    "privacy": "No account is required. The app analyzes measurement photos on your device. Optional iCloud sync saves measurements, outlines, memory photos, profile photos, shoe photos and clothing sizes to your own iCloud. Annotated measurement photos and original shoe size labels stay on this device. Fit history, available from version 2.43, also stays on the device. Where available, Find shoes includes affiliate links.",
     "faq": [
       {
         "question": "How can I measure my child’s feet at home without a ruler?",
@@ -6172,15 +6172,15 @@
       },
       {
         "question": "Can I record my baby’s foot size before they can stand?",
-        "answer": "You can save a known foot length of 8 cm or more in Records → Add manually. Small outlines can be hard to detect in a photo. Before choosing shoes, measure again when your child can stand with weight on their feet."
+        "answer": "You can save a known foot length of about 3.1 in (8 cm) or more in Records → Add manually. Small outlines can be hard to detect in a photo. Before choosing shoes, measure again when your child can stand with weight on their feet."
       },
       {
         "question": "Why did I get different readings for the same foot?",
-        "answer": "A tilted pen, curled paper or misplaced points can change the result. Check the paper size and corners, then align the heel, longest toe and both width points. About ±3 mm is an estimate under good conditions, with no guarantee."
+        "answer": "A tilted pen, curled paper or misplaced points can change the result. Check the paper size and corners, then align the heel, longest toe and both width points. About ±0.12 in (3 mm) is an estimate under good conditions, with no guarantee."
       },
       {
-        "question": "My child’s foot is 14 cm long. Which UK shoe size should I try?",
-        "answer": "The app suggests trying UK 7.5–8 in children’s shoes. The 14 cm row in the children’s chart shows UK 6.5. The shopping estimate includes extra room. Try both shoes on, as brands and styles vary."
+        "question": "My child’s foot is 5.5 inches (14 cm) long. Which US or UK shoe size should I try?",
+        "answer": "The app suggests trying US 8C–8.5C (UK 7.5–8) in children’s shoes. The 5.5 in (14 cm) row in the children’s chart shows US 7C (UK 6.5). The shopping estimate includes extra room. Try both shoes on, as brands and styles vary."
       },
       {
         "question": "The online chart asks for foot length. Should I add extra room?",
@@ -6836,7 +6836,7 @@
     "why": [
       "Measuring length and width and saving both feet are free. Already have a foot length from a shop? Tap Add manually at the bottom of Records. You can leave width blank.",
       "Save each foot separately to track growth. When the app detects the outline, you can save the shape at actual size. Width grades require a recorded width and a length covered by the relevant chart. The outline shows width across the foot. It cannot show girth or instep height.",
-      "UK, US and EU estimates appear when the app knows which size chart to use and the whole estimate fits within its range. Check the measured length against the brand’s own chart."
+      "US, UK and EU estimates appear when the app knows which size chart to use and the whole estimate fits within its range. Check the measured length against the brand’s own chart."
     ],
     "comparison": {
       "intro": "Compare the equipment, recording steps and type of measurement each method offers. Shoe-size estimates still need a fit check.",
@@ -6846,7 +6846,7 @@
           "option": "iPhone Measure",
           "kind": "built-in",
           "good_at": "Measure everyday objects with the camera, including rectangles and distances between two points.",
-          "trade_off": "Apple describes the results as approximate and recommends well-defined objects 0.5–3 metres away. It is not a foot-size or growth-record tool."
+          "trade_off": "Apple describes the results as approximate and recommends well-defined objects 0.5–3 meters (about 1.6–10 feet) away. It is not a foot-size or growth-record tool."
         },
         {
           "option": "Paper and ruler / printed measuring guide",
@@ -6893,7 +6893,7 @@
       "You can enter a known foot length by hand. To save an outline, trace the foot on paper."
     ],
     "page_heading": "Measure your child’s feet at home with Foot Size Check",
-    "tagline": "Have your child stand on A4 or Letter paper and trace around one foot. Once they step off, photograph the whole sheet from above to estimate foot length, width and shoe size.",
+    "tagline": "Have your child stand on Letter or A4 paper and trace around one foot. Once they step off, photograph the whole sheet from above to estimate foot length, width and shoe size.",
     "store_campaign": "foot",
     "clip": {
       "name": "foot-measure",
