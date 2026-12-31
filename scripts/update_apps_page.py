@@ -773,14 +773,6 @@ def fetch_lookup_payload(url: str = LOOKUP_URL, cache: Path = LOOKUP_CACHE, *, o
         raise RuntimeError(f"Failed to fetch live App Store data ({url}): {exc}. No pages were regenerated.") from exc
 
 
-# Apps no longer on sale. Apple's developer listing can keep returning them for a while,
-# so they are left out here. Remove the id to list the app again.
-OFF_SALE_APP_IDS = {
-    "6768640767",  # Compound Interest - AssetCurve (2026-12-31)
-    "6772096993",  # Hong Kong Phrase Card (2026-12-31)
-}
-
-
 def storefront_apps(payload: dict[str, Any]) -> dict[str, dict[str, Any]]:
     by_id = {}
     for item in payload.get("results", []):
@@ -794,8 +786,6 @@ def storefront_apps(payload: dict[str, Any]) -> dict[str, dict[str, Any]]:
 
         track_id = str(item.get("trackId") or "").strip()
         if not track_id or not all(str(item.get(key) or "").strip() for key in ("trackName", "trackViewUrl")):
-            continue
-        if track_id in OFF_SALE_APP_IDS:
             continue
         by_id[track_id] = item
     return by_id
@@ -2523,10 +2513,10 @@ JA_PURPOSES = [
     ]),
     ("life", "暮らし・予定・計算", [
         "laundrytap", "today-ready", "packed", "expiry-catch-coupon-tracker",
-        "plant-tap-watering-reminder",
+        "plant-tap-watering-reminder", "asset-curve",
     ]),
     ("travel", "電車・旅行・会話", [
-        "station-alarm-gps-stop-alert", "korean-travel-phrase-card",
+        "station-alarm-gps-stop-alert", "hong-kong-phrase-card", "korean-travel-phrase-card",
         "japanese-phrase-cards",
     ]),
     ("play", "歌・遊び", ["utasen-vocal-pitch-monitor", "number-forge-daily-puzzle", "sillycombovoice"]),
