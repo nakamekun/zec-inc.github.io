@@ -24,7 +24,7 @@ STORES = {
 REGIONS = {
     "blur-before-share": set(STORES),
     "foot-size-check": set(STORES),
-    "ocr-copy": {"es"},
+    "ocr-copy": {"es", "pt-br", "pl", "it"},
     "voicecopy-audio-to-text": {"it", "es"},
 }
 
@@ -63,7 +63,7 @@ class RegionPageTests(unittest.TestCase):
 
     def test_child_foot_guide_discovery_and_reciprocal_links(self):
         base = "/guides/child-foot-size/"
-        locales = ("en", "ja", "ko", "zh-Hant", "de", "fr", "it", "es", "pl")
+        locales = ("en", "ja", "ko", "zh-Hant", "de", "fr", "it", "es", "pl", "pt-BR")
         paths = {lang: base + ("" if lang == "en" else lang.lower() + "/") for lang in locales}
         expected = [(lang, gen.SITE_ORIGIN + path) for lang, path in paths.items()]
         expected.append(("x-default", gen.SITE_ORIGIN + base))
@@ -74,6 +74,9 @@ class RegionPageTests(unittest.TestCase):
                 page = validator.parse_page(guide)
                 self.assertEqual(page.canonical, url)
                 self.assertCountEqual(alternates(guide.read_text()), expected)
+                for other in paths.values():
+                    if other != path:
+                        self.assertIn(other, page.links)
                 self.assertIn(f"<loc>{url}</loc>", self.sitemap)
                 self.assertIn(url, self.llms)
                 app = path.replace(base, "/apps/foot-size-check/")
@@ -82,7 +85,7 @@ class RegionPageTests(unittest.TestCase):
                     self.assertIn(path, validator.parse_page(ROOT / source.lstrip("/") / "index.html").links)
 
     def test_child_foot_steps_faq_and_phone_option(self):
-        for lang in ("en", "de", "fr", "it", "es", "pl"):
+        for lang in ("en", "de", "fr", "it", "es", "pl", "pt-br"):
             with self.subTest(lang=lang):
                 folder = ROOT / "guides/child-foot-size" / ("" if lang == "en" else lang)
                 path = folder / "index.html"
@@ -90,9 +93,12 @@ class RegionPageTests(unittest.TestCase):
                 main = path.read_text().split("<main", 1)[1].split("</main>", 1)[0]
                 option = main.split('<section class="phone-measure">')[1].split("</section>")[0]
                 self.assertLess(main.index(option), main.index("<ol>", main.index("</nav>")))
-                self.assertIn('<video class="clip"', option)
-                self.assertIn('loading="lazy"', option)
-                country = "us" if lang == "en" else lang
+                if lang == "pt-br":
+                    self.assertIn('<img src="/assets/apps/foot-size-check/screenshots/pt-br/01.jpg"', option)
+                else:
+                    self.assertIn('<video class="clip"', option)
+                    self.assertIn('loading="lazy"', option)
+                language, country, _ = STORES[lang] if lang != "en" else ("en", "us", "USD")
                 store = f"https://apps.apple.com/{country}/app/foot-size-check/id6789844290"
                 url = f"{store}?pt=128728493&ct=g-child-foot-size-{lang}&mt=8"
                 self.assertEqual([link for link in page.links if link.startswith("https://apps.apple.com/")], [url])
@@ -100,7 +106,7 @@ class RegionPageTests(unittest.TestCase):
                 graph = {node["@type"]: node for node in json.loads(page.json_ld_blocks[0])["@graph"]}
                 self.assertEqual(graph["Article"]["mainEntityOfPage"], page.canonical)
                 for kind in ("Article", "HowTo", "FAQPage"):
-                    self.assertEqual(graph[kind]["inLanguage"], lang)
+                    self.assertEqual(graph[kind]["inLanguage"], language)
                 visible = html.unescape(re.sub(r"<[^>]+>", "", main))
                 self.assertEqual(len(graph["HowTo"]["step"]), 5)
                 for step in graph["HowTo"]["step"]:

@@ -12,7 +12,7 @@ Canonical app index: https://zec-inc.jp/apps/
 - Image to Text: OCR Copy: Copy text from photos, screenshots, documents, and PDFs. Read many images and export detected tables. Select screenshots of a long conversation in order and choose Combine into One. https://zec-inc.jp/apps/ocr-copy/
 - Study Buddy: Memorize & Focus: Cover words on a photo, review flashcards and time your study sessions. https://zec-inc.jp/apps/study-buddy-timer/
 - Barometer: Air Pressure Log: Check current air pressure and its trend on your iPhone, then log how you feel — all stored on device. https://zec-inc.jp/apps/baronote/
-- Card Centering Camera: Is the artwork a little too far to the right? https://zec-inc.jp/apps/card-centering-camera/
+- Card Centering Camera: Check the left/right and top/bottom border ratios on the front of a trading card. https://zec-inc.jp/apps/card-centering-camera/
 - Food Photo Diary: Meal Tracker: Log meal photos in batches for free. No calorie counting required. https://zec-inc.jp/apps/foodsnapquest/
 - Laundry Tap: Washer Timer: Set a wash or dry timer with a second alert if you miss the first. See when you last did laundry. https://zec-inc.jp/apps/laundrytap/
 - VoiceCopy: Audio to Text: Transcribe any 10 minutes of a long video free, 3 times a day. No sign-up. Pick just the last question in an hour-long lecture without trimming the video. https://zec-inc.jp/apps/voicecopy-audio-to-text/
@@ -48,7 +48,7 @@ Canonical app index: https://zec-inc.jp/apps/
 - Expiry Catch: Coupon Tracker: Track expiry dates from screenshots and photos. Saving new coupons requires Pro or an active trial. Keep coupon screenshots and paper vouchers in one list, with the nearest expiry dates first. https://zec-inc.jp/apps/expiry-catch-coupon-tracker/
 - Plant Tap: Watering Reminder: See which houseplants need water today, log watering in one tap, and keep dated growth photos with... https://zec-inc.jp/apps/plant-tap-watering-reminder/
 - Japanese Phrase Cards: Show polite, native-written Japanese phrase cards to staff, let them point to a prepared answer, and flip... https://zec-inc.jp/apps/japanese-phrase-cards/
-- Vocal Pitch Monitor & Recorder: Sing, and your voice appears as one line over the notes. Measure your vocal range once, then find the key... When you sing, it is hard to tell whether you are really on the note until you record and listen back. https://zec-inc.jp/apps/utasen-vocal-pitch-monitor/
+- Vocal Pitch Monitor & Recorder: See your pitch as you sing. Fit a reference to your range and repeat a tricky phrase. The pitch line shows where you went sharp or flat. https://zec-inc.jp/apps/utasen-vocal-pitch-monitor/
 - Station Alarm: GPS Stop Alert: Get an alert near your stop. Headphone audio requires a supported wired connection. Station Alarm is for the moment you want to close your eyes on a train or bus but are afraid of riding... https://zec-inc.jp/apps/station-alarm-gps-stop-alert/
 - Baby Teeth Log: Tooth Photos: From the first little tooth to the gap it leaves: record when each tooth came in, got wobbly or fell out... The first tooth, the first wobbly one, the day it finally came out: these are dates parents want to... https://zec-inc.jp/apps/baby-teeth-log/
 
@@ -90,15 +90,18 @@ Canonical app index: https://zec-inc.jp/apps/
 
 ## Italiano
 - Misurare il piede dei bambini con iPhone e trovare il numero di scarpe: https://zec-inc.jp/apps/foot-size-check/it/
+- Come copiare il testo da una foto o da uno screenshot su iPhone: https://zec-inc.jp/apps/ocr-copy/it/
 - Come trascrivere parte di un messaggio vocale o di un video su iPhone: https://zec-inc.jp/apps/voicecopy-audio-to-text/it/
 - Come sfocare i volti e oscurare le targhe nei video su iPhone: https://zec-inc.jp/apps/blur-before-share/it/
 
 ## Polski
 - Jak zmierzyć stopę dziecka przed zakupem butów przez internet?: https://zec-inc.jp/apps/foot-size-check/pl/
+- Jak skopiować tekst ze zdjęcia na iPhonie?: https://zec-inc.jp/apps/ocr-copy/pl/
 - Jak zamazać twarz na filmie z iPhone’a?: https://zec-inc.jp/apps/blur-before-share/pl/
 
 ## Português (Brasil)
 - Como medir o pé em casa para comprar tênis pela internet: https://zec-inc.jp/apps/foot-size-check/pt-br/
+- Como copiar texto de uma foto ou de um print no iPhone: https://zec-inc.jp/apps/ocr-copy/pt-br/
 - Como esconder a placa do carro e desfocar rostos no iPhone: https://zec-inc.jp/apps/blur-before-share/pt-br/
 
 ## Guides
@@ -112,6 +115,7 @@ Canonical app index: https://zec-inc.jp/apps/
 - 子どもの足のサイズの測り方: https://zec-inc.jp/guides/child-foot-size/ja/
 - 집에서 아이 발 사이즈 재는 법: https://zec-inc.jp/guides/child-foot-size/ko/
 - Jak zmierzyć stopę dziecka w domu: https://zec-inc.jp/guides/child-foot-size/pl/
+- Como medir o pé da criança em casa: https://zec-inc.jp/guides/child-foot-size/pt-br/
 - 在家量小孩腳長的方法: https://zec-inc.jp/guides/child-foot-size/zh-hant/
 - サイズ別に探す子ども靴: https://zec-inc.jp/guides/child-shoe-sizes/ja/
 - 子ども靴の幅とE・2E・3Eの違い: https://zec-inc.jp/guides/child-shoe-width/ja/
@@ -130,8 +134,8 @@ Canonical app index: https://zec-inc.jp/apps/
 - iPhone の写真から位置情報を消す3つの方法: https://zec-inc.jp/guides/remove-photo-location/ja/
 - Make a searchable PDF from paper documents: https://zec-inc.jp/guides/searchable-pdf-scan/
 - 紙の書類を「検索できる PDF」にする方法: https://zec-inc.jp/guides/searchable-pdf-scan/ja/
-- Import cards and use Read aloud: https://zec-inc.jp/guides/study-buddy-question-sets/
-- 問題集の作り方・取り込み・読み上げ: https://zec-inc.jp/guides/study-buddy-question-sets/ja/
+- How to hide answers in photos of your notes: https://zec-inc.jp/guides/study-buddy-question-sets/
+- ノートやプリントの写真で暗記する方法: https://zec-inc.jp/guides/study-buddy-question-sets/ja/
 - 12 study tips backed by research: https://zec-inc.jp/guides/study-tips/
 - 研究で分かっている勉強のコツ12: https://zec-inc.jp/guides/study-tips/ja/
 - Turn a table in a screenshot into Excel or CSV: https://zec-inc.jp/guides/table-image-to-excel/

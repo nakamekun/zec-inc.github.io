@@ -59,7 +59,7 @@ class AdultShoeGuidesTest(unittest.TestCase):
         rows = chart("international-shoe-sizes")
         self.assertEqual(rows, chart("international-shoe-sizes/ja"))
         self.assertEqual(rows, [
-            ("Birkenstock", "246–250", "5.5", "—", "39"),
+            ("Birkenstock", "246–250", "5.5", "8", "39"),
             ("Salomon", "250", "7", "8.5", "40 2/3"),
             ("Cole Haan", "250", "5.5", "8", "38.5"),
         ])
@@ -79,7 +79,7 @@ class AdultShoeGuidesTest(unittest.TestCase):
             self.assertEqual(int(narrow.split("–")[1]) + 1, int(regular.split("–")[0]))
         self.assertEqual(lengths, list(range(221, 326)))
         length, eu, uk, _, _ = rows[4]
-        self.assertIn(("Birkenstock", length, uk, "—", eu), chart("international-shoe-sizes"))
+        self.assertIn(("Birkenstock", length, uk, str(int(eu) - 31), eu), chart("international-shoe-sizes"))
 
 
 class ShoeLabelGuidesTest(unittest.TestCase):

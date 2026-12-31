@@ -452,7 +452,7 @@
     ],
     "locales": {
       "ja": {
-        "name": "PoopTap うんち記録・便通カレンダー",
+        "name": "うんち記録・便秘カレンダー PoopTap",
         "short_description": "広告なし・アカウント不要。ホームで形と色を選んで、ワンタップで記録できるうんち記録アプリ。昨日の分も、同じ日の2回目もカレンダーに残せます。",
         "meta_description": "PoopTapは、ホームで形と色を選んでワンタップで記録できるうんち記録・便通カレンダー。広告なし・アカウント不要で、昨日の分も追加できます。",
         "overview": [
@@ -656,7 +656,7 @@
     ],
     "locales": {
       "ja": {
-        "name": "おくすりタップ - 毎日鳴るお薬リマインダー",
+        "name": "飲み忘れ防止のお薬アラーム - おくすりタップ",
         "short_description": "毎日の飲み忘れ防止に。通知から「飲んだ」を1タップで記録できる、シンプルなお薬リマインダーです。ロック画面ウィジェットにも対応。",
         "meta_description": "おくすりタップは、朝・昼・夜・就寝前に毎日通知する飲み忘れ防止のお薬リマインダー。通知から「飲んだ」を1タップで記録でき、ロック画面ウィジェットにも対応します。",
         "overview": [
@@ -1751,7 +1751,8 @@
             "question": "オフラインでも使えますか？",
             "answer": "はい。すべて端末内に保存するため、記録も振り返りも通信なしで行えます。"
           }
-        ]
+        ],
+        "page_title": "Body Rhythm Log｜ワンタップで記録するプライベートカレンダー"
       }
     }
   },
@@ -2132,7 +2133,7 @@
     "guides": [
       {
         "url": "/guides/study-buddy-question-sets/",
-        "title": "Import cards and use Read aloud"
+        "title": "How to hide answers in photos of your notes"
       },
       {
         "url": "/guides/study-tips/",
@@ -2238,7 +2239,7 @@
         "guides": [
           {
             "url": "/guides/study-buddy-question-sets/ja/",
-            "title": "問題集の作り方・取り込み・読み上げ"
+            "title": "ノートやプリントの写真で暗記する方法"
           },
           {
             "url": "/guides/study-tips/ja/",
@@ -2936,7 +2937,7 @@
     ],
     "locales": {
       "ja": {
-        "name": "Today Ready −今日の服装と傘",
+        "name": "傘いる？今日の服装 - Today Ready",
         "short_description": "天気予報を読まずに、答えだけ見る。今日なにを着るか、羽織りものはいるか、傘を持つかがすぐわかります。",
         "meta_description": "Today Readyは、天気予報を今日の服装・羽織りもの・傘の答えに変えるiPhoneアプリ。朝の通知とウィジェット付き。アカウント不要・広告なし・追跡なし。",
         "overview": [
@@ -3105,7 +3106,7 @@
     ],
     "locales": {
       "ja": {
-        "name": "Access Lens - 安心拡大鏡",
+        "name": "拡大鏡・ルーペ 老眼鏡アプリ - Access Lens",
         "short_description": "小さな文字をすぐ大きくする、保存しないカメラ拡大鏡。ズーム・ライト・画面停止と、反転や高コントラストの見やすい表示に対応。",
         "meta_description": "Access Lensは、2×・4×・8×ズーム、ライト、画面停止、白黒反転や高コントラスト表示に対応した無料の拡大鏡。画像を保存せず、通信もしません。",
         "overview": [
@@ -3271,7 +3272,7 @@
     ],
     "locales": {
       "ja": {
-        "name": "BaroNote",
+        "name": "気圧計と気圧記録 BaroNote",
         "short_description": "iPhoneの気圧センサーで今の気圧と変化の傾向を確認し、そのときの体調・気分をメモできるアプリ。記録はすべて端末内に保存されます。",
         "meta_description": "BaroNoteは、iPhoneの気圧センサーで今の気圧と変化を表示し、体調・気分を1画面で記録するシンプルなメモアプリ。ウィジェット対応。無料・広告なし。",
         "overview": [
@@ -3667,7 +3668,6 @@
   },
   "6770047182": {
     "slug": "warekiyakudoshichecker",
-    "name": "Age Profile - Wareki, Yakudoshi & Kazoedoshi",
     "short_description": "Keep family birthdays and anniversaries in one place. Set reminders for each person.",
     "meta_description": "Age Profile keeps family birthdays, anniversaries and memorial dates together on iPhone. See upcoming dates in a widget and set reminders for each person.",
     "categories": [
@@ -3756,7 +3756,7 @@
     ],
     "locales": {
       "ja": {
-        "name": "年齢プロフィール - 和暦・厄年・数え年",
+        "name": "年齢プロフィール - 家族と推しの記念日",
         "short_description": "家族・推し・知人の誕生日と記念日、年齢の節目をひとつにまとめるプロフィール帳アプリ。満年齢・数え年・和暦・厄年・長寿祝い・年忌の目安をひと目で確認できます。",
         "meta_description": "年齢プロフィールは家族・推し・知人の誕生日と記念日をまとめるiPhoneアプリ。満年齢・数え年・和暦・厄年・長寿祝い、故人の享年と年忌、西暦・和暦変換も。",
         "overview": [
@@ -3844,7 +3844,7 @@
       }
     },
     "page_title": "Family birthdays and anniversaries | Age Profile",
-    "page_heading": "Family birthdays and anniversaries | Age Profile"
+    "page_heading": "Age Profile for family birthdays and anniversaries"
   },
   "6772096993": {
     "slug": "hong-kong-phrase-card",
@@ -4090,7 +4090,7 @@
             "title": "紙の書類を「検索できる PDF」にする方法"
           }
         ],
-        "name": "OCRコピー - 画像を文字起こし",
+        "name": "文字認識・画像の文字起こし OCRコピー",
         "short_description": "写真やスクショをiPhoneの中で文字起こし。複数の画像の文字をまとめてコピーできます。",
         "meta_description": "OCRコピーでスクショや写真を文字起こし。画像の文字を指で選ばずにまとめてコピーできます。読み取りはiPhone内で行い、通常は1日5回まで無料です。",
         "overview": [
@@ -4240,8 +4240,6 @@
             }
           ]
         },
-        "page_title": "スクショや写真を文字起こししてコピー｜OCRコピー",
-        "page_heading": "OCRコピーでスクショや写真の文字をコピー",
         "tagline": "スクショや写真を選ぶだけで、画像の文字をコピーできます。複数枚を文字起こしするときは、1つの文章にまとめるか、1枚ずつ分けるかを選べます。"
       },
       "de": {
@@ -4583,6 +4581,164 @@
             "answer": "La app importa las primeras 50. Si necesitas una página posterior, guarda primero esa parte en otro PDF e importa el nuevo archivo."
           }
         ]
+      },
+      "pt-br": {
+        "name": "Cópia OCR",
+        "page_title": "Como copiar texto de uma foto ou de um print no iPhone",
+        "page_heading": "Como copiar texto de um print no iPhone?",
+        "tagline": "Abra o print no Cópia OCR. Copie o texto inteiro sem selecionar frase por frase. Cole na conversa ou no bloco de notas.",
+        "short_description": "Copie o texto de fotos, prints e PDFs digitalizados no iPhone.",
+        "meta_description": "Abra uma foto ou um print no Cópia OCR e copie o texto sem selecionar as frases. Saiba como juntar vários prints e o que conta no limite grátis.",
+        "overview": [
+          "Recebeu uma receita em dois prints? Selecione os dois e junte os ingredientes e o modo de preparo em um só texto.",
+          "Se preferir guardar cada receita separada, escolha um resultado por imagem. Você pode dar um título a cada receita e buscar um ingrediente na Biblioteca."
+        ],
+        "target_users": [
+          "Quem quer copiar uma mensagem que recebeu como imagem.",
+          "Quem precisa passar os valores de uma tabela para uma planilha."
+        ],
+        "features": [
+          "Junte as linhas quebradas de um texto fotografado.",
+          "Extraia o texto de um PDF ou leia as páginas digitalizadas. Importe até 50 páginas por vez.",
+          "No iOS 26 ou posterior, exporte tabelas reconhecidas para CSV ou Excel."
+        ],
+        "how_to_use": [
+          "Escolha uma foto no app ou envie o print pelo menu de compartilhamento.",
+          "Se escolher várias imagens, decida se quer um texto só ou um por imagem.",
+          "Confira os números na imagem original. Copie o resultado e cole no seu documento."
+        ],
+        "pricing": "São 5 extrações de texto grátis por dia. O limite é renovado à meia-noite. Quem já usava o app antes da versão 1.5 continua sem limite diário. A assinatura Pro, mensal ou anual, remove esse limite e permite selecionar até 300 fotos por vez no app.",
+        "privacy": "O app lê e salva as imagens e o texto no aparelho, sem enviá-los a servidores externos. Não exige cadastro e não tem anúncios nem rastreamento. Você pode bloquear o app com o Face ID.",
+        "faq": [
+          {
+            "question": "Se eu copiar o mesmo texto de novo, gasto outra extração?",
+            "answer": "Não. Cada foto ou print conta uma vez quando o app encontra texto. Copiar o resultado de novo, salvar ou exportar não gasta outra extração."
+          },
+          {
+            "question": "Quantos prints posso juntar de uma vez?",
+            "answer": "Pelo menu de compartilhamento, você pode enviar até 20 imagens. No app, o Pro permite selecionar até 300 fotos. Sem o Pro, vale o saldo de extrações do dia. Quem já usava o app antes da versão 1.5 pode selecionar até 20 fotos sem o Pro."
+          },
+          {
+            "question": "Um PDF de três páginas gasta três extrações?",
+            "answer": "Depende. Se o app extrair o texto diretamente de duas páginas e processar a terceira como imagem, só a terceira conta. Cada página digitalizada processada conta uma vez, mesmo em branco."
+          },
+          {
+            "question": "Como passar uma tabela de uma foto para o Excel?",
+            "answer": "No iOS 26 ou posterior, abra a foto e confira as linhas e colunas da tabela reconhecida. Compare os valores de cada célula com a foto antes de exportar para Excel ou CSV."
+          },
+          {
+            "question": "Dá para traduzir a foto de um cardápio?",
+            "answer": "Sim, com o Pro a partir do iOS 18, entre idiomas compatíveis. Toque em “Traduzir”. Para ver a tradução sobre a imagem, use uma única foto. O app precisa da imagem original e da posição do texto. Para imagens do app Arquivos, PDFs e resultados combinados, a tradução aparece só em texto."
+          }
+        ]
+      },
+      "pl": {
+        "name": "Kopia OCR",
+        "page_title": "Jak skopiować tekst ze zdjęcia na iPhonie?",
+        "page_heading": "Jak skopiować tekst ze zdjęcia na iPhonie?",
+        "tagline": "Otwórz zdjęcie w aplikacji Kopia OCR. Skopiuj cały tekst bez zaznaczania go palcem. Wklej go do notatki lub wiadomości.",
+        "short_description": "Kopiuj tekst ze zdjęć, zrzutów ekranu i zeskanowanych dokumentów PDF.",
+        "meta_description": "Wybierz zdjęcie lub zrzut ekranu w aplikacji Kopia OCR i skopiuj cały tekst. Sprawdź, jak łączyć zdjęcia i co wlicza się do dziennego limitu.",
+        "overview": [
+          "Masz zdjęcia kilku stron książki? Połącz tekst z tych stron i usuń podziały wierszy w środku zdań. Potem wklej cały fragment do notatki.",
+          "Jeśli na każdym zdjęciu jest inny dokument, wybierz osobny wynik dla każdego zdjęcia. Nadaj dokumentom tytuły, żeby łatwiej znaleźć je w bibliotece."
+        ],
+        "target_users": [
+          "Dla osób, które chcą skopiować wiadomość ze zrzutu ekranu.",
+          "Dla osób, które przepisują kwoty ze skanów faktur do arkusza."
+        ],
+        "features": [
+          "Rozpoznawanie tekstu na kilku zdjęciach naraz.",
+          "Pobieranie tekstu z plików PDF i odczytywanie skanów. Jednorazowo możesz zaimportować do 50 stron.",
+          "Eksport rozpoznanych tabel do pliku CSV lub Excela od iOS 26."
+        ],
+        "how_to_use": [
+          "Wybierz zdjęcia w aplikacji lub skorzystaj z menu udostępniania na iPhonie.",
+          "Wybierz jeden wspólny wynik albo osobny tekst dla każdego zdjęcia.",
+          "Porównaj liczby z oryginałem. Skopiuj tekst i wklej go do dokumentu."
+        ],
+        "pricing": "Za darmo możesz rozpoznać tekst 5 razy dziennie. Limit odnawia się o północy. Osoby, które korzystały z aplikacji przed wersją 1.5, zachowują dostęp bez limitu dziennego. Miesięczna lub roczna subskrypcja Pro znosi ten limit i pozwala wybrać w aplikacji do 300 zdjęć naraz.",
+        "privacy": "Aplikacja przetwarza i zapisuje obrazy oraz tekst na urządzeniu. Nie wysyła ich na zewnętrzne serwery. Nie wymaga konta, nie wyświetla reklam i nie śledzi użytkowników. Możesz włączyć blokadę Face ID.",
+        "faq": [
+          {
+            "question": "Czy mogę skopiować tekst ze zrzutu ekranu?",
+            "answer": "Tak. Udostępnij zrzut aplikacji Kopia OCR. Możesz skopiować cały odczytany tekst bez zaznaczania poszczególnych słów."
+          },
+          {
+            "question": "Czy ponowne kopiowanie wlicza się do limitu?",
+            "answer": "Nie. Zdjęcie liczy się raz, jeśli aplikacja odczyta tekst. Możesz ponownie skopiować wynik, zapisać go lub wyeksportować bez zużywania limitu."
+          },
+          {
+            "question": "Ile zdjęć mogę wybrać naraz?",
+            "answer": "W aplikacji z Pro wybierzesz do 300 zdjęć. Bez Pro możesz wybrać tyle zdjęć, ile rozpoznań zostało na dziś. Jeśli korzystasz z aplikacji od wersji wcześniejszej niż 1.5 i nie masz Pro, limit wynosi 20 zdjęć. Przez menu udostępniania wyślesz do 20 zdjęć."
+          },
+          {
+            "question": "Czy każda strona pliku PDF wlicza się do limitu?",
+            "answer": "Nie. Jeśli aplikacja pobierze tekst bezpośrednio, strona się nie liczy. Każda przetworzona strona skanu liczy się raz, nawet jeśli jest pusta."
+          },
+          {
+            "question": "Jak przenieść tabelę ze zdjęcia do Excela?",
+            "answer": "Od iOS 26 możesz wyeksportować rozpoznaną tabelę do Excela lub pliku CSV. Najpierw porównaj liczby ze zdjęciem i sprawdź, czy trafiły do właściwych komórek."
+          },
+          {
+            "question": "Czy mogę przetłumaczyć tekst ze zdjęcia?",
+            "answer": "Tak. Od iOS 18 subskrypcja Pro umożliwia tłumaczenie między obsługiwanymi językami. W przypadku obrazów z aplikacji Pliki, dokumentów PDF i połączonych wyników otrzymasz sam tekst tłumaczenia."
+          }
+        ]
+      },
+      "it": {
+        "name": "Copia OCR",
+        "page_title": "Come copiare il testo da una foto o da uno screenshot su iPhone",
+        "page_heading": "Come copiare il testo da una foto su iPhone?",
+        "tagline": "Dal menu Condividi, invia la foto a Copia OCR. Copia tutto il testo senza selezionarlo a mano. Incollalo in una nota o in un messaggio.",
+        "short_description": "Estrai il testo da foto, screenshot e PDF scansionati su iPhone.",
+        "meta_description": "Apri una foto in Copia OCR e copia il testo senza selezionarlo. Scopri come unire più screenshot o estrarre il testo da un PDF scansionato.",
+        "overview": [
+          "Hai fotografato un avviso e gli orari sono in una seconda foto? Seleziona entrambe le immagini e riunisci il testo in un unico messaggio.",
+          "Se invece hai fotografato più ricevute, scegli un risultato per foto. Dai un titolo a ciascuna ricevuta per ritrovarla nella libreria."
+        ],
+        "target_users": [
+          "Chi vuole copiare un indirizzo da uno screenshot.",
+          "Chi prende appunti dalle foto di una dispensa o da un PDF scansionato."
+        ],
+        "features": [
+          "Unisci le righe spezzate prima di copiare un paragrafo.",
+          "Estrai il testo già presente nei PDF o leggi le pagine scansionate. Puoi importare fino a 50 pagine alla volta.",
+          "Da iOS 26 puoi esportare le tabelle riconosciute in formato CSV o Excel."
+        ],
+        "how_to_use": [
+          "Scegli una foto nell’app o invia uno screenshot a Copia OCR dal menu Condividi.",
+          "Se hai più immagini, scegli se unire i testi o tenerli separati.",
+          "Confronta le date e le cifre con l’originale. Copia il risultato e incollalo dove ti serve."
+        ],
+        "pricing": "Hai 5 estrazioni di testo gratis al giorno. Il limite si azzera a mezzanotte. Chi usava l’app prima della versione 1.5 mantiene le estrazioni illimitate. L’abbonamento Pro, mensile o annuale, elimina il limite giornaliero e permette di scegliere fino a 300 foto alla volta nell’app.",
+        "privacy": "L’app elabora e salva immagini e testo sul dispositivo, senza inviarli a server esterni. Non richiede un account e non contiene pubblicità né sistemi di tracciamento. Puoi bloccarla con Face ID.",
+        "faq": [
+          {
+            "question": "Se copio di nuovo il testo, consumo un’altra estrazione?",
+            "answer": "No. Una foto conta una sola volta se l’app trova del testo. Puoi copiare di nuovo il risultato, salvarlo o esportarlo senza consumare altre estrazioni."
+          },
+          {
+            "question": "Quanti screenshot posso unire?",
+            "answer": "Dal menu Condividi puoi inviare fino a 20 immagini. Nell’app puoi selezionarne fino a 300 con Pro. Senza Pro il limite corrisponde alle estrazioni rimaste oggi oppure a 20 immagini se usavi l’app prima della versione 1.5."
+          },
+          {
+            "question": "Come copiare il testo di un PDF se non riesco a selezionarlo?",
+            "answer": "Importa il PDF in Copia OCR. L’app estrae il testo già presente e riconosce quello delle pagine scansionate. Puoi importare fino a 50 pagine per volta."
+          },
+          {
+            "question": "Quanto incide un PDF sul limite giornaliero?",
+            "answer": "Le pagine da cui l’app estrae direttamente il testo non contano. Ogni pagina scansionata conta una volta dopo l’elaborazione, anche se è vuota."
+          },
+          {
+            "question": "Come copiare una tabella da una foto in Excel?",
+            "answer": "Da iOS 26 puoi esportare una tabella riconosciuta in formato Excel o CSV. Prima di esportarla, confronta le cifre con la foto e controlla che siano nelle celle giuste."
+          },
+          {
+            "question": "Posso tradurre un menu fotografato?",
+            "answer": "Sì, con Pro da iOS 18, per le lingue supportate. Tocca “Traduci” su una singola foto. Se sono disponibili l’originale e la posizione del testo, la traduzione appare sulla foto. Per le immagini da File, i PDF e i risultati uniti vedi solo il testo tradotto."
+          }
+        ]
       }
     },
     "why": [
@@ -4713,7 +4869,7 @@
     "faq": [
       {
         "question": "How do I blur someone who walks into a video halfway through?",
-        "answer": "If their face is visible, pause there and tap Cover Faces. If the app misses them, use Add Area to cover the face. To track it, select the cover and tap Follow Face. Watch the whole clip before sharing."
+        "answer": "The app looks for new faces throughout the clip and adds up to eight covers in total. If their face is visible, pause there and tap Cover Faces. If the app misses them, use Add Area to cover the face. To track it, select the cover and tap Follow Face. Watch the whole clip before sharing."
       },
       {
         "question": "Can I save a video for free without a watermark?",
@@ -4742,9 +4898,9 @@
     ],
     "locales": {
       "ja": {
-        "name": "モザイク・ぼかし - Blur Before Share",
+        "name": "モザイク・黒塗り - Blur Before Share",
         "short_description": "写真や動画の顔を端末内で隠せます。名前や住所は黒塗りに。無料でも透かしは付きません。",
-        "meta_description": "Blur Before Shareで集合写真の顔をぼかす方法。見せたい顔は×でカバーを外せます。動画で途中から映る人の隠し方や、声を消して保存する手順も紹介します。",
+        "meta_description": "写真や動画の顔を隠すには、モザイク・ぼかし・黒塗りを選べます。名前や住所は黒塗りに。途中から映る顔も自動で探します。",
         "overview": [
           "写真を開くと、見つかった顔にぼかしが付きます。モザイクに変えるには「モザイク」を選び、もう一度「顔を隠す」を押します。最後に、見せたい顔の×を押します。",
           "写真では、ぼかし・モザイク・黒塗りを併用できます。名前や住所は「黒塗り」と「四角」を選び、文字より少し広く囲みます。元の写真は変わりません。",
@@ -4777,7 +4933,7 @@
         "faq": [
           {
             "question": "動画の途中から映る人の顔も隠せる？",
-            "answer": "顔が隠れていない場面で一時停止し、「顔を隠す」を押します。枠が付かなければ「範囲を追加」で顔を覆います。追跡するには、その枠を選んで「顔を追いかける」を押します。最後まで再生して確認してください。"
+            "answer": "途中から映る顔も自動で探し、合計8個まで覆いを付けます。顔が隠れていない場面で一時停止し、「顔を隠す」を押します。枠が付かなければ「範囲を追加」で顔を覆います。追跡するには、その枠を選んで「顔を追いかける」を押します。最後まで再生して確認してください。"
           },
           {
             "question": "無料で動画を保存するとロゴが入る？",
@@ -4858,8 +5014,6 @@
           "パソコンで加工するなら、Facepixelizerなどのブラウザツールが合います。",
           "位置情報だけ消したいなら、位置情報削除アプリや写真の共有オプションを使えます。"
         ],
-        "page_title": "集合写真で自分以外の顔をぼかす｜Blur Before Share",
-        "page_heading": "Blur Before Shareで集合写真の顔をぼかす",
         "tagline": "集合写真を開くと、アプリが見つけた顔にカバーが付きます。自分の顔だけ見せたいときは、そのカバーの×を押します。写真の端や背景も確認し、隠し漏れは指でなぞってからコピーを保存します。"
       },
       "es": {
@@ -5586,7 +5740,7 @@
     ],
     "overview": [
       "Animal Face Hide covers faces in your photos with cute animal stamps. It places a cat, bear or bunny on each face it finds. If it finds several faces, choose whom to show in the list before saving or sharing.",
-      "Choose an animal before sharing a photo with family or a school group. Mix picks a design for each face. You can also cover name tags with a patch.",
+      "Choose an animal before sharing a photo with family or a school group. Random picks a design for each face. You can also cover name tags with a patch.",
       "Everything happens on your device. Nothing is uploaded, your original photo stays as it is, and the covered photo is saved as a new image with no location data from the original. Face detection can miss faces in profile or very small faces, so check the whole photo before you save or share."
     ],
     "target_users": [
@@ -5597,32 +5751,32 @@
       "Privacy-conscious users who don't want photos uploaded to a server for editing"
     ],
     "features": [
-      "16 free designs including Santa Cat. Mix picks an animal for each face.",
-      "In the editor, select a person and tap Show this person to uncover their face.",
-      "Headwear adds a frosted cover only to faces detected by the app.",
+      "48 animals, including 24 for special occasions, and 2 costumes are free.",
+      "Tap a person in the list to show their face. Check that their card says “Show face”.",
+      "Ears and hats add a frosted cover even when you place them by hand.",
       "Open a single photo, choose Patch and drag across a name tag or address to cover it.",
       "Move, resize, and turn stamps with your fingers",
       "Undo one step or clear everything",
       "Choose up to three minutes from a longer video. Processing stays on your device and removes location and capture metadata. You can keep or mute the audio.",
       "If a stamp slips, tap a Could be visible thumbnail to jump back. Adjust the stamp, replay the edit at half speed and check the export sound setting.",
-      "Pro adds eight animals and seven seasonal designs, giving Mix 31 choices. It also adds a puffy sticker finish and removes the app mark from photos and videos.",
+      "Pro adds 23 animals, 8 seasonal designs and 6 costumes. Random picks from 79 animals. Pro also removes the app mark from photos and videos.",
       "The original photo stays unchanged; the covered photo is saved as a new image with no location data from the original",
       "On-device processing, no account, no ads"
     ],
     "how_to_use": [
       "Open the app and pick a photo.",
-      "If several faces are detected, tap only the people you want to show in Choose people to hide. Expand the group of other faces too.",
+      "Tap a person in the list to show their face. Check that their card says “Show face”.",
       "To change one design in the editor, tap the person’s stamp and choose an animal. Select Everyone to change all the faces you’re still covering.",
-      "For a missed face, choose an animal and press and hold on the face. A hat or ears placed by hand won’t cover it.",
+      "Press and hold on a missed face to add a stamp. Check that it covers the whole face.",
       "Move, resize, and turn stamps with your fingers; undo one step or clear everything if you change your mind.",
       "Check the whole photo, then save it as a new image or share it. Your original photo is untouched."
     ],
-    "pricing": "The free app includes 16 animals, headwear, subtle covers and unlimited exports without ads. Free videos carry a small app mark. Free photos carry it too, except for people who used the app before version 1.6. The optional monthly or yearly Pro subscription adds eight animals and seven seasonal designs, giving Mix 31 choices. It also includes batch editing for up to 10 photos, a puffy sticker finish and mark-free exports. Eligible yearly subscribers may receive a one-week trial. Check the App Store for current terms. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
+    "pricing": "48 animals, including 24 for special occasions, and 2 costumes are free. Unlimited exports. No ads. Free videos carry a small app mark. Free photos carry it too, except for people who used the app before version 1.6. Pro is an optional monthly or yearly subscription. Pro adds 23 animals, 8 seasonal designs and 6 costumes. Random picks from 79 animals. It also includes batch editing for up to 10 photos, a puffy sticker finish and mark-free exports. Eligible yearly subscribers may receive a one-week trial. Check the App Store for current terms. To cancel, open Settings, tap your name, then Subscriptions. Select this app and cancel the subscription. Request any refund separately from Apple.",
     "privacy": "Everything happens on your device and nothing is uploaded. There is no account and no ads. Your original photo is never modified; the covered photo is saved as a new image, and saved images contain no location data from the original. For the authoritative summary of data practices, see the privacy label on the app's App Store page.",
     "faq": [
       {
         "question": "Is Animal Face Hide free?",
-        "answer": "Yes. You get 16 animals including Santa Cat and unlimited exports. Free videos carry a mark. Only people who used the app before 1.6 keep mark-free photos without Pro. Pro includes all 31 designs."
+        "answer": "48 animals, including 24 for special occasions, and 2 costumes are free. Exports are free. Free videos carry a mark. Only people who used the app before 1.6 keep mark-free photos without Pro. Pro adds 23 animals, 8 seasonal designs and 6 costumes. Random picks from 79 animals."
       },
       {
         "question": "Are my photos uploaded anywhere?",
@@ -5646,7 +5800,7 @@
       },
       {
         "question": "How do I cover a missed face?",
-        "answer": "Choose an animal, press and hold on the face and check that it’s fully covered. Ears or hats placed by hand don’t add a frosted cover."
+        "answer": "Press and hold on a missed face to add a stamp. Check that it covers the whole face."
       },
       {
         "question": "Can I share part of a longer video without voices?",
@@ -5664,7 +5818,7 @@
         "meta_description": "どうぶつかくしは、写真の顔をかわいいどうぶつのスタンプで隠すiPhoneアプリ。顔を自動検出、処理は端末内で完結。アカウント不要・広告なし、位置情報も保存されません。",
         "overview": [
           "どうぶつかくしは、写真の顔をかわいいどうぶつのスタンプで隠すアプリです。写真を開くと、写っている顔を見つけて、ねこ・くま・うさぎなどのどうぶつを自動で貼ります。複数の顔が見つかると、一覧で顔を出したい人を選べます。隠した写真は保存・共有できます。",
-          "子どもの写真をSNSや家族のアルバムに載せる前に、好きなどうぶつを選べます。「おまかせ」なら、アプリが顔ごとに柄を選びます。名札にはパッチも使えます。",
+          "子どもの写真をSNSや家族のアルバムに載せる前に、好きなどうぶつを選べます。「ランダム」なら、アプリが顔ごとに柄を選びます。名札にはパッチも使えます。",
           "処理はすべて端末内で完結し、アップロードはしません。元の写真はそのままで、隠した写真は新しい画像として保存され、元の写真の位置情報は含まれません。顔の自動検出は、横顔や小さく写った顔を見落とすことがあるので、保存や共有の前に写真全体を確かめてください。"
         ],
         "target_users": [
@@ -5675,32 +5829,32 @@
           "写真を編集のためにサーバーへ送りたくない、プライバシー重視の方"
         ],
         "features": [
-          "サンタ帽のねこを含む16種が無料。「おまかせ」ならアプリが顔ごとに柄を選びます。",
-          "編集画面では人物を選び、「この人は隠さない」で顔を出せます。",
-          "かぶりものですりガラスが付くのは、自動で見つけた顔だけです。",
+          "どうぶつ48種（行事の24種を含む）ときぐるみ2種が無料です。",
+          "一覧で顔を出したい人をタップし、「そのまま」になったことを確かめます。",
+          "手で貼った耳や帽子の下にも、すりガラスのぼかしが入ります。",
           "名札や宛名を隠すには、写真を1枚だけ開き、「パッチ」を選んで隠す範囲をドラッグします。",
           "スタンプは指で動かして、大きさや向きを調整",
           "ひとつ戻す・ぜんぶ消すもかんたん",
           "長い動画から最長3分を選び、端末内で処理します。位置情報と撮影情報を外し、音声を残すか選べます。",
           "動く顔からスタンプがずれたら、「見えてるかも」の画像からその場面に戻れます。位置を直し、前後を0.5倍で見直してから、書き出す音声も確認してください。",
-          "Proはどうぶつ8種と季節の柄7種を追加。「おまかせ」は全31種。写真と動画をぷっくりシール仕上げにでき、マークも外せます。",
+          "Proでは動物23種、季節の飾り8種、きぐるみ6種が加わります。「ランダム」はどうぶつ79種から選びます。写真と動画のマークも外せます。",
           "元の写真はそのまま。隠した写真は新しい画像として保存され、元の写真の位置情報は含まれません",
           "処理は端末内で完結・アカウント不要・広告なし"
         ],
         "how_to_use": [
           "アプリを開き、写真を選びます。",
-          "複数の顔が見つかったら、「隠す人を選ぶ」で顔を出したい人だけをタップします。「ほか○人」も開いて確認します。",
+          "一覧で顔を出したい人をタップし、「そのまま」になったことを確かめます。",
           "編集画面で1人だけ柄を替えるには、その人のスタンプをタップしてから柄を選びます。隠している人の柄をまとめて替えるには、人物欄の「全員」に戻します。",
-          "見つからなかった顔には、どうぶつを選んでから顔の上を長押しします。手で貼った耳や帽子だけでは顔は隠れません。",
+          "見つからなかった顔は、その上を長押ししてスタンプを足します。顔全体が隠れたか確認します。",
           "スタンプは指で動かして、大きさや向きを調整します。ひとつ戻す・ぜんぶ消すもできます。",
           "写真全体を確かめてから、新しい画像として保存するか、共有します。元の写真は変更されません。"
         ],
-        "pricing": "広告なしで、どうぶつ16種、かぶりもの、すりガラスなどが無料です。写真も動画も何度でも書き出せます。無料版では動画に小さなマークが入ります。写真も、1.6より前からの利用者を除いてマークが入ります。任意の「どうぶつかくし Pro」は月額・年額制です。どうぶつ8種と季節の柄7種が加わり、「おまかせ」は全31種から選びます。最大10枚の一括編集、ぷっくりシール仕上げ、マークなしの書き出しも使えます。対象者は年額を1週間無料で試せます。最新条件はApp Storeでご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
+        "pricing": "どうぶつ48種（行事の24種を含む）ときぐるみ2種が無料です。広告はありません。写真も動画も何度でも書き出せます。無料版では動画に小さなマークが入ります。写真も、1.6より前からの利用者を除いてマークが入ります。任意の「どうぶつかくし Pro」は月額・年額制です。Proでは動物23種、季節の飾り8種、きぐるみ6種が加わります。「ランダム」はどうぶつ79種から選びます。最大10枚の一括編集、ぷっくりシール仕上げ、マークなしの書き出しも使えます。対象者は年額を1週間無料で試せます。最新条件はApp Storeでご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
         "privacy": "写真の加工はすべて端末の中で行い、アップロードはしません。アカウント不要・広告なしです。元の写真は変更されず、隠した写真は新しい画像として保存されます。保存した画像には、元の写真の位置情報は含まれません。データの取り扱いの正式な内容は、App Storeページのプライバシーラベルをご確認ください。",
         "faq": [
           {
             "question": "どうぶつかくしは無料ですか？",
-            "answer": "サンタ帽のねこを含む16種と書き出しは無料です。無料版の動画にはマークが入ります。写真は1.6より前からの利用者に限り無料でもマークなしです。Proでは全31種を使えます。"
+            "answer": "どうぶつ48種（行事の24種を含む）ときぐるみ2種が無料です。書き出しも無料です。無料版の動画にはマークが入ります。写真は1.6より前からの利用者に限り無料でもマークなしです。Proでは動物23種、季節の飾り8種、きぐるみ6種が加わります。「ランダム」はどうぶつ79種から選びます。"
           },
           {
             "question": "写真はどこかにアップロードされますか？",
@@ -5724,7 +5878,7 @@
           },
           {
             "question": "見つからなかった顔はどう隠せばいいですか？",
-            "answer": "どうぶつを選んで顔の上を長押しし、顔全体を覆ってください。手で貼った耳や帽子にはすりガラスが付きません。"
+            "answer": "見つからなかった顔は、その上を長押ししてスタンプを足します。顔全体が隠れたか確認します。"
           },
           {
             "question": "長い動画の一部だけ、声を消して送れますか？",
@@ -5737,7 +5891,7 @@
         ],
         "showcase": {
           "title": "ワンタップで、こうなります",
-          "lead": "ぼかしでも黒塗りでもなく、顔がどうぶつに。撮った日の楽しい空気のまま、共有できます。",
+          "lead": "顔にどうぶつのスタンプを貼って、写真の楽しい雰囲気を残せます。",
           "items": [
             {
               "title": "顔を見つけて、自動でペタッ",
@@ -5745,15 +5899,15 @@
             },
             {
               "title": "わが子だけ顔を出すには？",
-              "text": "「隠す人を選ぶ」で、その子だけをタップして「そのまま」にします。複数の顔が見つかると、この一覧が開きます。"
+              "text": "一覧で顔を出したい人をタップし、「そのまま」になったことを確かめます。"
             },
             {
-              "title": "柄は「おまかせ」でも",
+              "title": "柄は「ランダム」でも",
               "text": "顔ごとにどうぶつを選びます。人数が柄の数を超えると、同じ柄も出ます。"
             },
             {
               "title": "ねこ耳や帽子も",
-              "text": "自動で見つけた顔にかぶりものを選ぶと、顔にすりガラスが付きます。手で貼った耳や帽子だけでは顔は隠れません。"
+              "text": "手で貼った耳や帽子の下にも、すりガラスのぼかしが入ります。"
             },
             {
               "title": "長い動画からも最長3分",
@@ -5820,9 +5974,9 @@
       "ko": {
         "overview": [
           "사진에서 찾은 얼굴에 동물 스티커를 자동으로 붙여요.",
-          "여러 얼굴을 찾으면 ‘가릴 사람 선택’에서 얼굴을 보여 줄 사람만 탭하세요. 접힌 목록과 사진 가장자리도 확인하세요. 편집 중에는 사람을 고르고 ‘이 사람은 가리지 않기’를 누르세요.",
-          "자동으로 찾은 얼굴에 머리 장식을 씌우면 얼굴에 반투명 유리 효과가 적용돼요. 직접 붙인 귀나 모자만으로는 얼굴이 가려지지 않아요. 놓친 얼굴은 동물을 고른 뒤 얼굴을 길게 눌러 덮어 주세요.",
-          "산타 모자 쓴 고양이를 포함해 16종이 무료예요. Pro에서는 동물 8종과 계절 디자인 7종이 추가돼 ‘랜덤’으로 총 31종 중에서 고를 수 있어요. 사람 수가 디자인 수보다 많으면 같은 동물이 나올 수 있어요.",
+          "사진을 열면 감지한 얼굴에 동물 스티커가 자동으로 붙어요. 목록에서 얼굴을 보일 사람을 누르세요. 스티커를 누르면 그 사람만 다른 동물이나 인형탈로 바꿀 수 있어요.",
+          "귀나 모자를 붙이면 자동으로 찾은 얼굴에도 직접 붙인 곳에도 반투명 유리 효과가 적용돼요.",
+          "행사용 24종을 포함한 동물 48종과 인형탈 2종은 무료예요. Pro에는 인기 동물 23종, 계절 스티커 8종, 인형탈 6종이 추가돼요. ‘랜덤’은 동물 79종 중에서 골라요.",
           "동영상은 최대 3분까지 구간을 고를 수 있어요. 공유하기 전에 끝까지 재생해 얼굴이 계속 가려지는지 확인하세요. 무료로 내보낸 동영상에는 작은 워터마크가 들어가요."
         ],
         "page_title": "동물 스티커로 사진 속 얼굴 가리기",
@@ -5831,9 +5985,9 @@
       "zh-hans": {
         "overview": [
           "应用会自动给照片中识别到的人脸贴上动物贴纸。",
-          "检测到多张脸时，在“选择要遮住的人”中只轻点想露脸的人。记得展开其余人脸，也检查照片边缘。编辑时可选中人物，再轻点“不遮住此人”。",
-          "给自动检测到的人脸加头饰时，脸上会有毛玻璃遮挡。手动贴上的耳朵或帽子不会遮脸。遇到漏掉的脸，先选动物，再长按那张脸，确认整张脸都被遮住。",
-          "戴圣诞帽的小猫等 16 款免费。Pro 增加 8 款动物和 7 款季节贴纸，随机选择时共有 31 款。人数超过款式数时，图案会重复。",
+          "打开照片，动物贴纸会自动遮住识别到的脸。想让谁露脸，就在列表里点谁。点一张贴纸，还能单独更换动物或玩偶服。",
+          "无论是给自动检测到的脸戴上耳朵或帽子，还是手动贴上，都会在相应位置加上毛玻璃效果。",
+          "免费使用 48 款动物贴纸（含 24 款活动主题贴纸）和 2 款玩偶服。 Pro 增加 23 款热门动物、8 款季节装扮和 6 款玩偶服。“随机”可从 79 款动物中挑选。",
           "视频可以选择最长 3 分钟的片段。分享前请从头播放一遍，确认贴纸一直遮住人脸。免费版导出的视频带有小水印。"
         ],
         "page_title": "用动物贴纸遮住合照里的人脸",
@@ -5842,9 +5996,9 @@
       "zh-hant": {
         "overview": [
           "App 會在照片中偵測到的人臉上自動貼上動物貼圖。",
-          "偵測到多張臉時，在「選擇要遮住的人」中只點選想露臉的人。記得展開其餘人臉，也檢查照片邊緣。編輯時可選取人物，再點「不遮住此人」。",
-          "替自動偵測到的臉加上頭飾時，臉部會有霧面玻璃遮擋。手動貼上的耳朵或帽子不會遮臉。若有遺漏，先選動物，再長按那張臉，確認整張臉都已遮住。",
-          "戴聖誕帽的貓咪等 16 款免費。Pro 新增 8 款動物和 7 款季節貼圖，隨機選取時共有 31 款。人數超過款式數時，圖案會重複。",
+          "打開照片，動物貼圖會自動遮住辨識到的臉。想讓誰露臉，就在列表裡點誰。點一下貼圖，還能單獨更換動物或玩偶裝。",
+          "無論是幫自動偵測到的臉戴上耳朵或帽子，還是手動貼上，都會在相應位置加上霧面玻璃效果。",
+          "免費使用 48 款動物貼圖（含 24 款活動主題貼圖）和 2 款玩偶裝。 Pro 多了 23 款熱門動物、8 款季節裝扮和 6 款玩偶裝。「隨機」可從 79 款動物中挑選。",
           "影片可以選取最長 3 分鐘的片段。分享前請從頭播放一遍，確認貼圖一直遮住人臉。免費版匯出的影片會有小浮水印。"
         ],
         "page_title": "用動物貼圖遮住合照裡的人臉",
@@ -5853,7 +6007,7 @@
     },
     "showcase": {
       "title": "What it does, in one tap",
-      "lead": "No blur, no black boxes. Faces turn into animals, so the photo stays as cheerful as the day you took it.",
+      "lead": "Cover faces with animal stamps before you share a photo.",
       "items": [
         {
           "image": "assets/img/showcase/cute-privacy-stamp/cat.png",
@@ -5863,17 +6017,17 @@
         {
           "image": "assets/img/showcase/cute-privacy-stamp/bear.png",
           "title": "How do I show just my child?",
-          "text": "Tap only your child in Choose people to hide. The list opens when the app finds several faces."
+          "text": "Tap a person in the list to show their face. Check that their card says “Show face”."
         },
         {
           "image": "assets/img/showcase/cute-privacy-stamp/rabbit.png",
-          "title": "Let Mix choose",
-          "text": "Mix picks an animal for each face. Designs repeat if there are more people than animals."
+          "title": "Let Random choose",
+          "text": "Random picks an animal for each face. Designs repeat if there are more people than animals."
         },
         {
           "image": "assets/img/showcase/cute-privacy-stamp/panda.png",
           "title": "Ears and hats, too",
-          "text": "Headwear adds a frosted cover to detected faces. Ears or hats placed by hand leave the face visible."
+          "text": "Ears and hats add a frosted cover even when you place them by hand."
         },
         {
           "image": "assets/img/showcase/cute-privacy-stamp/shiba.png",
@@ -6009,7 +6163,7 @@
             "title": "iPhone の写真から位置情報を消す3つの方法"
           }
         ],
-        "name": "写真の位置情報を消す - ExifOff",
+        "name": "写真の位置情報削除・Exif削除 - ExifOff",
         "short_description": "写真の位置情報やEXIFなどの撮影情報を消してから共有。座標が読めれば地図で場所を確認でき、元の写真を残してコピーを作れます。",
         "meta_description": "ExifOffは写真の位置情報やEXIFを端末内で外し、元の写真を残す無料アプリです。最大50枚に対応。座標が読めれば地図で場所を確認できます。",
         "overview": [
@@ -6568,6 +6722,12 @@
             "question": "Como medir a largura do pé?",
             "answer": "Confira se os dois pontos laterais estão nas extremidades da parte mais larga do desenho. Compare essa medida com a largura indicada pela marca, se houver."
           }
+        ],
+        "guides": [
+          {
+            "url": "/guides/child-foot-size/pt-br/",
+            "title": "Como medir o pé da criança em casa"
+          }
         ]
       },
       "pl": {
@@ -7001,8 +7161,7 @@
             "title": "写真だけで食事記録を続ける方法"
           }
         ],
-        "name": "ごはんスナップ",
-        "page_title": "ごはんスナップ - 写真で続ける食事記録・食事日記",
+        "name": "写真で食事記録・食事日記 ごはんスナップ",
         "short_description": "カロリーを入力せずに、無料で食事の写真をカレンダーに残せます。撮りためた写真もまとめて記録できます。",
         "meta_description": "ごはんスナップは、食事の写真をまとめてカレンダーに記録できます。お店や場所の記録、月のまとめは無料です。写真からカロリーは推定しません。",
         "overview": [
@@ -8044,9 +8203,9 @@
     ],
     "locales": {
       "ja": {
-        "name": "写真サイズ変換 - 容量を小さくJPGに",
-        "short_description": "写真の容量上限、ピクセル、切り抜きを整え、実際の仕上がりを確認して提出用JPGを保存。HEIC・PNGにも対応。",
-        "meta_description": "写真サイズ変換は、KB/MBの上限、長辺や幅×高さ、縦横比を指定し、HEIC・PNG・JPGから新しいJPGを端末内で作るアプリです。",
+        "name": "写真・動画サイズ変換 - 容量を小さく",
+        "short_description": "写真も動画も、送り先の容量に合わせて小さくできます。元のファイルはそのままです。",
+        "meta_description": "写真・動画サイズ変換で、写真を提出用のJPGにしたり、音声を残して動画を圧縮したりできます。保存前に仕上がりの容量を確認できます。",
         "overview": [
           "提出用の写真を、容量上限・ピクセル・切り抜きで整えます。仕上がりの実容量とピクセルを保存前に確認でき、元写真は変更しません。",
           "幅と高さを指定すると、その比率で切り抜けます。元の範囲より大きくはしません。容量に収めるため、まずJPGの画質を調整し、必要なら縦横も縮めます。",
@@ -8059,6 +8218,7 @@
         ],
         "features": [
           "容量上限と仕上がり実容量の確認",
+          "動画の上限は1〜1000MB。音声を残したまま圧縮できます。",
           "長辺や幅と高さを指定。拡大はせず、容量によっては指定より小さくなります。",
           "自由切り抜きと複数の縦横比",
           "JPGで写真・ファイルへ保存、共有、ドラッグ",
@@ -8068,13 +8228,13 @@
           "端末内処理・広告なし"
         ],
         "how_to_use": [
-          "HEIC・PNG・JPGの写真を選びます。",
-          "提出条件が2MB以下なら「2 MB」を選びます。200KBなら本体の「指定…」から選べます。",
-          "必要に応じて幅と高さを指定し、切り抜きます。容量を優先するため、指定より小さくなることがあります。",
-          "仕上がりの容量と縦横のピクセル数を確かめてから、JPGを保存・共有します。"
+          "写真か動画を選びます。",
+          "容量の上限を指定します。動画が長くて収まらないときは、上限を大きくします。",
+          "写真は必要に応じて幅と高さを指定し、切り抜きます。",
+          "仕上がりの容量と大きさを確かめてから、コピーを保存・共有します。"
         ],
         "pricing": "写真は1枚ずつ、動画は1本ずつ無料です。プリセットも1件保存できます。広告はありません。任意のPhoto Resize Proは月額・年額の自動更新サブスクリプションです。一括処理と複数のプリセットを使えます。無料体験の条件は購入画面で、最新の料金はApp Storeでご確認ください。解約するには「設定」→自分の名前→「サブスクリプション」でこのアプリを選び、更新をキャンセルします。返金は別途Appleに申請します。",
-        "privacy": "写真は端末内で処理し、サーバーへ送りません。元写真は変更せず、JPGの書き出しでは位置情報を削除し、撮影日は設定に応じて保持または削除します。",
+        "privacy": "写真と動画は端末内で処理し、サーバーへ送りません。元のファイルと動画は変更せず、JPGの書き出しでは位置情報を削除し、撮影日は設定に応じて保持または削除します。",
         "faq": [
           {
             "question": "写真を2MB以下にするには？",
@@ -8674,7 +8834,7 @@
     ],
     "locales": {
       "ja": {
-        "name": "こえこぴ - 動画・音声を文字起こし",
+        "name": "動画の文字起こし・音声テキスト化 こえこぴ",
         "short_description": "長い動画の好きな10分だけを、切り直さずに無料で文字起こしできます。1日3回まで。登録はいりません。",
         "meta_description": "こえこぴは録音や動画を端末内で文字起こしするアプリです。無料で1日3回、1回10分まで。ボイスメモの録音も、波形で選んだ部分だけ文字にできます。iOS 26以降に対応。",
         "why": [
@@ -8765,8 +8925,6 @@
             "title": "長い動画や録音の一部だけを文字起こしする方法"
           }
         ],
-        "page_title": "録音・ボイスメモ・動画の文字起こしアプリ｜こえこぴ",
-        "page_heading": "こえこぴで録音や動画を文字起こし",
         "tagline": "iPhoneの中で、録音や動画の音声を1日3回、1回10分まで無料で文字起こしできます。ボイスメモからは「共有」でこえこぴに送ります。"
       },
       "ko": {
@@ -9285,15 +9443,15 @@
   },
   "6846755994": {
     "slug": "utasen-vocal-pitch-monitor",
-    "short_description": "Sing, and your voice appears as one line over the notes. Measure your vocal range once, then find the key that fits the songs you want to sing.",
-    "meta_description": "Utasen shows your singing voice as a line over the notes, measures and saves your vocal range, and suggests the key change for a song. On-device, no account.",
+    "short_description": "See your pitch as you sing. Fit a reference to your range and repeat a tricky phrase.",
+    "meta_description": "Measure your vocal range, change key and compare pitch lines. Singing is recorded automatically on your device. Import audio from a song or video.",
     "categories": [
       "tap-tools"
     ],
     "why": [
-      "When you sing, it is hard to tell whether you are really on the note until you record and listen back. Utasen draws your voice as one line over a note grid while you sing, so you can see the notes you fall short of and the ones that go sharp.",
-      "Knowing your range is what makes choosing a key easy. Measure your lowest and highest comfortable notes once, and Utasen keeps them. Enter a song's highest and lowest notes and it tells you how many keys to shift.",
-      "It has no scoring, no song data and no account. Pitch is analyzed on your device, and recordings stay there."
+      "The pitch line shows where you went sharp or flat. Pick that section and sing it again to compare the two lines.",
+      "Save your vocal range to find a comfortable key. You can also save a key with the song title.",
+      "Pitch analysis runs on your device. No account is needed."
     ],
     "best_for": [
       "People who practice singing before karaoke and want to see whether they land on the notes.",
@@ -9302,12 +9460,12 @@
     ],
     "not_for": [
       "If you want a karaoke score or a ranking, a karaoke scoring app is a better fit. Utasen does not score singing.",
-      "Utasen does not play backing tracks or include songs or lyrics. Play the backing track on another device."
+      "For karaoke with lyrics, use a karaoke app."
     ],
     "overview": [
       "Utasen is a singing practice tool. Tap Sing and your voice appears as one line over a note grid, with the current note name and how sharp or flat you are. Only notes you hold for a moment become part of the line, so breaths and consonants do not scribble over it.",
       "Measure your range by holding your lowest and highest comfortable notes for about half a second each. Your range is saved. Then pick a song's highest and lowest notes on the keyboard to get the key change that fits your range, with an octave option when it suits you better.",
-      "Record takes while you sing and play them back with their line. Choose one take as a reference and see how much of its line another take followed. Utasen is a one-time purchase with no in-app purchases."
+      "Choose one of three practice tunes, a recording or up to the first 10 minutes of audio from an audio or video file. Singing is recorded automatically. The app keeps the latest five takes you haven’t marked “Keep”. Imported references and takes you use as references are kept separately."
     ],
     "target_users": [
       "People who sing karaoke",
@@ -9318,27 +9476,28 @@
     "features": [
       "Live pitch line over a note grid, with the current note and sharp/flat",
       "Vocal range measurement that keeps only held, singing notes",
-      "Saved range and key change suggestion for a song (with an octave option)",
-      "Record takes and play them back with their line",
-      "Compare a take with a reference take",
+      "Find a key from your range and adjust it a semitone at a time.",
+      "Choose one of three practice tunes, a recording or up to the first 10 minutes of audio from an audio or video file.",
+      "Slow down the reference or play your recording back with its pitch line.",
+      "Compare your pitch line with the previous attempt at the same section.",
       "Note names as G4, Do Re Mi or mid2G/hiA"
     ],
     "how_to_use": [
-      "Tap Sing and sing or hum. Your voice appears as a line.",
-      "In Range, tap Measure My Range and hold your lowest and highest comfortable notes.",
-      "Tap Find a Song's Key and pick the song's highest and lowest notes.",
-      "Tap the record button while singing, then open the take to play it back with its line."
+      "Hold a low note, then a high note and save your range.",
+      "Select a reference. Under “Key change”, choose “Fit to my range” or adjust by semitones.",
+      "Slow down the reference and sing along. Your voice is recorded automatically.",
+      "Repeat a section at the same key and speed to compare pitch lines."
     ],
     "pricing": "Utasen is a paid app (one-time purchase). There are no in-app purchases or subscriptions. Check the App Store for the current price.",
-    "privacy": "No account, ads, analytics or tracking. Pitch is analyzed on your device. Recordings, pitch lines and your range stay on your device and are not sent anywhere.",
+    "privacy": "Singing is recorded automatically. The app keeps the latest five takes you haven’t marked “Keep”. Takes marked “Keep”, takes used as references and imported references stay until you delete them. An imported reference includes up to the first 10 minutes of audio from an audio or video file. Recordings, imported audio, pitch lines and vocal ranges stay on your device. The app sends none of them to us or anyone else. In Takes, swipe left on a recording or an imported reference and tap Delete.",
     "faq": [
       {
         "question": "Does it score my singing?",
         "answer": "No. It shows your pitch as a line and how much of a reference line you followed, as a practice guide. It does not give a score."
       },
       {
-        "question": "Does the app know the notes of songs?",
-        "answer": "No. It has no song data. Enter the highest and lowest notes of the song you want to sing, and it calculates the key from your saved range."
+        "question": "What can I use as a reference?",
+        "answer": "Choose one of three practice tunes, a recording or up to the first 10 minutes of audio from an audio or video file. Solo vocals work best."
       },
       {
         "question": "Can I use it with a backing track playing?",
@@ -9348,12 +9507,12 @@
     "locales": {
       "ja": {
         "name": "音程バー・音域チェック - うたせん",
-        "short_description": "歌うと、声が音階の上に1本の線で出ます。一度測った音域から、歌いたい曲のキーが分かります。",
-        "meta_description": "うたせんは、歌声の音程を音階の上の線で見せ、音域を測って保存し、歌いたい曲の「何キー」を出すアプリです。登録なし・端末の中だけ。",
+        "short_description": "歌うと音程が線で見えます。お手本のキーを音域に合わせて、苦手なところだけ歌い直せます。",
+        "meta_description": "うたせんは歌を自動で録音し、音程を線で見せます。音域に合わせたキーで、音声や動画をお手本に練習できます。",
         "why": [
-          "歌っているとき、ちゃんと音に乗れているかは、録って聞き返すまで分かりにくいもの。うたせんは歌っているその場で、声を音階の上の1本の線にします。届いていない音、上ずった音が目で分かります。",
-          "自分の音域が分かれば、キー選びで迷わずにすみます。無理なく出せるいちばん低い声と高い声を一度測れば保存され、曲のいちばん高い音と低い音を入れるだけで、何キー変えればいいかが出ます。",
-          "採点はしません。曲のデータも登録もありません。音程の解析は端末の中で行い、録音も端末の中だけです。"
+          "歌うと、声の高さが音階の上に線で出ます。高くなったところや低くなったところを見つけて、そこだけ練習できます。",
+          "低い声と高い声を伸ばして音域を測ると、自分に合うキーを選べます。決めたキーは曲名と一緒に保存できます。",
+          "音程の解析は端末の中で行います。登録は不要です。"
         ],
         "best_for": [
           "カラオケの前に、音に乗れているかを確かめたい人",
@@ -9362,12 +9521,12 @@
         ],
         "not_for": [
           "カラオケの点数やランキングがほしい人には、採点のあるカラオケアプリが向いています。うたせんは採点をしません。",
-          "伴奏の再生や、曲・歌詞のデータはありません。伴奏は別の端末で流してください。"
+          "歌詞を見ながら歌いたいときは、カラオケアプリを使ってください。"
         ],
         "overview": [
           "うたせんは、歌の練習の道具です。「歌う」を押すと、声が音階の上に1本の線で出て、いまの音名と高い・低いのずれが分かります。少し続いた音だけを線にするので、息や子音で線が暴れません。",
           "音域は、無理なく出せるいちばん低い声と高い声を約0.5秒ずつ伸ばして測ります。測った音域は保存されます。曲のいちばん高い音と低い音を鍵盤から選ぶと、音域に合うキーを出し、オクターブ違いのほうが合う曲はその案も出します。",
-          "歌いながら録音して、線と一緒に聞き返せます。録音の1つをお手本にすると、ほかの録音がお手本の線にどれくらい重なったかが分かります。買い切りで、アプリ内課金はありません。"
+          "3つの練習曲や自分の録音のほか、音声ファイルや動画の先頭10分までの音声をお手本にできます。歌うと自動で録音します。「残す」を押していない歌は新しい5件まで残ります。取り込んだお手本と、お手本にした録音は別に残ります。"
         ],
         "target_users": [
           "カラオケで歌う人",
@@ -9378,27 +9537,28 @@
         "features": [
           "音階の上に出る音程の線と、いまの音名・ずれ",
           "伸ばした歌声だけを数える音域の測定",
-          "保存した音域から、曲のキーを提案（オクターブ違いの案つき）",
-          "録音して、線と一緒に聞き返す",
-          "お手本の録音と重ねて比べる",
+          "自分の音域に合わせてキーを選び、半音ずつ調整",
+          "練習曲3つ、自分の録音、音声ファイルや動画の先頭10分までの音声をお手本にできます。",
+          "お手本をゆっくり再生。自動で録音した歌を、音程の線と一緒に聞き返せます。",
+          "同じ区間を歌い直し、前回の音程の線と比較",
           "音名は mid2G/hiA・ドレミ・G4 から選べる"
         ],
         "how_to_use": [
-          "「歌う」を押して歌うか、ハミングします。声が線で出ます。",
-          "「音域」で「音域を測る」を押し、いちばん低い声と高い声を伸ばします。",
-          "「曲のキーを決める」で、曲のいちばん高い音と低い音を選びます。",
-          "歌いながら ● で録音し、録音を開くと線と一緒に聞き返せます。"
+          "低い声と高い声を順に伸ばし、音域を保存します。",
+          "お手本を選び、「キー」で「自分の音域に合わせる」を押します。半音ずつ調整することもできます。",
+          "お手本をゆっくり再生して歌います。歌は自動で録音されます。",
+          "「ここだけ歌い直す」で区間を選びます。同じキーと速さで繰り返すと、前回の線と比べられます。"
         ],
         "pricing": "うたせんは有料（買い切り）のアプリです。アプリ内課金やサブスクリプションはありません。価格は App Store でご確認ください。",
-        "privacy": "アカウント登録・広告・解析・トラッキングはありません。音程の解析は端末の中で行い、録音・音程の線・音域は端末の中に保存して、外部には送りません。",
+        "privacy": "歌うと自動で録音します。「残す」を押していない歌は新しい5件まで残ります。「残す」を押した歌やお手本にした録音、取り込んだお手本は、削除するまで残ります。音声ファイルや動画の先頭10分までの音声をお手本にできます。録音、お手本の音声、音程の線、音域は端末内に保存し、当社や外部には送りません。録音や取り込んだお手本は、「録音」で左にスワイプし、「削除」を押すと消せます。",
         "faq": [
           {
             "question": "歌の点数は出ますか？",
             "answer": "出ません。音程を線で見せ、お手本の線にどれくらい重なったかを練習の目安として出すだけで、採点はしません。"
           },
           {
-            "question": "曲の音域は入っていますか？",
-            "answer": "入っていません。歌いたい曲のいちばん高い音と低い音を入れると、保存した音域からキーを計算します。"
+            "question": "お手本には何が使えますか？",
+            "answer": "3つの練習曲や自分の録音のほか、音声ファイルや動画の先頭10分までの音声をお手本にできます。伴奏のない歌声がおすすめです。"
           },
           {
             "question": "伴奏を流しながら使えますか？",
@@ -9463,6 +9623,88 @@
           {
             "question": "何文か続けて色を付けるにはどうしますか？",
             "answer": "一文を長押ししてから指をすべらせると、前後の文まで範囲を広げられます。"
+          }
+        ]
+      }
+    }
+  },
+  "6849450772": {
+    "slug": "card-centering-camera",
+    "categories": [
+      "photo-memory",
+      "tap-tools"
+    ],
+    "short_description": "Check the left/right and top/bottom border ratios on the front of a trading card.",
+    "meta_description": "Measure trading card centering from a photo. See both border ratios and the lines used to measure them. Save results on your device for free.",
+    "overview": [
+      "A left/right split of 55 / 45 means the left border is wider. The artwork sits a little to the right. Check the lines on the photo to see where each measurement came from.",
+      "Save photos and results to compare copies of the same card. The app does not give a grade."
+    ],
+    "target_users": [
+      "Collectors comparing the borders on several copies of a card"
+    ],
+    "features": [
+      "See border ratios and print tilt.",
+      "Correct the card name or number read from the photo.",
+      "Share a photo with the measurement lines and ratios."
+    ],
+    "how_to_use": [
+      "Remove the sleeve. Lay the card upright on a plain, dark surface.",
+      "Hold the camera directly above the card. Leave space around all four edges for automatic capture. You can also choose an existing photo.",
+      "Check the lines. Once you have both ratios, you can save the result."
+    ],
+    "pricing": "All features are free. No ads, sign-in or in-app purchases.",
+    "privacy": "Photo analysis and text recognition run on your device. The app does not send us your photos. Your collection of photos and results stays on this device. It is excluded from backups and will not transfer to a new device.",
+    "faq": [
+      {
+        "question": "How is centering measured?",
+        "answer": "The app measures each border at its midpoint on the front of the card. It shows left versus right and top versus bottom as separate ratios."
+      },
+      {
+        "question": "Which cards can I measure?",
+        "answer": "Use a portrait 63 × 88 mm card with a clear inner border. Glare or artwork that obscures the border can prevent a reading."
+      },
+      {
+        "question": "Will I get a grade?",
+        "answer": "No. The app checks front borders only. It does not assess the back, corners or scratches, predict a grade or show market prices."
+      }
+    ],
+    "locales": {
+      "ja": {
+        "name": "トレカ センタリング測定カメラ",
+        "short_description": "トレカの表を撮ると、左右と上下の余白の比率が分かります。",
+        "meta_description": "トレカのセンタリングを写真で測定。左右と上下の余白の比率を、写真の上の線で確かめられます。無料で端末に保存できます。",
+        "overview": [
+          "たとえば左と右が55対45なら、左の余白が広く、絵柄は少し右に寄っています。どこを測ったかは写真の上の線で確認できます。",
+          "写真と結果をコレクションに保存して、同じ種類のカードを見比べられます。鑑定の点数は出しません。"
+        ],
+        "target_users": [
+          "同じ種類のトレカを並べて、絵柄の位置を比べたい人"
+        ],
+        "features": [
+          "左右と上下の余白の比率と印刷の傾きを表示",
+          "写真から読み取ったカード名や番号は手で修正可能",
+          "測定線と比率を載せた画像を共有"
+        ],
+        "how_to_use": [
+          "スリーブを外し、暗い無地の上にカードを縦に置きます。",
+          "四辺の外に少し背景を残して真上から枠に合わせると、自動で撮影します。手元の写真も選べます。",
+          "写真の線を確認します。左右と上下の両方が測れたら、結果を保存できます。"
+        ],
+        "pricing": "すべて無料です。ログイン、広告、アプリ内課金はありません。",
+        "privacy": "写真の解析と文字の読み取りは端末内で行い、写真を当社に送りません。コレクションの写真と結果はこの端末だけに保存します。バックアップには含まれず、機種変更では引き継げません。",
+        "faq": [
+          {
+            "question": "センタリングはどう測りますか？",
+            "answer": "カードの表の各辺の中央で余白を測ります。左と右、上と下をそれぞれ比率で表示します。"
+          },
+          {
+            "question": "測れないカードはありますか？",
+            "answer": "対象は内枠がはっきりした縦向きの63 × 88 mmのカードです。内枠が見えにくい絵柄や光の反射で、測れないことがあります。"
+          },
+          {
+            "question": "鑑定の点数は出ますか？",
+            "answer": "出ません。測るのは表の余白だけです。裏面や傷、角の状態は評価せず、合否や相場も表示しません。"
           }
         ]
       }

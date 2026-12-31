@@ -133,11 +133,11 @@
       </details>
 
       <details class="app">
-        <summary><span class="phrase">見守りカメラ ZEC</span><span class="phrase">（Monitor Camera ZEC）</span></summary>
+        <summary><span class="phrase">見守りカメラ - Monitor Cam</span><span class="phrase">（Monitor Cam:</span> <span class="phrase">Video &amp; Audio）</span></summary>
         <p>同じ Wi-Fi につないだ利用者自身の 2 台の端末の間で、カメラの映像とマイクの音を直接やり取りするアプリです。アカウント登録はなく、映像・音・録画を当社や第三者のサーバーに送ることはありません。端末どうしの接続は暗号化（TLS）し、つなぐための鍵は端末のキーチェーンにだけ保存します。泣き声などの検知も端末の中で行います。</p>
         <p>録画（Pro の自動録画）は端末の中だけに保存し、設定した日数（1・3・7 日）または件数・容量の上限を過ぎると古いものから削除します。録画からは位置情報と撮影日時のメタデータを取り除き、録画は iCloud バックアップの対象外にしています。録画はカメラ側と見る側のそれぞれの端末に保存され、各端末のアプリ内でいつでも削除できます（削除はその端末だけに効くため、両方で削除してください）。アプリを削除すると録画も消えます。削除した録画をもう一度取り込まないよう、録画を見分ける短い記号（ハッシュ値）だけを端末内に残します。つなぐための鍵はキーチェーンに保存されるため、アプリを削除した後も端末に残ることがあります（ペアリングをやり直すと新しい鍵に置き換わります）。</p>
         <p>カメラとマイクは、見守りを始めている間だけ使います。撮影中はアプリの画面に「映しています」と表示します。人を映す場合は、映る人の同意を得て使ってください。</p>
-        <p class="en">Monitor Camera ZEC streams camera video and microphone audio directly between your own two devices on the same Wi-Fi. There is no account, and video, audio and recordings are never sent to our servers or to third parties. The connection is encrypted (TLS); the pairing key is kept only in each device's Keychain, and cry detection runs on the device. Recordings (Pro) are stored only on the device, removed after the number of days you choose (1, 3 or 7) or when count/size limits are reached, have location and capture-date metadata removed, and are excluded from iCloud Backup. Recordings are stored on both the camera device and the viewing device, and each must be deleted on that device; they are removed when you delete the app. To avoid re-importing a recording you deleted, only a short fingerprint (hash) of it is kept on the device. Because the pairing key is kept in the Keychain, it may remain on the device after the app is deleted (pairing again replaces it with a new key). The camera and microphone are used only while monitoring is on, and the app shows that it is filming. Please get consent from anyone who will be filmed.</p>
+        <p class="en">Monitor Cam streams camera video and microphone audio directly between your own two devices on the same Wi-Fi. There is no account, and video, audio and recordings are never sent to our servers or to third parties. The connection is encrypted (TLS); the pairing key is kept only in each device's Keychain, and cry detection runs on the device. Recordings (Pro) are stored only on the device, removed after the number of days you choose (1, 3 or 7) or when count/size limits are reached, have location and capture-date metadata removed, and are excluded from iCloud Backup. Recordings are stored on both the camera device and the viewing device, and each must be deleted on that device; they are removed when you delete the app. To avoid re-importing a recording you deleted, only a short fingerprint (hash) of it is kept on the device. Because the pairing key is kept in the Keychain, it may remain on the device after the app is deleted (pairing again replaces it with a new key). The camera and microphone are used only while monitoring is on, and the app shows that it is filming. Please get consent from anyone who will be filmed.</p>
       </details>
 
       <h2>利用目的</h2>
@@ -159,9 +159,18 @@
         <p class="en">Tategaki Bunko Hiraku is a vertical reader for works published on Aozora Bunko. Works bundled with the app can be read offline. Only when you choose another work does the app download that work's file from the Aozora Bunko website (www.aozora.gr.jp); as with any web visit, their server receives connection details such as your IP address. Nothing is sent to our servers. Search and conversion to vertical text happen on your device. Reading positions, highlights, notes, saved passages and settings are stored on your device and are not synced through iCloud. Downloaded works are excluded from device backups. Looking up a word opens the iOS dictionary, and text is copied or shared only when you choose. Deleting the app removes this data (reading positions and similar data may remain in device backups). There are no accounts, ads, tracking or in-app purchases.</p>
       </details>
       <details class="app">
-        <summary><span class="phrase">うたせん</span><span class="phrase">（Vocal Pitch Monitor -</span> <span class="phrase">Utasen）</span></summary>
-        <p>うたせんは、歌っている声の音程を表示し、声の高さの範囲（音域）を測るためにマイクを使います。マイクを使うのは「歌う」または「音域を測る」を押している間だけで、音声の解析は端末の中で行います。音声を保存するのは、利用者が録音を選んだときだけです。録音・音程の線・音域・設定は端末の中に保存し、当社のサーバーや外部には送りません。iCloud での同期はしません。アプリがバックグラウンドに移ると録音は止まります。録音は、アプリの中で削除するか、アプリを削除すると消えます（端末のバックアップに残っている場合があります）。アカウント登録・広告・トラッキング・アプリ内課金はありません。</p>
-        <p class="en">Utasen uses the microphone to show the pitch of your singing voice and to measure your vocal range. It uses the microphone only while you are singing or measuring, and analyzes audio on your device. Audio is saved only when you choose to record. Recordings, pitch lines, your range and settings are stored on your device and are not sent to our servers or anywhere else. There is no iCloud sync. Recording stops when the app goes to the background. Recordings are removed when you delete them in the app or delete the app (device backups may still contain them). No account, ads, tracking or in-app purchases.</p>
+        <summary><span class="phrase">音程バー・</span><span class="phrase">音域チェック -</span> <span class="phrase">うたせん</span><span class="phrase">（Vocal Pitch Monitor</span> <span class="phrase">&amp; Recorder）</span></summary>
+        <p>うたせんは、歌うときと音域を測るときにマイクを使います。歌うと自動で録音します。「残す」を押していない歌は新しい5件まで残ります。「残す」を押した歌やお手本にした録音、取り込んだお手本は、削除するまで残ります。アプリがバックグラウンドに移ると録音は止まります。</p>
+        <p>音声ファイルや動画を選ぶと、先頭10分までの音声をお手本として取り込みます。音声は端末内で解析します。録音、お手本の音声と元のファイル名、音程の線、音域、設定は端末内に保存し、当社のサーバーや外部には送りません。iCloudでの同期はしません。</p>
+        <p>録音や取り込んだお手本は、「録音」で左にスワイプし、「削除」を押すと消せます。元のファイルは消えません。アプリを削除するとアプリ内のデータは消えます。端末のバックアップには残る場合があります。アカウント登録、広告、トラッキング、アプリ内課金はありません。</p>
+        <p class="en">Utasen uses the microphone while you sing or measure your range. Singing is recorded automatically. The app keeps the latest five takes you haven’t marked “Keep”. Takes marked “Keep”, takes used as references and imported references stay until you delete them. Recording stops when the app goes into the background.</p>
+        <p class="en">When you select an audio or video file, the app imports up to the first 10 minutes of audio as a reference. Audio is analyzed on your device. Recordings, imported audio, source file names, pitch lines, your range and settings stay on your device. The app does not send them to us or anyone else or sync them through iCloud.</p>
+        <p class="en">In Takes, swipe left on a recording or an imported reference and tap Delete. This leaves the original file untouched. Deleting the app removes its data. Device backups may still contain copies. No account, ads, tracking or in-app purchases.</p>
+      </details>
+      <details class="app">
+        <summary><span class="phrase">トレカ</span> <span class="phrase">センタリング測定カメラ</span><span class="phrase">（Card Centering</span> <span class="phrase">Camera）</span></summary>
+        <p>カメラで撮った写真や選んだ写真から、カードの余白を測ります。写真の解析と文字の読み取りは端末内で行い、写真を当社に送りません。コレクションの写真と結果はこの端末だけに保存します。バックアップには含まれず、機種変更では引き継げません。保存したカードはコレクションで左にスワイプして削除できます。測定線と比率を載せた画像は、自分で共有先を選んで送れます。</p>
+        <p class="en">Card Centering Camera measures borders in photos you take or select. Photo analysis and text recognition run on your device. The app does not send us your photos. Your collection of photos and results stays on this device. It is excluded from backups and will not transfer to a new device. Swipe left on a saved card in Collection to delete it. You can choose to share an image with the measurement lines and ratios.</p>
       </details>
       <details class="app">
         <summary><span class="phrase">透過カメラ</span><span class="phrase">（Overlay Camera –</span> <span class="phrase">Faintcam）</span></summary>
@@ -170,7 +179,8 @@
       </details>
       <details class="history">
         <summary>改定の履歴</summary>
-        <p>2026年12月30日: 透過カメラの補足（カメラ・傾き・写真の保存・アプリのロック）を追加。
+        <p>2026年12月31日: うたせんの自動録音・お手本・削除方法と見守りカメラの名称を更新。トレカ センタリング測定カメラの補足を追加。
+        2026年12月30日: 透過カメラの補足（カメラ・傾き・写真の保存・アプリのロック）を追加。
         2026年12月18日: 縦書き文庫 ひらくの補足（青空文庫からの取り込み・端末内の保存）を追加。
         2026年12月15日: うたせんの補足（マイク・録音の扱い）を追加。
         2026年12月7日: 見守りカメラの補足（両方の端末に保存される録画・削除済み録画のハッシュ・キーチェーンの鍵）を追記。
