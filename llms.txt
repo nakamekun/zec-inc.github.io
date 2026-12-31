@@ -129,8 +129,10 @@ Canonical app index: https://zec-inc.jp/apps/
 - 海外の靴サイズの見方: https://zec-inc.jp/guides/international-shoe-sizes/ja/
 - Japanese shoe size to US, EU and UK: https://zec-inc.jp/guides/japanese-shoe-size/
 - La Sportiva hiking boot sizes: https://zec-inc.jp/guides/la-sportiva-size/
+- 入学前に買うローファーは何cmを選ぶ？: https://zec-inc.jp/guides/loafer-size/ja/
 - Keep a food diary with photos only: https://zec-inc.jp/guides/photo-food-diary/
 - 写真だけで食事記録を続ける方法: https://zec-inc.jp/guides/photo-food-diary/ja/
+- 25.5cm以上・22cm以下のパンプスはどこにある？: https://zec-inc.jp/guides/pumps-size/ja/
 - iPhone の写真から位置情報を消す3つの方法: https://zec-inc.jp/guides/remove-photo-location/ja/
 - Make a searchable PDF from paper documents: https://zec-inc.jp/guides/searchable-pdf-scan/
 - 紙の書類を「検索できる PDF」にする方法: https://zec-inc.jp/guides/searchable-pdf-scan/ja/
