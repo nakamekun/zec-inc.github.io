@@ -6,6 +6,8 @@ import xml.etree.ElementTree as ET
 
 
 GUIDES = Path(__file__).resolve().parents[1] / "guides"
+SANDAL_GUIDES = ["birkenstock-size" + suffix for suffix in
+                 ("", "/ja", "/es", "/pl", "/pt-br", "/zh-hant")]
 
 
 def guide(path):
@@ -55,31 +57,73 @@ class AdultShoeGuidesTest(unittest.TestCase):
                     self.assertTrue((GUIDES.parent / asset).is_file())
         self.assertEqual(found, set(expected))
 
-    def test_comparison_uses_measured_lengths(self):
-        rows = chart("international-shoe-sizes")
-        self.assertEqual(rows, chart("international-shoe-sizes/ja"))
-        self.assertEqual(rows, [
-            ("Birkenstock", "246–250", "5.5", "8", "39"),
-            ("Salomon", "250", "7", "8.5", "40 2/3"),
-            ("Cole Haan", "250", "5.5", "8", "38.5"),
-        ])
+    def test_comparison_distinguishes_footbed_from_foot_length(self):
+        for path, bed, foot in [
+            ("international-shoe-sizes", "Footbed", "Foot"),
+            ("international-shoe-sizes/ja", "中敷き", "足長"),
+        ]:
+            with self.subTest(path=path):
+                self.assertEqual(chart(path), [
+                    ("Birkenstock", "260", "7", "9", "40"),
+                    ("Salomon", "250", "7", "8.5", "40 2/3"),
+                    ("Cole Haan", "250", "5.5", "8", "38.5"),
+                ])
+                table = ET.fromstring(re.search(r"<table .*?</table>", guide(path), re.S)[0])
+                labels = [row[1].findtext("small") for row in table.findall("tbody/tr")]
+                self.assertEqual(labels, [bed, foot, foot])
 
-    def test_sandal_ranges_and_widths(self):
-        rows = chart("birkenstock-size")
-        for lang in ("ja", "zh-hant", "pt-br", "es", "pl"):
-            self.assertEqual(rows, chart("birkenstock-size/" + lang))
-        self.assertEqual(rows[4:6], [
-            ("246–250", "39", "5.5", "88–93", "94–102"),
-            ("251–260", "40", "7", "90–95", "96–104"),
-        ])
-        lengths = []
-        for length, _, _, narrow, regular in rows:
-            low, high = map(int, length.split("–"))
-            lengths.extend(range(low, high + 1))
-            self.assertEqual(int(narrow.split("–")[1]) + 1, int(regular.split("–")[0]))
-        self.assertEqual(lengths, list(range(221, 326)))
-        length, eu, uk, _, _ = rows[4]
-        self.assertIn(("Birkenstock", length, uk, str(int(eu) - 31), eu), chart("international-shoe-sizes"))
+    def test_sandal_footbeds_and_try_on_ranges(self):
+        # Australian adult footbeds in mm, with the corresponding UK labels.
+        # EU 50 has a different length for each width.
+        sizes = [
+            (35, 225, 85, 89, 2.5),
+            (36, 230, 87, 91, 3.5),
+            (37, 240, 89, 93, 4.5),
+            (38, 245, 91, 95, 5),
+            (39, 250, 93, 97, 5.5),
+            (40, 260, 95, 99, 7),
+            (41, 265, 97, 101, 7.5),
+            (42, 270, 99, 102, 8),
+            (43, 280, 101, 103, 9),
+            (44, 285, 103, 107, 9.5),
+            (45, 290, 105, 109, 10.5),
+            (46, 300, 107, 113, 11.5),
+            (47, 305, 109, 115, 12),
+            (48, 310, 111, 117, 13),
+            (49, 315, 113, 119, 14),
+            (50, 320, 115, "—", 14.5),
+            (50, 325, "—", 121, 14.5),
+        ]
+        expected = [
+            (str(eu), str(bed), f"{bed - 10}–{bed - 5}", str(narrow), str(regular), str(uk))
+            for eu, bed, narrow, regular, uk in sizes
+        ]
+        for path in SANDAL_GUIDES:
+            with self.subTest(path=path):
+                rows = chart(path)
+                self.assertEqual(rows, expected)
+                for foot, candidates in [(240, ["38", "39"]), (250, ["40"])]:
+                    matches = []
+                    for eu, _, span, *_ in rows:
+                        low, high = map(int, span.split("–"))
+                        if low <= foot <= high:
+                            matches.append(eu)
+                    self.assertEqual(matches, candidates)
+
+    def test_birkenstock_advice_and_previews(self):
+        for path in SANDAL_GUIDES + ["international-shoe-sizes", "international-shoe-sizes/ja"]:
+            with self.subTest(path=path):
+                page = guide(path)
+                self.assertIn('href="https://birkenstock.com.au/sizing"', page)
+                self.assertIn('"dateModified": "2026-12-31"', page)
+                self.assertNotRegex(page, r"246[–〜-]250|251[–〜-]260")
+                lead = page.split("</h1>", 1)[1].split("<h2>", 1)[0].split("<table", 1)[0]
+                advice = [re.sub(r"<[^>]*>", "", lead).strip().replace("\n", " ")]
+                if path in SANDAL_GUIDES:
+                    for name in ('name="description"', 'property="og:description"'):
+                        advice.append(re.search(name + r' content="([^"]+)"', page)[1])
+                for text in advice:
+                    self.assertRegex(text, r"5(?:[–〜]| a )10 ?mm.*24[.,]0 ?(?:cm|公分).*38.*39.*39")
 
 
 class ShoeLabelGuidesTest(unittest.TestCase):
