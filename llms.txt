@@ -28,7 +28,6 @@ Canonical app index: https://zec-inc.jp/apps/
 - Silly Word Beat - Word Play: Pick three word cards and a serious textbook voice reads the silly nonsense combos aloud. Save your favorites. https://zec-inc.jp/apps/sillycombovoice/
 - ClipMD: Turn web pages and copied text into clean Markdown clips - saved on your device, ready to paste anywhere. https://zec-inc.jp/apps/clipmd/
 - Face Blur Video: Before Share: Cover faces in photos and videos on your device. Free exports have no watermark. Blur Before Share is for people who want to cover faces and personal information in photos or short... https://zec-inc.jp/apps/blur-before-share/
-- Compound Interest - AssetCurve: A private compound interest calculator: estimate savings growth, how long withdrawals could last, or what... https://zec-inc.jp/apps/asset-curve/
 - Sheep to Sleep: Listen to a voice counting sheep with the screen locked. Prefer words to numbers? Try Sheep Shuffle. https://zec-inc.jp/apps/sheep-to-sleep/
 - One Daily Habit: DoneToday: Mark one habit done from the Home Screen, Lock Screen or Control Center. See your streak on the calendar. https://zec-inc.jp/apps/donetoday-daily-log/
 - CleanURL Tap: Remove Tracking: Remove tracking parameters from links before you send, save, or post them. Cleans every link in a block... https://zec-inc.jp/apps/cleanurl-tap/
@@ -40,7 +39,6 @@ Canonical app index: https://zec-inc.jp/apps/
 - Moodwash – Feelings in Color: Moodwash is a mood diary that turns mixed feelings into a watercolor of your day: pick several feeling... https://zec-inc.jp/apps/taplog-mood-tracker/
 - Body Rhythm Log: A private event tracker: log with one tap, review on a simple calendar, with optional reminders and a... https://zec-inc.jp/apps/body-rhythm-log/
 - Photo Stamp Cutout - Stickers: Cut a subject from a photo and turn it into a transparent PNG sticker, postage stamp, rubber stamp... https://zec-inc.jp/apps/photo-stamp-cutout-stickers/
-- Hong Kong Phrase Card: 160 offline Cantonese travel phrase cards for Hong Kong — show large Traditional Chinese text or play speech. https://zec-inc.jp/apps/hong-kong-phrase-card/
 - 年齢プロフィール - 家族と推しの記念日: Keep family birthdays and anniversaries in one place. Set reminders for each person. https://zec-inc.jp/apps/warekiyakudoshichecker/
 - Number Forge - Daily Puzzle: A daily number puzzle and quick brain game: forge six numbers with + - x / into the target and keep your... https://zec-inc.jp/apps/number-forge-daily-puzzle/
 - Help Screen SOS: Show a clear full-screen help message to people nearby when you cannot speak, with optional alarm... https://zec-inc.jp/apps/help-screen-sos/
