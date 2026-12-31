@@ -2509,6 +2509,7 @@ JA_PURPOSES = [
     ("media", "写真・動画", [
         "slow-motion-speed-up-video", "undocam", "mute-video-before-share", "blur-before-share",
         "cute-privacy-stamp", "exifoff", "resize-photo-to-kb-jpg", "photo-stamp-cutout-stickers",
+        "card-centering-camera",
     ]),
     ("life", "暮らし・予定・計算", [
         "laundrytap", "today-ready", "packed", "expiry-catch-coupon-tracker",

@@ -6,38 +6,39 @@ Canonical app index: https://zec-inc.jp/apps/
 
 ## Apps
 - Foot Size Check: Trace each foot with a pen on paper. Measure length and width with your iPhone. Measuring length and width and saving both feet are free. https://zec-inc.jp/apps/foot-size-check/
-- Study Buddy: Memorize & Focus: Cover words on a photo, review flashcards and time your study sessions. https://zec-inc.jp/apps/study-buddy-timer/
-- Food Photo Diary: Meal Tracker: Log meal photos in batches for free. No calorie counting required. https://zec-inc.jp/apps/foodsnapquest/
-- Image to Text: OCR Copy: Copy text from photos, screenshots, documents, and PDFs. Read many images and export detected tables. Select screenshots of a long conversation in order and choose Combine into One. https://zec-inc.jp/apps/ocr-copy/
-- PoopTap: Poop Log & Calendar: A one-tap poop tracker with no ads or account. Add a missed entry or log several visits on the same day. https://zec-inc.jp/apps/pooptap-daily-tracker/
-- VoiceCopy: Audio to Text: Transcribe any 10 minutes of a long video free, 3 times a day. No sign-up. Pick just the last question in an hour-long lecture without trimming the video. https://zec-inc.jp/apps/voicecopy-audio-to-text/
 - Big Text Note: Show one note in large, easy-to-read text to the person in front of you, and let your iPhone read it... https://zec-inc.jp/apps/big-text-note/
-- Slow Motion & Speed Up Video: Edit video speed for free from 0.25× to 4×. All free exports have a watermark. https://zec-inc.jp/apps/slow-motion-speed-up-video/
-- Barometer: Air Pressure Log: Check current air pressure and its trend on your iPhone, then log how you feel — all stored on device. https://zec-inc.jp/apps/baronote/
-- Reverse Video Maker: UndoCam: Pick a clip on iPhone, reverse it with sound, then save or share it. https://zec-inc.jp/apps/undocam/
-- ClipMD: Turn web pages and copied text into clean Markdown clips - saved on your device, ready to paste anywhere. https://zec-inc.jp/apps/clipmd/
-- Laundry Tap: Washer Timer: Set a wash or dry timer with a second alert if you miss the first. See when you last did laundry. https://zec-inc.jp/apps/laundrytap/
-- Pregnancy Caffeine Tracker: A pregnancy and breastfeeding caffeine tracker: log a drink in one tap and see today's total and how much... https://zec-inc.jp/apps/caffeinetap/
 - DailyAlbum: One Photo a Day: Start a one-photo-a-day diary with yesterday’s photo. Use a spare iPhone or iPad as a frame. https://zec-inc.jp/apps/photo-day/
-- Water Reminder - WaterDone: A one-tap water tracker with Lock Screen and Home Screen widgets and reminders at intervals you choose. https://zec-inc.jp/apps/waterdone/
 - Mute Video Before Share: Mute a video from the share sheet. In the app, mute up to 20 short clips at once or beep out a word. https://zec-inc.jp/apps/mute-video-before-share/
-- Monitor Cam: Video & Audio: Turn two iPhones or iPads on the same Wi-Fi into a camera and a viewer. See and hear a sleeping baby, a... Monitor Cam lets you keep an eye on a nap in the next room while you cook, or check on a dog or cat in... https://zec-inc.jp/apps/monitor-cam/
-- Face Blur Video: Before Share: Cover faces in photos and videos on your device. Free exports have no watermark. Blur Before Share is for people who want to cover faces and personal information in photos or short... https://zec-inc.jp/apps/blur-before-share/
-- CleanURL Tap: Remove Tracking: Remove tracking parameters from links before you send, save, or post them. Cleans every link in a block... https://zec-inc.jp/apps/cleanurl-tap/
-- Pill Reminder Alarm - PillTap: A daily medication reminder with one-tap logging from the notification, a Lock Screen widget, and Live... https://zec-inc.jp/apps/pilltap/
-- Sheep to Sleep: Listen to a voice counting sheep with the screen locked. Prefer words to numbers? Try Sheep Shuffle. https://zec-inc.jp/apps/sheep-to-sleep/
-- Access Lens: Senior Magnifier: A private camera magnifier for small print, with zoom, light, freeze, and high-contrast reading modes.... https://zec-inc.jp/apps/accesslens/
-- Remove Photo Location: ExifOff: Remove location data from photos and videos. Check a photo’s GPS location on a map when available. https://zec-inc.jp/apps/exifoff/
+- Image to Text: OCR Copy: Copy text from photos, screenshots, documents, and PDFs. Read many images and export detected tables. Select screenshots of a long conversation in order and choose Combine into One. https://zec-inc.jp/apps/ocr-copy/
+- Study Buddy: Memorize & Focus: Cover words on a photo, review flashcards and time your study sessions. https://zec-inc.jp/apps/study-buddy-timer/
+- Barometer: Air Pressure Log: Check current air pressure and its trend on your iPhone, then log how you feel — all stored on device. https://zec-inc.jp/apps/baronote/
+- Card Centering Camera: Is the artwork a little too far to the right? https://zec-inc.jp/apps/card-centering-camera/
+- Food Photo Diary: Meal Tracker: Log meal photos in batches for free. No calorie counting required. https://zec-inc.jp/apps/foodsnapquest/
+- Laundry Tap: Washer Timer: Set a wash or dry timer with a second alert if you miss the first. See when you last did laundry. https://zec-inc.jp/apps/laundrytap/
+- VoiceCopy: Audio to Text: Transcribe any 10 minutes of a long video free, 3 times a day. No sign-up. Pick just the last question in an hour-long lecture without trimming the video. https://zec-inc.jp/apps/voicecopy-audio-to-text/
+- Pregnancy Caffeine Tracker: A pregnancy and breastfeeding caffeine tracker: log a drink in one tap and see today's total and how much... https://zec-inc.jp/apps/caffeinetap/
 - PinLog Text Notes: Save text, links, and photos as pins from the share sheet or clipboard, and let them come back through... https://zec-inc.jp/apps/pinlog-text-notes/
+- Access Lens: Senior Magnifier: A private camera magnifier for small print, with zoom, light, freeze, and high-contrast reading modes.... https://zec-inc.jp/apps/accesslens/
+- Slow Motion & Speed Up Video: Edit video speed for free from 0.25× to 4×. All free exports have a watermark. https://zec-inc.jp/apps/slow-motion-speed-up-video/
+- PoopTap: Poop Log & Calendar: A one-tap poop tracker with no ads or account. Add a missed entry or log several visits on the same day. https://zec-inc.jp/apps/pooptap-daily-tracker/
+- Reverse Video Maker: UndoCam: Pick a clip on iPhone, reverse it with sound, then save or share it. https://zec-inc.jp/apps/undocam/
+- Monitor Cam: Video & Audio: Turn two iPhones or iPads on the same Wi-Fi into a camera and a viewer. See and hear a sleeping baby, a... Monitor Cam lets you keep an eye on a nap in the next room while you cook, or check on a dog or cat in... https://zec-inc.jp/apps/monitor-cam/
+- Water Reminder - WaterDone: A one-tap water tracker with Lock Screen and Home Screen widgets and reminders at intervals you choose. https://zec-inc.jp/apps/waterdone/
+- Remove Photo Location: ExifOff: Remove location data from photos and videos. Check a photo’s GPS location on a map when available. https://zec-inc.jp/apps/exifoff/
+- Silly Word Beat - Word Play: Pick three word cards and a serious textbook voice reads the silly nonsense combos aloud. Save your favorites. https://zec-inc.jp/apps/sillycombovoice/
+- ClipMD: Turn web pages and copied text into clean Markdown clips - saved on your device, ready to paste anywhere. https://zec-inc.jp/apps/clipmd/
+- Face Blur Video: Before Share: Cover faces in photos and videos on your device. Free exports have no watermark. Blur Before Share is for people who want to cover faces and personal information in photos or short... https://zec-inc.jp/apps/blur-before-share/
+- Compound Interest - AssetCurve: A private compound interest calculator: estimate savings growth, how long withdrawals could last, or what... https://zec-inc.jp/apps/asset-curve/
+- Sheep to Sleep: Listen to a voice counting sheep with the screen locked. Prefer words to numbers? Try Sheep Shuffle. https://zec-inc.jp/apps/sheep-to-sleep/
 - One Daily Habit: DoneToday: Mark one habit done from the Home Screen, Lock Screen or Control Center. See your streak on the calendar. https://zec-inc.jp/apps/donetoday-daily-log/
-- Resize Photo & Video to KB/MB: Resize a JPG for a form or compress a video for upload. Check the finished file size before sending it. https://zec-inc.jp/apps/resize-photo-to-kb-jpg/
+- CleanURL Tap: Remove Tracking: Remove tracking parameters from links before you send, save, or post them. Cleans every link in a block... https://zec-inc.jp/apps/cleanurl-tap/
+- Animal Face Hide: Photo Mask: Cover faces in your photos with cute animal stamps - cat, bear, bunny and more - before you post. Detects... Before posting kids' photos to social media, a school group or a family album, you usually have to hide faces. https://zec-inc.jp/apps/cute-privacy-stamp/
+- Pill Reminder Alarm - PillTap: A daily medication reminder with one-tap logging from the notification, a Lock Screen widget, and Live... https://zec-inc.jp/apps/pilltap/
 - What to Wear - Today Ready: Don't read the forecast, get the answer: what to wear, whether to bring a layer, and whether you need an... https://zec-inc.jp/apps/today-ready/
+- Resize Photo & Video to KB/MB: Resize a JPG for a form or compress a video for upload. Check the finished file size before sending it. https://zec-inc.jp/apps/resize-photo-to-kb-jpg/
 - Packed - Daily Packing List: A daily packing list and forgotten-items check for the door: check keys, wallet, and bags from the widget... https://zec-inc.jp/apps/packed/
 - Moodwash – Feelings in Color: Moodwash is a mood diary that turns mixed feelings into a watercolor of your day: pick several feeling... https://zec-inc.jp/apps/taplog-mood-tracker/
-- Compound Interest - AssetCurve: A private compound interest calculator: estimate savings growth, how long withdrawals could last, or what... https://zec-inc.jp/apps/asset-curve/
 - Body Rhythm Log: A private event tracker: log with one tap, review on a simple calendar, with optional reminders and a... https://zec-inc.jp/apps/body-rhythm-log/
-- Animal Face Hide: Photo Mask: Cover faces in your photos with cute animal stamps - cat, bear, bunny and more - before you post. Detects... Before posting kids' photos to social media, a school group or a family album, you usually have to hide faces. https://zec-inc.jp/apps/cute-privacy-stamp/
-- Silly Word Beat - Word Play: Pick three word cards and a serious textbook voice reads the silly nonsense combos aloud. Save your favorites. https://zec-inc.jp/apps/sillycombovoice/
 - Photo Stamp Cutout - Stickers: Cut a subject from a photo and turn it into a transparent PNG sticker, postage stamp, rubber stamp... https://zec-inc.jp/apps/photo-stamp-cutout-stickers/
 - Hong Kong Phrase Card: 160 offline Cantonese travel phrase cards for Hong Kong — show large Traditional Chinese text or play speech. https://zec-inc.jp/apps/hong-kong-phrase-card/
 - 年齢プロフィール - 家族と推しの記念日: Keep family birthdays and anniversaries in one place. Set reminders for each person. https://zec-inc.jp/apps/warekiyakudoshichecker/
@@ -47,7 +48,7 @@ Canonical app index: https://zec-inc.jp/apps/
 - Expiry Catch: Coupon Tracker: Track expiry dates from screenshots and photos. Saving new coupons requires Pro or an active trial. Keep coupon screenshots and paper vouchers in one list, with the nearest expiry dates first. https://zec-inc.jp/apps/expiry-catch-coupon-tracker/
 - Plant Tap: Watering Reminder: See which houseplants need water today, log watering in one tap, and keep dated growth photos with... https://zec-inc.jp/apps/plant-tap-watering-reminder/
 - Japanese Phrase Cards: Show polite, native-written Japanese phrase cards to staff, let them point to a prepared answer, and flip... https://zec-inc.jp/apps/japanese-phrase-cards/
-- Vocal Pitch Monitor - Utasen: Sing, and your voice appears as one line over the notes. Measure your vocal range once, then find the key... When you sing, it is hard to tell whether you are really on the note until you record and listen back. https://zec-inc.jp/apps/utasen-vocal-pitch-monitor/
+- Vocal Pitch Monitor & Recorder: Sing, and your voice appears as one line over the notes. Measure your vocal range once, then find the key... When you sing, it is hard to tell whether you are really on the note until you record and listen back. https://zec-inc.jp/apps/utasen-vocal-pitch-monitor/
 - Station Alarm: GPS Stop Alert: Get an alert near your stop. Headphone audio requires a supported wired connection. Station Alarm is for the moment you want to close your eyes on a train or bus but are afraid of riding... https://zec-inc.jp/apps/station-alarm-gps-stop-alert/
 - Baby Teeth Log: Tooth Photos: From the first little tooth to the gap it leaves: record when each tooth came in, got wobbly or fell out... The first tooth, the first wobbly one, the day it finally came out: these are dates parents want to... https://zec-inc.jp/apps/baby-teeth-log/
 
