@@ -9717,5 +9717,92 @@
         ]
       }
     }
+  },
+  "6849450724": {
+    "slug": "overlay-camera",
+    "categories": [
+      "photo-memory"
+    ],
+    "short_description": "Overlay an earlier photo to frame the same shot again, then slide between the two photos.",
+    "meta_description": "Use Faintcam to match a previous shot, compare before and after photos with a slider, or turn a series of photos into a slideshow video.",
+    "overview": [
+      "Take a photo of a room before you tidy up. When you’re done, line up the window or a shelf with the faint outline of your first shot.",
+      "Drag the divider across the two photos to see what changed. You can also save a single image with half of each photo."
+    ],
+    "target_users": [
+      "People documenting a room makeover or tracking a plant as it grows."
+    ],
+    "features": [
+      "Keep a different overlay photo and opacity for each folder.",
+      "Use the grid to compare the camera tilt with your previous shot.",
+      "Turn a series into a video, oldest photo first, with optional dates."
+    ],
+    "how_to_use": [
+      "Tap the thumbnail beside the shutter and choose an overlay photo.",
+      "Turn on A next to the timer and tap the shutter. Match the frame and hold steady for about half a second to take the shot.",
+      "Open a photo and tap Before & After to compare the two shots."
+    ],
+    "pricing": "No ads. Check the App Store for the current price.",
+    "privacy": "Faintcam imports only the photos you select. App Lock protects records inside the app. Copies in Photos remain accessible.",
+    "faq": [
+      {
+        "question": "Can I compare two photos side by side?",
+        "answer": "Yes. You can also tap to switch between them or drag the divider."
+      },
+      {
+        "question": "Does adding dates change my original photos?",
+        "answer": "No. Dates appear on the comparison image or slideshow video you create."
+      }
+    ],
+    "screenshots": [
+      "/assets/apps/overlay-camera/screenshots/en/01.jpg",
+      "/assets/apps/overlay-camera/screenshots/en/02.jpg",
+      "/assets/apps/overlay-camera/screenshots/en/03.jpg",
+      "/assets/apps/overlay-camera/screenshots/en/04.jpg",
+      "/assets/apps/overlay-camera/screenshots/en/05.jpg"
+    ],
+    "locales": {
+      "ja": {
+        "short_description": "前の写真を薄く重ねて同じ構図で撮影。境目を動かして変化を比べられます。",
+        "meta_description": "透過カメラで前の写真を薄く重ねて、同じ構図でもう一度撮影。片づけ前後の写真を比べたり、植物の成長を日付入りの動画にまとめたりできます。",
+        "overview": [
+          "片づける前に部屋を撮っておきます。片づけたら、カメラに薄く映る前の写真に窓枠や棚を合わせて、もう一度撮ります。",
+          "2枚の写真の境目を動かすと、どこが変わったか分かります。左右や上下に半分ずつ並べて、1枚の画像として保存できます。"
+        ],
+        "target_users": [
+          "部屋の模様替えや植物の成長を同じ位置から記録したい方"
+        ],
+        "features": [
+          "重ねる写真とその濃さをフォルダごとに記憶します。",
+          "グリッドを表示すると、線と点で前の写真との傾きの差が分かります。",
+          "写真を古い順に並べて動画にできます。日付も入れられます。"
+        ],
+        "how_to_use": [
+          "シャッターの左をタップして、重ねる写真を選びます。",
+          "タイマーの隣の「A」をオンにしてシャッターを押します。構図が合って手ぶれが少ない状態が約0.5秒続くと、自動で撮影します。",
+          "写真を開いて「ビフォーアフター」をタップし、2枚を比べます。"
+        ],
+        "pricing": "広告はありません。価格はApp Storeでご確認ください。",
+        "privacy": "写真アプリから取り込むのは、選んだ写真だけです。アプリのロックで保護できるのはアプリ内の記録です。写真アプリに保存したコピーにはロックがかかりません。",
+        "faq": [
+          {
+            "question": "2枚を並べて比べられますか？",
+            "answer": "はい。左右に並べるほか、タップで切り替えたり、境目を動かしたりできます。"
+          },
+          {
+            "question": "日付を入れると元の写真も変わりますか？",
+            "answer": "元の写真は変わりません。日付が入るのは作成した比較画像や動画だけです。"
+          }
+        ],
+        "name": "透過カメラ - ビフォーアフター",
+        "screenshots": [
+          "/assets/apps/overlay-camera/screenshots/ja/01.jpg",
+          "/assets/apps/overlay-camera/screenshots/ja/02.jpg",
+          "/assets/apps/overlay-camera/screenshots/ja/03.jpg",
+          "/assets/apps/overlay-camera/screenshots/ja/04.jpg",
+          "/assets/apps/overlay-camera/screenshots/ja/05.jpg"
+        ]
+      }
+    }
   }
 }

@@ -51,6 +51,7 @@ Canonical app index: https://zec-inc.jp/apps/
 - Vocal Pitch Monitor & Recorder: See your pitch as you sing. Fit a reference to your range and repeat a tricky phrase. The pitch line shows where you went sharp or flat. https://zec-inc.jp/apps/utasen-vocal-pitch-monitor/
 - Station Alarm: GPS Stop Alert: Get an alert near your stop. Headphone audio requires a supported wired connection. Station Alarm is for the moment you want to close your eyes on a train or bus but are afraid of riding... https://zec-inc.jp/apps/station-alarm-gps-stop-alert/
 - Baby Teeth Log: Tooth Photos: From the first little tooth to the gap it leaves: record when each tooth came in, got wobbly or fell out... The first tooth, the first wobbly one, the day it finally came out: these are dates parents want to... https://zec-inc.jp/apps/baby-teeth-log/
+- Overlay Camera – Faintcam: Overlay an earlier photo to frame the same shot again, then slide between the two photos. https://zec-inc.jp/apps/overlay-camera/
 
 ## Category Pages
 - Photo and Memory Apps: https://zec-inc.jp/apps/photo-memory/

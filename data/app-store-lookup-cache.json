@@ -1,5 +1,5 @@
 {
-  "resultCount": 47,
+  "resultCount": 48,
   "results": [
     {
       "artistId": 1889726396,
@@ -10029,6 +10029,48 @@
       "userRatingCount": 0,
       "userRatingCountForCurrentVersion": 0,
       "version": "1.4",
+      "wrapperType": "software"
+    },
+    {
+      "artistId": 1889726396,
+      "artistName": "ZEC Inc.",
+      "artworkUrl512": "/assets/apps/overlay-camera/icon.png",
+      "bundleId": "com.zec.OverlayCamera",
+      "description": "A faint overlay of your previous photo helps you frame the same shot again.\nCompare before and after photos or turn the whole series into a video.\n\nStart with the same zoom\nFit the whole room in the frame at 0.5× on supported cameras. Tap a zoom setting or pinch to adjust it. Faintcam uses the camera and zoom of your chosen overlay when available. Turn on the grid to match the tilt using a line and a dot. Set a 3- or 10-second timer to step into the frame.\n\nShoot When Aligned\nWith a photo overlaid, turn on A next to the timer and tap the shutter. Line up a window or a shelf using the moving guide. When the view matches and stays steady for about half a second, Faintcam takes the shot. Tap the center × to cancel or the camera beside it to take the photo right away.\n\nSlide to compare\nOpen a photo and swipe through your shots by date. Tap Before & After and drag the divider across two photos to see exactly what changed. Tap to switch or view both side by side. Faintcam aligns the view when it finds a match. Combine the left and right halves or the top and bottom halves into one photo to save or share.\n\nChronological Slideshow\nWatch a plant grow or a project take shape, oldest photo first. Choose 0.1 to 1 second per photo and the original, square, 4:5 or 9:16 format. Add dates to a comparison image or slideshow video. Your originals stay unchanged.\n\nFolders and settings\nTap Take Photo in the tab bar to open the camera for the last folder you used. Tap the folder name to switch folders or the thumbnail beside the shutter to choose your Overlay Photo. Each folder remembers its overlay and opacity. Select several shots to save them to Photos or delete them from a folder. Turn on App Lock in Settings to protect photos inside the app. Copies in Photos stay accessible.\n\nFaintcam imports only the photos you select. With your permission, new shots are saved to Photos by default. Imported photos, comparison images and videos are added only when you choose to save them. Deleting photos in the app leaves copies in Photos intact.\n\nNo ads.",
+      "kind": "software",
+      "languageCodesISO2A": [
+        "CS",
+        "DA",
+        "DE",
+        "EN",
+        "ES",
+        "FI",
+        "FR",
+        "ID",
+        "IT",
+        "JA",
+        "KO",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RU",
+        "SV",
+        "TH",
+        "TR",
+        "UK",
+        "VI",
+        "ZH"
+      ],
+      "primaryGenreName": "Photo & Video",
+      "releaseDate": "2027-01-01",
+      "supportedDevices": [
+        "iPhone",
+        "iPad"
+      ],
+      "trackId": 6849450724,
+      "trackName": "Overlay Camera – Faintcam",
+      "trackViewUrl": "https://apps.apple.com/us/app/id6849450724",
       "wrapperType": "software"
     }
   ]

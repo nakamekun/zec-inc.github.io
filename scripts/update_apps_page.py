@@ -1609,7 +1609,7 @@ def json_ld(app: dict[str, Any], content: dict[str, Any], locale: str, crumbs: l
     if category:
         app_node["applicationCategory"] = category
     if icon_url(app):
-        app_node["image"] = icon_url(app)
+        app_node["image"] = urllib.parse.urljoin(SITE_ORIGIN, icon_url(app))
     version, date = release_info(app, locale)
     if version:
         app_node["softwareVersion"] = version
@@ -1719,7 +1719,7 @@ def render_head(
 ) -> str:
     title = title.strip() or "ZEC Apps"
     description = truncate_text(description, 155) or "Official ZEC Apps page."
-    image_meta = f'  <meta property="og:image" content="{html.escape(og_image, quote=True)}">\n' if og_image else ""
+    image_meta = f'  <meta property="og:image" content="{html.escape(urllib.parse.urljoin(SITE_ORIGIN, og_image), quote=True)}">\n' if og_image else ""
     alternate_meta = "".join(
         f'  <link rel="alternate" hreflang="{html.escape(hreflang, quote=True)}" href="{html.escape(href, quote=True)}">\n'
         for hreflang, href in (alternates or [])
@@ -2509,7 +2509,7 @@ JA_PURPOSES = [
     ("media", "写真・動画", [
         "slow-motion-speed-up-video", "undocam", "mute-video-before-share", "blur-before-share",
         "cute-privacy-stamp", "exifoff", "resize-photo-to-kb-jpg", "photo-stamp-cutout-stickers",
-        "card-centering-camera",
+        "card-centering-camera", "overlay-camera",
     ]),
     ("life", "暮らし・予定・計算", [
         "laundrytap", "today-ready", "packed", "expiry-catch-coupon-tracker",
